@@ -23,6 +23,10 @@ set -o pipefail; python -m pytest -q
 
 規則在 `.claude/skills/casting-news-digest/SKILL.md`。只根據標題與片段寫,不補沒有的數字;`market.json` 的數字要在打開的原文裡看到才寫。
 
+## 財務儀表板每月更新
+
+排程任務「精鑄財務儀表板每月更新」每月 16 日台北 09:41 觸發 `fin-report.yml`(月營收 10 日前、季報 5/15、8/14、11/14 前公布)。workflow 的提交不會觸發 `pages.yml`,跑完要另外觸發發布。
+
 ## 已知陷阱
 
 - **來源角色**:`watchlist.yaml` 的 role 沿用靶材版代號,意思不同:producer=精鑄廠、distributor=母合金與材料商、equipment=設備與耗材、process=航太與能源客戶、packaging=其他應用客戶。

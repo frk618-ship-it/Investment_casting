@@ -1,7 +1,7 @@
 name: 精密鑄造廠財務儀表板
 
 on:
-  # 每月自動更新改由 Claude 排程任務執行(同時更新儀表板 Artifact),此處僅保留手動觸發,避免兩邊同日各自 commit。
+  # 每月自動更新由 Claude 排程任務「精鑄財務儀表板每月更新」執行(台北每月 16 日 09:41),此處僅保留手動觸發,避免兩邊同日各自 commit。
   workflow_dispatch:
     inputs:
       focus:
