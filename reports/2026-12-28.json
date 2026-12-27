@@ -1,0 +1,493 @@
+{
+  "generated": "2026-12-28T07:28:14.085737+08:00",
+  "days": 7,
+  "digest": {
+    "overview": "本期蒐集 8 則,其中新聞與公司公告 7 則;報導最多的是 隆達股份(2 則)、奇鋐(1 則)、應流股份(1 則)、PTC Industries(1 則)。依主題:產業動態 6 則、客戶與供應鏈 1 則。",
+    "key_trends": [
+      "產業動態(6 則):應流股份(603308):應流股份關於股東部分股份質押、解除質押及質押延期購回",
+      "客戶與供應鏈(1 則):【12/24 產業即時新聞】液冷散熱族群漲幅居前 奇鋐強彈領軍AI伺服器供應鏈"
+    ],
+    "watch_points": [
+      "【12/24 產業即時新聞】液冷散熱族群漲幅居前 奇鋐強彈領軍AI伺服器供應鏈(CMoney投資網誌)",
+      "應流股份(603308):應流股份關於股東部分股份質押、解除質押及質押延期購回(中财网)",
+      "PTC Industries (NSEI:PTCIL) - Stock Analysis(Simply Wall St)"
+    ],
+    "source": "auto"
+  },
+  "items": [
+    {
+      "id": "6a873569feb67b6a",
+      "title": "【12/24 產業即時新聞】液冷散熱族群漲幅居前 奇鋐強彈領軍AI伺服器供應鏈",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYm9UZERUdUJRTy1GZ2wzcy0tS0JPeXRlN3FMYWwxU0dxUVViQVJyenNjRHdrMnlkSnRpU1JVMFdsSWJ3VWdhQmoteDFOVTVxWERmSkh4cVh1R3RWZlhMX0g3ajRtOUhEbjc1UGlkMFRIYTlhdUpEM3JzZ2hYZnZ6aTI3ZVNmeHREWmxSOWRR?oc=5",
+      "source": "CMoney投資網誌",
+      "published": "2026-12-24T01:41:05+00:00",
+      "snippet": "",
+      "edition": "zh-TW",
+      "entities": [
+        "奇鋐 (AVC)"
+      ],
+      "categories": [
+        "客戶與供應鏈"
+      ],
+      "score": 3.44,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
+    {
+      "id": "553f12e1d7aca9dd",
+      "title": "精剛(1584) 個股概覽 | 個股 - 股市",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MQ1dXVWkzV2NGcmJyY3I2bUhpcFdIVVc5SXRiUVQycmlrcHlBVjRobmRhMkNwNkZJaXZ5QUJ4a1h0OWFIWnFEUVJ1S3hxcVZlaHBn?oc=5",
+      "source": "CMoney",
+      "published": "2026-12-27T12:13:56+00:00",
+      "snippet": "",
+      "edition": "zh-TW",
+      "entities": [
+        "精剛精密 (S-Tech)"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.93,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
+    {
+      "id": "630d0141e55bdbda",
+      "title": "应流股份(603308):应流股份关于股东部分股份质押、解除质押及质押延期购回",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrLURRM3F4TUJFZ1JBY2FmOXBkZFozUXpMVjQtOU1NLVZReS1VbFBxVloya25sTE9rX1VudW9UMWpONlhCSEFuTEpTY1FEOHdpU2ZKczZn?oc=5",
+      "source": "中财网",
+      "published": "2026-12-25T14:41:59+00:00",
+      "snippet": "",
+      "edition": "zh-CN",
+      "entities": [
+        "應流股份 (Yingliu)"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.66,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "應流股份(603308):應流股份關於股東部分股份質押、解除質押及質押延期購回",
+      "snippet_zh": ""
+    },
+    {
+      "id": "db633053e588458d",
+      "title": "PTC Industries (NSEI:PTCIL) - Stock Analysis",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xMHhKUHFfV3ZpVDV5QzZFc0MyWGpYVGxUVHVCeHFqanY5OFMxcTdHSG1TcFpSUEJrZDFXM2RiWm5fNkkxX2JaZWl2eEh3NjUtY2NTczZrRnh6aWotcWZSTHdTNXZ4NzhOOTloZVpXZkpxOU5sbUMwMHRaRXUwUQ?oc=5",
+      "source": "Simply Wall St",
+      "published": "2026-12-25T08:00:00+00:00",
+      "snippet": "",
+      "edition": "en",
+      "entities": [
+        "PTC Industries"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.62,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
+    {
+      "id": "4a2459ec555db096",
+      "title": "股市必读：万泽股份新发布《万泽股份关于下属子公司为公司提供担保及公司为下属子公司提供担保的进展公告》",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HUnJPR1J0ZnRZZmdzLVBudHdxbjdnRXBVQ3J5X0FnX3ZuZlBTNEVvQ01ubDladGZzTGZqSVQtY0QxRTNzbmdCNmgtdVdoNGZv?oc=5",
+      "source": "富途牛牛",
+      "published": "2026-12-24T18:25:17+00:00",
+      "snippet": "",
+      "edition": "zh-CN",
+      "entities": [
+        "萬澤股份 (Wedge)"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.54,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "股市必讀：萬澤股份新發布《萬澤股份關於下屬子公司為公司提供擔保及公司為下屬子公司提供擔保的進展公告》",
+      "snippet_zh": ""
+    },
+    {
+      "id": "a04867fdb6fd6f74",
+      "title": "隆達股份（688231.SH）の支配株主が、5,000万人民元から1億人民元の範囲で自社株買いを提案",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd0gxZ2VWcm8zSnhveFBzU2YwTDZyNUJZMnJqQlhBNDJtRm9Rb2ZfejZ0aEdUa3NZV2VCVGJKak80aEVzaDBjM1QySkdvYUQzU3FyU1RLSmNsYk50MFgwbHhCMjh6U3p2eVJtZjk1a1BvNUFFaFFsaHdGVFVNSTdleEVaNlZ6X3lxa3VDS01wY0VaeUpKYkVoRElldXF0d0VvRDJWQzloZi1qZXE5M1l3WncxYjN2dXVTc1B2Rg?oc=5",
+      "source": "Moomoo",
+      "published": "2026-12-24T07:03:46+00:00",
+      "snippet": "",
+      "edition": "zh-CN",
+      "entities": [
+        "隆達股份 (Longda Superalloy)"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.47,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
+    {
+      "id": "a4d75155c5ad104b",
+      "title": "隆达股份：控股股东提议公司以5000万至1亿元回购股份",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wdTZ3Zy1kanA1aWhvLWE4R1ZoWV83NG5KU2JBSUotZHpPWlg5ZERGNFR5aEJWQXF2Z2hsZGpXazh4cGNVcV8wdkhURjRBU052b1NWVVo3Y29EYkY2azVuOA?oc=5",
+      "source": "东方财富",
+      "published": "2026-12-23T12:47:23+00:00",
+      "snippet": "",
+      "edition": "zh-CN",
+      "entities": [
+        "隆達股份 (Longda Superalloy)"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.36,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "隆達股份：控股股東提議公司以5000萬至1億元回購股份",
+      "snippet_zh": ""
+    },
+    {
+      "id": "295cec205a181165",
+      "title": "[長榮航太] 起漲還是散戶追高!?",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5czI0bm9QS210azF3RkFQYVpKOFAzUDZYa003SUtlLVY1US1KTW1hMmhydkl3UVh4YUdSd1o1MWVDOW5kNXNKZEhKM05DUjNWTXhaT3VZSXhrbk0yLUHSAWNBVV95cUxORFdwSU05Ry13Mm1GTVVjdTYtME9udEd0ZUx5dmFaNkFTMDdScFc3TzNMcmZPOEpZZHduSXI2alFJU1RfM0M5OHZrMGNDYmFjZ3NIWERUS1FVNEtOcTB2a0ZkZEE?oc=5",
+      "source": "vocus.cc",
+      "published": "2026-12-22T15:14:59+00:00",
+      "snippet": "",
+      "edition": "zh-TW",
+      "entities": [
+        "長榮航太 (EGAT)"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.24,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    }
+  ],
+  "metals": [
+    {
+      "name": "鎳 ETC",
+      "code": "Ni",
+      "price": 12.97,
+      "prev": 12.74,
+      "date": "2026-12-24",
+      "unit": "USD/單位",
+      "source": "Yahoo Finance",
+      "change_pct": 1.81
+    },
+    {
+      "name": "鋁",
+      "code": "Al",
+      "price": 2644.5,
+      "prev": 2735.5,
+      "date": "2026-12-27",
+      "unit": "USD/t",
+      "source": "Yahoo Finance",
+      "change_pct": -3.33
+    },
+    {
+      "name": "銅",
+      "code": "Cu",
+      "price": 5.55,
+      "prev": 5.45,
+      "date": "2026-12-27",
+      "unit": "USD/lb",
+      "source": "Yahoo Finance",
+      "change_pct": 1.83
+    },
+    {
+      "name": "熱軋鋼捲",
+      "code": "HRC",
+      "price": 1472.0,
+      "prev": 1416.0,
+      "date": "2026-12-24",
+      "unit": "USD/st",
+      "source": "Yahoo Finance",
+      "change_pct": 3.95
+    }
+  ],
+  "papers": [
+    {
+      "id": "p-f43526164ae86cae",
+      "title": "Topology Optimization of Air-Cooled Heat Sinks: Design Strategies, Numerical Simulation, and Experimental Validation",
+      "link": "https://arxiv.org/abs/2612.24937v1",
+      "published": "2026-12-15T17:28:43+00:00",
+      "venue": "arXiv",
+      "authors": [
+        "Serouj Djabraian",
+        "Fabian Teichmann",
+        "Sebastian Müller"
+      ],
+      "abstract": "Topology optimization (TO) based on heat conduction alone avoids resolving the flow during the optimization and is therefore much cheaper than fully coupled formulations, but it tends to produce bulky designs with little wetted surface area. This study investigates how conduction-based TO performs under forced air convection compared with conventional plate fin and pin fin heat sinks. Six TO designs were obtained in 2D and 3D from three formulations: pure heat conduction, pure heat conduction with a maximum length-scale constraint, including a new anisotropic constraint for 3D designs, and heat conduction with a uniform convective sink. These designs and eight benchmark heat sinks of the same target solid volume fraction were evaluated with conjugate heat transfer (CHT) simulations, and eight heat sinks were investment cast from AlSi12 and tested in a wind tunnel. The measured and simulated thermal resistances deviate by 6.8% on average, which is of the same order as the experimental uncertainty, and the experiments reproduce the ranking of the designs. Without the length-scale constraint, the TO designs are outperformed by the benchmarks. With the constraint, both the 2D and the 3D design lie on the Pareto front of the investigated designs in terms of thermal resistance and pressure drop, and the 3D design reduces the pressure drop of the unconstrained design by 39% at almost the same thermal resistance and with 26% less material. A maximum length-scale constraint therefore makes conduction-based TO competitive with conventional heat sinks under forced convection.",
+      "doi": "",
+      "source": "arXiv",
+      "topics": [
+        "模擬與數位製造"
+      ],
+      "summary": "",
+      "importance": 0,
+      "title_zh": "",
+      "abstract_zh": "",
+      "tier": "core"
+    },
+    {
+      "id": "p-f69eb02dc6ed2f1f",
+      "title": "Investment casting and quality control of large, complex hollow turbine blades for heavy-duty gas turbines: A review",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1526612526010844?dgcid=rss_sd_all",
+      "published": null,
+      "venue": "Journal of Manufacturing Processes",
+      "authors": [],
+      "abstract": "Publication date: January 2027 Source: Journal of Manufacturing Processes, Volume 181 Author(s): Haoqin Yang, Dandan Yan, Nianlin Zhang, Zhongde Shan",
+      "doi": "",
+      "source": "Journal of Manufacturing Processes",
+      "topics": [
+        "其他精鑄研究"
+      ],
+      "summary": "",
+      "importance": 0,
+      "title_zh": "",
+      "abstract_zh": "",
+      "tier": "core"
+    },
+    {
+      "id": "p-dacf85fbf0209e23",
+      "title": "Microstructure-induced difference in hot deformation behavior of dual-phase titanium alloys fabricated by casting and additive manufacturing",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2214860426003726?dgcid=rss_sd_all",
+      "published": null,
+      "venue": "Additive Manufacturing",
+      "authors": [],
+      "abstract": "Publication date: 25 September 2026 Source: Additive Manufacturing, Volume 132 Author(s): Hongwei Gao, Yanyan Zhu, Haibo Tang",
+      "doi": "",
+      "source": "Additive Manufacturing",
+      "topics": [
+        "鈦與輕合金",
+        "3D 列印與快速鑄造"
+      ],
+      "summary": "",
+      "importance": 0,
+      "title_zh": "",
+      "abstract_zh": "",
+      "tier": "core"
+    },
+    {
+      "id": "p-9b7711ecf3085523",
+      "title": "Microstructural evolution and hetero-deformation-induced strengthening in annealed Al-Co-Cr-Fe-Ni strip-cast eutectic high-entropy alloy",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0921509326018629?dgcid=rss_sd_all",
+      "published": null,
+      "venue": "Materials Science and Engineering A",
+      "authors": [],
+      "abstract": "Publication date: February 2027 Source: Materials Science and Engineering: A, Volume 982 Author(s): Weiming Pan, Yang Yi, Wanlin Wang, Peisheng Lyu",
+      "doi": "",
+      "source": "Materials Science and Engineering A",
+      "topics": [
+        "其他精鑄研究"
+      ],
+      "summary": "",
+      "importance": 0,
+      "title_zh": "",
+      "abstract_zh": "",
+      "tier": "core"
+    },
+    {
+      "id": "p-cf55a67a36fd77d8",
+      "title": "Competing effects of Al on interfacial strengthening and microstructural instability in a low-cost Ni-based single-crystal superalloy",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0921509326017107?dgcid=rss_sd_all",
+      "published": null,
+      "venue": "Materials Science and Engineering A",
+      "authors": [],
+      "abstract": "Publication date: January 2027 Source: Materials Science and Engineering: A, Volume 981 Author(s): Shida Huo, Yongmei Li, Xinguang Wang, Zihao Tan, Zhongqiu Liu, Jinguo Li, Yizhou Zhou, Xiaofeng Sun",
+      "doi": "",
+      "source": "Materials Science and Engineering A",
+      "topics": [
+        "定向凝固與單晶",
+        "高溫合金"
+      ],
+      "summary": "",
+      "importance": 0,
+      "title_zh": "",
+      "abstract_zh": "",
+      "tier": "core"
+    },
+    {
+      "id": "p-554fc4f8cdfc9671",
+      "title": "Effect of shot peening on fretting fatigue damage of nickel-based single crystal superalloy fir-tree tenon joints under different load levels",
+      "link": "https://www.sciencedirect.com/science/article/pii/S1044580326015779?dgcid=rss_sd_all",
+      "published": null,
+      "venue": "Materials Characterization",
+      "authors": [],
+      "abstract": "Publication date: January 2027 Source: Materials Characterization, Volume 243 Author(s): Yunhua Wu, Guojie Hu, Guoqing Chen, Wenlong Zhou, Yufei Zu, Chenglin Wang, Pengtao Gai, Dasheng Wei, Xuesong Fu",
+      "doi": "",
+      "source": "Materials Characterization",
+      "topics": [
+        "定向凝固與單晶",
+        "高溫合金",
+        "缺陷與品質檢測"
+      ],
+      "summary": "",
+      "importance": 0,
+      "title_zh": "",
+      "abstract_zh": "",
+      "tier": "core"
+    },
+    {
+      "id": "p-96fb1fb7f13985e2",
+      "title": "Determination of the stacking fault energy in TMS-238 Ni-based single-crystal superalloy",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0966979526005881?dgcid=rss_sd_all",
+      "published": null,
+      "venue": "Intermetallics",
+      "authors": [],
+      "abstract": "Publication date: February 2027 Source: Intermetallics, Volume 201 Author(s): Thomas Lefeuvre, Benoit Mansoz, Pierre Caron, Joël Douin, Kyoko Kawagishi, Satoshi Utada, Jonathan Cormier, Florence Pettinari-Sturmel",
+      "doi": "",
+      "source": "Intermetallics",
+      "topics": [
+        "定向凝固與單晶",
+        "高溫合金"
+      ],
+      "summary": "",
+      "importance": 0,
+      "title_zh": "",
+      "abstract_zh": "",
+      "tier": "core"
+    },
+    {
+      "id": "p-0ce409bdeb010ec0",
+      "title": "Failure mechanism and life prediction of a Ni-based cast superalloy in two-stage fatigue loading tests under the influences of hold time and cyclic waveform",
+      "link": "https://www.sciencedirect.com/science/article/pii/S096697952600590X?dgcid=rss_sd_all",
+      "published": null,
+      "venue": "Intermetallics",
+      "authors": [],
+      "abstract": "Publication date: February 2027 Source: Intermetallics, Volume 201 Author(s): Changyou Xu, Yantao Sun, Pengfei Ji, Tianyu Fan, Shengliang Zhang, Hongbin Zhou, Jianan Song, Houjun Qin, Jia Huang",
+      "doi": "",
+      "source": "Intermetallics",
+      "topics": [
+        "高溫合金",
+        "缺陷與品質檢測"
+      ],
+      "summary": "",
+      "importance": 0,
+      "title_zh": "",
+      "abstract_zh": "",
+      "tier": "core"
+    },
+    {
+      "id": "p-4bc0a61cfc3e5596",
+      "title": "Effects of film-cooling hole inclination on creep–fatigue damage evolution and inter-hole interactions in a nickel-based single-crystal superalloy",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0966979526005595?dgcid=rss_sd_all",
+      "published": null,
+      "venue": "Intermetallics",
+      "authors": [],
+      "abstract": "Publication date: January 2027 Source: Intermetallics, Volume 200 Author(s): Hao Cheng, Zhen Qin, Jundong Wang, Zhenwei Li, Xipeng Yin, Ziyan Wu, Zhixun Wen",
+      "doi": "",
+      "source": "Intermetallics",
+      "topics": [
+        "定向凝固與單晶",
+        "高溫合金",
+        "缺陷與品質檢測"
+      ],
+      "summary": "",
+      "importance": 0,
+      "title_zh": "",
+      "abstract_zh": "",
+      "tier": "core"
+    },
+    {
+      "id": "p-729a07c19b8fad3a",
+      "title": "Study on creep failure behavior of Nickel Based Single Crystal Superalloy under non-isothermal and variable-load conditions",
+      "link": "https://www.sciencedirect.com/science/article/pii/S096697952600542X?dgcid=rss_sd_all",
+      "published": null,
+      "venue": "Intermetallics",
+      "authors": [],
+      "abstract": "Publication date: January 2027 Source: Intermetallics, Volume 200 Author(s): Yuan Li, Fei Li, Xi Ren, Zhixun Wen, Zhufeng Yue",
+      "doi": "",
+      "source": "Intermetallics",
+      "topics": [
+        "定向凝固與單晶",
+        "高溫合金"
+      ],
+      "summary": "",
+      "importance": 0,
+      "title_zh": "",
+      "abstract_zh": "",
+      "tier": "core"
+    },
+    {
+      "id": "p-52041d3278293158",
+      "title": "Effect of Y microalloying on the high-temperature fatigue behavior of a centrifugally cast IN713C turbine",
+      "link": "https://www.sciencedirect.com/science/article/pii/S0142112326006213?dgcid=rss_sd_all",
+      "published": null,
+      "venue": "International Journal of Fatigue",
+      "authors": [],
+      "abstract": "Publication date: April 2027 Source: International Journal of Fatigue, Volume 217 Author(s): Xianye Han, Huarui Zhang, Yanyun Sun, Fuwei Wang, Shoubin Zhang, Rui Zhang, Ying Cheng, Hu Zhang",
+      "doi": "",
+      "source": "International Journal of Fatigue",
+      "topics": [
+        "缺陷與品質檢測"
+      ],
+      "summary": "",
+      "importance": 0,
+      "title_zh": "",
+      "abstract_zh": "",
+      "tier": "core"
+    },
+    {
+      "id": "p-8304116e9b2a72bb",
+      "title": "Melt pool thermofluidics and microstructural evolution mechanisms in DD5 single-crystal superalloy: A comparative insight into continuous-wave and pulsed laser remelting",
+      "link": "https://www.sciencedirect.com/science/article/pii/S2238785426033946?dgcid=rss_sd_all",
+      "published": null,
+      "venue": "Journal of Materials Research and Technology",
+      "authors": [],
+      "abstract": "Publication date: January–February 2027 Source: Journal of Materials Research and Technology, Volume 46 Author(s): Min Zhang, Changjun Chen, Lei Li, Haodong Liu, Wei Cao, Dongsheng Wang, Enze Liu, Dunyong Deng",
+      "doi": "",
+      "source": "Journal of Materials Research and Technology",
+      "topics": [
+        "定向凝固與單晶",
+        "高溫合金"
+      ],
+      "summary": "",
+      "importance": 0,
+      "title_zh": "",
+      "abstract_zh": "",
+      "tier": "core"
+    },
+    {
+      "id": "p-7d308d8d1e9b93c9",
+      "title": "Enhancing mechanical properties of as-cast Ni 35 (CoCr) 62 −x Al x Ti 3 high-entropy alloys via tailoring Al content",
+      "link": "https://www.sciencedirect.com/science/article/pii/S100363262667135X?dgcid=rss_sd_all",
+      "published": null,
+      "venue": "Trans. Nonferrous Metals Society of China",
+      "authors": [],
+      "abstract": "Publication date: October 2026 Source: Transactions of Nonferrous Metals Society of China, Volume 36, Issue 10 Author(s): Li-ran HUANG, Jia-qi DUAN, Chen-liang CHU, Hao WANG, Yan LONG, Zhi-qiang FU",
+      "doi": "",
+      "source": "Trans. Nonferrous Metals Society of China",
+      "topics": [
+        "其他精鑄研究"
+      ],
+      "summary": "",
+      "importance": 0,
+      "title_zh": "",
+      "abstract_zh": "",
+      "tier": "core"
+    }
+  ],
+  "research_days": 30
+}

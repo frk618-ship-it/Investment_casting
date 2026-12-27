@@ -16,16 +16,16 @@
   "doi": "10.15407/mom2026.04.019",
   "source": "OpenAlex",
   "topics": [
-   "熔煉與澆鑄",
    "定向凝固與單晶",
+   "熔煉與澆鑄",
    "高溫合金",
    "缺陷與品質檢測",
    "熱處理與熱均壓"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "整理 CM88 合金定向與單晶葉片的主要鑄造缺陷(夾雜、雜晶、顯微縮孔、偏析),並分析爐料與返回料帶入的雜質影響;也評估 20–40 mm 陶瓷濾片的熔液淨化效果。",
+  "importance": 5,
+  "title_zh": "定向凝固與單晶鎳基高溫合金燃氣渦輪葉片的鑄造缺陷成因與預防方法",
+  "abstract_zh": "新一代燃氣渦輪引擎提高設計壽命與渦輪進氣溫度,對鑄造葉片的組織穩定性與高溫強度要求嚴格。定向凝固與單晶鑄件可大幅降低熱應力並提高抗潛變與熱疲勞能力,但幾何複雜,對製程參數偏差很敏感。本研究以分析與實驗探討鎳基高溫合金(特別是 CM88)複雜葉片的主要鑄造缺陷,系統整理非金屬夾雜與熔液污染、雜晶、枝晶間顯微縮孔與偏析、凝固前沿變形的成因,並特別關注由爐料及廠內循環返回料帶入的氣體雜質(O、N)與金屬雜質,如何形成低熔點化合物並降低長期強度;另評估不同厚度(20–40 mm)陶瓷濾片對 CM88 熔液的淨化效果。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -48,13 +48,13 @@
   "doi": "",
   "source": "OpenAlex",
   "topics": [
+   "模擬與數位製造",
    "蠟模與脫蠟",
    "熔煉與澆鑄",
-   "缺陷與品質檢測",
-   "模擬與數位製造"
+   "缺陷與品質檢測"
   ],
-  "summary": "",
-  "importance": 0,
+  "summary": "以創意獎盃為題的石膏型精密鑄造教學設計,學生用模擬軟體預測缺陷並最佳化澆注系統;重點在教學,製程新知有限。",
+  "importance": 2,
   "title_zh": "基於石膏型精密鑄造的項目制實驗教學設計",
   "abstract_zh": "針對傳統實驗教學中存在的突出問題，該文以培養學生的實踐創新能力為實驗設計理念，以製作創意獎盃為實驗目標，綜合運用計算機仿真和石膏型精密鑄造技術，開設了基於計算機仿真技術的創意獎盃項目制實驗課程，探索了材料成型及控制工程專業創新型實驗教學新模式。學生自主設計澆注系統，並對創意獎盃鑄造過程進行計算機仿真模擬，預測鑄造缺陷，進行工藝優化，獲得合理的澆注工藝方案。運用石膏型精密鑄造技術，經過制蠟樣、組蠟模、種蠟樹、灌漿料、制石膏型、合金熔鍊、真空吸鑄等工序，最終制得創意獎盃。實驗教學設計以創意獎盃的製作為目標，不失趣味性又包含石膏型精密鑄造等專業技術，實現了理論與實驗課程深度交叉融合，提升了學生的工程實踐和動手能力，激發了學生的創新熱情，為卓越的工程實踐創新型人才培養奠定了堅實基礎。",
   "tier": "core",
@@ -76,14 +76,14 @@
   "doi": "10.4271/05-20-01-0002",
   "source": "OpenAlex",
   "topics": [
+   "模擬與數位製造",
    "熔煉與澆鑄",
-   "缺陷與品質檢測",
-   "模擬與數位製造"
+   "缺陷與品質檢測"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "以 ProCAST 比較薄壁 SUS 304 閉式葉輪的四種澆口,底部水平澆口最佳:巨觀縮孔由 0.246 降到 0.000138 cm³,顯微縮孔減少 35%,捲氣減少 54%。",
+  "importance": 5,
+  "title_zh": "SUS 304 薄壁閉式葉輪脫蠟鑄造的澆口配置比較",
+  "abstract_zh": "葉輪承受高機械應力、沖蝕腐蝕、空蝕與極端溫度,對製造要求嚴格;脫蠟鑄造產生的縮孔與氣孔會縮短壽命,因此澆注系統設計十分重要。本研究設計頂部、底部水平、底部垂直與底部側面四種澆口,以 ProCAST 模擬並依流速、紊流動能、捲氣、氧化夾雜、縮孔與良率評估,縮孔傾向另以 Niyama 準則判定。模擬與實驗顯示四種新設計都優於原設計。各準則等權重時,以沿型腔壁切向導流的底部水平澆口為首選:巨觀縮孔由 0.246 cm³ 降至 0.000138 cm³,依 Niyama 準則顯微縮孔減少 35%,捲氣減少 54%;但首選配置會隨產業優先考量而改變。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -104,8 +104,32 @@
   "doi": "10.7494/jcme.2026.10.4.137-151",
   "source": "OpenAlex",
   "topics": [
+   "模擬與數位製造",
    "熔煉與澆鑄",
-   "缺陷與品質檢測",
+   "缺陷與品質檢測"
+  ],
+  "summary": "結合 ProCAST 與基因演算法,找出氣冷、油冷、水冷下 Al6082 的最佳澆注溫度與流量;水冷晶粒最細、縮孔最少,但應力也最高。結果僅為數值模擬。",
+  "importance": 4,
+  "title_zh": "以 ProCAST 與基因演算法最佳化 Al6082 脫蠟鑄造,在不同冷卻條件下細化晶粒",
+  "abstract_zh": "為最佳化 Al6082 合金的脫蠟鑄造,本研究整合 ProCAST 模擬與基因演算法,以平均晶粒半徑最小為目標,求出氣冷、油冷與水冷條件下澆注溫度與質量流率的最佳組合。演算法預測的晶粒半徑與另行模擬的結果相差 3.14–4.91%。以最佳參數進一步分析不同冷卻速率下的縮孔體積分率、應力分布與凝固組織,結果顯示水冷凝固最快、晶粒最多、縮孔最少,但等效應力最高。此方法可在實際試鑄前初步篩選澆注參數,評估其對流動、應力與組織的影響。",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-f43526164ae86cae",
+  "title": "Topology Optimization of Air-Cooled Heat Sinks: Design Strategies, Numerical Simulation, and Experimental Validation",
+  "link": "https://arxiv.org/abs/2612.24937v1",
+  "published": "2026-12-15T17:28:43+00:00",
+  "venue": "arXiv",
+  "authors": [
+   "Serouj Djabraian",
+   "Fabian Teichmann",
+   "Sebastian Müller"
+  ],
+  "abstract": "Topology optimization (TO) based on heat conduction alone avoids resolving the flow during the optimization and is therefore much cheaper than fully coupled formulations, but it tends to produce bulky designs with little wetted surface area. This study investigates how conduction-based TO performs under forced air convection compared with conventional plate fin and pin fin heat sinks. Six TO designs were obtained in 2D and 3D from three formulations: pure heat conduction, pure heat conduction with a maximum length-scale constraint, including a new anisotropic constraint for 3D designs, and heat conduction with a uniform convective sink. These designs and eight benchmark heat sinks of the same target solid volume fraction were evaluated with conjugate heat transfer (CHT) simulations, and eight heat sinks were investment cast from AlSi12 and tested in a wind tunnel. The measured and simulated thermal resistances deviate by 6.8% on average, which is of the same order as the experimental uncertainty, and the experiments reproduce the ranking of the designs. Without the length-scale constraint, the TO designs are outperformed by the benchmarks. With the constraint, both the 2D and the 3D design lie on the Pareto front of the investigated designs in terms of thermal resistance and pressure drop, and the 3D design reduces the pressure drop of the unconstrained design by 39% at almost the same thermal resistance and with 26% less material. A maximum length-scale constraint therefore makes conduction-based TO competitive with conventional heat sinks under forced convection.",
+  "doi": "",
+  "source": "arXiv",
+  "topics": [
    "模擬與數位製造"
   ],
   "summary": "",
@@ -113,7 +137,7 @@
   "title_zh": "",
   "abstract_zh": "",
   "tier": "core",
-  "collected": "2026-12-27"
+  "collected": "2026-12-28"
  },
  {
   "id": "p-2526864aa1b6b8de",
@@ -132,15 +156,15 @@
   "doi": "10.1080/00084433.2026.2773907",
   "source": "OpenAlex",
   "topics": [
+   "熱處理與熱均壓",
    "定向凝固與單晶",
    "高溫合金",
-   "缺陷與品質檢測",
-   "熱處理與熱均壓"
+   "缺陷與品質檢測"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "回顧等軸、定向與單晶渦輪葉片的服役劣化與回春熱處理,指出近固溶處理搭配多段時效可恢復組織與性能,但單晶葉片的製程窗口很窄,容易再結晶。",
+  "importance": 3,
+  "title_zh": "鎳基高溫合金渦輪葉片服役劣化與回春熱處理評析",
+  "abstract_zh": "本回顧整理多晶、定向凝固與單晶鎳基高溫合金渦輪葉片在服役中的組織劣化,以及其後的回春熱處理。長時間高溫暴露會引發 γ′ 析出物粗化、應力導致的筏化、脆性 TCP 相生成、晶界碳化物轉變與差排累積,共同削弱潛變與疲勞抗力。結合近固溶溫度處理、控制冷卻與多段時效的回春流程,可有效逆轉損傷、細化 γ/γ′ 形貌並恢復機械性能。但成效與晶體結構密切相關:單晶件的製程窗口很窄,高儲存變形能會明顯提高再結晶與雜晶成核風險。文獻過度依賴定性組織觀察,缺乏把熱處理路徑連結到剩餘壽命的量化架構。未來應建立各合金的製程圖,並把機器學習預測模型由 IN738LC 延伸到 MAR-M247 與 CM88Y 等合金。",
   "tier": "related",
   "collected": "2026-12-27"
  },
@@ -161,10 +185,10 @@
    "缺陷與品質檢測",
    "模擬與數位製造"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "比較六種澆注溫度與六種殼模溫度對 304 複雜薄壁件的影響,以澆注 1640 °C、殼模 1040 °C 孔隙最低(0.01 cm³),並以 X 光與顯微檢查驗證。",
+  "importance": 5,
+  "title_zh": "澆注溫度與殼模溫度對 304 不鏽鋼複雜脫蠟鑄件孔隙的影響",
+  "abstract_zh": "脫蠟鑄造兼具精度、設計自由度與材料彈性,但常因凝固控制不足與充填紊流產生孔隙與捲氣。本研究探討澆注溫度與殼模焙燒溫度對 304 不鏽鋼複雜鑄件孔隙的影響;鑄件細節多、斷面薄,對熱與流動行為非常敏感。評估六種澆注溫度(1580–1680 °C)與六種焙燒溫度(950–1080 °C),ProCAST 分析顯示澆注溫度 1640 °C、殼模溫度 1040 °C 時孔隙最低(0.01 cm³),捲氣也降至 0.5 mg/cm³。溫度與缺陷的關係為非線性,各參數之間必須取捨。X 光與顯微檢查的實驗結果支持模擬結論。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -186,10 +210,10 @@
    "高溫合金",
    "缺陷與品質檢測"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "比較 CMSX-10 與 CMSX-4 在 1.6° 至 23.9° 錯向角的晶界,發現高 Re 的 CMSX-10 在 3.2° 就出現富 Re 顆粒,低於一般約 7–8° 的缺陷容許值,可供單晶葉片驗收標準參考。",
+  "importance": 4,
+  "title_zh": "鎳基單晶高溫合金渦輪葉片低角度晶界劣化與中間層形成的系統研究",
+  "abstract_zh": "鎳基單晶高溫合金渦輪葉片在定向凝固時形成的晶界缺陷,會嚴重損害高溫結構完整性。本研究在 1.6° 至 23.9° 錯向角範圍內,系統觀察 CMSX-10(6 wt.% Re)與 CMSX-4(3 wt.% Re),發現晶界組織在低於業界慣用容許值(約 7–8°)時就開始改變。CMSX-10 在 3.2° 先出現孤立的富 Re 顆粒,4.6° 時 γ′ 相內出現局部顆粒分布;錯向角再增加,晶界區逐漸發展成由細長 γ′ 析出物組成的連續層。CMSX-4 的富 Re 顆粒密度較低,到 11.0° 才開始出現 γ′ 拉長。結果顯示中間層的形成同時取決於整體 Re 含量與錯向角,但兩種合金的其他元素也不同。富 Re 顆粒作為溶質匯集點並使周圍基地貧化的機制,是由觀察推論而得。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -214,10 +238,10 @@
    "陶瓷殼模",
    "熔煉與澆鑄"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "依美國精密鑄造協會(ICI)標準程序,量測蠟的軟化點與針入度、殼模的透氣性與破斷強度,建立現場進料管制的基準值,減少蠟模與殼模報廢。",
+  "importance": 5,
+  "title_zh": "脫蠟鑄造用蠟與陶瓷性質的探討與基準值建立",
+  "abstract_zh": "脫蠟鑄造仰賴蠟模製作、陶瓷殼模製作、脫蠟、預熱、熔煉與澆注等多個子製程,各製程受參數與原料品質影響,原料品質對最終鑄件品質至關重要。多數精鑄廠(特別是印度)只對金屬與合金做進料檢驗,但蠟與陶瓷同樣需要檢驗。本文旨在建立蠟的軟化點與針入度,以及陶瓷殼模透氣性與破斷強度的基準值,供現場設定使用,避免蠟模與殼模製作時不必要的報廢。測試依美國精密鑄造協會(ICI)的標準程序進行。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -243,9 +267,9 @@
   "topics": [
    "3D 列印與快速鑄造"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
+  "summary": "以 3D 列印模型輔助脫蠟鑄造,製作 316L 不鏽鋼鑽石型 TPMS 結構冷板,對準電子散熱與液冷應用;摘要未提供細節。",
+  "importance": 4,
+  "title_zh": "以積層製造輔助脫蠟鑄造 316L 不鏽鋼鑽石型 TPMS 冷板,用於電子散熱",
   "abstract_zh": "",
   "tier": "core",
   "collected": "2026-12-27"
@@ -268,14 +292,14 @@
   "doi": "10.1016/j.mtcomm.2026.116893",
   "source": "OpenAlex",
   "topics": [
+   "熱處理與熱均壓",
    "定向凝固與單晶",
-   "高溫合金",
-   "熱處理與熱均壓"
+   "高溫合金"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "K4169 在 1140 °C、3 小時下比較 110、140、170 MPa 熱均壓:提高壓力不會持續改善孔隙閉合,但能細化晶粒(平均由 1024.78 降到 299.71 μm)。",
+  "importance": 5,
+  "title_zh": "熱均壓壓力對鑄造 K4169 高溫合金孔隙閉合、組織演變與機械性能的影響",
+  "abstract_zh": "為釐清熱均壓壓力對鑄態 K4169 高溫合金孔隙閉合、組織演變與機械性能的影響,在固定 1140 °C、3 小時下,以 110、140 與 170 MPa 進行試驗,並以工業 CT、SEM、TEM、EBSD 及室溫與 650 °C 拉伸試驗分析。鑄態合金枝晶偏析嚴重,Laves 相集中於枝晶間。熱均壓可有效減少內部孔隙並減輕偏析,平均晶粒由鑄態 1024.78 μm 依序降至 924.43、393.76 與 299.71 μm,γ″ 強化相也更細。室溫下 110 MPa 試片抗拉強度最高(803.6 ± 3.6 MPa),140 MPa 伸長率最高(43.5 ± 4.3%);650 °C 下 140 MPa 抗拉強度最高(543.8 ± 40.0 MPa),110 MPa 延性最佳(18.34 ± 0.6%)。提高壓力無法持續改善孔隙閉合,但有助晶粒細化,同時提升強度與延性。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -299,10 +323,10 @@
    "缺陷與品質檢測",
    "模擬與數位製造"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "以離心壓實蠟基粉末製作孔隙率 0–10% 的蠟型,可減少表面缺陷並提高殼模耐用度;研究提供轉速與壓坯密度的關係曲線。",
+  "importance": 3,
+  "title_zh": "以離心力場限制壓縮蠟質粉末,控制壓坯孔隙率",
+  "abstract_zh": "脫蠟鑄造廣泛用於薄壁、複雜的重要鑄件。以壓實蠟基粉末製作孔隙率 0–10% 的模型,可整體解決脫蠟鑄造常見的熱物理缺陷,優點包括消除模型表面缺陷、提高陶瓷殼模耐用度與改善環境表現;缺點是壓實後會彈性回復,最大可達壓坯尺寸的 1.5%。直接單軸壓實可用保壓減少回彈,迴轉體模型則以離心力場壓實較有效。本研究探討如何控制離心成形參數,使孔隙率在 0–10% 目標範圍內均勻分布,並以數值與實驗模擬提出壓坯平均密度與模具轉速、壓實後角速度衰減的關係曲線及對應的孔隙率範圍。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -325,12 +349,13 @@
   "doi": "10.1016/j.jmatprotec.2026.119617",
   "source": "OpenAlex",
   "topics": [
+   "陶瓷型芯",
    "高溫合金",
    "3D 列印與快速鑄造"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
+  "summary": "以黏結劑噴射 3D 列印製作型芯與殼模一體的氧化鋁陶瓷型,用於空心柱晶鎳基渦輪葉片,可望省去蠟模與組芯步驟;摘要未提供細節。",
+  "importance": 5,
+  "title_zh": "黏結劑噴射一體成形氧化鋁陶瓷型,精密鑄造空心柱晶鎳基高溫合金渦輪葉片",
   "abstract_zh": "",
   "tier": "core",
   "collected": "2026-12-27"
@@ -351,16 +376,16 @@
   "doi": "10.1108/rpj-05-2026-0291",
   "source": "OpenAlex",
   "topics": [
+   "3D 列印與快速鑄造",
    "蠟模與脫蠟",
    "鈦與輕合金",
    "缺陷與品質檢測",
-   "模擬與數位製造",
-   "3D 列印與快速鑄造"
+   "模擬與數位製造"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "以 FFF 列印高分子模型搭配真空輔助脫蠟鑄造製作鋁合金晶格,整體幾何可重現,但仍有孔隙、尺寸收縮,以及由列印與燒除留下的表面瑕疵。",
+  "importance": 4,
+  "title_zh": "積層製造輔助脫蠟鑄造鋁合金晶格結構:缺陷特性與機械性能",
+  "abstract_zh": "本研究評估以積層製造輔助脫蠟鑄造生產承載用鋁合金晶格結構的可行性,並探討製造缺陷與幾何偏差對機械性能的影響。採螢石型單元晶格,以 FFF 高分子列印模型搭配真空輔助脫蠟鑄造製作;以 X 光顯微斷層掃描分析內部孔隙、尺寸偏差與表面瑕疵,並以單軸壓縮試驗搭配數位影像相關法評估機械行為,再與有限元素模擬(含依實測收縮修正的模型)比較。鑄造晶格成功重現整體幾何,但有明顯的製造缺陷,包括孔隙、幾何收縮,以及來自 FFF 製程與高分子燒除的表面瑕疵。壓縮時應變主要集中在節點與斜向支柱。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -386,10 +411,10 @@
    "熔煉與澆鑄",
    "模擬與數位製造"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "最佳化射蠟模具內的型芯定位配置,把空心葉片蠟型壁厚偏差控制在 -0.098 mm,並避免射蠟時夾持力過大造成型芯破裂。",
+  "importance": 5,
+  "title_zh": "以夾具配置最佳化限制空心渦輪葉片蠟模中的型芯偏移",
+  "abstract_zh": "射蠟時型芯位移會明顯降低脫蠟鑄造渦輪葉片的壁厚精度,是高精度葉片製造的持續難題。本研究提出蠟模模具內夾具配置的整合最佳化策略,以提高陶瓷型芯在鑄模中的定位精度。先建立三種夾具配置模型,減少定位件幾何誤差、定位不穩與夾持不足造成的誤差;再建立解析模型,估算射蠟時夾具對型芯的接觸壓力;最後整合為雙目標最佳化架構。射蠟模擬與實驗顯示,最佳配置可減少型芯位移、把蠟型壁厚偏差控制在 -0.098 mm,並防止夾具壓迫過大造成型芯破裂。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -407,14 +432,14 @@
   "doi": "10.36306/konjes.1825646",
   "source": "OpenAlex",
   "topics": [
+   "回收與再利用",
    "陶瓷殼模",
-   "缺陷與品質檢測",
-   "回收與再利用"
+   "缺陷與品質檢測"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "脫蠟鑄造廢砂以 5 wt% 加入瓷磚釉料,可部分取代鋯英石而不影響耐磨與熱膨脹,為精鑄廠的廢殼砂提供去化途徑。",
+  "importance": 3,
+  "title_zh": "以脫蠟鑄造廢砂部分取代不透明陶瓷釉料中的鋯質原料",
+  "abstract_zh": "本研究評估把脫蠟鑄造廢砂作為壁磚與瓷質磚不透明釉料中鋯質原料的部分替代品。三種廢砂(A、B、C)以 5 wt% 加入釉料。瓷質磚的體密度由 2.36 提高到 2.38 g/cm³,吸水率由 0.03% 降到 0.01%;壁磚以 A 型廢砂的緻密化最明顯,開放孔隙低於對照組。所有配方的 L* 值穩定,亮度則隨磚種與廢砂特性變化。XRD 顯示主要結晶相為鈣長石、石英與鋯英石;耐磨性(1500 轉、3 級)、熱膨脹係數(約 6.3 × 10⁻⁶ °C⁻¹)與抗熱震性不受影響。結果顯示廢砂可部分取代鋯英石,且不損及光學與機械性能。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -435,13 +460,13 @@
   "doi": "10.1063/5.0343477",
   "source": "OpenAlex",
   "topics": [
-   "蠟模與脫蠟",
-   "缺陷與品質檢測"
+   "缺陷與品質檢測",
+   "蠟模與脫蠟"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "以 3D 點雲自動檢測葉片蠟型的毛邊與流痕,平均精確率 93.8%、召回率 92.2%,速度至少比 DBSCAN 等方法快 2.5 倍,面積與深度誤差低於 4%。",
+  "importance": 5,
+  "title_zh": "以點雲特徵引導的葉片蠟型缺陷快速檢測方法",
+  "abstract_zh": "準確檢測葉片蠟型缺陷是確保航空引擎脫蠟鑄造品質的關鍵,但點雲資料龐大、葉片曲面複雜,有效檢測並不容易。本文提出由粗到細的 3D 點雲檢測架構:先以熵梯度場結合多尺度曲率與點密度找出候選缺陷區,再以改良的 K-means(MIK-means)精確分割,並用相對中心距離區分毛邊與流痕。九件含毛邊、流痕與混合缺陷的蠟型實驗顯示,平均點級精確率 93.8% ± 1.2%,平均召回率 92.2% ± 1.4%;處理速度至少是 DBSCAN 與區域成長法的 2.5 倍,缺陷面積與深度量測的相對誤差低於 4%。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -461,12 +486,13 @@
   "doi": "10.36547/ams.32.4.2327",
   "source": "OpenAlex",
   "topics": [
+   "熔煉與澆鑄",
    "缺陷與品質檢測"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "以黏土部分取代樹脂的冷硬砂模製作薄壁鋼件,黏土由 2% 增至 5% 可提高模強度,超過 7–8% 則透氣性下降;屬於脫蠟鑄造的低成本替代工法。",
+  "importance": 2,
+  "title_zh": "以複合黏結劑冷硬砂模生產薄壁鋼鑄件的省資源技術",
+  "abstract_zh": "客戶對鑄件的尺寸精度、無缺陷與組織均勻要求日益提高,許多零件有小於 5 mm 的薄壁。以黏土砂模鑄造容易出現孔洞、堵塞與冷隔;脫蠟鑄造雖能達到高幾何精度,但成本高、製程複雜且生產率低。使用冷硬砂可在維持製程簡單的同時改善薄壁鑄件品質,缺點是樹脂黏結劑昂貴,因此以黏土部分取代樹脂是重要課題。研究確認黏土含量由 2% 增至 5% 可提高模強度;超過 7–8% 後強度不再明顯增加,透氣性則下降。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -487,10 +513,10 @@
    "陶瓷殼模",
    "缺陷與品質檢測"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "以紅外線熱像與重量法量測 SiC 殼模各層乾燥終點:22 °C、相對濕度 35% 的靜止空氣中,第 1、2 層熱像終點約 2 與 5 小時,可用來訂定乾燥排程。",
+  "importance": 5,
+  "title_zh": "以全場紅外線熱像監測脫蠟鑄造用多層 SiC 陶瓷殼模的乾燥",
+  "abstract_zh": "乾燥決定脫蠟鑄造多層陶瓷殼模的生產速率與缺陷敏感度。本研究把 Ludox AM 黏結 SiC 殼模的製作、壁結構與乾燥行為,連結到暫行的乾燥排程設計規則。在 22 °C、相對濕度 35% 的靜止空氣中,結合全場紅外線熱像、重量法、攝影測量與表面能量平衡。第 1、2 層的重量法終點為 1.66 與 4.75 小時,熱像終點為 2.00 與 5.00 小時。兩個殼模之一出現 2.52 °C 的垂直溫差,對應局部通量差 31.8 g m⁻² h⁻¹。研究另提供不同環境條件下的模型推估乾燥時間,第 3 層外推的門檻時間為 12.3 小時。在熱像終點時,殘留水分為 0.85%,濕態強度為進一步乾燥後的 94%。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -520,10 +546,10 @@
    "缺陷與品質檢測",
    "熱處理與熱均壓"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "實際澆鑄單晶空心葉片發現,型芯高溫最大變形率 0.7% 時內腔固溶後會再結晶,1.7% 與 2.5% 則沒有,顯示型芯需要適度的退讓性。",
+  "importance": 5,
+  "title_zh": "不同終燒溫度矽基陶瓷型芯的軟性潛變機制研究",
+  "abstract_zh": "為解決航空引擎單晶空心葉片內腔再結晶問題,陶瓷型芯除了要確保內腔尺寸精度,也需要合適的高溫潛變性能,以減少型芯對合金凝固收縮的阻礙。本研究以石英玻璃為基材、莫來石為礦化劑、石蠟與蜂蠟為增塑劑,以熱壓製程製作矽基型芯,探討不同燒結溫度對潛變性能的影響,再用不同性能的型芯實際澆鑄單晶葉片。結果顯示,型芯高溫最大變形率為 0.7% 時,葉片內腔在固溶處理後出現再結晶;變形率為 1.7% 與 2.5% 時則沒有。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -551,10 +577,10 @@
    "陶瓷型芯",
    "缺陷與品質檢測"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "粒度級配使型芯高溫撓度降低 39.90%,加入 5 wt% 莫來石纖維抑制收縮,再經奈米 SiO2 溶膠浸漬,0.4 MPa 下潛變降到 0.498%。",
+  "importance": 5,
+  "title_zh": "以粒度分布最佳化、莫來石纖維強化與奈米 SiO2 溶膠浸漬協同調控矽基陶瓷型芯性能",
+  "abstract_zh": "航空引擎推重比持續提高,渦輪葉片工作溫度隨之上升,對陶瓷型芯的高溫穩定性與機械性能要求更嚴格,傳統矽基型芯漸難滿足複雜內冷結構葉片的需求。本研究結合粒度分布最佳化、莫來石纖維強化與奈米 SiO2 溶膠浸漬,提升矽基型芯的綜合性能。調整不同粒徑粉末比例可提高石英粉堆積密度,使高溫撓度降低 39.90%;加入 5 wt% 莫來石纖維,藉裂紋橋接與釘扎明顯抑制燒結收縮與高溫變形;奈米 SiO2 溶膠浸漬可填充開放孔隙並強化顆粒鍵結,在 0.4 MPa 負荷下把潛變應變降到 0.498%。此策略可作為複雜多層壁渦輪葉片型芯的設計參考。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -585,10 +611,10 @@
    "高溫合金",
    "缺陷與品質檢測"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "固定熔融石英粗中細級配、只改變角形與球形顆粒配置,1540 °C 後總收縮維持 0.242–0.451%,高溫抗彎強度則可由 4.783 調到 15.559 MPa。",
+  "importance": 5,
+  "title_zh": "低收縮矽基陶瓷型芯中由顆粒形狀控制的強度範圍",
+  "abstract_zh": "定向凝固與單晶高溫合金葉片用的陶瓷型芯,必須承受鑄造負荷並維持尺寸精度,但傳統強化方式常使緻密化與收縮增加。本研究固定熔融石英粉細、中、粗質量比為 28:9:47,改變三種粒級中角形與球形顆粒的配置,以分開尺寸穩定性與強度的控制因素。經 1540 °C 後,四種配方的總線收縮均維持在 0.242–0.451%,室溫與高溫抗彎強度分別為 2.70–13.17 MPa 與 4.783–15.559 MPa。SEM 顯示角形顆粒參與較多時,可形成多點互鎖、細粒橋接與分散的局部燒結頸,產生更連續的傳力網絡。因此粒度級配決定低收縮的基準,顆粒形狀則控制可達到的強度範圍。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -614,10 +640,10 @@
    "高溫合金",
    "缺陷與品質檢測"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "以體積平均凝固模型分析單晶葉片雀斑缺陷的形成,指出高液相區的滲透率有助羽流發展成偏析通道,並提出修正係數改善傳統雷利數判據。",
+  "importance": 4,
+  "title_zh": "鎳基高溫合金定向凝固的雀斑缺陷:擾動放大與糊狀區滲透率的關係",
+  "abstract_zh": "雀斑是單晶高溫合金典型的凝固缺陷,嚴重影響渦輪葉片機械性能,起因於糊狀區微觀偏析造成的密度反轉。本研究以體積平均凝固模型探討煙囪流的演變,模擬的枝晶成長速率與雀斑孕育高度和實驗現象一致。羽流不一定都會發展為成熟通道,煙囪流的合併、遷移與消失決定通道的形態與分布。偏析通道源於糊狀區的擾動放大;高液相率區(fl > 0.9)滲透率較高,以及滲透率對液相率的導數,有利煙囪流發展成偏析通道。較大的擾動放大係數會強化熔液流動推進凝固前沿的作用,抑制煙囪流進一步發展;低液相率區的滲透率則調節巨觀偏析強度。最後提出考量羽流穩定成長機制的修正係數,以克服傳統雷利數判據的限制。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -645,10 +671,10 @@
    "高溫合金",
    "熱處理與熱均壓"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "提高 Re 與 Hf 會增加單晶合金的 (γ+γ′) 共晶量並擴大析出溫度範圍,固溶處理需要更高溫度與更長時間才能充分溶解。",
+  "importance": 4,
+  "title_zh": "Re 與 Hf 對單晶高溫合金 (γ+γ′) 共晶相析出與溶解特性的影響",
+  "abstract_zh": "為提供鎳基單晶高溫合金成分最佳化的理論依據,本研究加入不同質量分率的 Re(0、2%)與 Hf(0.06%、0.15%),以定向凝固製作單晶棒,並以組織分析與熱力學計算探討兩元素對凝固過程中 (γ+γ′) 共晶相析出的影響;再於 1240–1280 °C 進行 1–4 小時固溶處理,以 JMAK 方程式量化共晶相溶解動力學。結果顯示 Re 偏析於先凝固的枝晶臂,Hf 則相反。增加 Re 與 Hf 會明顯擴大共晶相的析出溫度範圍並提高析出量;凝固時形成的大量共晶相在後續熱處理中不易溶解,需要更高的加熱溫度與更長的持溫時間。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -672,15 +698,15 @@
   "doi": "10.1088/1742-6596/3356/1/012056",
   "source": "OpenAlex",
   "topics": [
+   "回收與再利用",
    "熔煉與澆鑄",
    "高溫合金",
-   "缺陷與品質檢測",
-   "回收與再利用"
+   "缺陷與品質檢測"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "FGH96 鑄錠加入 30 wt.% 粗粉回收料後,氧、氮含量與全新料相當(氧 8.7 對 9.0 ppm),但電解萃取的夾雜物平均高出 12.4%,可作為返回料管制參考。",
+  "importance": 4,
+  "title_zh": "以 30 wt.% 粗粉回收料製作 FGH96 粉末冶金高溫合金鑄錠的潔淨度分析",
+  "abstract_zh": "製粉過程產生的粗粉含有高價合金元素,但重熔再利用必須嚴格控制氣體雜質與非金屬夾雜。本研究比較含 30 wt.% 粗粉回收料與 100% 全新料的 FGH96 高溫合金鑄錠潔淨度。粗粉經前處理後先在 3 噸真空感應爐重熔成中間錠,再作為最終爐料的 30 wt.%。取鑄錠上部試樣進行氧、氮、硫分析、熔渣面積量測、電子束鈕扣熔煉、電解萃取與 SEM-EDS。回收料組與全新料組的平均氧含量為 8.7 與 9.0 ppm,熔渣面積 0.157% 與 0.167%,電子束夾雜面積 0.0015 與 0.0019 cm² kg⁻¹;氮約 2 ppm,硫為 2.0 與 1.7 ppm。電解萃取的平均夾雜含量為每 10 kg 2.62 與 2.33 mg,回收料組高 12.4%。",
   "tier": "related",
   "collected": "2026-12-27"
  },
@@ -697,15 +723,15 @@
   "doi": "10.17073/0021-3438.2026.509c.1758",
   "source": "OpenAlex",
   "topics": [
+   "3D 列印與快速鑄造",
    "蠟模與脫蠟",
    "陶瓷殼模",
-   "鈦與輕合金",
-   "3D 列印與快速鑄造"
+   "鈦與輕合金"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "以光固化 3D 列印模型鑄造 AK12 鋁合金彎曲波導管,樹脂在 280–350 °C 會膨脹約 10%,可能撐裂殼模;650 °C 前幾乎燒盡,殘留 0.25%。",
+  "importance": 5,
+  "title_zh": "使用可燒除光固化樹脂模型的鋁合金脫蠟鑄造",
+  "abstract_zh": "本研究以 3D 列印光固化樹脂模型,用脫蠟鑄造生產彎曲矩形波導管,並評估鑄件表面粗糙度。模型以 Anycubic Photon 光固化印表機與 HARZ Labs 樹脂製作。熱重分析顯示樹脂在 230–430 °C 與 430–650 °C 分兩階段分解,650 °C 時幾乎完全燒盡,殘留質量 0.25%。熱機械分析顯示樹脂在 280–350 °C 會快速膨脹約 10%,對陶瓷殼模產生可觀壓力,可能造成開裂。以此模型用 AK12 鋁合金試鑄波導管,內表面平均粗糙度 Ra 約 8.5 μm。",
   "tier": "core",
   "collected": "2026-12-27"
  },
@@ -723,15 +749,15 @@
   "doi": "10.1007/s43939-026-01070-y",
   "source": "OpenAlex",
   "topics": [
-   "定向凝固與單晶",
    "高溫合金",
+   "定向凝固與單晶",
    "缺陷與品質檢測",
    "熱處理與熱均壓"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "回顧渦輪葉片的接合、塗層與雷射積層修復,認為沒有單一工法適用所有損傷;單晶與定向葉片修復要特別注意晶體方向的連續性。",
+  "importance": 3,
+  "title_zh": "航空引擎高溫合金渦輪葉片修復與再製造評析:組織演變、缺陷機制與先進接合技術",
+  "abstract_zh": "航空引擎渦輪葉片承受強烈的熱、機械與環境應力,損傷後需要修復或再製造。本文評析高溫合金渦輪葉片的標準接合與塗層技術、雷射積層修復及新興修復材料,並以系統化文獻檢索彙整損傷機制、製程參數、組織演變、缺陷生成、後處理與性能資料。文獻顯示,基材、修復材料、熱輸入、稀釋率、凝固行為與修後熱處理的交互作用決定修復結果。傳統與積層工法各有優勢,取決於損傷位置、零件幾何與材料相容性,沒有單一製程適用所有情況。改質中間層、複合添加物與高熵合金是有前景的新技術,但仍需更多接近實際服役條件的評估。單晶與定向凝固合金修復時須特別注意晶體方向連續性與修復造成的組織變化。",
   "tier": "related",
   "collected": "2026-12-27"
  },
@@ -752,14 +778,264 @@
   "doi": "10.1134/s1052618826700779",
   "source": "OpenAlex",
   "topics": [
-   "缺陷與品質檢測",
-   "模擬與數位製造"
+   "模擬與數位製造",
+   "缺陷與品質檢測"
+  ],
+  "summary": "脫蠟鑄造殼體零件導入 KUKA 機器人後,製造精度提高 3.5 倍,不良率由 10.5% 降到 1.2%,生產週期縮短到三分之一以下。",
+  "importance": 4,
+  "title_zh": "整合機器人的殼體零件製造自動化效益評估",
+  "abstract_zh": "本文提出以脫蠟鑄造生產殼體零件、整合 KUKA 生產系統的製程自動化效益研究,比較傳統流程與以 KUKA 機器人全面自動化的方案。研究採系統方法,包含數學與虛擬模擬,以及小批量試產的實驗。結果顯示全面自動化可明顯改善技術指標:製造精度提高 3.5 倍,不良率由 10.5% 降至 1.2%,生產週期縮短超過三倍。",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-f69eb02dc6ed2f1f",
+  "title": "Investment casting and quality control of large, complex hollow turbine blades for heavy-duty gas turbines: A review",
+  "link": "https://www.sciencedirect.com/science/article/pii/S1526612526010844?dgcid=rss_sd_all",
+  "published": null,
+  "venue": "Journal of Manufacturing Processes",
+  "authors": [],
+  "abstract": "Publication date: January 2027 Source: Journal of Manufacturing Processes, Volume 181 Author(s): Haoqin Yang, Dandan Yan, Nianlin Zhang, Zhongde Shan",
+  "doi": "",
+  "source": "Journal of Manufacturing Processes",
+  "topics": [
+   "其他精鑄研究"
   ],
   "summary": "",
   "importance": 0,
   "title_zh": "",
   "abstract_zh": "",
   "tier": "core",
-  "collected": "2026-12-27"
+  "collected": "2026-12-28"
+ },
+ {
+  "id": "p-dacf85fbf0209e23",
+  "title": "Microstructure-induced difference in hot deformation behavior of dual-phase titanium alloys fabricated by casting and additive manufacturing",
+  "link": "https://www.sciencedirect.com/science/article/pii/S2214860426003726?dgcid=rss_sd_all",
+  "published": null,
+  "venue": "Additive Manufacturing",
+  "authors": [],
+  "abstract": "Publication date: 25 September 2026 Source: Additive Manufacturing, Volume 132 Author(s): Hongwei Gao, Yanyan Zhu, Haibo Tang",
+  "doi": "",
+  "source": "Additive Manufacturing",
+  "topics": [
+   "鈦與輕合金",
+   "3D 列印與快速鑄造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-28"
+ },
+ {
+  "id": "p-9b7711ecf3085523",
+  "title": "Microstructural evolution and hetero-deformation-induced strengthening in annealed Al-Co-Cr-Fe-Ni strip-cast eutectic high-entropy alloy",
+  "link": "https://www.sciencedirect.com/science/article/pii/S0921509326018629?dgcid=rss_sd_all",
+  "published": null,
+  "venue": "Materials Science and Engineering A",
+  "authors": [],
+  "abstract": "Publication date: February 2027 Source: Materials Science and Engineering: A, Volume 982 Author(s): Weiming Pan, Yang Yi, Wanlin Wang, Peisheng Lyu",
+  "doi": "",
+  "source": "Materials Science and Engineering A",
+  "topics": [
+   "其他精鑄研究"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-28"
+ },
+ {
+  "id": "p-cf55a67a36fd77d8",
+  "title": "Competing effects of Al on interfacial strengthening and microstructural instability in a low-cost Ni-based single-crystal superalloy",
+  "link": "https://www.sciencedirect.com/science/article/pii/S0921509326017107?dgcid=rss_sd_all",
+  "published": null,
+  "venue": "Materials Science and Engineering A",
+  "authors": [],
+  "abstract": "Publication date: January 2027 Source: Materials Science and Engineering: A, Volume 981 Author(s): Shida Huo, Yongmei Li, Xinguang Wang, Zihao Tan, Zhongqiu Liu, Jinguo Li, Yizhou Zhou, Xiaofeng Sun",
+  "doi": "",
+  "source": "Materials Science and Engineering A",
+  "topics": [
+   "定向凝固與單晶",
+   "高溫合金"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-28"
+ },
+ {
+  "id": "p-554fc4f8cdfc9671",
+  "title": "Effect of shot peening on fretting fatigue damage of nickel-based single crystal superalloy fir-tree tenon joints under different load levels",
+  "link": "https://www.sciencedirect.com/science/article/pii/S1044580326015779?dgcid=rss_sd_all",
+  "published": null,
+  "venue": "Materials Characterization",
+  "authors": [],
+  "abstract": "Publication date: January 2027 Source: Materials Characterization, Volume 243 Author(s): Yunhua Wu, Guojie Hu, Guoqing Chen, Wenlong Zhou, Yufei Zu, Chenglin Wang, Pengtao Gai, Dasheng Wei, Xuesong Fu",
+  "doi": "",
+  "source": "Materials Characterization",
+  "topics": [
+   "定向凝固與單晶",
+   "高溫合金",
+   "缺陷與品質檢測"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-28"
+ },
+ {
+  "id": "p-96fb1fb7f13985e2",
+  "title": "Determination of the stacking fault energy in TMS-238 Ni-based single-crystal superalloy",
+  "link": "https://www.sciencedirect.com/science/article/pii/S0966979526005881?dgcid=rss_sd_all",
+  "published": null,
+  "venue": "Intermetallics",
+  "authors": [],
+  "abstract": "Publication date: February 2027 Source: Intermetallics, Volume 201 Author(s): Thomas Lefeuvre, Benoit Mansoz, Pierre Caron, Joël Douin, Kyoko Kawagishi, Satoshi Utada, Jonathan Cormier, Florence Pettinari-Sturmel",
+  "doi": "",
+  "source": "Intermetallics",
+  "topics": [
+   "定向凝固與單晶",
+   "高溫合金"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-28"
+ },
+ {
+  "id": "p-0ce409bdeb010ec0",
+  "title": "Failure mechanism and life prediction of a Ni-based cast superalloy in two-stage fatigue loading tests under the influences of hold time and cyclic waveform",
+  "link": "https://www.sciencedirect.com/science/article/pii/S096697952600590X?dgcid=rss_sd_all",
+  "published": null,
+  "venue": "Intermetallics",
+  "authors": [],
+  "abstract": "Publication date: February 2027 Source: Intermetallics, Volume 201 Author(s): Changyou Xu, Yantao Sun, Pengfei Ji, Tianyu Fan, Shengliang Zhang, Hongbin Zhou, Jianan Song, Houjun Qin, Jia Huang",
+  "doi": "",
+  "source": "Intermetallics",
+  "topics": [
+   "高溫合金",
+   "缺陷與品質檢測"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-28"
+ },
+ {
+  "id": "p-4bc0a61cfc3e5596",
+  "title": "Effects of film-cooling hole inclination on creep–fatigue damage evolution and inter-hole interactions in a nickel-based single-crystal superalloy",
+  "link": "https://www.sciencedirect.com/science/article/pii/S0966979526005595?dgcid=rss_sd_all",
+  "published": null,
+  "venue": "Intermetallics",
+  "authors": [],
+  "abstract": "Publication date: January 2027 Source: Intermetallics, Volume 200 Author(s): Hao Cheng, Zhen Qin, Jundong Wang, Zhenwei Li, Xipeng Yin, Ziyan Wu, Zhixun Wen",
+  "doi": "",
+  "source": "Intermetallics",
+  "topics": [
+   "定向凝固與單晶",
+   "高溫合金",
+   "缺陷與品質檢測"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-28"
+ },
+ {
+  "id": "p-729a07c19b8fad3a",
+  "title": "Study on creep failure behavior of Nickel Based Single Crystal Superalloy under non-isothermal and variable-load conditions",
+  "link": "https://www.sciencedirect.com/science/article/pii/S096697952600542X?dgcid=rss_sd_all",
+  "published": null,
+  "venue": "Intermetallics",
+  "authors": [],
+  "abstract": "Publication date: January 2027 Source: Intermetallics, Volume 200 Author(s): Yuan Li, Fei Li, Xi Ren, Zhixun Wen, Zhufeng Yue",
+  "doi": "",
+  "source": "Intermetallics",
+  "topics": [
+   "定向凝固與單晶",
+   "高溫合金"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-28"
+ },
+ {
+  "id": "p-52041d3278293158",
+  "title": "Effect of Y microalloying on the high-temperature fatigue behavior of a centrifugally cast IN713C turbine",
+  "link": "https://www.sciencedirect.com/science/article/pii/S0142112326006213?dgcid=rss_sd_all",
+  "published": null,
+  "venue": "International Journal of Fatigue",
+  "authors": [],
+  "abstract": "Publication date: April 2027 Source: International Journal of Fatigue, Volume 217 Author(s): Xianye Han, Huarui Zhang, Yanyun Sun, Fuwei Wang, Shoubin Zhang, Rui Zhang, Ying Cheng, Hu Zhang",
+  "doi": "",
+  "source": "International Journal of Fatigue",
+  "topics": [
+   "缺陷與品質檢測"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-28"
+ },
+ {
+  "id": "p-8304116e9b2a72bb",
+  "title": "Melt pool thermofluidics and microstructural evolution mechanisms in DD5 single-crystal superalloy: A comparative insight into continuous-wave and pulsed laser remelting",
+  "link": "https://www.sciencedirect.com/science/article/pii/S2238785426033946?dgcid=rss_sd_all",
+  "published": null,
+  "venue": "Journal of Materials Research and Technology",
+  "authors": [],
+  "abstract": "Publication date: January–February 2027 Source: Journal of Materials Research and Technology, Volume 46 Author(s): Min Zhang, Changjun Chen, Lei Li, Haodong Liu, Wei Cao, Dongsheng Wang, Enze Liu, Dunyong Deng",
+  "doi": "",
+  "source": "Journal of Materials Research and Technology",
+  "topics": [
+   "定向凝固與單晶",
+   "高溫合金"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-28"
+ },
+ {
+  "id": "p-7d308d8d1e9b93c9",
+  "title": "Enhancing mechanical properties of as-cast Ni 35 (CoCr) 62 −x Al x Ti 3 high-entropy alloys via tailoring Al content",
+  "link": "https://www.sciencedirect.com/science/article/pii/S100363262667135X?dgcid=rss_sd_all",
+  "published": null,
+  "venue": "Trans. Nonferrous Metals Society of China",
+  "authors": [],
+  "abstract": "Publication date: October 2026 Source: Transactions of Nonferrous Metals Society of China, Volume 36, Issue 10 Author(s): Li-ran HUANG, Jia-qi DUAN, Chen-liang CHU, Hao WANG, Yan LONG, Zhi-qiang FU",
+  "doi": "",
+  "source": "Trans. Nonferrous Metals Society of China",
+  "topics": [
+   "其他精鑄研究"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-28"
  }
 ]
