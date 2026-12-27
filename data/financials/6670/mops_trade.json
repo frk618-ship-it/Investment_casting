@@ -1,11 +1,51 @@
 {
+ "2023Q3": {
+  "receivables": 3174470000.0,
+  "payables": 2471082000.0
+ },
+ "2023Q4": {
+  "receivables": 4469821000.0,
+  "payables": 2701534000.0
+ },
+ "2024Q1": {
+  "receivables": 3711056000.0,
+  "payables": 2085213000.0
+ },
  "2024Q2": {
   "receivables": 3843676000.0,
   "payables": 2452034000.0
  },
+ "2024Q3": {
+  "receivables": 4647271000.0,
+  "payables": 3178586000.0
+ },
+ "2024Q4": {
+  "receivables": 5377676000.0,
+  "payables": 3599730000.0
+ },
+ "2025Q1": {
+  "receivables": 5124795000.0,
+  "payables": 2751422000.0
+ },
+ "2025Q2": {
+  "receivables": 3998701000.0,
+  "payables": 2426923000.0
+ },
+ "2025Q3": {
+  "receivables": 3822081000.0,
+  "payables": 3072982000.0
+ },
  "2025Q4": {
   "receivables": 5993462000.0,
   "payables": 3550082000.0
+ },
+ "2026Q1": {
+  "receivables": 5221637000.0,
+  "payables": 2973039000.0
+ },
+ "2026Q2": {
+  "receivables": 4904647000.0,
+  "payables": 2969923000.0
  },
  "2026Q3": {
   "receivables": 4813801000.0,
