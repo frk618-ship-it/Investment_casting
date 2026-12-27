@@ -7,7 +7,7 @@ on:
       ticker:
         description: "台股代號,例如 6670"
         required: true
-        default: "3663"
+        default: "6670"
       statement:
         description: "報表:balance(資產負債表)/ income(損益表)/ cashflow(現金流量表)"
         required: true

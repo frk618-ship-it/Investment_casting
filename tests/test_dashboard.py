@@ -328,3 +328,11 @@ def test_refresh_switcher_swaps_in_the_current_page_list(tmp_path):
     bare.parent.mkdir()
     bare.write_text("<p>no markers</p>", encoding="utf-8")
     assert not refresh_switcher(bare)
+
+
+def test_site_sources_do_not_name_the_former_company():
+    names = re.compile("鑫科|TTMC|Thintech", re.I)
+    files = [ROOT / "reports" / "dashboard" / "index.html", ROOT / "reports" / "dashboard" / "dashboard.json"]
+    for folder in ("casting_news_agent", "fin_analyzer", "metal_alert", "lead_radar", "config"):
+        files += [f for f in (ROOT / folder).rglob("*") if f.suffix in {".py", ".html", ".js", ".css", ".yaml", ".json"}]
+    assert [str(f) for f in files if f.exists() and names.search(f.read_text(encoding="utf-8"))] == []

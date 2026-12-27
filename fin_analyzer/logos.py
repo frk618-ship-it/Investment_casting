@@ -49,7 +49,7 @@ def hosts(domain: str) -> list[str]:
 
 
 def homepages(website: str) -> list[str]:
-    """`website` is a domain or a page URL (scheme optional), e.g. www.e-ttmc.com.tw/chinese/index.html."""
+    """`website` is a domain or a page URL (scheme optional), e.g. www.example.com/zh/index.html."""
     site = re.sub(r"^https?://", "", website.strip()).rstrip("/")
     path = site.split("/", 1)[1] if "/" in site else ""
     return [f"https://{h}/{path}" for h in hosts(site)]
