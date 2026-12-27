@@ -1,0 +1,1083 @@
+{
+ "generated": "2026-12-27T13:58:33+00:00",
+ "asof": "2026-12-27",
+ "days": 120,
+ "half_life_days": 45.0,
+ "coverage_start": "2026-08-29",
+ "slices": [
+  "2026-12-27"
+ ],
+ "labels": {
+  "products": {
+   "superalloy": "高溫合金精鑄件",
+   "titanium": "鈦合金精鑄件",
+   "aluminum": "鋁合金精鑄件",
+   "steel": "不鏽鋼 / 特殊鋼精鑄件",
+   "cobalt": "鈷鉻合金精鑄件"
+  },
+  "industries": {
+   "aerospace": "航太與國防",
+   "drone": "無人機",
+   "power": "發電與燃氣渦輪",
+   "valve_pump": "泵浦與閥門",
+   "chemical": "化工與製藥設備",
+   "oil_gas": "油氣能源",
+   "medical": "醫療器材",
+   "semi_equipment": "半導體設備零組件",
+   "ai_server": "AI 伺服器液冷",
+   "automotive": "汽車零組件",
+   "robot": "機器人與工具機",
+   "sports": "運動器材",
+   "marine": "船舶與海水淡化",
+   "other": "其他應用"
+  },
+  "regions": {
+   "TW": "台灣",
+   "CN": "中國大陸",
+   "JP": "日本",
+   "KR": "韓國",
+   "SEA": "東南亞與印度",
+   "US": "北美",
+   "EU": "歐洲",
+   "OTHER": "其他 / 未標示"
+  },
+  "intents": {
+   "tender": "招標採購",
+   "shortage": "缺料與交期",
+   "expansion": "擴產與新廠",
+   "maintenance": "歲修與汰換",
+   "contract": "訂單與專案",
+   "qualification": "認證與在地化",
+   "new_product": "新產品研發",
+   "hiring": "徵才擴編",
+   "policy": "政策與補助"
+  },
+  "levels": {
+   "hot": "熱點",
+   "warm": "溫點",
+   "neutral": "一般",
+   "cold": "冷點"
+  },
+  "trends": {
+   "new": "新興熱點",
+   "persistent": "持續熱點",
+   "intensifying": "升溫熱點",
+   "sporadic": "零星熱點",
+   "diminishing": "降溫",
+   "rising": "升溫中"
+  },
+  "product_industries": {
+   "superalloy": [
+    "aerospace",
+    "power",
+    "automotive",
+    "valve_pump",
+    "oil_gas",
+    "other"
+   ],
+   "titanium": [
+    "aerospace",
+    "medical",
+    "sports",
+    "marine",
+    "valve_pump",
+    "semi_equipment",
+    "other"
+   ],
+   "aluminum": [
+    "aerospace",
+    "drone",
+    "ai_server",
+    "semi_equipment",
+    "automotive",
+    "robot",
+    "sports",
+    "other"
+   ],
+   "steel": [
+    "valve_pump",
+    "power",
+    "chemical",
+    "marine",
+    "automotive",
+    "robot",
+    "semi_equipment",
+    "ai_server",
+    "medical",
+    "aerospace",
+    "sports",
+    "oil_gas",
+    "other"
+   ],
+   "cobalt": [
+    "medical",
+    "valve_pump",
+    "power",
+    "other"
+   ]
+  }
+ },
+ "segment_pages": [
+  {
+   "key": "tw_aero",
+   "name": "台灣航太與國防",
+   "primary": true
+  },
+  {
+   "key": "tw_energy",
+   "name": "台灣燃氣渦輪與能源",
+   "primary": false
+  },
+  {
+   "key": "tw_fluid",
+   "name": "台灣泵浦與閥門",
+   "primary": false
+  },
+  {
+   "key": "tw_medical",
+   "name": "台灣醫療骨科",
+   "primary": false
+  },
+  {
+   "key": "tw_semi_cooling",
+   "name": "台灣半導體設備與液冷",
+   "primary": false
+  },
+  {
+   "key": "tw_sports",
+   "name": "台灣高爾夫與自行車",
+   "primary": false
+  },
+  {
+   "key": "tw_mobility",
+   "name": "台灣汽車與精密機械",
+   "primary": false
+  }
+ ],
+ "thresholds": {
+  "z_hot": 1.96,
+  "z_warm": 1.0,
+  "min_signals": 2,
+  "grades": {
+   "A": 70.0,
+   "B": 45.0,
+   "C": 25.0
+  }
+ },
+ "stats": {
+  "signals": 8,
+  "attributed": 8,
+  "new_signals": 0,
+  "hot_cells": 1,
+  "warm_cells": 0,
+  "leads": 4,
+  "grades": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 1
+  },
+  "enriched": 0,
+  "by_product": {
+   "superalloy": 0,
+   "titanium": 0,
+   "aluminum": 0,
+   "steel": 8,
+   "cobalt": 0
+  },
+  "other_mentions": 0,
+  "accounts": 4,
+  "tiers": {
+   "優先開發": 0,
+   "積極經營": 1,
+   "持續觀察": 3
+  }
+ },
+ "cells": [
+  {
+   "product": "steel",
+   "industry": "valve_pump",
+   "region": "TW",
+   "heat": 1.781,
+   "count": 2,
+   "z": 6.32,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    1.781
+   ],
+   "signal_ids": [
+    "410d1c69eb382c23",
+    "02772410796998c9",
+    "94a12beda4c2303a",
+    "ecc89702e1bbf511",
+    "dcfad71a3396bbc1",
+    "b93b53d8db74b534",
+    "14cf5251e0ad2daf",
+    "8d432fcbdba0c89d"
+   ]
+  }
+ ],
+ "hotspots": [
+  {
+   "product": "steel",
+   "industry": "valve_pump",
+   "region": "TW",
+   "heat": 1.781,
+   "count": 2,
+   "z": 6.32,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    1.781
+   ],
+   "signal_ids": [
+    "410d1c69eb382c23",
+    "02772410796998c9",
+    "94a12beda4c2303a",
+    "ecc89702e1bbf511",
+    "dcfad71a3396bbc1",
+    "b93b53d8db74b534",
+    "14cf5251e0ad2daf",
+    "8d432fcbdba0c89d"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "org": "捷流閥業",
+   "account": true,
+   "score": 48.6,
+   "grade": "積極經營",
+   "product": "steel",
+   "products": [
+    "steel"
+   ],
+   "industry": "valve_pump",
+   "region": "TW",
+   "top_intent": "contract",
+   "intents": [
+    "contract",
+    "qualification"
+   ],
+   "signals": 3,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-12-10",
+   "new": true,
+   "hotspot": {
+    "level": "hot",
+    "trend": "",
+    "z": 3.12
+   },
+   "next_action": "鎖定得標方與其一階供應商,提案配套材料與備料",
+   "pitch": "304 / 316 / 17-4PH / 雙相鋼的閥體、葉輪、結構件;壓力試驗、非破壞檢測與材質證明一次到位",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "14cf5251e0ad2daf",
+    "8d432fcbdba0c89d",
+    "b93b53d8db74b534",
+    "dcfad71a3396bbc1",
+    "410d1c69eb382c23",
+    "02772410796998c9",
+    "94a12beda4c2303a",
+    "ecc89702e1bbf511"
+   ],
+   "signal_score": 14.4,
+   "fit_max": 3,
+   "fit_part": 40.0,
+   "signal_part": 8.6,
+   "value_part": 0.0
+  },
+  {
+   "org": "大井泵浦",
+   "products": [
+    "steel"
+   ],
+   "industry": "valve_pump",
+   "region": "TW",
+   "top_intent": "",
+   "intents": [],
+   "signals": 0,
+   "first_seen": "",
+   "last_signal": "",
+   "new": false,
+   "hotspot": {
+    "level": "neutral",
+    "trend": "",
+    "z": 0.44
+   },
+   "need": "",
+   "evidence": [],
+   "account": true,
+   "score": 40.0,
+   "grade": "持續觀察",
+   "signal_score": 0.0,
+   "fit_max": 3,
+   "fit_part": 40.0,
+   "signal_part": 0.0,
+   "value_part": 0.0,
+   "product": "steel",
+   "next_action": "首次拜訪:以不鏽鋼 / 特殊鋼精鑄件的應用案例切入,確認採購與研發窗口",
+   "pitch": "304 / 316 / 17-4PH / 雙相鋼的閥體、葉輪、結構件;壓力試驗、非破壞檢測與材質證明一次到位",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證"
+  },
+  {
+   "org": "川源",
+   "products": [
+    "steel"
+   ],
+   "industry": "valve_pump",
+   "region": "TW",
+   "top_intent": "",
+   "intents": [],
+   "signals": 0,
+   "first_seen": "",
+   "last_signal": "",
+   "new": false,
+   "hotspot": {
+    "level": "neutral",
+    "trend": "",
+    "z": 0.44
+   },
+   "need": "",
+   "evidence": [],
+   "account": true,
+   "score": 40.0,
+   "grade": "持續觀察",
+   "signal_score": 0.0,
+   "fit_max": 3,
+   "fit_part": 40.0,
+   "signal_part": 0.0,
+   "value_part": 0.0,
+   "product": "steel",
+   "next_action": "首次拜訪:以不鏽鋼 / 特殊鋼精鑄件的應用案例切入,確認採購與研發窗口",
+   "pitch": "304 / 316 / 17-4PH / 雙相鋼的閥體、葉輪、結構件;壓力試驗、非破壞檢測與材質證明一次到位",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證"
+  },
+  {
+   "org": "東光閥門",
+   "products": [
+    "steel"
+   ],
+   "industry": "valve_pump",
+   "region": "TW",
+   "top_intent": "",
+   "intents": [],
+   "signals": 0,
+   "first_seen": "",
+   "last_signal": "",
+   "new": false,
+   "hotspot": {
+    "level": "hot",
+    "trend": "",
+    "z": 3.12
+   },
+   "need": "",
+   "evidence": [],
+   "account": true,
+   "score": 40.0,
+   "grade": "持續觀察",
+   "signal_score": 0.0,
+   "fit_max": 3,
+   "fit_part": 40.0,
+   "signal_part": 0.0,
+   "value_part": 0.0,
+   "product": "steel",
+   "next_action": "首次拜訪:以不鏽鋼 / 特殊鋼精鑄件的應用案例切入,確認採購與研發窗口",
+   "pitch": "304 / 316 / 17-4PH / 雙相鋼的閥體、葉輪、結構件;壓力試驗、非破壞檢測與材質證明一次到位",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證"
+  }
+ ],
+ "signals": [
+  {
+   "id": "8d432fcbdba0c89d",
+   "title": "【即時新聞】捷流閥業11月營收2.35億元創同期新高，半導體訂單看至2028年",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNemNwOGEwVHV3TEFPR1kyNjJnM3otMTFtd0c3eFlLWjVZM1dJWUtaR0ZxUEVsbHpTS0ZJVFphS3d4NTlUQ041NXNsVFQ4VWdMS1FPdUNUQnkwejZPaHdVbXVFRkJscVQwU3d1eXQ0dTZuNXYzaElkWVpZOWFiRTlXcVc3b0dwbmxvUzFPRUhMdFI?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "valve_pump"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "捷流閥業"
+   ],
+   "accounts": [
+    "捷流閥業"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.416
+  },
+  {
+   "id": "14cf5251e0ad2daf",
+   "title": "捷流營收／10月衝2.41億元、創歷年同期新高 半導體領域訂單出貨旺",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41TWhNZzhXX2tNbmV2bkE3V1A2cVFhTDI2ZW8xN0FWWVFNZ05yOTZsV0tMR3c3Njd1RGF3ZVZaQjAzWGlfWm9tRG9oMkh3R25t0gFWQVVfeXFMTnlLVnd4bW42RGxneVQxNXBwczk2TFNyOTh0YjFjSzZwTXBaTVBvWUxkM25Xa0h4VWg2Z0xYUmhRa0xDV3hDbTExWWpJOWVxNGxSRXRZLUE?oc=5",
+   "source": "UDN",
+   "published": "2026-11-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "valve_pump"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "捷流閥業"
+   ],
+   "accounts": [
+    "捷流閥業"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.873
+  },
+  {
+   "id": "b93b53d8db74b534",
+   "title": "捷流營收／8月2.13億元、創14個月來新高 半導體、高科技電子訂單暢旺",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqVkhMZkp2M2M2Ty1BMDNWRk5CM2hzMXdsTUdBTWV2X3FpcmU5d0FRSU4zLUNibnVIYTFxSFhYUG0tcm5uSkpkcWtzV2lINkph0gFWQVVfeXFMT1NRdTk0aHZkT3JUZmpESzAxU3MtSU5XSGVYQkphRFlaTUlGU1d0XzlFWTJvWVU0N0d6SmlIaUt3c3AzMmE1eFFJNkczZ0JZZTFaWTZnVWc?oc=5",
+   "source": "udn",
+   "published": "2026-09-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "valve_pump"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "捷流閥業"
+   ],
+   "accounts": [
+    "捷流閥業"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.341
+  },
+  {
+   "id": "dcfad71a3396bbc1",
+   "title": "迎接AI擴廠潮！捷流卡位護國神山供應鏈 半導體訂單年增15％",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KbTVCYzIzZWhDa3Jkdl9HLTNrRUVUbzBQcTdEeUxYXzBLMWhDMk1MU1BRckFNZEZOVDZwQ0Zldmd6XzFIRjJHaHc0NA?oc=5",
+   "source": "三立新聞",
+   "published": "2026-09-01",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "valve_pump"
+   },
+   "intents": [
+    "contract",
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "捷流閥業"
+   ],
+   "accounts": [
+    "捷流閥業"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.322
+  },
+  {
+   "id": "ecc89702e1bbf511",
+   "title": "捷流閥業：半導體訂單看到2028年 受惠AI基建需求",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TbEE4T09zNzNoY0FrS3U4V1QzRXJwUzRSRldIWVhkUFUtMjZhNXJvWVJxbUt1WTRLZ1RDdDRjQXdzdDRFR01jWTBtQ3kwRUZqeF9JQkNtcXBsZ9IBX0FVX3lxTFBKdTBlTW5kTV9FdVlKdDUtVXY2OFB6UWxMQUdPdGtXdm1rWktvbHFKOVVjVE5vNVlCUWVTb2VqbGhHNVNNT0VVUEdDZGhINHloNzM1NlFITl9TNUFZX01J?oc=5",
+   "source": "經濟日報",
+   "published": "2026-08-31",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "valve_pump"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "捷流閥業"
+   ],
+   "accounts": [
+    "捷流閥業"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.292
+  },
+  {
+   "id": "94a12beda4c2303a",
+   "title": "AI擴廠潮推升閥門需求 捷流在手訂單15億元、下半年營運續看旺 | 財經 | CTWANT",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XLXlFUzhFM1QxMDlVZjM5b2ZXUERkNVZZR2hrblR3R1dCbWVvUERzQV9BX0tPSG43SGstbkdYZVVOTG0zdDBBTVg2VXNjNm_SAVRBVV95cUxOTUNNNVR5bE5KSGlHWmdLNmlMSWRvM25Ncm13dWhxLWhpQ1YySk9mcFdsaGZBR2dwWGFTR3c2T3JoSW96RnRzdnI5d3VORkFJMXEyTHo?oc=5",
+   "source": "CTWANT",
+   "published": "2026-08-31",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "valve_pump"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "捷流閥業"
+   ],
+   "accounts": [
+    "捷流閥業"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.292
+  },
+  {
+   "id": "410d1c69eb382c23",
+   "title": "打入護國神山供應鏈！捷流閥業搶搭AI基建順風車，半導體、高科技在手訂單年增15% | 林彥呈| 財經",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPdHJIVTFzZDl1bkZ5NE1ZRl95aGFyOTZwUmF6elRrb1pSdFQtWTVCeFhkTFRkR2FId1R3ajV5aVNoWC0yNmIySmVsVlNuUQ?oc=5",
+   "source": "風傳媒",
+   "published": "2026-08-31",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "valve_pump"
+   },
+   "intents": [
+    "contract",
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "捷流閥業"
+   ],
+   "accounts": [
+    "捷流閥業"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.317
+  },
+  {
+   "id": "02772410796998c9",
+   "title": "捷流迎接AI擴廠潮 半導體、高科技在手訂單年增15％",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2Nkc3OENvdTltbTB3dC1YVnBza2E0UnJFS2hqYnNVdko4Zk9EWDUxVmhfdHFPeVFiNHBzbTI3Vk54aHlIZ05mV1FRSnlGdktnRGpGTkh6azBiRXdRY3lR0gFkQVVfeXFMTmQxZldaV0hHQjVkakwyM2FNTWw5eWpNTDIxM3N0bE1QWmlnZ2Iwa0xPVnVUSGJmVmRJMFYySHlaUmdORnl3el9kaF9uaFVja2pKOXFQdmctazRvTzhmMDFoYmtyRw?oc=5",
+   "source": "自由財經",
+   "published": "2026-08-31",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "valve_pump"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "捷流閥業"
+   ],
+   "accounts": [
+    "捷流閥業"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.292
+  }
+ ],
+ "segment": {
+  "key": "tw_fluid",
+  "name": "台灣泵浦與閥門",
+  "description": "台灣泵浦、閥門與流體控制廠;閥體、泵殼與葉輪多為不鏽鋼與特殊鋼精鑄件,需求穩定、規格多",
+  "subsegments": {
+   "pump": "泵浦",
+   "valve": "閥門與流體控制",
+   "other": "其他未歸戶業者"
+  },
+  "days": 120,
+  "half_life_days": 45.0
+ },
+ "links": [],
+ "title": "台灣航太與國防",
+ "accounts": [
+  {
+   "org": "捷流閥業",
+   "ticker": "4580",
+   "subsegment": "valve",
+   "fit": {
+    "superalloy": 1,
+    "titanium": 1,
+    "aluminum": 0,
+    "steel": 3,
+    "cobalt": 1
+   },
+   "note": "控制閥與球閥;閥體鑄件(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 0.0,
+    "aluminum": 0.0,
+    "steel": 1.78,
+    "cobalt": 0.0
+   },
+   "signal_score": 14.4,
+   "signals": 3,
+   "top_intent": "contract",
+   "last_signal": "2026-12-10",
+   "opportunity": 48.6,
+   "fit_part": 40.0,
+   "signal_part": 8.6,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "積極經營",
+   "best_product": "steel",
+   "next_action": "鎖定得標方與其一階供應商,提案配套材料與備料",
+   "pitch": "304 / 316 / 17-4PH / 雙相鋼的閥體、葉輪、結構件;壓力試驗、非破壞檢測與材質證明一次到位",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "14cf5251e0ad2daf",
+    "8d432fcbdba0c89d",
+    "b93b53d8db74b534",
+    "dcfad71a3396bbc1",
+    "410d1c69eb382c23",
+    "02772410796998c9",
+    "94a12beda4c2303a",
+    "ecc89702e1bbf511"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 8
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 8 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "14cf5251e0ad2daf": "inferred",
+    "8d432fcbdba0c89d": "inferred",
+    "b93b53d8db74b534": "inferred",
+    "dcfad71a3396bbc1": "inferred",
+    "410d1c69eb382c23": "inferred",
+    "02772410796998c9": "inferred",
+    "94a12beda4c2303a": "inferred",
+    "ecc89702e1bbf511": "inferred"
+   }
+  },
+  {
+   "org": "大井泵浦",
+   "ticker": "6982",
+   "subsegment": "pump",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 1,
+    "aluminum": 1,
+    "steel": 3,
+    "cobalt": 0
+   },
+   "note": "不鏽鋼泵浦;泵殼與葉輪(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 0.0,
+    "aluminum": 0.0,
+    "steel": 0.0,
+    "cobalt": 0.0
+   },
+   "signal_score": 0.0,
+   "signals": 0,
+   "top_intent": "",
+   "last_signal": "",
+   "opportunity": 40.0,
+   "fit_part": 40.0,
+   "signal_part": 0.0,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "持續觀察",
+   "best_product": "steel",
+   "next_action": "首次拜訪:以不鏽鋼 / 特殊鋼精鑄件的應用案例切入,確認採購與研發窗口",
+   "pitch": "304 / 316 / 17-4PH / 雙相鋼的閥體、葉輪、結構件;壓力試驗、非破壞檢測與材質證明一次到位",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 0
+   },
+   "material_terms": [],
+   "material_summary": "近期沒有新聞;材料依產品適配度推估",
+   "evidence_basis": {}
+  },
+  {
+   "org": "川源",
+   "ticker": "",
+   "subsegment": "pump",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 1,
+    "aluminum": 0,
+    "steel": 3,
+    "cobalt": 0
+   },
+   "note": "工業泵浦;泵殼與葉輪(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 0.0,
+    "aluminum": 0.0,
+    "steel": 0.0,
+    "cobalt": 0.0
+   },
+   "signal_score": 0.0,
+   "signals": 0,
+   "top_intent": "",
+   "last_signal": "",
+   "opportunity": 40.0,
+   "fit_part": 40.0,
+   "signal_part": 0.0,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "持續觀察",
+   "best_product": "steel",
+   "next_action": "首次拜訪:以不鏽鋼 / 特殊鋼精鑄件的應用案例切入,確認採購與研發窗口",
+   "pitch": "304 / 316 / 17-4PH / 雙相鋼的閥體、葉輪、結構件;壓力試驗、非破壞檢測與材質證明一次到位",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 0
+   },
+   "material_terms": [],
+   "material_summary": "近期沒有新聞;材料依產品適配度推估",
+   "evidence_basis": {}
+  },
+  {
+   "org": "東光閥門",
+   "ticker": "",
+   "subsegment": "valve",
+   "fit": {
+    "superalloy": 1,
+    "titanium": 0,
+    "aluminum": 0,
+    "steel": 3,
+    "cobalt": 1
+   },
+   "note": "工業閥門;閥體與閥瓣(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 0.0,
+    "aluminum": 0.0,
+    "steel": 0.0,
+    "cobalt": 0.0
+   },
+   "signal_score": 0.0,
+   "signals": 0,
+   "top_intent": "",
+   "last_signal": "",
+   "opportunity": 40.0,
+   "fit_part": 40.0,
+   "signal_part": 0.0,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "持續觀察",
+   "best_product": "steel",
+   "next_action": "首次拜訪:以不鏽鋼 / 特殊鋼精鑄件的應用案例切入,確認採購與研發窗口",
+   "pitch": "304 / 316 / 17-4PH / 雙相鋼的閥體、葉輪、結構件;壓力試驗、非破壞檢測與材質證明一次到位",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 0
+   },
+   "material_terms": [],
+   "material_summary": "近期沒有新聞;材料依產品適配度推估",
+   "evidence_basis": {}
+  }
+ ],
+ "other_mentions": [],
+ "segment_cells": [
+  {
+   "subsegment": "pump",
+   "product": "superalloy",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.72,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "pump",
+   "product": "titanium",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.72,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "pump",
+   "product": "aluminum",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.72,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "pump",
+   "product": "steel",
+   "heat": 0.0,
+   "count": 0,
+   "z": 0.44,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "pump",
+   "product": "cobalt",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.72,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "valve",
+   "product": "superalloy",
+   "heat": 0.0,
+   "count": 0,
+   "z": 0.44,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "valve",
+   "product": "titanium",
+   "heat": 0.0,
+   "count": 0,
+   "z": 0.44,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "valve",
+   "product": "aluminum",
+   "heat": 0.0,
+   "count": 0,
+   "z": 0.44,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "valve",
+   "product": "steel",
+   "heat": 1.781,
+   "count": 2,
+   "z": 3.12,
+   "level": "hot",
+   "signal_ids": [
+    "410d1c69eb382c23",
+    "02772410796998c9",
+    "94a12beda4c2303a",
+    "ecc89702e1bbf511",
+    "dcfad71a3396bbc1",
+    "b93b53d8db74b534",
+    "14cf5251e0ad2daf",
+    "8d432fcbdba0c89d"
+   ]
+  },
+  {
+   "subsegment": "valve",
+   "product": "cobalt",
+   "heat": 0.0,
+   "count": 0,
+   "z": 0.44,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "superalloy",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.72,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "titanium",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.72,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "aluminum",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.72,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "steel",
+   "heat": 0.0,
+   "count": 0,
+   "z": 0.44,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "cobalt",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.72,
+   "level": "neutral",
+   "signal_ids": []
+  }
+ ],
+ "signal_materials": {
+  "02772410796998c9": [],
+  "14cf5251e0ad2daf": [],
+  "410d1c69eb382c23": [],
+  "8d432fcbdba0c89d": [],
+  "94a12beda4c2303a": [],
+  "b93b53d8db74b534": [],
+  "dcfad71a3396bbc1": [],
+  "ecc89702e1bbf511": []
+ }
+}

@@ -32,6 +32,7 @@ companies:
   - {ticker: "7013.T", name: IHI, market: JP, casting_focus: diversified, segment: 航空引擎、能源與產業機械;集團內有精密鑄造事業, website: ihi.co.jp}
   # ---- 美國 ----
   - {ticker: "HWM", name: Howmet Aerospace, short: Howmet, market: US, casting_focus: major, segment: 航空引擎與燃氣渦輪葉片、結構鑄件、扣件, website: howmet.com}
+  - {ticker: "DPC", name: Doncasters(DPC Holdings), short: Doncasters, market: US, casting_focus: major, segment: 航空與工業燃氣渦輪熱段鑄件、渦輪增壓器輪與高溫合金, website: doncasters.com}
   - {ticker: "CRS", name: Carpenter Technology, short: Carpenter, market: US, casting_focus: diversified, segment: 特殊合金、高溫合金與粉末, website: carpentertechnology.com}
   - {ticker: "ATI", name: ATI, market: US, casting_focus: diversified, segment: 鎳基合金、鈦合金材料與鍛件, website: atimaterials.com}
   # ---- 中國大陸 ----

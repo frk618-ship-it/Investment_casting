@@ -1,0 +1,6338 @@
+{
+ "generated": "2026-12-27T13:58:03+00:00",
+ "asof": "2026-12-27",
+ "days": 120,
+ "half_life_days": 45.0,
+ "coverage_start": "2026-08-29",
+ "slices": [
+  "2026-12-27"
+ ],
+ "labels": {
+  "products": {
+   "superalloy": "高溫合金精鑄件",
+   "titanium": "鈦合金精鑄件",
+   "aluminum": "鋁合金精鑄件",
+   "steel": "不鏽鋼 / 特殊鋼精鑄件",
+   "cobalt": "鈷鉻合金精鑄件"
+  },
+  "industries": {
+   "aerospace": "航太與國防",
+   "drone": "無人機",
+   "power": "發電與燃氣渦輪",
+   "valve_pump": "泵浦與閥門",
+   "chemical": "化工與製藥設備",
+   "oil_gas": "油氣能源",
+   "medical": "醫療器材",
+   "semi_equipment": "半導體設備零組件",
+   "ai_server": "AI 伺服器液冷",
+   "automotive": "汽車零組件",
+   "robot": "機器人與工具機",
+   "sports": "運動器材",
+   "marine": "船舶與海水淡化",
+   "other": "其他應用"
+  },
+  "regions": {
+   "TW": "台灣",
+   "CN": "中國大陸",
+   "JP": "日本",
+   "KR": "韓國",
+   "SEA": "東南亞與印度",
+   "US": "北美",
+   "EU": "歐洲",
+   "OTHER": "其他 / 未標示"
+  },
+  "intents": {
+   "tender": "招標採購",
+   "shortage": "缺料與交期",
+   "expansion": "擴產與新廠",
+   "maintenance": "歲修與汰換",
+   "contract": "訂單與專案",
+   "qualification": "認證與在地化",
+   "new_product": "新產品研發",
+   "hiring": "徵才擴編",
+   "policy": "政策與補助"
+  },
+  "levels": {
+   "hot": "熱點",
+   "warm": "溫點",
+   "neutral": "一般",
+   "cold": "冷點"
+  },
+  "trends": {
+   "new": "新興熱點",
+   "persistent": "持續熱點",
+   "intensifying": "升溫熱點",
+   "sporadic": "零星熱點",
+   "diminishing": "降溫",
+   "rising": "升溫中"
+  },
+  "product_industries": {
+   "superalloy": [
+    "aerospace",
+    "power",
+    "automotive",
+    "valve_pump",
+    "oil_gas",
+    "other"
+   ],
+   "titanium": [
+    "aerospace",
+    "medical",
+    "sports",
+    "marine",
+    "valve_pump",
+    "semi_equipment",
+    "other"
+   ],
+   "aluminum": [
+    "aerospace",
+    "drone",
+    "ai_server",
+    "semi_equipment",
+    "automotive",
+    "robot",
+    "sports",
+    "other"
+   ],
+   "steel": [
+    "valve_pump",
+    "power",
+    "chemical",
+    "marine",
+    "automotive",
+    "robot",
+    "semi_equipment",
+    "ai_server",
+    "medical",
+    "aerospace",
+    "sports",
+    "oil_gas",
+    "other"
+   ],
+   "cobalt": [
+    "medical",
+    "valve_pump",
+    "power",
+    "other"
+   ]
+  }
+ },
+ "segment_pages": [
+  {
+   "key": "tw_aero",
+   "name": "台灣航太與國防",
+   "primary": true
+  },
+  {
+   "key": "tw_energy",
+   "name": "台灣燃氣渦輪與能源",
+   "primary": false
+  },
+  {
+   "key": "tw_fluid",
+   "name": "台灣泵浦與閥門",
+   "primary": false
+  },
+  {
+   "key": "tw_medical",
+   "name": "台灣醫療骨科",
+   "primary": false
+  },
+  {
+   "key": "tw_semi_cooling",
+   "name": "台灣半導體設備與液冷",
+   "primary": false
+  },
+  {
+   "key": "tw_sports",
+   "name": "台灣高爾夫與自行車",
+   "primary": false
+  },
+  {
+   "key": "tw_mobility",
+   "name": "台灣汽車與精密機械",
+   "primary": false
+  }
+ ],
+ "thresholds": {
+  "z_hot": 1.96,
+  "z_warm": 1.0,
+  "min_signals": 2,
+  "grades": {
+   "A": 70.0,
+   "B": 45.0,
+   "C": 25.0
+  }
+ },
+ "stats": {
+  "signals": 107,
+  "attributed": 102,
+  "new_signals": 12,
+  "hot_cells": 5,
+  "warm_cells": 0,
+  "leads": 8,
+  "grades": {
+   "A": 0,
+   "B": 2,
+   "C": 2,
+   "D": 11
+  },
+  "enriched": 0,
+  "by_product": {
+   "superalloy": 75,
+   "titanium": 81,
+   "aluminum": 86,
+   "steel": 70,
+   "cobalt": 0
+  },
+  "other_mentions": 7,
+  "accounts": 8,
+  "tiers": {
+   "優先開發": 2,
+   "積極經營": 1,
+   "持續觀察": 5
+  }
+ },
+ "cells": [
+  {
+   "product": "superalloy",
+   "industry": "aerospace",
+   "region": "TW",
+   "heat": 32.762,
+   "count": 25,
+   "z": 4.89,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    32.762
+   ],
+   "signal_ids": [
+    "2935bcf64d586b58",
+    "6f9c9502993b7e12",
+    "180349947f2dc7ad",
+    "8d27e2130eac70c5",
+    "c77022be094b5c61",
+    "1b3d0891fdfebabc",
+    "53d11202624f7802",
+    "337e9b431192edde",
+    "d4e3e0105f95f8f9",
+    "447bb26d3300531f",
+    "2a6b7129fec5b798",
+    "1776e30084c1cd76",
+    "c41af43c624b95f4",
+    "5af111b84e396807",
+    "97a48b822d9795fa",
+    "87ea90edba61eb97",
+    "d44a9ff02af86cdb",
+    "0b0eea33d2120954",
+    "00ea2c341c4ee16e",
+    "0f5c4a3427414092",
+    "dd9ea487d88d138f",
+    "34ea5cf99083dd91",
+    "a1a7d400c8f8ec13",
+    "93e5a6eebe69ac26",
+    "b6dac4be0360e035",
+    "9542725fdff91db1",
+    "37a1f93a8aa86234",
+    "e719c9014742376c",
+    "97e6e84b8e7abc0d",
+    "e2f9439ea92a663d",
+    "c59eaaad8da8c805",
+    "e3a291a72f98777a",
+    "89d4d881e48e82d6",
+    "0e319479596fdd64",
+    "a435ebc7d97a3399",
+    "3689a14149f714d2",
+    "775e84e69003d41e",
+    "2b843cf0255b777e",
+    "1fc47d03367edf28",
+    "8e3f646b1575e08f",
+    "0a06112ad94b82ef",
+    "826610741275e02a",
+    "d435a793859988e7",
+    "532f9451de77d657",
+    "6d643585cea8a74a",
+    "ee8c2c4763604623",
+    "0c57c1dc06315852",
+    "ca9d9b120f7b530e",
+    "772872a9d6eb4a3b",
+    "66fdc5a6676b17f1",
+    "8103e3538cd056b6",
+    "38f69865b2fb4703",
+    "1cfd5d04c290f577",
+    "4bb0d998cc314a15",
+    "ee57150c70a82e63",
+    "1603d30502b7a5cd",
+    "463621771f604478",
+    "ee053d94f2264eae",
+    "f21c642946085a30",
+    "32046912b54324f8",
+    "a6ef48e9e68b9a07",
+    "a9bc8b7cb3ad0210",
+    "c0af866639fd9060",
+    "96b86d3ec80ecad2",
+    "4b407f761b2d7adf",
+    "ce14e9ec7df7e828",
+    "385fad293e3dbcea",
+    "bd60ab306389b0ef",
+    "9ceac03b4badb61e",
+    "e2ca6a79957d96e4",
+    "a0fc01d1a3e1b673",
+    "65e4d931af7441f1",
+    "65716cdc84e30514",
+    "5c7609416eb87720",
+    "21ddee2de9680431"
+   ]
+  },
+  {
+   "product": "titanium",
+   "industry": "aerospace",
+   "region": "TW",
+   "heat": 38.941,
+   "count": 28,
+   "z": 5.17,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    38.941
+   ],
+   "signal_ids": [
+    "2935bcf64d586b58",
+    "180349947f2dc7ad",
+    "118442efdc65d274",
+    "c77022be094b5c61",
+    "1b3d0891fdfebabc",
+    "53d11202624f7802",
+    "337e9b431192edde",
+    "d4e3e0105f95f8f9",
+    "4bb3b85b30277db9",
+    "447bb26d3300531f",
+    "2a6b7129fec5b798",
+    "1776e30084c1cd76",
+    "c41af43c624b95f4",
+    "5af111b84e396807",
+    "97a48b822d9795fa",
+    "87ea90edba61eb97",
+    "d44a9ff02af86cdb",
+    "0b0eea33d2120954",
+    "00ea2c341c4ee16e",
+    "0f5c4a3427414092",
+    "dd9ea487d88d138f",
+    "34ea5cf99083dd91",
+    "a1a7d400c8f8ec13",
+    "93e5a6eebe69ac26",
+    "b6dac4be0360e035",
+    "9542725fdff91db1",
+    "37a1f93a8aa86234",
+    "e719c9014742376c",
+    "97e6e84b8e7abc0d",
+    "e2f9439ea92a663d",
+    "c59eaaad8da8c805",
+    "e3a291a72f98777a",
+    "89d4d881e48e82d6",
+    "0e319479596fdd64",
+    "a435ebc7d97a3399",
+    "3689a14149f714d2",
+    "775e84e69003d41e",
+    "2b843cf0255b777e",
+    "1fc47d03367edf28",
+    "8e3f646b1575e08f",
+    "0a06112ad94b82ef",
+    "826610741275e02a",
+    "d435a793859988e7",
+    "532f9451de77d657",
+    "6d643585cea8a74a",
+    "ee8c2c4763604623",
+    "0c57c1dc06315852",
+    "ca9d9b120f7b530e",
+    "772872a9d6eb4a3b",
+    "66fdc5a6676b17f1",
+    "8103e3538cd056b6",
+    "38f69865b2fb4703",
+    "1cfd5d04c290f577",
+    "4bb0d998cc314a15",
+    "ee57150c70a82e63",
+    "1603d30502b7a5cd",
+    "463621771f604478",
+    "ee053d94f2264eae",
+    "f21c642946085a30",
+    "32046912b54324f8",
+    "62e57951f1a2f8b0",
+    "30d9a54c68543eb9",
+    "53e2a1acb898fc7a",
+    "b1526f122028a9c8",
+    "ff2671d9b193211f",
+    "a6ef48e9e68b9a07",
+    "a9bc8b7cb3ad0210",
+    "c0af866639fd9060",
+    "96b86d3ec80ecad2",
+    "4b407f761b2d7adf",
+    "ce14e9ec7df7e828",
+    "385fad293e3dbcea",
+    "bd60ab306389b0ef",
+    "9ceac03b4badb61e",
+    "e2ca6a79957d96e4",
+    "a0fc01d1a3e1b673",
+    "65e4d931af7441f1",
+    "6a2c3c32b6a0d552",
+    "65716cdc84e30514",
+    "5c7609416eb87720",
+    "21ddee2de9680431"
+   ]
+  },
+  {
+   "product": "aluminum",
+   "industry": "aerospace",
+   "region": "TW",
+   "heat": 21.618,
+   "count": 16,
+   "z": 5.47,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    21.618
+   ],
+   "signal_ids": [
+    "118442efdc65d274",
+    "c77022be094b5c61",
+    "1b3d0891fdfebabc",
+    "53d11202624f7802",
+    "337e9b431192edde",
+    "d4e3e0105f95f8f9",
+    "447bb26d3300531f",
+    "2a6b7129fec5b798",
+    "1776e30084c1cd76",
+    "c41af43c624b95f4",
+    "5af111b84e396807",
+    "97a48b822d9795fa",
+    "87ea90edba61eb97",
+    "0f5c4a3427414092",
+    "dd9ea487d88d138f",
+    "a1a7d400c8f8ec13",
+    "93e5a6eebe69ac26",
+    "b6dac4be0360e035",
+    "9542725fdff91db1",
+    "37a1f93a8aa86234",
+    "e719c9014742376c",
+    "97e6e84b8e7abc0d",
+    "e2f9439ea92a663d",
+    "3689a14149f714d2",
+    "775e84e69003d41e",
+    "2b843cf0255b777e",
+    "1fc47d03367edf28",
+    "8e3f646b1575e08f",
+    "0a06112ad94b82ef",
+    "826610741275e02a",
+    "d435a793859988e7",
+    "532f9451de77d657",
+    "6d643585cea8a74a",
+    "ee8c2c4763604623",
+    "0c57c1dc06315852",
+    "ca9d9b120f7b530e",
+    "772872a9d6eb4a3b",
+    "8103e3538cd056b6",
+    "38f69865b2fb4703",
+    "1cfd5d04c290f577",
+    "4bb0d998cc314a15",
+    "ee57150c70a82e63",
+    "1603d30502b7a5cd",
+    "463621771f604478",
+    "ee053d94f2264eae",
+    "f21c642946085a30",
+    "32046912b54324f8",
+    "62e57951f1a2f8b0",
+    "30d9a54c68543eb9",
+    "53e2a1acb898fc7a",
+    "b1526f122028a9c8",
+    "ff2671d9b193211f",
+    "a6ef48e9e68b9a07",
+    "c0af866639fd9060",
+    "96b86d3ec80ecad2",
+    "4b407f761b2d7adf",
+    "ce14e9ec7df7e828",
+    "385fad293e3dbcea",
+    "bd60ab306389b0ef",
+    "9ceac03b4badb61e",
+    "65716cdc84e30514",
+    "5c7609416eb87720",
+    "21ddee2de9680431"
+   ]
+  },
+  {
+   "product": "aluminum",
+   "industry": "drone",
+   "region": "TW",
+   "heat": 10.684,
+   "count": 13,
+   "z": 3.58,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    10.684
+   ],
+   "signal_ids": [
+    "bdf5311b2e773458",
+    "f27ce4ed78eb4c3e",
+    "8a0fca1c7c2e9144",
+    "a329fe4c24a83e55",
+    "1c12fc279c3376d1",
+    "99f011e5f234285d",
+    "bf63e222c13d35e2",
+    "8776be112f1ef1a2",
+    "356c8f23881283e0",
+    "3eb96e300192b877",
+    "420176b65fd0eadd",
+    "e91a8c588a53e04c",
+    "e225d78731d56180",
+    "1a4a4895b5ff3009",
+    "e2af8c5ab930cdf1",
+    "a9bc8b7cb3ad0210",
+    "8f0c66b622d2b4cc",
+    "18c658c30b4ebb78",
+    "f3deaf40d398b514",
+    "75c7282d33bb62a1",
+    "472fbf69de0236e0",
+    "bb437166eb6d20b6",
+    "ad437bd5d91d1912"
+   ]
+  },
+  {
+   "product": "steel",
+   "industry": "aerospace",
+   "region": "TW",
+   "heat": 27.584,
+   "count": 22,
+   "z": 6.32,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    27.584
+   ],
+   "signal_ids": [
+    "2935bcf64d586b58",
+    "118442efdc65d274",
+    "c77022be094b5c61",
+    "1b3d0891fdfebabc",
+    "53d11202624f7802",
+    "337e9b431192edde",
+    "d4e3e0105f95f8f9",
+    "447bb26d3300531f",
+    "2a6b7129fec5b798",
+    "1776e30084c1cd76",
+    "c41af43c624b95f4",
+    "54ded56cda32e123",
+    "5af111b84e396807",
+    "97a48b822d9795fa",
+    "87ea90edba61eb97",
+    "0b0eea33d2120954",
+    "00ea2c341c4ee16e",
+    "0f5c4a3427414092",
+    "dd9ea487d88d138f",
+    "34ea5cf99083dd91",
+    "a1a7d400c8f8ec13",
+    "93e5a6eebe69ac26",
+    "b6dac4be0360e035",
+    "9542725fdff91db1",
+    "37a1f93a8aa86234",
+    "e719c9014742376c",
+    "97e6e84b8e7abc0d",
+    "e2f9439ea92a663d",
+    "3689a14149f714d2",
+    "775e84e69003d41e",
+    "2b843cf0255b777e",
+    "1fc47d03367edf28",
+    "8e3f646b1575e08f",
+    "0a06112ad94b82ef",
+    "826610741275e02a",
+    "d435a793859988e7",
+    "532f9451de77d657",
+    "6d643585cea8a74a",
+    "ee8c2c4763604623",
+    "0c57c1dc06315852",
+    "ca9d9b120f7b530e",
+    "772872a9d6eb4a3b",
+    "66fdc5a6676b17f1",
+    "8103e3538cd056b6",
+    "38f69865b2fb4703",
+    "1cfd5d04c290f577",
+    "4bb0d998cc314a15",
+    "ee57150c70a82e63",
+    "1603d30502b7a5cd",
+    "463621771f604478",
+    "ee053d94f2264eae",
+    "f21c642946085a30",
+    "32046912b54324f8",
+    "62e57951f1a2f8b0",
+    "30d9a54c68543eb9",
+    "53e2a1acb898fc7a",
+    "b1526f122028a9c8",
+    "ff2671d9b193211f",
+    "a6ef48e9e68b9a07",
+    "c0af866639fd9060",
+    "96b86d3ec80ecad2",
+    "4b407f761b2d7adf",
+    "ce14e9ec7df7e828",
+    "385fad293e3dbcea",
+    "bd60ab306389b0ef",
+    "9ceac03b4badb61e",
+    "2cd36408b99912ae",
+    "65716cdc84e30514",
+    "5c7609416eb87720",
+    "21ddee2de9680431"
+   ]
+  }
+ ],
+ "hotspots": [
+  {
+   "product": "steel",
+   "industry": "aerospace",
+   "region": "TW",
+   "heat": 27.584,
+   "count": 22,
+   "z": 6.32,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    27.584
+   ],
+   "signal_ids": [
+    "2935bcf64d586b58",
+    "118442efdc65d274",
+    "c77022be094b5c61",
+    "1b3d0891fdfebabc",
+    "53d11202624f7802",
+    "337e9b431192edde",
+    "d4e3e0105f95f8f9",
+    "447bb26d3300531f",
+    "2a6b7129fec5b798",
+    "1776e30084c1cd76",
+    "c41af43c624b95f4",
+    "54ded56cda32e123"
+   ]
+  },
+  {
+   "product": "aluminum",
+   "industry": "aerospace",
+   "region": "TW",
+   "heat": 21.618,
+   "count": 16,
+   "z": 5.47,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    21.618
+   ],
+   "signal_ids": [
+    "118442efdc65d274",
+    "c77022be094b5c61",
+    "1b3d0891fdfebabc",
+    "53d11202624f7802",
+    "337e9b431192edde",
+    "d4e3e0105f95f8f9",
+    "447bb26d3300531f",
+    "2a6b7129fec5b798",
+    "1776e30084c1cd76",
+    "c41af43c624b95f4",
+    "5af111b84e396807",
+    "97a48b822d9795fa"
+   ]
+  },
+  {
+   "product": "titanium",
+   "industry": "aerospace",
+   "region": "TW",
+   "heat": 38.941,
+   "count": 28,
+   "z": 5.17,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    38.941
+   ],
+   "signal_ids": [
+    "2935bcf64d586b58",
+    "180349947f2dc7ad",
+    "118442efdc65d274",
+    "c77022be094b5c61",
+    "1b3d0891fdfebabc",
+    "53d11202624f7802",
+    "337e9b431192edde",
+    "d4e3e0105f95f8f9",
+    "4bb3b85b30277db9",
+    "447bb26d3300531f",
+    "2a6b7129fec5b798",
+    "1776e30084c1cd76"
+   ]
+  },
+  {
+   "product": "superalloy",
+   "industry": "aerospace",
+   "region": "TW",
+   "heat": 32.762,
+   "count": 25,
+   "z": 4.89,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    32.762
+   ],
+   "signal_ids": [
+    "2935bcf64d586b58",
+    "6f9c9502993b7e12",
+    "180349947f2dc7ad",
+    "8d27e2130eac70c5",
+    "c77022be094b5c61",
+    "1b3d0891fdfebabc",
+    "53d11202624f7802",
+    "337e9b431192edde",
+    "d4e3e0105f95f8f9",
+    "447bb26d3300531f",
+    "2a6b7129fec5b798",
+    "1776e30084c1cd76"
+   ]
+  },
+  {
+   "product": "aluminum",
+   "industry": "drone",
+   "region": "TW",
+   "heat": 10.684,
+   "count": 13,
+   "z": 3.58,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    10.684
+   ],
+   "signal_ids": [
+    "bdf5311b2e773458",
+    "f27ce4ed78eb4c3e",
+    "8a0fca1c7c2e9144",
+    "a329fe4c24a83e55",
+    "1c12fc279c3376d1",
+    "99f011e5f234285d",
+    "bf63e222c13d35e2",
+    "8776be112f1ef1a2",
+    "356c8f23881283e0",
+    "3eb96e300192b877",
+    "420176b65fd0eadd",
+    "e91a8c588a53e04c"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "org": "漢翔",
+   "account": true,
+   "score": 89.1,
+   "grade": "優先開發",
+   "product": "superalloy",
+   "products": [
+    "steel",
+    "superalloy",
+    "titanium",
+    "aluminum"
+   ],
+   "industry": "aerospace",
+   "region": "TW",
+   "top_intent": "tender",
+   "intents": [
+    "tender",
+    "contract",
+    "qualification",
+    "expansion",
+    "new_product"
+   ],
+   "signals": 16,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-12-24",
+   "new": true,
+   "hotspot": {
+    "level": "hot",
+    "trend": "",
+    "z": 2.65
+   },
+   "next_action": "立即索取標案 / RFQ 規格,確認投標資格、交期與截止日",
+   "pitch": "真空熔煉澆鑄的葉片、導向葉片、渦輪殼與熱段靜件;等軸晶為主,可談熱均壓、X 光與材質證明",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "385fad293e3dbcea",
+    "65716cdc84e30514",
+    "ee8c2c4763604623",
+    "532f9451de77d657",
+    "9542725fdff91db1",
+    "87ea90edba61eb97",
+    "0f5c4a3427414092",
+    "93e5a6eebe69ac26"
+   ],
+   "signal_score": 56.8,
+   "fit_max": 3,
+   "fit_part": 40.0,
+   "signal_part": 34.1,
+   "value_part": 15.0
+  },
+  {
+   "org": "雷虎科技",
+   "account": true,
+   "score": 70.5,
+   "grade": "優先開發",
+   "product": "aluminum",
+   "products": [
+    "aluminum",
+    "superalloy",
+    "titanium",
+    "steel"
+   ],
+   "industry": "drone",
+   "region": "TW",
+   "top_intent": "contract",
+   "intents": [
+    "contract",
+    "expansion",
+    "qualification",
+    "tender"
+   ],
+   "signals": 10,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-12-19",
+   "new": true,
+   "hotspot": {
+    "level": "neutral",
+    "trend": "",
+    "z": -0.36
+   },
+   "next_action": "鎖定得標方與其一階供應商,提案配套材料與備料",
+   "pitch": "A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "1c12fc279c3376d1",
+    "472fbf69de0236e0",
+    "e225d78731d56180",
+    "e91a8c588a53e04c",
+    "420176b65fd0eadd",
+    "356c8f23881283e0",
+    "bf63e222c13d35e2",
+    "99f011e5f234285d"
+   ],
+   "signal_score": 40.5,
+   "fit_max": 3,
+   "fit_part": 40.0,
+   "signal_part": 24.3,
+   "value_part": 6.2
+  },
+  {
+   "org": "長榮航太",
+   "account": true,
+   "score": 57.0,
+   "grade": "積極經營",
+   "product": "superalloy",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum"
+   ],
+   "industry": "aerospace",
+   "region": "TW",
+   "top_intent": "expansion",
+   "intents": [
+    "expansion",
+    "contract",
+    "qualification",
+    "tender"
+   ],
+   "signals": 6,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-12-23",
+   "new": true,
+   "hotspot": {
+    "level": "neutral",
+    "trend": "",
+    "z": 0.18
+   },
+   "next_action": "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+   "pitch": "真空熔煉澆鑄的葉片、導向葉片、渦輪殼與熱段靜件;等軸晶為主,可談熱均壓、X 光與材質證明",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "65e4d931af7441f1",
+    "e2ca6a79957d96e4",
+    "c59eaaad8da8c805",
+    "e3a291a72f98777a",
+    "0e319479596fdd64",
+    "a0fc01d1a3e1b673",
+    "89d4d881e48e82d6",
+    "a435ebc7d97a3399"
+   ],
+   "signal_score": 50.5,
+   "fit_max": 2,
+   "fit_part": 26.7,
+   "signal_part": 30.3,
+   "value_part": 0.0
+  },
+  {
+   "org": "晟田科技",
+   "account": true,
+   "score": 44.1,
+   "grade": "持續觀察",
+   "product": "superalloy",
+   "products": [
+    "superalloy",
+    "titanium",
+    "steel"
+   ],
+   "industry": "aerospace",
+   "region": "TW",
+   "top_intent": "expansion",
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "signals": 4,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-12-08",
+   "new": true,
+   "hotspot": {
+    "level": "hot",
+    "trend": "",
+    "z": 2.65
+   },
+   "next_action": "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+   "pitch": "真空熔煉澆鑄的葉片、導向葉片、渦輪殼與熱段靜件;等軸晶為主,可談熱均壓、X 光與材質證明",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "66fdc5a6676b17f1",
+    "34ea5cf99083dd91",
+    "0b0eea33d2120954",
+    "2935bcf64d586b58",
+    "00ea2c341c4ee16e"
+   ],
+   "signal_score": 29.1,
+   "fit_max": 2,
+   "fit_part": 26.7,
+   "signal_part": 17.5,
+   "value_part": 0.0
+  },
+  {
+   "org": "寶一科技",
+   "account": true,
+   "score": 43.2,
+   "grade": "持續觀察",
+   "product": "superalloy",
+   "products": [
+    "superalloy",
+    "titanium"
+   ],
+   "industry": "aerospace",
+   "region": "TW",
+   "top_intent": "new_product",
+   "intents": [
+    "new_product"
+   ],
+   "signals": 1,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-10-22",
+   "new": true,
+   "hotspot": {
+    "level": "hot",
+    "trend": "",
+    "z": 2.65
+   },
+   "next_action": "安排研發端技術拜訪,提供試樣與材料數據",
+   "pitch": "真空熔煉澆鑄的葉片、導向葉片、渦輪殼與熱段靜件;等軸晶為主,可談熱均壓、X 光與材質證明",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "d44a9ff02af86cdb"
+   ],
+   "signal_score": 5.3,
+   "fit_max": 3,
+   "fit_part": 40.0,
+   "signal_part": 3.2,
+   "value_part": 0.0
+  },
+  {
+   "org": "駐龍精密",
+   "account": true,
+   "score": 42.8,
+   "grade": "持續觀察",
+   "product": "titanium",
+   "products": [
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industry": "aerospace",
+   "region": "TW",
+   "top_intent": "expansion",
+   "intents": [
+    "expansion"
+   ],
+   "signals": 1,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-09-13",
+   "new": true,
+   "hotspot": {
+    "level": "neutral",
+    "trend": "",
+    "z": 0.53
+   },
+   "next_action": "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+   "pitch": "Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "118442efdc65d274"
+   ],
+   "signal_score": 4.6,
+   "fit_max": 3,
+   "fit_part": 40.0,
+   "signal_part": 2.8,
+   "value_part": 0.0
+  },
+  {
+   "org": "公準精密",
+   "account": true,
+   "score": 39.9,
+   "grade": "持續觀察",
+   "product": "titanium",
+   "products": [
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industry": "aerospace",
+   "region": "TW",
+   "top_intent": "contract",
+   "intents": [
+    "contract",
+    "expansion"
+   ],
+   "signals": 2,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-12-11",
+   "new": true,
+   "hotspot": {
+    "level": "neutral",
+    "trend": "",
+    "z": 0.53
+   },
+   "next_action": "鎖定得標方與其一階供應商,提案配套材料與備料",
+   "pitch": "Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "53e2a1acb898fc7a",
+    "b1526f122028a9c8",
+    "ff2671d9b193211f",
+    "30d9a54c68543eb9",
+    "62e57951f1a2f8b0"
+   ],
+   "signal_score": 22.1,
+   "fit_max": 2,
+   "fit_part": 26.7,
+   "signal_part": 13.3,
+   "value_part": 0.0
+  },
+  {
+   "org": "中光電智能機器人",
+   "account": true,
+   "score": 36.3,
+   "grade": "持續觀察",
+   "product": "aluminum",
+   "products": [
+    "aluminum"
+   ],
+   "industry": "drone",
+   "region": "TW",
+   "top_intent": "tender",
+   "intents": [
+    "tender",
+    "new_product"
+   ],
+   "signals": 3,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-10-29",
+   "new": true,
+   "hotspot": {
+    "level": "neutral",
+    "trend": "",
+    "z": -0.36
+   },
+   "next_action": "立即索取標案 / RFQ 規格,確認投標資格、交期與截止日",
+   "pitch": "A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "3eb96e300192b877",
+    "a329fe4c24a83e55",
+    "f27ce4ed78eb4c3e"
+   ],
+   "signal_score": 16.1,
+   "fit_max": 2,
+   "fit_part": 26.7,
+   "signal_part": 9.7,
+   "value_part": 0.0
+  }
+ ],
+ "signals": [
+  {
+   "id": "6a2c3c32b6a0d552",
+   "title": "AI電力與航太雙引擎驅動 精剛鈦合金稼動率破百、訂單看至3Q27",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YcW5fZlk1MlROTTdFbkNHdHZxQVI3WEFwaGdMQXhLa3RSWHR5T1F3YnRNWEFqWm1XczRCZTJ5MGZuUTZBVjdGNzVEbHU?oc=5",
+   "source": "聚財網",
+   "published": "2026-12-24",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium"
+   ],
+   "industries": {
+    "titanium": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [],
+   "accounts": [],
+   "relevance": 1.0,
+   "inferred": false,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 2.865
+  },
+  {
+   "id": "65716cdc84e30514",
+   "title": "漢翔拿下近396億元國防維保案 合約至2031年底",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1R3dwa1hyMUdpWGV4Rk5Wa3d1OFBWejJwb2hOd21KR2p1ZmIxeEItaDN1TkVOSll1ejh2UC1iZU01d3JWVnFLR1dVS1VDT04t0gFWQVVfeXFMTmJ2aF9ISG5lTUVTSUR6ZmxNTXpaZE83TWZZZHFrNEhFMzI5ZVBlWDkyN1paRHNKamdOeEdUcjdIMTljOF9iNWl5blFSTEZJZzNQOHUzOGc?oc=5",
+   "source": "udn",
+   "published": "2026-12-24",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.719
+  },
+  {
+   "id": "5c7609416eb87720",
+   "title": "漢翔再奪國防部大單簽署395.83億IDF購修合約- 產業",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4RVpoaERjSTBkWFNqdWFjaFpqM1JHenU2X3ZzcWNqZ0NSQWNka1dDeGdmWE9DaFlpMnZ6RGhOeGJBeFBtZXFIaG5ZbS03N2NvY1FacGZ3TjBZSmNDTzBN?oc=5",
+   "source": "工商時報",
+   "published": "2026-12-24",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.719
+  },
+  {
+   "id": "21ddee2de9680431",
+   "title": "漢翔拿下近396億元國防維保案、簽約合約至2031年底",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMXp0Rk1GejZhVFBZazVQNkhGMlZZM05EZHIyOVhOdVdSODF4RzJGM1hBYURDNWZWbDdIeDBBMUxfWHplc1JFRUt4Nmh2clZxbENnNHZfcUZmX05xakdiY091Y2dOU0JUOFVQT0JaQzdvUHpVNVlyY2FrZTdqY1A2NG05c2k2SjNET2NBeC1NQkzSAV9BVV95cUxNc2RQMllSYnVfVzR2Q3ZpRWw5S1lpUUNxeDctdzN5cjFySVIzUFZKbXFKUDZHWXRZTlNTZ0phQk1wNFRWMVptdHdpdzlMUVdCVHdiZ20wcjdRTTlRcm5WZw?oc=5",
+   "source": "經濟日報",
+   "published": "2026-12-24",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.719
+  },
+  {
+   "id": "65e4d931af7441f1",
+   "title": "長榮航太維修滿到明年，製造二廠明年Q3投產",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd3duZmVIcHRWZEQ1TnpmVzBTZ1BuU2k0b0Q0Y3d6TlpSYnpSLWl3ekdqZlA3X1pDX3E4V3NMcUNlZHpPRFRCVFBVc1FEU25LeW1iTUtndjlVZnNQNWFmT2tGSkwzMFZCMWRHY0F3dG9FR1o1SUdRZUVQZmNGM21sN3ZwSVJNdmlrN1ZVQl9KRzhNZw?oc=5",
+   "source": "台視全球資訊網",
+   "published": "2026-12-23",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "長榮航太"
+   ],
+   "accounts": [
+    "長榮航太"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 2.257
+  },
+  {
+   "id": "2cd36408b99912ae",
+   "title": "光隆精密攻AIDC應用 布局發動機鑄件和液冷電子水泵",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HMlNIVHpUV2gyTmJHWTUxakZJbGdTQmF2MlEtTzJuUWNrTzB2b1UwRlB3R2NENFVZSldabDkwbDNkVEpmcXhhMUhvWWR5MWF5aWp3dlFfbVNBUdIBX0FVX3lxTFBlQmZpXzg5dmRGcFBPcGIwcWVMYmdmRHloVXdoak83YlNKRUZQMWxIaEdXbG9PX3FwdUVtT3R5QTNiR3VjemhneXRNbTU3b0lEaWRFREZ1VjFIVTJUSG1v?oc=5",
+   "source": "經濟日報",
+   "published": "2026-12-23",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "aerospace"
+   },
+   "intents": [],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "光隆精密"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 1.0,
+   "inferred": false,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.47
+  },
+  {
+   "id": "e2ca6a79957d96e4",
+   "title": "長榮航太明年維修業務估價量齊升，合約價漲3~5% - 頭條新聞 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeHZBNWg5bW9BcmFVSlVxU1N1ZEZXdnZMNzkyQ0IwcTJtUFlvRDJzZmhiNXhId2hGaHJmcV9lN0E3SzlPTFFTRUZNMTV1dHlGNUF4c3czY0pqVUJUU1FGT0N3ekptanVQUVg4YnR4Ump4UHJxalpPakRYeWJqVXNOTkFBMXAySUFiUGx4QWVKb1ZMUQ?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-12-22",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "長榮航太"
+   ],
+   "accounts": [
+    "長榮航太"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.667
+  },
+  {
+   "id": "a0fc01d1a3e1b673",
+   "title": "長榮航太明年維修業務估價量齊升，合約價漲3~5% | MoneyDJ理財網",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOejZ4N3JrbHZZcHRjUnhzNHhVODI1bV95cS1pWEpzVnpraVFGV05vR2IyN2JHbTYtVkVWMGI4R1lYSlYxa1E5dFJrWEtxaVRQSWtRczNNNkpjWXBYMm5yMTRMQndkbzJ0ei1ZNjNBYjRBLUgzSlhhUHFEVmE1a0x0Vw?oc=5",
+   "source": "LINE TODAY",
+   "published": "2026-12-22",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "長榮航太"
+   ],
+   "accounts": [
+    "長榮航太"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.667
+  },
+  {
+   "id": "9ceac03b4badb61e",
+   "title": "搭上AIDC建置潮！士電、華城、亞力...誰受惠大？「這檔」前3季賺逾1股本、訂單排到2030年 法人喊買卻砍2成目標價：3大逆風曝",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWUnZEbGJObWg1OGFmZHM1YUs5X0ZzQkZIOExuZFd6b3pfX0ZoVWt0SUJEaWtjd29XWjR1THFOU25hMGxheVp2UUxRT3g2N0d5alRMSkxpcEFOb0xhaVdrZ0ZqYVYyZG9LbFE?oc=5",
+   "source": "旺得富理財網",
+   "published": "2026-12-22",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "華城電機",
+    "士林電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "華城電機",
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.5
+  },
+  {
+   "id": "bd60ab306389b0ef",
+   "title": "訂單能見度至2030年！華城手握200億AIDC大單 外資目標價喊到780元",
+   "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQeElCTlRhZTc4MGVzaUFOeFhKTEViU3p1MEtWU2lJUDZPUTB4bWxsWk1oSnIza2dwR3lFa0Nxd0l1QlNzLVM5VGpCSTBsVlJ5bC1RSXlXRkk2U2Flelh5bFltMUthVWVYWlpHTEpELU10VmMtNjhBbmtPZW00M1dZaGpRNHZ1bloyYmtnWGNrODdmWWNFbklwWVQ5d2duWmdWbW44aUpUMWo2UDRDaF9QMHptZk15X0pEbXczYkd1WmNwQ1pnS3VhQmF3bk9McG1pNThiN3dGbUUxNnFIMlFPOHA4M2tpQ19hTUhCUmlhT0JJdVhkQUdBNTZ0N3hEdjM1cDRtbG9jNE9qVVljc0M1UElnUVlWdEdrclhwR2RpTEFMTW5BLVhiY1hINFpZT1FRWjhmaUlMZEx0ZWZZMmdnMjZ1Tm1wYTVEaklSYWZPWnVvTUdDY1RaQ21Fa1RjOVNweWQ3aUZ5QWNmVmsxM1RPOGFIWE9GUndr?oc=5",
+   "source": "Yahoo股市",
+   "published": "2026-12-21",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "華城電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.492
+  },
+  {
+   "id": "ce14e9ec7df7e828",
+   "title": "訂單塞到2030年！「這重電大廠」手握200億AIDC大單 目標價上看780元",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WOER4V0JpVnphS0lnQVJCN1hzY3hid2gxeUlMclRqaUZET25GZy1DY01jM05BUlBtZGlGdVRkaWxuYmlXeFoyWnVOMA?oc=5",
+   "source": "三立新聞",
+   "published": "2026-12-20",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.485
+  },
+  {
+   "id": "385fad293e3dbcea",
+   "title": "國防部百億級標案太香！無人載具業者寧獲利下修也要先奪單 傳漢翔等積極搶標- 日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FRUFrNGQ1TTNVcUszNHBNMFg2enFGUkVZdW9vN3c0TlhBdUhtOVB4a2ZPRUczanA4dHp2NHlLZmRmRnZmTldkbktBeHNVMTZVX3RxRFlEMlpPRlpjZ2k0?oc=5",
+   "source": "工商時報",
+   "published": "2026-12-20",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "tender"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 2.693
+  },
+  {
+   "id": "ad437bd5d91d1912",
+   "title": "雷虎無人機標案最新進展 已接單近1億元 和大組8廠聯盟搶進",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIZnJvWGREQklNYUJJV3EtYlJRWlFlY0syZFI2V1picW8xNUxaaXR6LTBKdUZ1U1o4WkktbzhpRUEwN25iLXZOcXJQcUd2MW8?oc=5",
+   "source": "品傳媒",
+   "published": "2026-12-19",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "tender"
+   ],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 2.652
+  },
+  {
+   "id": "bb437166eb6d20b6",
+   "title": "【雷虎FY2026 Q3 法說會】國防標案321.9億元點火雷虎：規模化採購已無回頭路，年營收16-18億瞄準10%份額",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02c1pWZjc1a2g3UkhQVGpXbnBRaHQ0RV9KaEhScFBZTjBTM0VhLTd3RzUtWHBpYno0X3I0MjFLVlh4UHVVQjlvMExkUEhtSjlMaFJZcjd5SjZWSDNBZkZLV1p0Y1ZGZw?oc=5",
+   "source": "BigGo 財經",
+   "published": "2026-12-18",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "tender"
+   ],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 2.612
+  },
+  {
+   "id": "472fbf69de0236e0",
+   "title": "雷虎法說釋利多：美 DDP 首批訂單已交貨收款，攜 Shield AI 攻無人艇",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90dXpzRXNKa3FHZFRaVDZBMzZVSlhLWjc3RHZ0ZVlINklubUZFMmxDWGNUcllmb2ZxSzU1cmk2ODNZQjV5cE15aEJMejFpRVE0REhHVlpGUkRxOG55VGxIdC11cG0zYXdlTHc?oc=5",
+   "source": "鏈新聞 ABMedia",
+   "published": "2026-12-18",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.567
+  },
+  {
+   "id": "96b86d3ec80ecad2",
+   "title": "外資目標價780元！「這重電大廠」在手AIDC訂單看200億元法人估EPS衝刺22.8元…士電、東元也被點名",
+   "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNOWNLenE4enI3YWttWWl3MDFHMTBkNlhEaGptcE1IZ2xyZGFNbXZ4bmFLMldIc0ZMR2pTek1wQVgxVGFicENDZ1NoTkhHczN0OWVUTzIzRF9CZXNFa0FOMnhlblZRRTNQdkZ3UHRrak0tYkozZEUxOUJGTE5iWndvYnFzWFdZUkQ1SUYzVVRQUXd4N24tMzYtN3NYdGxYRm8xQldacEdqRng5djE4cU5FeF9YT3lFczJfLW1WM0F0c3YzZ0huLXFudGFqa3R6VUx4TVBrQ09GNVlmOGkybXlYem15c0Y4Rk9wMVRJdGJ3cldnMWVpc282ajlqNFdqUEdBN2E3aGFHeGNuVWJMTUhGLXNyd1M4WXZobkNodHVCam5lQUhUc3dMNHk5WWUtYlpOUUstNmpMR3J3RW5wU2ZxWXFPR3lMZ3FsX1hldHpaQkFhVjY4MGM5M0NRUmIzTkhNMlJuS191cDRMSFlCTVRySi04Z1p5dFVLNTRjbFJnOUVReWVBYlE5TTdnU0Q2U2I3X3RNN2VR?oc=5",
+   "source": "Yahoo股市",
+   "published": "2026-12-16",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "東元電機",
+    "士林電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "東元電機",
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.456
+  },
+  {
+   "id": "75c7282d33bb62a1",
+   "title": "雷虎（8033）做什麼？從遙控模型到無人機，看懂標案如何變成獲利",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5QURYTlJ2Y2dybExFXzUwOE1PQnA3QUVpWGF2ZVlOamdYYkF6U2lHcFlLOF9ia1ZSVTJPdTIxWV9Dakc5LTRTdnZtOWktdXowTF9hMW1B?oc=5",
+   "source": "口袋證券",
+   "published": "2026-12-16",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "tender"
+   ],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 2.532
+  },
+  {
+   "id": "4b407f761b2d7adf",
+   "title": "華城明年AIDC營收比重逾2成 訂單能見度看至2030年",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zbk9qT2hqZTV3c0tGbnFGNEZaVFk4a2RHUVBQZzItMml4R0NXUmtDUmVweDEtX3N4ZWZQalczTHN0ZWl3bFpOQXpjNHRGaVU?oc=5",
+   "source": "鉅亨網",
+   "published": "2026-12-16",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "華城電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.519
+  },
+  {
+   "id": "f3deaf40d398b514",
+   "title": "322億軍工大單點火！雷虎、中光電領軍飆漲停 「這檔」無人機在手訂單上看百億元齊亮燈",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DcE1EVEstUWZyWHUydjBGVXkzdnJ5SFZ3b3NCQkhQemd6N05WYWNWZVJxckNXM3pvcDdCZnhUNHpJSWMzOVFlcUd6dw?oc=5",
+   "source": "FTNN 新聞網",
+   "published": "2026-12-15",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.449
+  },
+  {
+   "id": "c0af866639fd9060",
+   "title": "國防部公告約322億元無人機採購案，雷虎、漢翔等廠商表態競標-財經焦點情報站",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORVBEOWRabnBDSzE3TXBybVd0UlY3Q2Y0YWpaX1FVVk5teWdMTVRUNjhpTDZITEN2VHNEWDlZTkNUUWZvSUlkWERYbE9zdUt2aDZiNzJaM0RDRm94N0w3TWM0bTE0RXo5VHhZRURnbFMzS3NNRklBX0gyQ1NJZFFsQ1lR?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-15",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "tender"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "雷虎科技"
+   ],
+   "accounts": [
+    "漢翔",
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 2.494
+  },
+  {
+   "id": "a9bc8b7cb3ad0210",
+   "title": "【最新消息】國防部百億標案發酵，雷虎、長榮航太連2漲受矚目-起漲K線",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa3c3TG5lZ09mVFRSa04zdFpxejZuV0Jzd3hPa1N4dmpwREI4YlFWTFR4WDdlM0VqZ2pQakNVMVBTTUJFeFJldUdiWnRNdkJ5YWhFajExSXd0aEtuZmhaVU1ObXgzY3VJNERLNEIwV2ZsZ2ZZMi1zOHU0UklmRUZ5NGxXdXQ?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-15",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "drone"
+   },
+   "intents": [
+    "tender"
+   ],
+   "region": "TW",
+   "orgs": [
+    "長榮航太",
+    "雷虎科技"
+   ],
+   "accounts": [
+    "長榮航太",
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 2.494
+  },
+  {
+   "id": "a6ef48e9e68b9a07",
+   "title": "已有200億元北美、AIDC在手訂單！這重電大廠搶攻台電工程「喊一定爭取」 訂單能見度看到2030",
+   "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQa0N6eVRtV092c1g3dWhUSy1iUThwUHUzSmNCcU45clVwWGwyYUNzc0hFSnJ4R0RIS2pMQlJ1RDI1M1dLOUg4MU5wZGxyUG1vYlNCczJ4Y1lnM1NDZ1lNdGR0aHNRVkJkSVFSa0dIaXlVREI3bWstZTN2QVgtMWF5N3ZXUTV2MjFFLTkzOGdRREpwV3c5UlNuQllLOTBVeEtwMEgyeFBpRzFGWHhRdGw4Z2hDOWRKV0M3dXloU3Z6RUpIaVNOTDI5U3RRNEQ3MHBTdVJUREIzcmVhU0NybHBCeUFvc3Jtb2RGVE1sM0ZDWERsZEc0ZVM0MVdBYmNNSG5hMkRhVXZZeno2eWZTSzdqaHh0aXJzYU5RM1lBSk8yaWN0V2JTajd3NnpqZy0tMmVIUWhRcjdsdEEweHdFcE91OHpSbHZ0X0RLNGduMkpmNFV5TlM3alBfTURNdDFvTGdXVUFiY2RmMWxmYkh2SnJyRHNNMGw2TVJldUpFWVRQbXhpQ25zYXZKMFFNekNIc095bThFSVRB?oc=5",
+   "source": "Yahoo股市",
+   "published": "2026-12-15",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.496
+  },
+  {
+   "id": "8f0c66b622d2b4cc",
+   "title": "國防部321.9億無人機標案釋出！雷虎、中光電等概念股2027迎放量期",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50dk5CMWNqNjRveWFXZnVwX29Lczk5NnpTblFDR3ZOdk1RdFdoYVVHemZUZnBOeHhSLVdSMUxfN3l4dGVOZmZrVU80UGQ1SkoyOENicmtNY3d6Z9IBX0FVX3lxTE9JU2xkaFlxMWNqM2FLWjJzSTJLVWVPaFA4T0VqeGZieFp6NEJkY2hDTGk1M0Y1OF9lTENDR2M2ejh2MjU2Y2FyeE9kMlVjNVFhcUo2ZFo2d2xjMnFUUnVz?oc=5",
+   "source": "經濟日報",
+   "published": "2026-12-15",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "tender"
+   ],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.748
+  },
+  {
+   "id": "18c658c30b4ebb78",
+   "title": "國防部無人機322億採購案 雷虎、中光電等掀搶單大戰",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zcDhwX2ZHUjA1QV9xYlA1SXNJcmJ4QmY5ZGpzZldkLTNrWlFMa2JDNDFPZlUyX2ZiNHR2T2RwdG9hdlhZVXF2RWpyU2VTQ0w2UjAzVGJhSUY5UdIBX0FVX3lxTFAwTFFNQnhZZGIycTJJZXpvbjFraDlpYW8yTmNFaHMxSmFjU2JOSEVGdVNfdFoxMUdoT3Y0Y1BCRUZscW5TU2hybHJhLVFuM1haYk53dGdwME9iYkxWX1hj?oc=5",
+   "source": "經濟日報",
+   "published": "2026-12-15",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "tender"
+   ],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 2.494
+  },
+  {
+   "id": "e2af8c5ab930cdf1",
+   "title": "8033 雷虎- 國防部近期啟動新一波大規模採購案,預計明年1月15日開標！ - 股市爆料同學會",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IU2N5WXFZSVZUVDVtMWNMdG10TGdxWnU2UmtVZUtrWXlUZlE2dmR0bGV5QzlDS3lPOGQweTVvWENjN2VUOENSTmMwZXdJMWJTUkYxc3ZHbng?oc=5",
+   "source": "CMoney",
+   "published": "2026-12-13",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "tender"
+   ],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.725
+  },
+  {
+   "id": "1a4a4895b5ff3009",
+   "title": "8033 雷虎- 國防部加速建構無人機戰力，近期啟動新一波大規模採購案，根據政... - 股市爆料同學會",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRaERsQVBKaWxwR2YyUlRWbm9rWEpzck9COU5ZOVpKOF9jdlIxZXNDcWhoZVlFYmVCQ1BhMC1GallSSDY5T21ER2Rrb0o1dklMc1J4NzNLS04?oc=5",
+   "source": "CMoney",
+   "published": "2026-12-13",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "tender"
+   ],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.725
+  },
+  {
+   "id": "ff2671d9b193211f",
+   "title": "半導體、航太雙引擎齊發 公準明年產能看增2成",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xakhZQXFnbW5IM3dWWU5UTGpESWNqNHM2NUJNdXdaamdERmpURFcwSkpCeWNxeXVsNzN0N3htTUVwdTFZSURyX0VqeHZLeGo5U29JUTdIRUhQbmNJbzZB?oc=5",
+   "source": "工商時報",
+   "published": "2026-12-11",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "公準精密"
+   ],
+   "accounts": [
+    "公準精密"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.876
+  },
+  {
+   "id": "b1526f122028a9c8",
+   "title": "【即時新聞】公準法說會看好半導體與航太需求，新廠啟用擴充產能達20%！",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ0NVbjVCdS0wV2ctTW1tdmI5bzBzZUFONTJPcVdsLWM3R3hfYTR6OVFuMkFKeTA0WGVkVVMtY2dzZ2ZWTHpfSDJHUHcxWVhhekxjRzdpWkI2VFFRRFJ1Rmd6bDhtNFJ4S1lZNUc4WHBWZmZJOXhVWC1WNExVLXZHWEpwNTNVRnVPYzVWMWZoX3I?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-11",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "公準精密"
+   ],
+   "accounts": [
+    "公準精密"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.563
+  },
+  {
+   "id": "53e2a1acb898fc7a",
+   "title": "公準航太訂單成長可期",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yT0tvQ3ZXcHhVb0lobmxEaWxrWV9ldWZxZUFWdUVMRVUzTWhDQTU5OG1KMFR6Q0t5UkFOazg1MFhZMzRhQU56QnFKQXcxTW1YQWhTZ0hQNEdjX2fSAWBBVV95cUxNRUJOV3U0aUhTd1YwcXhqVVpOaG1SZHFSMVo2TlpBa25rUlVxd0NudlpEQWhsUkVaVFREM2E3S2hZOXJEUUVVMGNjU0JJUEgwalMtR0R2WEJyQzlPTkFwUFI?oc=5",
+   "source": "經濟日報",
+   "published": "2026-12-11",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "公準精密"
+   ],
+   "accounts": [
+    "公準精密"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.407
+  },
+  {
+   "id": "f21c642946085a30",
+   "title": "漢翔前三季 EPS 1.97 元，三大業務動能齊發新接訂單 315 億元",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTTBpZVMxcXk1c0daUXBaeDdNWEs3NmQ2aW1SRDc0aEVpYVJONDZ0YUJmRU16V283bVYwRzNReUY0T01NR3dYT1lwZGVTNGVuaUlYdWhTVVVBdmQyWGdrVWxmY1ZmYktSQk9najVKcTVSajdkX1FETFUtbXotZy1KOWI0dkxiV1EtRHZ0TG9Wa2dmdHc?oc=5",
+   "source": "TechNews 科技新報",
+   "published": "2026-12-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.416
+  },
+  {
+   "id": "62e57951f1a2f8b0",
+   "title": "【公準 FY2026 Q3 法說會】毛利率飆至21%、EPS 1.09元轉虧為盈，高科廠12月投產衝2027半導體航太商機",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDeGZDWFZKVmFJLXY2dUtqLU1ySENMUXJ5Ql90QVN2cjJtdmc1NlQxeHNMZE93Q3gwYzZwWXM3Z29LdGhXY2JFLWdLYWFTejhfM01TT1dnUGpucEM0am1yc21qdTI0dw?oc=5",
+   "source": "BigGo 財經",
+   "published": "2026-12-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "公準精密"
+   ],
+   "accounts": [
+    "公準精密"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.554
+  },
+  {
+   "id": "32046912b54324f8",
+   "title": "漢翔(2634)新獲訂單315億！無人機、民用商機不缺席，勇鷹高教機全交付…董座：後續維修保養營收不中斷",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQMmprQ1N5RGd6aUMwbkRWQVdMYlNUbTM2UnNBSlR0MXY1Wnk5T3d6ZzdVLVBEZVBqT2dOYTVXNmJhSjRReGZUYkdUNERBR0FZU040U19hTEhPY0RzOFVId25JRXBqME4wSU5VRzZteXgxN01fdHhNZGhoTnNzNllKUG13U21idWxJYkpyendnbEN1Z2VZbGZsSjFUY1JkcTgzVHVIQ1B5NHhUdTMtN19nRXFfN2t2TG5ZampzM1lncXA4MW44ZVVUelhESHBOX3drODF1ZWpnS1BGTHJfUFAyc3J6Y05MZXRNQ2VpYTVycnFfaXJRWjNtT3R3bHB2a0ZHcjNQSHlCNXBDOXB0Y2tsUWF5eHhFcDFkaUVieTljRmVKcVlEV1VRdzBEaXZzQQ?oc=5",
+   "source": "Yahoo新聞",
+   "published": "2026-12-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.385
+  },
+  {
+   "id": "30d9a54c68543eb9",
+   "title": "公準精密看好半導體和航太應用 明年訂單成長可期",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WY2VlZDNHQUpxaUVPdmdvdVc2WXIxQ1lXUlAxM3JSVTZTc1k0Nlg3T0laWUpZTmRadzN2Z0JHZkxFemlPN0pSYkhjOUR3MUF3?oc=5",
+   "source": "信吉衛視+",
+   "published": "2026-12-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "公準精密"
+   ],
+   "accounts": [
+    "公準精密"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.385
+  },
+  {
+   "id": "ee57150c70a82e63",
+   "title": "【即時新聞】漢翔盤中開低走高收紅上漲2.34%，無人機佈局與新獲訂單引關注！",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQTJfelVqTGYwUlI4U3NPZGVZWnVNTkducVUtNFI5VE9FdHZMbXRvQ21mY1FQTzg3QU10TUNhM2dpVm45Tjc0OWdEYmE2MV8tOU9sdFluN0V6Ujh3M3BJNGtfclBwRU11RTBGVGlXbGxfeUc5VnhUUnlZX1BqYUJrUENWMTdpQlo1NjNENGVwemc?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-09",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.409
+  },
+  {
+   "id": "ee053d94f2264eae",
+   "title": "《航運股》漢翔新訂單今年達315億元 軍用維保、民航與無人機建新猷",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY3h4RHA0OW0yajlHenNBQ3U5OWEzOUpNWG93aVl4aS1IYm9SLVJ4Z2pGLUgzTElqbm1vNkhwUl9HR3pPZnBkZHM1OEVYUkV1T3Z3S18zMWF5elo0ZU1iU0duWUVQQWNlTGN0dEItZmJhVVg3M1Zfak5PNWxpVFhWMXI4Y3cxaDFl?oc=5",
+   "source": "富聯網",
+   "published": "2026-12-09",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.364
+  },
+  {
+   "id": "8103e3538cd056b6",
+   "title": "漢翔法說會／新接訂單315億元無人機、民航及儲能布局添動能",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jRUdxSHRHbkFoWnBPOVk4Ri1RRk1jTDRoaWdnckwwM0p2Q0VJbGZUUHF0c2x5dm96ZWhXcnV4MXRUYmVGeVdGRU85THdwNm5MYjQ2dm5MZzlMd9IBX0FVX3lxTE9lckZmREtfSWlTaTZCNTlib3hjX2gwYTdmdDhOOFZqQ1NuVDNEeTRIczNDZ3lNTVlmeUpNMDFrVW5vaHdUT19vbmlvNzRhUGduVUEyV05uTEo2RFh4WTdF?oc=5",
+   "source": "經濟日報",
+   "published": "2026-12-09",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.364
+  },
+  {
+   "id": "4bb0d998cc314a15",
+   "title": "漢翔法說會公布前三季EPS 1.97元，今年新獲訂單累計約315億元-財經焦點情報站",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcmFydElpTDIyQUxiZV9LWWNLaWhtNlg0Nzdfa2I5VWx0aUVBb3QyaWlYbXBOOUZIT1BvMHRJbUM3aVQxallmb3RxbGJwYmNkdi1Ba25sUHdVd1hoYjhwSjBibWNRZG5OLVBQbThBLVZ3eFFQV0xUdTd2T3pGWTFNbEpB?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-09",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.409
+  },
+  {
+   "id": "463621771f604478",
+   "title": "漢翔新增訂單達327億 美國廠就緒爭取在地商機",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTlGMkFjYS1xaGZKamx4eXRJTFJEUmFtQkRUOWZ4eTNDZnp6R3JsYmVsWkt0YjZZcWhXR1dCWGs2OE1FYVhKdGZiX0xjZ1dpYmxoVTlLek52b2F1TGdrbXc5dTdkYU51MGhrN18tUGhXZU5Yb1RqcXZ2eFA4V1ZzbFlmeFpXME9weGhDWEJR?oc=5",
+   "source": "DIGITIMES",
+   "published": "2026-12-09",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.364
+  },
+  {
+   "id": "38f69865b2fb4703",
+   "title": "漢翔：3大主軸穩健推進 新訂單累計315億",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53Nk9YVUY3Y2RFU19nb2kyOGQ5VVdpQVZYX3Bvb1oyLWJCVVFZNUN3ekpnS2Y5MzkwalZPSWxhS0FFaVBWS2haMDVvdDJrOVJLd1FiamsyWHhMY3Z1WHc?oc=5",
+   "source": "中央社 CNA",
+   "published": "2026-12-09",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.364
+  },
+  {
+   "id": "1cfd5d04c290f577",
+   "title": "漢翔新接訂單達315億元 三成長引擎並進",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96RXhzcGxuWTlUTDNraWtzR1FhVkFYX3ljWWE1WFJsTV91b1RLY0hJMUFDbm1ZOTJrcjJrejcxY3JvMDlHQ0piMWtCT0tQWnRRZlQzcm5yUEpKSnpDZ2NJ0gFkQVVfeXFMTXRDT0VxaWFRVElma2RpLVJpajdGYTVPeGhtTmhhVkFxakxDdHA5ZTlSaW81TDM1QnRadGNseWZSYjNvam9kejZjWFJIekE5RUNMWm0wNEJ3emZtdW02dGJCWFVvcA?oc=5",
+   "source": "自由財經",
+   "published": "2026-12-09",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.364
+  },
+  {
+   "id": "1603d30502b7a5cd",
+   "title": "漢翔在手年度訂單315億元 董座笑看美國廠助攻在地接單",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82YmlOQkQ1T0tkS3MyX0hSTjFPSE15SVVsaVQ1ajliSFI1YWQ0OTdZbFU5VlF5UVlRd2dnYUx4UGFHUkRSNFZQVnNFclVHRHNIbUZqeVNHZEctc3d4Q29Ud1BSSnI3Zw?oc=5",
+   "source": "鏡週刊Mirror Media",
+   "published": "2026-12-09",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.364
+  },
+  {
+   "id": "66fdc5a6676b17f1",
+   "title": "晟田航太/半導體雙引擎，明年新產能開出添動能 - 頭條新聞 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRkducmJPTHNxSEFOTU1yNWQxZTlYTDdqTDk2ZmJJLUstSDVBNjgxVjJublE3NjRiMGx6TEFvZnNpUndpTC1veHhLYjl6d1JNV3JwNmZraXVSd1V6LTY4bW81c19LajdtNGgyb2VxNmFmeFg5a2ZwSVlaNTA2elYtS3phbXBnd2s3bzJPXzM5RUlnZw?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-12-08",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "晟田科技"
+   ],
+   "accounts": [
+    "晟田科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.791
+  },
+  {
+   "id": "ca9d9b120f7b530e",
+   "title": "大同攜手Amppera攻中東AIDC商機 明年訂單挑戰200萬美元",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tU3c2RGV1TWRDQTlTamRTOU9YdE53VkVmX05qVVBiMzgzai1RLXc3RlRPekNpUzdBdU9Db2xWUk1Sdk9lS3I3anpxUFpXQVk?oc=5",
+   "source": "鉅亨網",
+   "published": "2026-12-07",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.323
+  },
+  {
+   "id": "772872a9d6eb4a3b",
+   "title": "大同搶攻中東AIDC商機 明年訂單目標年增228%",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pZXZFZmg3aHFsVEVzeDRTZXR5b21QVURsQmI5dFVUV2JDM3NrYnlFcXFjTFNQS0NUb2lMTFNiWFlGRU80SFdxSG1WMEZ0VFd60gFWQVVfeXFMUFlTMXBFQzZ6VnFMcXZXeEpGeVkwUUd0VDV6U1BlMldPRlF2aVZyS045V1l0YXRNSjNjVTRncGt3eUpnazZvcTVubFc5QmlGa3hMTnBqdlE?oc=5",
+   "source": "UDN",
+   "published": "2026-12-07",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.323
+  },
+  {
+   "id": "0c57c1dc06315852",
+   "title": "大同攜Amppera攻中東AIDC，明年訂單拚增逾2倍 - 頭條新聞 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOejBmR2NHUk0zSkFUblFCWjFlc0I1NWQzbTBJamFOcFVyYVdYTjE4WjlzZnBxUVlCN2dRbTFBeXh3VFRmLTlucGk1ck1KUlMtTnYzb1BHRzJKMG53ZGp3Y25fZUFIQ0tuZEptektlQWg3a2FJcVZHOHl0TmctQWUyLXlHUzQtWDZXeUhsR0RRd1BxQQ?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-12-07",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.323
+  },
+  {
+   "id": "ee8c2c4763604623",
+   "title": "資策會攜中科院、漢翔強化國防供應鏈 導入CMMC實戰經驗助臺供應商接軌國際",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13VzlZWTFCZWhJemgwczdUcEJWOFZIcndnTkRXSUxVbjQxNU90TlhJYnRTSDhNcGtsMnNGeWJXX0tMRVBNa1h0WjA4OXBxTEEtSGc?oc=5",
+   "source": "蕃新聞",
+   "published": "2026-12-02",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.225
+  },
+  {
+   "id": "6d643585cea8a74a",
+   "title": "大同開啟成長新局 AIDC首張訂單到手、430億元住宅開發接棒 美國重電、AI算力訂單雙報捷 前三季母公司淨利年增35.5%",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zLVBmaWtwZnI5cEtIQ2d5Z2lfbjlSUC1kSkpCWnV5Z3VadkpVaTAyRHlwd05DNndPdUZyUlh1aGRwc29tVGV5RVdHcWxjQQ?oc=5",
+   "source": "風傳媒",
+   "published": "2026-11-27",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract",
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.369
+  },
+  {
+   "id": "532f9451de77d657",
+   "title": "大同AIDC首張訂單到手 看好日本市場",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DNHlxcW5BdEFQeWxtOGdtRE9kSnE0R1diUEtvN2lxY25ZWkltRkVBUWNQclpPWkhSaTBNN3c5Y3JPclBKMDdoQzM5ZFlFSmVhMlB3R2ttOGY?oc=5",
+   "source": "自由時報",
+   "published": "2026-11-27",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.134
+  },
+  {
+   "id": "d435a793859988e7",
+   "title": "個股：大同拚轉機，AIDC首張訂單到手，430億元住宅開發接棒，明年營運看升",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdHZ0UjZpcWI5bUFubU5DWlQ3VnJtQmZ2VXI2ZElheDlmRUZhVS13RmFUcGcwLW9GM3QzSDFaVllVeHFPcEpad1ZGNWVmcFcxU0lFVFhSci1jWW1GT0Q5TGxwUjY0cUhfUHp2S1lORFAyRzU0dTUtSktTVkFVZUxZYjUwc29PbkVz?oc=5",
+   "source": "富聯網",
+   "published": "2026-11-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract",
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.363
+  },
+  {
+   "id": "8e3f646b1575e08f",
+   "title": "AIDC首張訂單到手！大同前3季獲利暴增35% 「重電、AI算力雙報捷」430億住宅開發接棒",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mMmFDeU1OYWpNUWRiaUNPTklqTW1aaHhFWnRtMnIyRDJXdHVwTjNLZmJPdE9idkc1NnMwaUxSelE4dTFEQTh0MS1tNA?oc=5",
+   "source": "FTNN 新聞網",
+   "published": "2026-11-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract",
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.21
+  },
+  {
+   "id": "826610741275e02a",
+   "title": "大同AIDC首張訂單到手 430億住宅案接棒",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOam1CbnJROHZnY0ZrNTA3aHY5Qk1nbGNyMGF2bVBIUGFJZHVzRjFKV0Y5b2txX2VqZDlzODJKVkxzWFQ5WTltelRWdkZuaG45UkZoU3FKa3h4QVQtSFVhNEZ0UXdfeURsRzFKQjBaam9BbVp1aEZYYnVsd241clFSb0VQVHk3RjM1MXBHZFhHSFJhNmo3TGVFNGM0b1NhczJqckdoX2JrS1dvTVhRaHJ1WGVTaVBwb3BCc25vU0VhYm1vZzZBQkVCY0lCTW5TdkpfN0liSHpkZ2QzVmQzVTJHUmx5VlNKbUY4Y1c2WDhrRVVlQjAzSWJ6cE1Od1N1S3lkSmV2bjB3?oc=5",
+   "source": "Yahoo新聞",
+   "published": "2026-11-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.117
+  },
+  {
+   "id": "775e84e69003d41e",
+   "title": "大同拿下美國345kV變壓器訂單 模組化AIDC整案首單到手",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONmpVREZHNDZtZzhEOVd3NDRZd29KN25ySUt3ajV1VzBldExVRmw0dDhYVlZseFdaQkVSajVwWk05OTN6Tl9jVm5WYXdnVWdCcV9ZRk11MzBScEw3azN6UE5zM2NrX2Q3NUxPdWtoc3ltbE1BNWVsNjliYTJ6d1VJZVpmYnl4cmU5Wm1scXB3?oc=5",
+   "source": "DIGITIMES",
+   "published": "2026-11-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.117
+  },
+  {
+   "id": "3689a14149f714d2",
+   "title": "大同獲首張AIDC訂單，明年拼高成長 - 頭條新聞 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMFV3NlVScXRVQ2MwX2kxRUxuVVlFaXdpdmI3eXdjY2prUFBfeThOUDhoQy1maVdGd3d0YUxvQTdrUzdtYVlqYjZVeXN6TXZyX3BQcUhYakZETV9VMjFzOWRLWDJlV1BRbU1aZ0VFazE1bU9MYlZqRDRlUmZZX1JHWnlXdTUwR3FVMFh6RVFiZE1Zdw?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-11-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.117
+  },
+  {
+   "id": "2b843cf0255b777e",
+   "title": "大同法說會報喜 美國重電、AIDC訂單到手 430億住宅案接棒",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE01U1Npb2VtX0ctVlQ3c3FIVkFXS3I5alRydERMQzd0aVBMZk90Ulg2TFhCUnpfbHhjRUEyX0J2R2I3dw?oc=5",
+   "source": "墨新聞-MORE News",
+   "published": "2026-11-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.117
+  },
+  {
+   "id": "1fc47d03367edf28",
+   "title": "訂單能見度到2030年華城︰ 未感受到美國AIDC建設放緩",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rR05pOGNWTjBLb0dtLW5YSWZPdTNJWHdfZVRMYjN5cEhqWnU1UDlUOFdTNW5ISlVNMW03dEFfRV9RVWYxS0ZuRFN2Ym4yU2JHQ1hmb3pR0gFbQVVfeXFMTW5QdlNPVGJVNXp5bU5GbUd2ZU5VTGVRdl9BbkdBZTJLMy1JeU1zYjFVTHJRTS15V3Q2WkhFR1k2X1MtRlV3TUo3VmlRbHJjYnBTNE5LdFJSaGo4MA?oc=5",
+   "source": "自由財經",
+   "published": "2026-11-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "華城電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.117
+  },
+  {
+   "id": "0a06112ad94b82ef",
+   "title": "大同開啟成長新局 AIDC首張訂單到手",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVkwtRm5fV2d0UDU2RzBURHpkVUl3X3N3SDhKcGJnUHJDX2JnaXdkOW9xU1NxVTdfZnY1OXVMUU9hY3p1MHpNMGd5VlloWUxEUldwZzBGVFE5NTlFbC1YaTktVmg5RGRhYUZHdnQxZ1gwcHU3V05COEFUTVRnVHhuc0tn?oc=5",
+   "source": "壹蘋新聞網",
+   "published": "2026-11-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.117
+  },
+  {
+   "id": "e3a291a72f98777a",
+   "title": "長榮航太明年維修價量齊升，合約價格看漲3~5% - 頭條新聞 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMDgxY1Q3cmFtQlZScEVPTTZORHN4eGtUclRocTNBRVdVdUpjTTlMLU1VZkRjMkdPRnBMNWpmemdWb1R3c1lfbUR4SDROVF9CT3hnSHlpX1VjSlZTUWxFcUp0Y04xVE5rb3JLOXpOS2hDSWFvWDVCeWU4dlNxd1lHbDdJc2tUTV9MTVA5ZmNLNnd4Zw?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-11-25",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "長榮航太"
+   ],
+   "accounts": [
+    "長榮航太"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.1
+  },
+  {
+   "id": "e2f9439ea92a663d",
+   "title": "華城：重電訂單看到2030年 搶攻AIDC供電系統商機",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14eldCR1BHdXNnWVFtbTBNeWstMzBpZUtsRnNKU2YwaXUtZnVKRG1qYUJjMEw2M0kxbDJhczVlWm1lRmFLYkxTalkwb2x3SXBQNDVNUXdMX1NsQdIBX0FVX3lxTE5CSkhZQXpINFVaQW1MR2Y1Vjg1Z21jNUV4dFRuTlM1cHg0TmlBazhYNDBBb1Bhdmg5Q29reTRxZ2t5SDVSWjJaa0dJY3U0dTRIaF9UdUd4OG8yV2xpQklF?oc=5",
+   "source": "經濟日報",
+   "published": "2026-11-25",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "華城電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.1
+  },
+  {
+   "id": "c59eaaad8da8c805",
+   "title": "長榮航太法說會／明年維修產能全滿 合約價格調漲3至5%",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95NHZWSG1pUW5rSUEtaElPQkZKWUdTSXNGV3o3VURLTUNSNzNRcURzTHk0ZFVOWDZ3cDVrQWtGSVIzeUJFM3BFNkM2bHlTRlB5SlVEanE1Q2Z3d9IBX0FVX3lxTE5fTVBDaXRRTVVWNWhJd3NzWmVtajNOdTFuMTFGbHV5RWw3TmZvdkRydWhvM0Q0aDdXa2NYS0plbkI2c1AtblFfS1JCM0lRTFRJQTUtSHU0SnFzeDljdTI0?oc=5",
+   "source": "經濟日報",
+   "published": "2026-11-25",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "長榮航太"
+   ],
+   "accounts": [
+    "長榮航太"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.558
+  },
+  {
+   "id": "a435ebc7d97a3399",
+   "title": "長榮航太(2654)明年維修產能被掃空！合約價料漲3至5%：訂單能見度看到後年，新廠投產時間曝光",
+   "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxOQVc0S0RuWjB4NHdEVzRpd2ozWXNxVmNpS2VhM3VDV1F3YzJWU0dQNzEyOURMdVBkX25HYXpSVVAyakJPa0tEYkh0YnVmZ1M4MXNZOVJKVTZhTG1uNUlpeDIwTXRPMXhPc2ZIS3B5cE5abHJRRTRDMDZkMExJWFB3ZkM3a1hXZm1wOW14SlhBX0NCdWVLamhZUWFLdjBCLUIxSFhNMFJQdEpabnRYczVMQ05DSGZGTWt0blFmb3RGUWNmWUJtWERQa19xMnRDT0wxS2tjdmpMeXRuZnN4VTZ2VnRvTnp6dkFzUmlSdW42RkhMa2F6NFpPNUpZUC1MdURMYkhNT2FHRG42QjFGZ3BhNno1b1QxVk96RmM0ZE5Jcm44NHRWNDZJWDlxR3JBRlA1U1g4VGxKS3NjLUNKUmJrd2VOUk5RS0VLU1pzWkVwYWd1Q2JrMmNoUVhPUDNKY0xyTGNrR3dITlRwU0ktLWczVmpPaURaZ0dEZjFLZTh5NDFEOFNfdGh4QTF2TTBmckQxTFVveHlzVDByOVFaZmhBMmhJRlhUWFhVX3hKY0h5YUM?oc=5",
+   "source": "Yahoo新聞",
+   "published": "2026-11-25",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "長榮航太"
+   ],
+   "accounts": [
+    "長榮航太"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.558
+  },
+  {
+   "id": "89d4d881e48e82d6",
+   "title": "長榮航太明年維修產能全數被預訂 合約價格估漲3至5%",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TQXFvQUdJZFRacmNFckd5cXZwbnBCUDh4ZXNxLVFNLXB4ZU43NXVRd3dxUnRDOEU1NFlzR05wb3JOS3lqVWtPNExxR1JWVEhLYXfSAVBBVV95cUxOTUFuYTJ0VDUzQXJ2Ym1BZ3d1a2Q4ZHpvdGdPeGFadVo4czhzUXdWMHVBeTZVMEtsNkMyODRZT0p0dEgtSWRSdnQwR0lDYW5YYw?oc=5",
+   "source": "ETtoday財經雲",
+   "published": "2026-11-25",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "長榮航太"
+   ],
+   "accounts": [
+    "長榮航太"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.558
+  },
+  {
+   "id": "0e319479596fdd64",
+   "title": "航空供應鏈瓶頸延續 長榮航太：明年逾8成維修已排定",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91YUlyMGMxR09rNkZXdU9xWlY0WklWbTVlZ01MMU15RG5JdUdyU2Zha0lkYWs0aUhXQlAyNHlRQ2xFVkNSX1NUYkFuZ2ZwdlFUbHJVenBhdFdXZ9IBX0FVX3lxTE9wSS1PZU5SeWFVMUF6bDE2VkxCU1hXTU1EdGR6TmJzWG5NVlpHbGJBRVlMdVM1WkVkeTZnM2o3cmY4Z1libkxhY2pXZmtVN0lfTEJPaVBoaU04dFVPTlZz?oc=5",
+   "source": "經濟日報",
+   "published": "2026-11-25",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "長榮航太"
+   ],
+   "accounts": [
+    "長榮航太"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.1
+  },
+  {
+   "id": "e225d78731d56180",
+   "title": "雷虎科技董事長陳冠如：無人機非藝術品 消耗戰須具大量生產能力【專訪】",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfdXI2Mml0NFBCUEJpNXUtVFU0bGpjX09LMGVnQ0hYTjdaWFRGTDNlaGRoc0g1V1ZfdF9EX0NLZnJxNDFBRTg0dHlmQnFCYkdvQkpES1FueUZIbW5WYmc?oc=5",
+   "source": "中央社 CNA",
+   "published": "2026-11-21",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.378
+  },
+  {
+   "id": "e91a8c588a53e04c",
+   "title": "陳冠如：雷虎取得Blue UAS認證 跨大步搶攻美國訂單 (圖)",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNR2J5M2JFVV9LRWZnWkxQLXk3bzdvZzdFRFRXRWVxWXVJRlAzcXJpSE9pTWRycGRuOTl2cUM0OHVVSlRvSG12dGw4aUhOZGtGS09OU2lOanMzNXd6cFY2WW5ucXVMS3hsWF9vcWZCbUo0V1AyYW1LdVFFWjFsRm1uQUFCbFRyY2FKdGd1WktkTUVGbldodE14NGhjbDhtNW1UOHlBYkE5N0w1X1JfMjc4MURjOEVxYkRHeUhnTVJ2b09CNldhTExELUpyMGZFdzJtdDNKeHJaNF9TTU1TeFBLc1dUb0Y2WWdURjlzcUxwaFB5TFdJcDB6OGlaSU9MWkdLVklsOV95NXcyQXg3YVV6NzNnc1Zyclp6aGUxVUduMWxOcFdhQ0E3SERSaWh0X2Y1VWJVZWNIMkktTUdOaURjdGE3RXB5UQ?oc=5",
+   "source": "Yahoo新聞",
+   "published": "2026-11-20",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "contract",
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.103
+  },
+  {
+   "id": "97e6e84b8e7abc0d",
+   "title": "雲豹能源法說會揭AIDC與海外布局300MW專案今年動工、日澳儲能同步挹注| 陳逸群 | 地方新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NbE1IN0hPam8tVmppNkhWMFpnS2p3dW9UUmhxcExyelpwcmRXR0tIdXFJYTRyUjNnc2hwSDdJakN2U1VHT1dkWWcwUG40QQ?oc=5",
+   "source": "風傳媒",
+   "published": "2026-11-19",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "雲豹能源"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.002
+  },
+  {
+   "id": "e719c9014742376c",
+   "title": "東元奪日最大AIDC開發案訂單- 產業特刊- 工商時報",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHZTQybm1CXzNnTlU5N05XTHM0YlJvNF9uZWd4TWFRd3liVWFteFV4RkYyaWtoRVl4OTB6V09kZ1otdWZGZ1lOTUptVGMwSER4WDBWbHByYmxJN0xWVEZNSUN6U1BVVDNMMnpn?oc=5",
+   "source": "中時新聞網",
+   "published": "2026-11-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract",
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "東元電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.975
+  },
+  {
+   "id": "b6dac4be0360e035",
+   "title": "東元法說會／AIDC 接單破百億 檳城新廠啟動、明年四大事業群看旺",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuNUtFVW1LbE1QNlNudC1Kc0FQN0JBYUtwbEhwQnc0U0Nfa3R6ZWJnRVc2VGcwYjh3WXhEbTlEdjVHN21jaHJMZTZ3VVFKYXF5M3ZGYUtKamRaQdIBX0FVX3lxTFBUX095MlJ1VkNuZG1TenprM1NqNU5kZU9kakdkYXN0OHhCRndXNnpMbFpxaWdZRjdYcFhKX1VyZmtkZENhMUM3UHEzd3N0RnJveFRzOGJYQ3lEOVMtSm5Z?oc=5",
+   "source": "經濟日報",
+   "published": "2026-11-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "東元電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.2
+  },
+  {
+   "id": "a1a7d400c8f8ec13",
+   "title": "東元奪日最大AIDC開發案訂單- 日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RWF9ETlNmOXpXekRpcmtSdnV1dnRZQVRPRWR4V0ZLWWlSakpaMlhrc3hRb3h6dklRem9HTnZyX0VxTTZmaDliMDlIX0RjQXh0a2Z0cTI1WFZHMklneFRJ?oc=5",
+   "source": "工商時報",
+   "published": "2026-11-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract",
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "東元電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.975
+  },
+  {
+   "id": "9542725fdff91db1",
+   "title": "美國民主黨大勝，漢翔看航太非紅供應鏈需求不變 - 頭條新聞 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZzNnc2QzbTBCdkVld1c5dUlFX2UxM3ptU2NLeXV3bkpIcGdyNXhxeG5RR21iVWZzZzBBMkk4eFNUdHBNRzlsQ3NwY25DTXp6UWZjSDF2T1FwblJwTHN6dkd4VlFhdmxsbjVGcHRraFdib3RZOEhZWUx0aVpmeDNRTFEzWnhqQlhPOWxUUzdzaGhYdw?oc=5",
+   "source": "MoneyDJ",
+   "published": "2026-11-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.9
+  },
+  {
+   "id": "93e5a6eebe69ac26",
+   "title": "東元法說會／AIDC 接單破百億 檳城新廠啟動、明年四大事業群看旺｜新聞快訊｜豐雲學堂",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FVWs5VktGTVVRTWI3U0ZsbXY1M1gtUEFrclVWZDJMMUh6OWwyTXRSYXZnUnltTG9pUmZpaFVVeW93SUs0aFR3N0JiRXNLSHEwUnJWaGxKVlhqTW9Cd2l1a3IxU21FX19zNFBIQ1REU054OHhCYUE?oc=5",
+   "source": "永豐金證券",
+   "published": "2026-11-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "東元電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.2
+  },
+  {
+   "id": "37a1f93a8aa86234",
+   "title": "AIDC面臨融資、監管雙重挑戰 華碩：訂單未受衝擊",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOGp5czVVZ2ZibGZRMDJfVzloTUJHT3NwVXRPa1FqZE9rNGJOSmRERzZVLUtWVl9YRjRvakZPSmwyWnJpYVJsMVhGSjZaOVk2Z0U2TV9XMmd4X2xZbUlpR3l0VnJOZUlQZzNQNUNvVVB0UWNvSnZ3Qm05VXA1NE5hdl96a1Nhek9zY2FqY0NB?oc=5",
+   "source": "DIGITIMES",
+   "published": "2026-11-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.9
+  },
+  {
+   "id": "34ea5cf99083dd91",
+   "title": "晟田接單報捷 獲日系大廠真空設備零件訂單",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NaTVGN2JGemNZdzFRWndFY2hDSWhMQmgwbi1NQ0xrS3U5dlJKZHpGTmxXODJ1Zk1EMXZXc1hRWXhIQ25sUm9FN2dzd1VJOHhYRmt3RGRSUHhnUdIBX0FVX3lxTE9hSTEtZFVBYjFvUDRQYUxkUkptY0NSMndVNldCWnRSRjZKaEdQa1Y0dk1RNjEzbUVOaEw4TnJJcFlUTnlndlhvWGlEX1g0NEgzY0FNSE1QbWRLdHFCOU8w?oc=5",
+   "source": "經濟日報",
+   "published": "2026-11-11",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "晟田科技"
+   ],
+   "accounts": [
+    "晟田科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.886
+  },
+  {
+   "id": "dd9ea487d88d138f",
+   "title": "【遠傳法說】井琪：投資AIDC絕不盲目跟風擴建板橋機房以滿足企客算力需求| 財經焦點",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95WF9RQzVtcjhVaHUzbmdSUXR2Q25JZDBVTk9hWk1sYm1HLUJwR3F4QXBHSEtyQXJjWkJrWG1wazVNTkFOYTNTS193N2d5YVBpWGV5c2dHQm1PYU1o?oc=5",
+   "source": "太報 TaiSounds",
+   "published": "2026-11-05",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.077
+  },
+  {
+   "id": "420176b65fd0eadd",
+   "title": "雷虎台銀「無人機組」共同供應契約 六大品項全數得標總金額10.48億元",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51T2NvM3BMVHJSZmdCY1VsVldDeUxCamFHOThZODdRc096LURROUhUS3g4clk0cFRLdFZKREpFZzFaRE1KcFVYdy0xcktQeXAzTnRZb3JSVi1Td9IBX0FVX3lxTFBpQnlJaUJtRkVnemlQcTVJU2d3R2VxZ01KQmxjMDVGU3FtSktaRXZnamg5WE5Vc3VzT3BnUE5tejdPdGJhQm9ZMHc2ZXNzVVk1UlZJcVloeHhmcEppR25V?oc=5",
+   "source": "經濟日報",
+   "published": "2026-11-05",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.808
+  },
+  {
+   "id": "3eb96e300192b877",
+   "title": "政府無人機標案延宕衝擊營運 中光電智能機器人攜AEVEX轉攻國際市場",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU3lhSzdpU21KdU1BdEhVejJYTFhEMThfdUdaLU96ck1YUERtdldROGdYcVkyMTJsLUJ3cmtTUGh4TVlaNW12U0NPNzU0VnJTNlBPcE5Ic1pLSXg4cXdjbmFWVXNjRW94aklONGtOYnRCazdoV2Q1YXZWYnowVGVKOUVKWVBnWUhLdWZEdmJ3?oc=5",
+   "source": "DIGITIMES",
+   "published": "2026-10-29",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "tender"
+   ],
+   "region": "TW",
+   "orgs": [
+    "中光電智能機器人"
+   ],
+   "accounts": [
+    "中光電智能機器人"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.209
+  },
+  {
+   "id": "356c8f23881283e0",
+   "title": "雷虎奪政府無人機共契資格，非紅供應鏈優勢擴大公部門版圖",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDWUNPcTJqMXdicGFqS1p2MS1kN2xJVXQ0Z0w4QjBiVkNpY0l1T19ma2hOcVplZS1VT0NyQ1JJVFZmNkRNS1cwQlpiZ3AtR251dDRJNA?oc=5",
+   "source": "鏈新聞 ABMedia",
+   "published": "2026-10-29",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.725
+  },
+  {
+   "id": "0f5c4a3427414092",
+   "title": "AIDC在手訂單200億！電機大廠自史高慘崩47%…連5天收黑淪弱勢股王中探針連7天跌28%陪榜",
+   "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQX2owbXZkM2tCZVZob3FUQmpJZ3NfRnlQRWdhQUtOREg2eEZZUVQxWlRPTm5PaVRrTVpCYlZYbUZCSk5YSUVmZnhpRkxaSy1yZzY2RERWVlBJWXZaWkxqY2pieUNWZEp0R19Kdy1GSW5KWDdNQy1GM05XcE9pb05FY2RHbHZuU0lnUWI1ZzVMZjVKMXRGQUtjQ3dFdkgxNTdmcTROQzA3OV9SQmh3ZGM2a21vTDlVdFZqRFJyQ3ZabXUwLXczbDNxbjlHaW9sNXlidE43YllVcEJ5TTVjYVEzVnF6dElZZzFTbk44bjZkM1FyZVJjRTN0QjU1Rm83Njduc2pCTV9jX2pqMmRDa1FvYmVuRGlIamJ0cnNlV2xfVlFfWGhTX2pZV2VQMEd4MnNnRklkd21mODYwR3gwVV94WmFHRWlFWTVCa0hLVGwyVXQzY0lZWUQzZVRKR2daTUNmZ2V3a1ZxQWVVVmg4Wmo5T1NNVmN0UGlnaDUtT2pXbTJJNmlab0pfUFJwT1dXUUFMS3JyMFhFVXR4TVNXOUZUeE9val9jYWFpVTdhUEJaZjE5c0lESEFla25kVkRBV0M0azg3Umx3dUxfNm1paHB1bWpFWEN2VzA0Tk1IU3hBSFFuTmFVRmc?oc=5",
+   "source": "Yahoo股市",
+   "published": "2026-10-27",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.703
+  },
+  {
+   "id": "0b0eea33d2120954",
+   "title": "晟田 4541 2026Q3 法說會重點：前三季營收年增32%！新廠明年7月放量？",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZFktTjRubTVtdUxQcTRrQlZTam5vYUpxVFF6TEo4ODN6V0EwZjRyelByYy1jX0JXQzVaakdFWDQxMjFvSi03RE15WE04cGVPLXl1QTNtQWI2YWdYRUtaeEhuWW53Vlg3VjBoaGpCaVY3R3lRWFNwcnRvTldOSDZUMTBtSkFJLWVNWGthdHlzbXhHUQ?oc=5",
+   "source": "StockFeel 股感",
+   "published": "2026-10-23",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "晟田科技"
+   ],
+   "accounts": [
+    "晟田科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.882
+  },
+  {
+   "id": "00ea2c341c4ee16e",
+   "title": "晟田飛機引擎需求帶動擴產 半導體設備零件添成長動能",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbEZKU0p2YzZaX1cza2h0U1JaS2NtYXkzOThqT1o2bEVtQjdadVlCWk9veTd4WC1NRm96TjZVdTBveDVEa2hiUm1EaHEyeDFmNTFHNERzZEF5TGJRak1zSVd5SW85dTlLWlBreVo4SWp2Qmg1YXhEZFdJVnBibXJOdkdIeVRiT3g1VWRIWlZn?oc=5",
+   "source": "DIGITIMES",
+   "published": "2026-10-23",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "晟田科技"
+   ],
+   "accounts": [
+    "晟田科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.882
+  },
+  {
+   "id": "d44a9ff02af86cdb",
+   "title": "台灣航太鏈躋身前線 寶一布局波音次世代引擎零件開發",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV0plbWI1TVBfem5FSC1NdVFZVHdwdmNfenQzYWE0M0dVNFBDV3NVWDhSZnBsN1BEbHVvelFLM3R5dEJkYUNTZHpjRjNfbVk0ZDNPMEFaQTBYSjliNTJIYXlTS0xSaGpoSEQ4Y3h3NUh3SFRtc0oweHRvN2Z6TVRYRDdTRjZVX0xDQnpSRGFB?oc=5",
+   "source": "DIGITIMES",
+   "published": "2026-10-22",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace"
+   },
+   "intents": [
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "寶一科技"
+   ],
+   "accounts": [
+    "寶一科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.543
+  },
+  {
+   "id": "87ea90edba61eb97",
+   "title": "北美 AIDC 需求爆！士電急趕新廠產能 明年海外營收看增三成",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IZlJmOUxXVlV1Uk1fSGpYWGZ6ODFUbFMwYkR1ZnVSZDhZMFJQdlF3QlZxMFVab05USm1UTEo0WWJJQndDQmZ4YjI2T2hTcXlVcDNYV2hTQ2VBd9IBX0FVX3lxTFB1cnhqUlpyM3NQUGZUUVJLNk0zdnRfMC1hM083SlgtRkFBeXFsMXQ0N2dvdUkzNHF4WlM5a0lhQnFBTWYwX0RrLTBGS0tjcW9Xb0RDRWl6QVlrMzFKSTA0?oc=5",
+   "source": "經濟日報",
+   "published": "2026-10-21",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "士林電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.855
+  },
+  {
+   "id": "97a48b822d9795fa",
+   "title": "大馬掀AIDC建置潮！緯穎持續擴產微軟、Google加碼布局台灣供應鏈卡位名單出列- 日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VS0M0azdKaTd3QVZabWpIMTlQblJIWnNKVzdmV3diTWRYNnJGaTVJeGJoSnN3R1hfd2pJQzdxSGo4V3BpTm82c2FKZ0NRM0oyM1dBUlNjQlRlOThSMzdv?oc=5",
+   "source": "工商時報",
+   "published": "2026-10-20",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion",
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.895
+  },
+  {
+   "id": "5af111b84e396807",
+   "title": "北美 AIDC 需求爆！士電急趕新廠產能 明年海外營收看增三成｜新聞快訊｜豐雲學堂",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFSFM2TlNVb0NxODBYQlhGWVJKNjVnMGRnTnl3V0Nva3RDVGlWVmF6VXMwQlFyamdMVUU2MXJjb0hwdHpwQVE1aV8zNnJZeVdsYVVIUG5weUNIUTNpUlFSdHJsc1I1RFlpemJUSEtHS1NFeTN6ZHc?oc=5",
+   "source": "永豐金證券",
+   "published": "2026-10-20",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "士林電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.842
+  },
+  {
+   "id": "54ded56cda32e123",
+   "title": "航太供應鏈瓶頸轉向精密鑄造！GE砸120億美元搶產能，時碩布局天陽迎接供應鏈重整",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPQ2Zmdy1pcklWd1pFb1UxUDNnc0lEQ1NRR1dpcGVZMGRnZHM0VTNXQTBrUVppS3hXaVRpaDRCUjNndThnRHZxMFRXVm5sbGkxeUE0cE9n?oc=5",
+   "source": "優分析 UAnalyze",
+   "published": "2026-10-17",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion",
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [],
+   "accounts": [],
+   "relevance": 1.0,
+   "inferred": false,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.424
+  },
+  {
+   "id": "bf63e222c13d35e2",
+   "title": "雷虎：美國防部無人機1520架訂單已交貨驗收| 產經",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaZ1ZVYW5TWFdaTno5am1CUDFzdDRXc0d5QlhobXdtOVYwWjVmSTd0NzJWSDJONTFRT2Z1YVVObTl5cmc1STlZaWZWdWJJdy05ajRWeFl1RmJlZTNualE?oc=5",
+   "source": "中央社 CNA",
+   "published": "2026-10-16",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.594
+  },
+  {
+   "id": "8776be112f1ef1a2",
+   "title": "雷虎攜手夥伴造10吋FPV無人機 爭取美國五角大廈DDP訂單",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2a2hyZlFDYkFSTFVRMnhpT0NUc1hWR3dPdHd2U3dNUEpsaDdEWlVvVC05XzJZMHZWaWVzcm1BY2FsYlc1Y3dNZVJWR0lRT0V0Z1NjUTZGR3pUNF93S3dJ0gFkQVVfeXFMTVRMZzYyM2M2eWdRaWdRaUc3dndmeGNoZEdQSi1lbExzaHhmZnFwVVFjeFJlcnFtcGVPcVNzZTU0YnJEQ0Y2WnhOaXlDTk5VcU16US1tNGNSM1dNSDVvU3lxVGNoNQ?oc=5",
+   "source": "自由財經",
+   "published": "2026-10-16",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.594
+  },
+  {
+   "id": "c41af43c624b95f4",
+   "title": "中華電 2412 2026Q2 法說會重點：ICT 訂單年增30%！AIDC 崙坪落成、海外營收暴增 242%？",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVEJhVEp1anlwenFoR0tWbktiSGJUakFqUnpwbHdsU2tqVXNpV3QyYkVFTEo5dlZtak15anlaQkRQdmJBWXRLVGNPLVFUS3lSWnA1blpYX3NXMDNjOUVQdDlrbmUxT0o3b2Z1dXVoNWlGSW1pRzBCdDFlNkg4NlNEbUZVMDBzMFNZQnh5SWFlUlZHMmpHWE9xZVBkRDBCUQ?oc=5",
+   "source": "StockFeel 股感",
+   "published": "2026-10-15",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.585
+  },
+  {
+   "id": "99f011e5f234285d",
+   "title": "雷虎(8033)攜美廠推彈簧刀在地化，正式協議能否轉成營收？-雅筑股期理財術",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNckZ0QklJUmVkMW5BcEZGVzlQc3JyR05tY1hvMmc1TUFaUS1kMVdxMUxqeUxRTjhNbFhRZ2JKZFRxSmlDejlLYUFRSGxQZVM2Si16U2tVLWp0RV9uZDlnLVAzbGNqSnN3a19zMC1XUDZ2aDI2LXYwQVdWb0RZSThtaQ?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-10-15",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.585
+  },
+  {
+   "id": "1776e30084c1cd76",
+   "title": "搶逾600組訂單台塑新智能進攻AIDC攜手綠捷開發機器狗- 產業",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YVHhzZFdDTWVicU9QRm1lc1hsTjhfRVRJRzI2bGR5a1JVUlo2dzNCdHZyLWl3MzNac1lXbVlwdDVWU1hQejQtdGh5T3M0bTJ2Umh3RWNwUWJCMEVyUTVj?oc=5",
+   "source": "工商時報",
+   "published": "2026-10-14",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract",
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.624
+  },
+  {
+   "id": "2a6b7129fec5b798",
+   "title": "軍工商機起飛1》漢翔揪供應鏈、雷虎攻海外 搶無人機500億商機",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BRURrQ1pjZENwMkR0QWR1bWVsZXROakxuMlNTV0oyb0VhWkpjOUM1ekxaSUZ5N09ObHhMaVEzYklPeEJZZjRLRDlObGxSc0Y1Zkd6dHp3eFM3TFV1b0ZhQ3ZTeDI?oc=5",
+   "source": "民報",
+   "published": "2026-10-08",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "雷虎科技"
+   ],
+   "accounts": [
+    "漢翔",
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.525
+  },
+  {
+   "id": "447bb26d3300531f",
+   "title": "東元馬來西亞、印尼同步擴產，東南亞AIDC需求漲 - 頭條新聞 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNenhPUlJWMl92TlJ5amVOekdJWHkyUmhtSllUUFhlZ2hKMWR1QlpZd094dDNzTEhBcE0xMWF0SkpyQllNQVdRM1dweVkzblV2Vmtac2pTWWp0R0xraTgwTnEySkowcG9HWDQzcExtV0U3cjZEQzY2Vkc3dWc1aHd6V2QzbGVoSUlUZm5UR05rQkJSZw?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-10-05",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "東元電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.668
+  },
+  {
+   "id": "1c12fc279c3376d1",
+   "title": "雷虎科技鐵三角彈射試飛成功 鋁合金沖壓無人機10月進軍AUSA軍工展",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OVFdMZXBuTzNBdE1CbW9KV29UN0kyVG1mcWN3UVJuRXcwT0kzbjNYdXFKRlhVQ1dsR3lud2NPdHFJQU9FQm5NTFJuZjkyakt00gFWQVVfeXFMTTc0OHJfWDV5OFFDSGlERkVJbFk1c1BzUkcybnFOZmVEUmxua0tyUVZqcEt6bllqbk9Oa2VqcFc4MjlkeHFpVFJDblMyTmRLZmtmOExKVEE?oc=5",
+   "source": "UDN",
+   "published": "2026-10-05",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 1.0,
+   "inferred": false,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.139
+  },
+  {
+   "id": "4bb3b85b30277db9",
+   "title": "全球市佔破20% 稱霸穿戴！HUAWEI WATCH GT 7 系列在台發表：21 天超長續航、航太鈦合金搭40 米自潛，首購豪贈降噪耳機",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EOXdPcllQdzg2VmpqZnZHTmUwcVFma19tLUp4LVdfdkpKZU9RdlhTQkhDaE1QdHMwODAwMkVvTXBad2NNZElXZHZEYzFlZHM0OUhPaQ?oc=5",
+   "source": "JazzNews",
+   "published": "2026-10-03",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium"
+   ],
+   "industries": {
+    "titanium": "aerospace"
+   },
+   "intents": [
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [],
+   "accounts": [],
+   "relevance": 1.0,
+   "inferred": false,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.675
+  },
+  {
+   "id": "d4e3e0105f95f8f9",
+   "title": "大同:明年台電訂單盼回補，AIDC再助攻成長 - 頭條新聞 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbTV1ZFdhd0xaWEFQdWRPVi1WVGoxTGdUcnBWTXdiUHlwVmJIbmVSdkZQM18xcUhEcEE2UUQ0SlhUTmtCYWZ3QXVxdHMzV1RpLUwtYkhXZ2xYS1hnTEVoeldramhYdTNGb2ZEbDk4OU1OOEVlbHZzajJ0bXFpNU1nUEx1cnlfOVhCSkxxeEVTek5sdw?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-10-01",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.471
+  },
+  {
+   "id": "a329fe4c24a83e55",
+   "title": "中光電智能機器人 3D 列印加速無人機開發 秀防禦型、監偵型無人機",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WMTVWbUdZMGRIc1g0WUpyMW94U3dLRWxObUVJY1B2bk10YUhKdlo2LV9nZEpEak5Od0t2RjNxV3BRRVJONEhWeGdtRHVZNk5fbndhVEk1bHM3QdIBX0FVX3lxTE8ycndSWTVUdGVDRFhfMGpwU3p1MnJJNXlQME1LSU1XVHVFclFpbVZJdkhZR3RHdHRSbmFVdVV6dXlCUHoxcWdrQVdpeHJsQ216b1pTZy1abU43VldPYUFZ?oc=5",
+   "source": "經濟日報",
+   "published": "2026-09-30",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "中光電智能機器人"
+   ],
+   "accounts": [
+    "中光電智能機器人"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.387
+  },
+  {
+   "id": "337e9b431192edde",
+   "title": "大同AIDC已獲訂單 海外日本、東南亞進展佳",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPY043US1DR09YdmczV0cycC1wTHp3WWo3QUwzcVB4VWNRT3R4YS1reVZybDRjNWl2TUxKNXZVYnhQSGNJQmZNcXpYdWhNWEtzZFhpOVN0eXc3cjZ3UEozQ0NkM0FOdmRid3hyYXRXZjB5cGRrN1ltZE9YNWpKSmFFZERFamdfTFJpQnlfTVNRMmlsYlkybTZZQ3ZwYTZyUzdCLTJyQWtwV0N0QTlqTlZsRDFPVmlhOF9kZDV6MzV5RmVnVXROUW1falBWODd3T09DaUhrYlMwTXZvY0FtV291aW1sTHBod3hNMk8wNEJfbmloLVJ0N3h2N0tmODlYVVVyT3Y1LU41b2MyWmxTSU1jMWZQQ1dsMkRpaTQ4?oc=5",
+   "source": "Yahoo新聞",
+   "published": "2026-09-30",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.464
+  },
+  {
+   "id": "53d11202624f7802",
+   "title": "波音、空巴訂單塞爆！勇鷹號完成交機 漢翔轉向民航與無人機佈局",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XVlhBdFl6N2lpc0pVWXltZnhnV1A5QWpFQ0oweWJoMGxoYjhNY281bktpM2NadV9KT1otckZoMER0Y0JqSGNZaW9pZHhhU2VzUzZVTHQtYUdUUlJSUmJV0gFkQVVfeXFMTU1xLWtLQnhSNkN6NFRuYVphY0dFU0tVMFpYeDNpdEtPU2tNVU5HUGZmbnlBV010S2sybE5BNG0wR2NXazR3ZUU5VHFSbnpBRG50RUdlU2R5amxNOHdaNTFfbDAzOQ?oc=5",
+   "source": "自由財經",
+   "published": "2026-09-24",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.423
+  },
+  {
+   "id": "1b3d0891fdfebabc",
+   "title": "全球軍工展相繼登場、台灣供應鏈可望迎來契機，法人點名中光電及漢翔",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb3RoUmMzLU1XV3MxLVBFaUJZRFgtR0dTRUd5cFpBSjh5LU5jaWZlNnNwZHBmdkNjOG8za2hVZDZWU011OHdRNkRZVFpaWGtKcGlrSTRjVW1uWEhibVM2Slp3bVVHTl81LVlmRnQ2d1RwcGxQaFU2NWJWZkRmU051T2t1NURMREpvV0tYUng3ZzY2aXRQOFVoeVh5OA?oc=5",
+   "source": "鏈新聞 ABMedia",
+   "published": "2026-09-22",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "法人點名中光電"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.41
+  },
+  {
+   "id": "8a0fca1c7c2e9144",
+   "title": "2400億元預算推進無人載具供應鏈，雷虎與耀登誰先看到營收-雅筑股期理財術",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUnFOZVNlb3Q3aFZsZUpvaWRJVXRCSi1MYkJmQ3Azd0RzQnd4VW53akg0aDg0SmEzY3U1b1JtajdKWE1rano2VEQ5SVNzdk83WW85VXU5TUQxVnM2azNMb0UwWVl6NExWOVctNnJrOVg5MmQ4bEdINFVBSHppdEZFcw?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-09-19",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.392
+  },
+  {
+   "id": "c77022be094b5c61",
+   "title": "空巴擴產A320系列，國內航太廠漢翔等受惠 - 頭條新聞 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTE5ITmlrTE5MU280V2pKUzhCbnVXTTFIb2VKM3hqdW5ISzNWTEd6THJ0SlBjZC1hMFFNWXluZjZQeW5RNktUV3hrb29fa01MYzJhb0tKNDg5Rk03UVNpQVZWcHhMSE5BOGhWQTVyY2dhaUxXV0dDQmgzdEhJVmpTNk9Ob1U1US1POTdiUzQ1b0xKUQ?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-09-16",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔"
+   ],
+   "accounts": [
+    "漢翔"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.499
+  },
+  {
+   "id": "f27ce4ed78eb4c3e",
+   "title": "中光電智能感測雙新品亮相 Sensor China 2026拓展高價值市場",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CX3BXWDh4M0RjVVlHNDRPdllJaDUxWklZS0xHNndxczdJUmpISEF5LWZJVVBJekJ5VVluSC0yWE1nYmptYzVTMXF3Nm5TdHliWFVRVW1Fa0hWUdIBX0FVX3lxTFBfVnVsNGNWRFRpNUFDMkpBWGFhOTlvZXkzODFuX3NDNjBiZ1NqV1dDQ0VOM3dlYnVaUXE2UFVLVFdVX2xobVZoVExzWjR3cjFicGFieXZXREVWZ2F5dTZJ?oc=5",
+   "source": "經濟日報",
+   "published": "2026-09-14",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "中光電智能機器人"
+   ],
+   "accounts": [
+    "中光電智能機器人"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.302
+  },
+  {
+   "id": "118442efdc65d274",
+   "title": "駐龍卡位龐巴迪大單逾百項零件，董座曝航太業結構轉變「誰有產能誰就贏！」",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV2NCelVBUTZYUDlSazVSSThsQWNEZjh6bkZrT2d4b250aEU4MUU2QkFtcE5JZmhrZndrUW1udXg3bjJmU1p5R1ZmeU9fWkdsbm1hSEozcVBCeEd4aHlxc2QwQUx0d3ZBRkZwbFRObnFGel9CQm8tOWlLdkpQcGxLM1Q1VUU?oc=5",
+   "source": "TechNews 科技新報",
+   "published": "2026-09-13",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "駐龍精密",
+    "董座曝航太"
+   ],
+   "accounts": [
+    "駐龍精密"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.476
+  },
+  {
+   "id": "8d27e2130eac70c5",
+   "title": "馬斯克也盯上的渦輪葉片瓶頸 GE航太砸117.5億美元掌握上游產能",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WVllXY0V6MExqS3lvU3JDZHR4NVhQX0tHUjJOTXhIdHFwdW9iTVl1dTY5VUY3cjA1ZmpMamktQy10LUIyVDZtVVJHV2tVVVJUSG1jZWNR?oc=5",
+   "source": "優分析 UAnalyze",
+   "published": "2026-09-08",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy"
+   ],
+   "industries": {
+    "superalloy": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [],
+   "accounts": [],
+   "relevance": 1.0,
+   "inferred": false,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.735
+  },
+  {
+   "id": "180349947f2dc7ad",
+   "title": "2645 長榮航太- 搶爆559億國防大單！4萬架無人機加速採購- 股市爆料同學會",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zNVR4dTVqdVdocTVWa2hPRk1oTnBOV0pWR0s4U25ESjNmc2h1ekExTkVNUjZhSUJKa3JhX0gtaGZCY01JTXdQd09hY25vUlhxbkhaZGduVEc?oc=5",
+   "source": "CMoney",
+   "published": "2026-09-04",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace"
+   },
+   "intents": [
+    "tender"
+   ],
+   "region": "TW",
+   "orgs": [
+    "長榮航太"
+   ],
+   "accounts": [
+    "長榮航太"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.155
+  },
+  {
+   "id": "bdf5311b2e773458",
+   "title": "雷虎科技美國大單進入交付期 海外產能開出迎營收成長",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yM0xZUlB2dy1tSWRzME9oVkNCTExPVFlRa2lLUHMwNU5BYktnSHNJdDhTc3hWUC1lVWZ1MVl2VVNPM0l2dUQyS0xCY2xHVzFacnJWd2tKRmJtUdIBX0FVX3lxTFBLYW1xTi1aSXRMVWUwYmJ6d2Z2X2VQYXR2N1Y2WXhtWUdnWVNHV0gwOXAyQmQ0WDRBV1NfaWJIOWVVUktDcjN6TVA0c3ZwWllyLVhuejExdnotS0w3MDRZ?oc=5",
+   "source": "經濟日報",
+   "published": "2026-09-02",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "drone"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "雷虎科技"
+   ],
+   "accounts": [
+    "雷虎科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.402
+  },
+  {
+   "id": "6f9c9502993b7e12",
+   "title": "Howmet Aerospace 股價重挫8%！SpaceX 宣佈自製渦輪葉片引發市場擔憂",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc0dYYzQ5cXJWMXV5Qkw0V1R5Q3ZmbWY3WDVEUkRER3pFSXZSUkxhcGRjNndFeXV4d2tnalJsMk0wR2lVVk1GVEVkcEFrNzljQ3FWelJDSFpLaDJkVE1XQVM4SUpSeF9aMXNNZHNndmJ0dlQwYlFsVzBjTUo3dG5Dc08xeC1nTzFOaUU3TWJB?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-09-01",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy"
+   ],
+   "industries": {
+    "superalloy": "aerospace"
+   },
+   "intents": [],
+   "region": "TW",
+   "orgs": [],
+   "accounts": [],
+   "relevance": 1.0,
+   "inferred": false,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.025
+  },
+  {
+   "id": "2935bcf64d586b58",
+   "title": "航太訂單旺晟田業績看俏- 日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zOTE0Vll3SlYxbzQ3RWlSODREMXN4NVpsM0VsSEVHQUN3UXJmT0R4a094X3ktMFAycGlCMlRPdTFqWjcwUVBJd3g0SGU2REF6aXVMN0pIVGZjS0h2Q2hn?oc=5",
+   "source": "工商時報",
+   "published": "2026-08-31",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "晟田科技"
+   ],
+   "accounts": [
+    "晟田科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.292
+  }
+ ],
+ "segment": {
+  "key": "tw_aero",
+  "name": "台灣航太與國防",
+  "description": "台灣航空引擎零件、機體結構件、無人機與國防供應鏈;引擎大廠增產、供應鏈分散與國防自主帶動葉片、機匣與結構鑄件需求",
+  "subsegments": {
+   "engine": "引擎零件",
+   "structure": "機體結構與零組件",
+   "drone": "無人機",
+   "other": "其他未歸戶業者"
+  },
+  "days": 120,
+  "half_life_days": 45.0
+ },
+ "links": [],
+ "title": "台灣航太與國防",
+ "accounts": [
+  {
+   "org": "漢翔",
+   "ticker": "2634",
+   "subsegment": "engine",
+   "fit": {
+    "superalloy": 3,
+    "titanium": 3,
+    "aluminum": 2,
+    "steel": 2,
+    "cobalt": 0
+   },
+   "note": "引擎機匣與機體結構整合廠;引擎靜件與結構件可談高溫合金、鈦合金鑄件(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 16.09,
+    "titanium": 16.09,
+    "aluminum": 16.09,
+    "steel": 16.33,
+    "cobalt": 0.0
+   },
+   "signal_score": 56.8,
+   "signals": 16,
+   "top_intent": "tender",
+   "last_signal": "2026-12-24",
+   "opportunity": 89.1,
+   "fit_part": 40.0,
+   "signal_part": 34.1,
+   "value_part": 15.0,
+   "value_score": 100.0,
+   "estimate": {
+    "value": 1254000000,
+    "product": "superalloy",
+    "by_product": {
+     "superalloy": 792000000,
+     "titanium": 396000000,
+     "steel": 66000000
+    },
+    "amount": 39600000000,
+    "intent": "contract",
+    "factor": 0.5,
+    "share": 0.04,
+    "fit": 3,
+    "signal": "65716cdc84e30514",
+    "title": "漢翔拿下近396億元國防維保案 合約至2031年底",
+    "score": 100.0,
+    "summary": "約 NT$1,254.0 百萬 / 年(主要為高溫合金精鑄件):報導金額 NT$396.0 億 × 訂單與專案係數 0.5 × 高溫合金精鑄件占比 4% × 適配 3/3"
+   },
+   "tier": "優先開發",
+   "best_product": "superalloy",
+   "next_action": "立即索取標案 / RFQ 規格,確認投標資格、交期與截止日",
+   "pitch": "真空熔煉澆鑄的葉片、導向葉片、渦輪殼與熱段靜件;等軸晶為主,可談熱均壓、X 光與材質證明",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "385fad293e3dbcea",
+    "65716cdc84e30514",
+    "ee8c2c4763604623",
+    "532f9451de77d657",
+    "9542725fdff91db1",
+    "87ea90edba61eb97",
+    "0f5c4a3427414092",
+    "93e5a6eebe69ac26"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 1,
+    "manual": 0,
+    "inferred": 57
+   },
+   "material_terms": [],
+   "material_summary": "同篇提及材料但主詞為他公司 1 則、未提材料的公司動態 57 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "385fad293e3dbcea": "inferred",
+    "65716cdc84e30514": "inferred",
+    "ee8c2c4763604623": "inferred",
+    "532f9451de77d657": "inferred",
+    "9542725fdff91db1": "inferred",
+    "87ea90edba61eb97": "inferred",
+    "0f5c4a3427414092": "inferred",
+    "93e5a6eebe69ac26": "inferred"
+   }
+  },
+  {
+   "org": "雷虎科技",
+   "ticker": "8033",
+   "subsegment": "drone",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 1,
+    "aluminum": 3,
+    "steel": 1,
+    "cobalt": 0
+   },
+   "note": "無人機與模型;輕量化鋁合金殼體與支架(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.34,
+    "titanium": 0.34,
+    "aluminum": 8.99,
+    "steel": 0.2,
+    "cobalt": 0.0
+   },
+   "signal_score": 40.5,
+   "signals": 10,
+   "top_intent": "contract",
+   "last_signal": "2026-12-19",
+   "opportunity": 70.5,
+   "fit_part": 40.0,
+   "signal_part": 24.3,
+   "value_part": 6.2,
+   "value_score": 41.4,
+   "estimate": {
+    "value": 17466667,
+    "product": "aluminum",
+    "by_product": {
+     "aluminum": 15720000,
+     "titanium": 1746667
+    },
+    "amount": 1048000000,
+    "intent": "contract",
+    "factor": 0.5,
+    "share": 0.03,
+    "fit": 3,
+    "signal": "420176b65fd0eadd",
+    "title": "雷虎台銀「無人機組」共同供應契約 六大品項全數得標總金額10.48億元",
+    "score": 41.4,
+    "summary": "約 NT$17.5 百萬 / 年(主要為鋁合金精鑄件):報導金額 NT$10.5 億 × 訂單與專案係數 0.5 × 鋁合金精鑄件占比 3% × 適配 3/3"
+   },
+   "tier": "優先開發",
+   "best_product": "aluminum",
+   "next_action": "鎖定得標方與其一階供應商,提案配套材料與備料",
+   "pitch": "A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "1c12fc279c3376d1",
+    "472fbf69de0236e0",
+    "e225d78731d56180",
+    "e91a8c588a53e04c",
+    "420176b65fd0eadd",
+    "356c8f23881283e0",
+    "bf63e222c13d35e2",
+    "99f011e5f234285d"
+   ],
+   "material_basis": {
+    "explicit": 1,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 21
+   },
+   "material_terms": [
+    "鋁合金"
+   ],
+   "material_summary": "明確提及材料 1 則(鋁合金)、未提材料的公司動態 21 則",
+   "evidence_basis": {
+    "1c12fc279c3376d1": "explicit",
+    "472fbf69de0236e0": "inferred",
+    "e225d78731d56180": "inferred",
+    "e91a8c588a53e04c": "inferred",
+    "420176b65fd0eadd": "inferred",
+    "356c8f23881283e0": "inferred",
+    "bf63e222c13d35e2": "inferred",
+    "99f011e5f234285d": "inferred"
+   }
+  },
+  {
+   "org": "長榮航太",
+   "ticker": "2645",
+   "subsegment": "structure",
+   "fit": {
+    "superalloy": 2,
+    "titanium": 2,
+    "aluminum": 1,
+    "steel": 1,
+    "cobalt": 0
+   },
+   "note": "飛機維修與零件製造;維修件與結構件(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 9.1,
+    "titanium": 9.1,
+    "aluminum": 0.07,
+    "steel": 0.0,
+    "cobalt": 0.0
+   },
+   "signal_score": 50.5,
+   "signals": 6,
+   "top_intent": "expansion",
+   "last_signal": "2026-12-23",
+   "opportunity": 57.0,
+   "fit_part": 26.7,
+   "signal_part": 30.3,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "積極經營",
+   "best_product": "superalloy",
+   "next_action": "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+   "pitch": "真空熔煉澆鑄的葉片、導向葉片、渦輪殼與熱段靜件;等軸晶為主,可談熱均壓、X 光與材質證明",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "65e4d931af7441f1",
+    "e2ca6a79957d96e4",
+    "c59eaaad8da8c805",
+    "e3a291a72f98777a",
+    "0e319479596fdd64",
+    "a0fc01d1a3e1b673",
+    "89d4d881e48e82d6",
+    "a435ebc7d97a3399"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 10
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 10 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "65e4d931af7441f1": "inferred",
+    "e2ca6a79957d96e4": "inferred",
+    "c59eaaad8da8c805": "inferred",
+    "e3a291a72f98777a": "inferred",
+    "0e319479596fdd64": "inferred",
+    "a0fc01d1a3e1b673": "inferred",
+    "89d4d881e48e82d6": "inferred",
+    "a435ebc7d97a3399": "inferred"
+   }
+  },
+  {
+   "org": "晟田科技",
+   "ticker": "4541",
+   "subsegment": "engine",
+   "fit": {
+    "superalloy": 2,
+    "titanium": 2,
+    "aluminum": 1,
+    "steel": 2,
+    "cobalt": 0
+   },
+   "note": "航太與起落架精密加工;近淨形鑄件可減少切削(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 4.07,
+    "titanium": 4.07,
+    "aluminum": 0.0,
+    "steel": 4.07,
+    "cobalt": 0.0
+   },
+   "signal_score": 29.1,
+   "signals": 4,
+   "top_intent": "expansion",
+   "last_signal": "2026-12-08",
+   "opportunity": 44.1,
+   "fit_part": 26.7,
+   "signal_part": 17.5,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "持續觀察",
+   "best_product": "superalloy",
+   "next_action": "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+   "pitch": "真空熔煉澆鑄的葉片、導向葉片、渦輪殼與熱段靜件;等軸晶為主,可談熱均壓、X 光與材質證明",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "66fdc5a6676b17f1",
+    "34ea5cf99083dd91",
+    "0b0eea33d2120954",
+    "2935bcf64d586b58",
+    "00ea2c341c4ee16e"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 5
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 5 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "66fdc5a6676b17f1": "inferred",
+    "34ea5cf99083dd91": "inferred",
+    "0b0eea33d2120954": "inferred",
+    "2935bcf64d586b58": "inferred",
+    "00ea2c341c4ee16e": "inferred"
+   }
+  },
+  {
+   "org": "寶一科技",
+   "ticker": "8222",
+   "subsegment": "engine",
+   "fit": {
+    "superalloy": 3,
+    "titanium": 2,
+    "aluminum": 0,
+    "steel": 1,
+    "cobalt": 0
+   },
+   "note": "引擎燃燒段鈑金與零件;熱段零件供應鏈(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.54,
+    "titanium": 0.54,
+    "aluminum": 0.0,
+    "steel": 0.0,
+    "cobalt": 0.0
+   },
+   "signal_score": 5.3,
+   "signals": 1,
+   "top_intent": "new_product",
+   "last_signal": "2026-10-22",
+   "opportunity": 43.2,
+   "fit_part": 40.0,
+   "signal_part": 3.2,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "持續觀察",
+   "best_product": "superalloy",
+   "next_action": "安排研發端技術拜訪,提供試樣與材料數據",
+   "pitch": "真空熔煉澆鑄的葉片、導向葉片、渦輪殼與熱段靜件;等軸晶為主,可談熱均壓、X 光與材質證明",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "d44a9ff02af86cdb"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 1
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 1 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "d44a9ff02af86cdb": "inferred"
+   }
+  },
+  {
+   "org": "駐龍精密",
+   "ticker": "4572",
+   "subsegment": "structure",
+   "fit": {
+    "superalloy": 1,
+    "titanium": 3,
+    "aluminum": 2,
+    "steel": 2,
+    "cobalt": 0
+   },
+   "note": "航太結構件精密加工;鈦與鋁合金毛坯(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 0.48,
+    "aluminum": 0.48,
+    "steel": 0.48,
+    "cobalt": 0.0
+   },
+   "signal_score": 4.6,
+   "signals": 1,
+   "top_intent": "expansion",
+   "last_signal": "2026-09-13",
+   "opportunity": 42.8,
+   "fit_part": 40.0,
+   "signal_part": 2.8,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "持續觀察",
+   "best_product": "titanium",
+   "next_action": "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+   "pitch": "Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "118442efdc65d274"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 1
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 1 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "118442efdc65d274": "inferred"
+   }
+  },
+  {
+   "org": "公準精密",
+   "ticker": "3178",
+   "subsegment": "structure",
+   "fit": {
+    "superalloy": 1,
+    "titanium": 2,
+    "aluminum": 2,
+    "steel": 2,
+    "cobalt": 0
+   },
+   "note": "航太、半導體與醫療精密加工;多種合金毛坯(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 2.92,
+    "aluminum": 2.92,
+    "steel": 2.92,
+    "cobalt": 0.0
+   },
+   "signal_score": 22.1,
+   "signals": 2,
+   "top_intent": "contract",
+   "last_signal": "2026-12-11",
+   "opportunity": 39.9,
+   "fit_part": 26.7,
+   "signal_part": 13.3,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "持續觀察",
+   "best_product": "titanium",
+   "next_action": "鎖定得標方與其一階供應商,提案配套材料與備料",
+   "pitch": "Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "53e2a1acb898fc7a",
+    "b1526f122028a9c8",
+    "ff2671d9b193211f",
+    "30d9a54c68543eb9",
+    "62e57951f1a2f8b0"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 5
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 5 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "53e2a1acb898fc7a": "inferred",
+    "b1526f122028a9c8": "inferred",
+    "ff2671d9b193211f": "inferred",
+    "30d9a54c68543eb9": "inferred",
+    "62e57951f1a2f8b0": "inferred"
+   }
+  },
+  {
+   "org": "中光電智能機器人",
+   "ticker": "",
+   "subsegment": "drone",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 1,
+    "aluminum": 2,
+    "steel": 1,
+    "cobalt": 0
+   },
+   "note": "無人機整機;機構件輕量化(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 0.0,
+    "aluminum": 1.9,
+    "steel": 0.0,
+    "cobalt": 0.0
+   },
+   "signal_score": 16.1,
+   "signals": 3,
+   "top_intent": "tender",
+   "last_signal": "2026-10-29",
+   "opportunity": 36.3,
+   "fit_part": 26.7,
+   "signal_part": 9.7,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "持續觀察",
+   "best_product": "aluminum",
+   "next_action": "立即索取標案 / RFQ 規格,確認投標資格、交期與截止日",
+   "pitch": "A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "3eb96e300192b877",
+    "a329fe4c24a83e55",
+    "f27ce4ed78eb4c3e"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 3
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 3 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "3eb96e300192b877": "inferred",
+    "a329fe4c24a83e55": "inferred",
+    "f27ce4ed78eb4c3e": "inferred"
+   }
+  }
+ ],
+ "other_mentions": [
+  {
+   "org": "東元電機",
+   "signal_score": 21.8,
+   "signals": 3,
+   "last_signal": "2026-12-16",
+   "product": "aluminum",
+   "evidence": [
+    "93e5a6eebe69ac26",
+    "447bb26d3300531f",
+    "b6dac4be0360e035"
+   ]
+  },
+  {
+   "org": "雲豹能源",
+   "signal_score": 8.0,
+   "signals": 1,
+   "last_signal": "2026-11-19",
+   "product": "superalloy",
+   "evidence": [
+    "97e6e84b8e7abc0d"
+   ]
+  },
+  {
+   "org": "士林電機",
+   "signal_score": 5.5,
+   "signals": 2,
+   "last_signal": "2026-12-22",
+   "product": "steel",
+   "evidence": [
+    "87ea90edba61eb97",
+    "96b86d3ec80ecad2",
+    "5af111b84e396807"
+   ]
+  },
+  {
+   "org": "光隆精密",
+   "signal_score": 3.8,
+   "signals": 1,
+   "last_signal": "2026-12-23",
+   "product": "steel",
+   "evidence": [
+    "2cd36408b99912ae"
+   ]
+  },
+  {
+   "org": "法人點名中光電",
+   "signal_score": 3.3,
+   "signals": 1,
+   "last_signal": "2026-09-22",
+   "product": "superalloy",
+   "evidence": [
+    "1b3d0891fdfebabc"
+   ]
+  },
+  {
+   "org": "董座曝航太",
+   "signal_score": 2.0,
+   "signals": 1,
+   "last_signal": "2026-09-13",
+   "product": "titanium",
+   "evidence": [
+    "118442efdc65d274"
+   ]
+  },
+  {
+   "org": "華城電機",
+   "signal_score": 1.2,
+   "signals": 0,
+   "last_signal": "2026-12-22",
+   "product": "steel",
+   "evidence": [
+    "1fc47d03367edf28",
+    "e2f9439ea92a663d",
+    "4b407f761b2d7adf"
+   ]
+  }
+ ],
+ "segment_cells": [
+  {
+   "subsegment": "engine",
+   "product": "superalloy",
+   "heat": 22.833,
+   "count": 19,
+   "z": 2.65,
+   "level": "hot",
+   "signal_ids": [
+    "2935bcf64d586b58",
+    "c77022be094b5c61",
+    "1b3d0891fdfebabc",
+    "53d11202624f7802",
+    "337e9b431192edde",
+    "d4e3e0105f95f8f9",
+    "447bb26d3300531f",
+    "2a6b7129fec5b798",
+    "1776e30084c1cd76",
+    "c41af43c624b95f4",
+    "5af111b84e396807",
+    "97a48b822d9795fa"
+   ]
+  },
+  {
+   "subsegment": "engine",
+   "product": "titanium",
+   "heat": 22.833,
+   "count": 19,
+   "z": 2.85,
+   "level": "hot",
+   "signal_ids": [
+    "2935bcf64d586b58",
+    "c77022be094b5c61",
+    "1b3d0891fdfebabc",
+    "53d11202624f7802",
+    "337e9b431192edde",
+    "d4e3e0105f95f8f9",
+    "447bb26d3300531f",
+    "2a6b7129fec5b798",
+    "1776e30084c1cd76",
+    "c41af43c624b95f4",
+    "5af111b84e396807",
+    "97a48b822d9795fa"
+   ]
+  },
+  {
+   "subsegment": "engine",
+   "product": "aluminum",
+   "heat": 18.218,
+   "count": 14,
+   "z": 2.44,
+   "level": "hot",
+   "signal_ids": [
+    "c77022be094b5c61",
+    "1b3d0891fdfebabc",
+    "53d11202624f7802",
+    "337e9b431192edde",
+    "d4e3e0105f95f8f9",
+    "447bb26d3300531f",
+    "2a6b7129fec5b798",
+    "1776e30084c1cd76",
+    "c41af43c624b95f4",
+    "5af111b84e396807",
+    "97a48b822d9795fa",
+    "87ea90edba61eb97"
+   ]
+  },
+  {
+   "subsegment": "engine",
+   "product": "steel",
+   "heat": 22.76,
+   "count": 19,
+   "z": 2.48,
+   "level": "hot",
+   "signal_ids": [
+    "2935bcf64d586b58",
+    "c77022be094b5c61",
+    "1b3d0891fdfebabc",
+    "53d11202624f7802",
+    "337e9b431192edde",
+    "d4e3e0105f95f8f9",
+    "447bb26d3300531f",
+    "2a6b7129fec5b798",
+    "1776e30084c1cd76",
+    "c41af43c624b95f4",
+    "5af111b84e396807",
+    "97a48b822d9795fa"
+   ]
+  },
+  {
+   "subsegment": "engine",
+   "product": "cobalt",
+   "heat": 0.0,
+   "count": 0,
+   "z": 0.6,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "structure",
+   "product": "superalloy",
+   "heat": 9.169,
+   "count": 5,
+   "z": 0.18,
+   "level": "neutral",
+   "signal_ids": [
+    "180349947f2dc7ad",
+    "c59eaaad8da8c805",
+    "e3a291a72f98777a",
+    "89d4d881e48e82d6",
+    "0e319479596fdd64",
+    "a435ebc7d97a3399",
+    "a9bc8b7cb3ad0210",
+    "e2ca6a79957d96e4",
+    "a0fc01d1a3e1b673",
+    "65e4d931af7441f1"
+   ]
+  },
+  {
+   "subsegment": "structure",
+   "product": "titanium",
+   "heat": 12.569,
+   "count": 7,
+   "z": 0.53,
+   "level": "neutral",
+   "signal_ids": [
+    "180349947f2dc7ad",
+    "118442efdc65d274",
+    "c59eaaad8da8c805",
+    "e3a291a72f98777a",
+    "89d4d881e48e82d6",
+    "0e319479596fdd64",
+    "a435ebc7d97a3399",
+    "62e57951f1a2f8b0",
+    "30d9a54c68543eb9",
+    "53e2a1acb898fc7a",
+    "b1526f122028a9c8",
+    "ff2671d9b193211f"
+   ]
+  },
+  {
+   "subsegment": "structure",
+   "product": "aluminum",
+   "heat": 3.538,
+   "count": 2,
+   "z": -0.07,
+   "level": "neutral",
+   "signal_ids": [
+    "118442efdc65d274",
+    "62e57951f1a2f8b0",
+    "30d9a54c68543eb9",
+    "53e2a1acb898fc7a",
+    "b1526f122028a9c8",
+    "ff2671d9b193211f",
+    "a9bc8b7cb3ad0210"
+   ]
+  },
+  {
+   "subsegment": "structure",
+   "product": "steel",
+   "heat": 3.4,
+   "count": 2,
+   "z": -0.23,
+   "level": "neutral",
+   "signal_ids": [
+    "118442efdc65d274",
+    "62e57951f1a2f8b0",
+    "30d9a54c68543eb9",
+    "53e2a1acb898fc7a",
+    "b1526f122028a9c8",
+    "ff2671d9b193211f"
+   ]
+  },
+  {
+   "subsegment": "structure",
+   "product": "cobalt",
+   "heat": 0.0,
+   "count": 0,
+   "z": -1.27,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "drone",
+   "product": "superalloy",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.8,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "drone",
+   "product": "titanium",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.6,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "drone",
+   "product": "aluminum",
+   "heat": 10.546,
+   "count": 13,
+   "z": -0.36,
+   "level": "neutral",
+   "signal_ids": [
+    "bdf5311b2e773458",
+    "f27ce4ed78eb4c3e",
+    "8a0fca1c7c2e9144",
+    "a329fe4c24a83e55",
+    "1c12fc279c3376d1",
+    "99f011e5f234285d",
+    "bf63e222c13d35e2",
+    "8776be112f1ef1a2",
+    "356c8f23881283e0",
+    "3eb96e300192b877",
+    "420176b65fd0eadd",
+    "e91a8c588a53e04c"
+   ]
+  },
+  {
+   "subsegment": "drone",
+   "product": "steel",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.97,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "drone",
+   "product": "cobalt",
+   "heat": 0.0,
+   "count": 0,
+   "z": -1.86,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "superalloy",
+   "heat": 0.76,
+   "count": 1,
+   "z": -0.92,
+   "level": "neutral",
+   "signal_ids": [
+    "6f9c9502993b7e12",
+    "8d27e2130eac70c5"
+   ]
+  },
+  {
+   "subsegment": "other",
+   "product": "titanium",
+   "heat": 3.54,
+   "count": 2,
+   "z": -0.6,
+   "level": "neutral",
+   "signal_ids": [
+    "4bb3b85b30277db9",
+    "6a2c3c32b6a0d552"
+   ]
+  },
+  {
+   "subsegment": "other",
+   "product": "aluminum",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.97,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "steel",
+   "heat": 1.424,
+   "count": 1,
+   "z": -1.06,
+   "level": "neutral",
+   "signal_ids": [
+    "54ded56cda32e123"
+   ]
+  },
+  {
+   "subsegment": "other",
+   "product": "cobalt",
+   "heat": 0.0,
+   "count": 0,
+   "z": -2.02,
+   "level": "cold",
+   "signal_ids": []
+  }
+ ],
+ "signal_materials": {
+  "00ea2c341c4ee16e": [],
+  "0b0eea33d2120954": [],
+  "0e319479596fdd64": [],
+  "0f5c4a3427414092": [],
+  "118442efdc65d274": [],
+  "1c12fc279c3376d1": [
+   "鋁合金"
+  ],
+  "2935bcf64d586b58": [],
+  "30d9a54c68543eb9": [],
+  "34ea5cf99083dd91": [],
+  "356c8f23881283e0": [],
+  "385fad293e3dbcea": [],
+  "3eb96e300192b877": [],
+  "420176b65fd0eadd": [],
+  "472fbf69de0236e0": [],
+  "532f9451de77d657": [],
+  "53e2a1acb898fc7a": [],
+  "62e57951f1a2f8b0": [],
+  "65716cdc84e30514": [],
+  "65e4d931af7441f1": [],
+  "66fdc5a6676b17f1": [],
+  "87ea90edba61eb97": [],
+  "89d4d881e48e82d6": [],
+  "93e5a6eebe69ac26": [],
+  "9542725fdff91db1": [],
+  "99f011e5f234285d": [],
+  "a0fc01d1a3e1b673": [],
+  "a329fe4c24a83e55": [],
+  "a435ebc7d97a3399": [],
+  "b1526f122028a9c8": [],
+  "bf63e222c13d35e2": [],
+  "c59eaaad8da8c805": [],
+  "d44a9ff02af86cdb": [],
+  "e225d78731d56180": [],
+  "e2ca6a79957d96e4": [],
+  "e3a291a72f98777a": [],
+  "e91a8c588a53e04c": [],
+  "ee8c2c4763604623": [],
+  "f27ce4ed78eb4c3e": [],
+  "ff2671d9b193211f": []
+ }
+}

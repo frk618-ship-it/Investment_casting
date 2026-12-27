@@ -2,19 +2,20 @@
   "generated": "2026-12-27T21:47:52.097857+08:00",
   "days": 7,
   "digest": {
-    "overview": "本期蒐集 114 則,其中新聞與公司公告 98 則;報導最多的是 Howmet Aerospace(15 則)、長榮航太(14 則)、PTC Industries(9 則)、三菱重工(7 則)。依主題:產業動態 59 則、擴產與投資 17 則、客戶與供應鏈 13 則、營收與財報 4 則、原物料與價格 4 則。",
+    "overview": "時碩工業泰國春武里廠已試量產,並規劃航太級鋁合金與不鏽鋼精密鑄造產線,台廠的精鑄產能開始往東南亞延伸。引擎與維修需求同步擴大:GE Aerospace 將投資 3.5 億美元在俄亥俄州設新廠,長榮航太 2027 年維修產能已滿,製造二廠預計明年第 3 季投產。材料端偏緊,精剛鈦合金 VAR 產線滿載、訂單看到 2027 年第 3 季,並規劃增設 6 噸 VAR。印度 PTC Industries 取得 HAL 航太級鈦合金訂單,航太鈦材供應鏈在地化持續推進。",
     "key_trends": [
-      "產業動態(59 則):DPC Holdings (NYSE:DPC) - Stock Analysis",
-      "擴產與投資(17 則):Siemens Energy Eyes New Takers for Idle Turbine Capacity as Analysts Back Strong Quarter",
-      "客戶與供應鏈(13 則):產線爆滿！ 精剛訂單看到2027第三季",
-      "營收與財報(4 則):【駐龍精密機械FY2026 Q3 法說會】前三季EPS 4.78元近七成來自處分利益，本業受制波音瓶頸營益率降至17%"
+      "台灣精鑄與精密加工廠把新產能放到泰國,鎖定航太與 AI 液冷",
+      "航空引擎廠在美國擴建新廠,並擴充金屬 3D 列印",
+      "鈦合金熔煉產能滿載,非紅供應鏈需求推升大尺寸鈦材",
+      "航空維修訂單滿載且合約價調漲,熱段備件需求延續"
     ],
     "watch_points": [
-      "Siemens Energy Eyes New Takers for Idle Turbine Capacity as Analysts Back Strong Quarter(AD HOC NEWS)",
-      "GE Aerospace invests in U.S. manufacturing and expands metal 3D printing capacity(3Druck.com)",
-      "長州出島の新工場で協定 三菱重工、三菱造船と県、下関市 1000億円投じ200人新規僱用 ／山口(毎日新聞)"
+      "時碩泰國廠精鑄產線的設備進駐與客戶認證時程",
+      "精剛 6 噸 VAR 的投產時間,以及鈦料交期是否拉長",
+      "GE Aerospace 新廠的產品範圍與供應商需求",
+      "鎳價低迷時,鎳基合金報價是否跟著調整"
     ],
-    "source": "auto"
+    "source": "claude"
   },
   "items": [
     {
@@ -29,15 +30,15 @@
         "西門子能源 (Siemens Energy)"
       ],
       "categories": [
+        "客戶與供應鏈",
         "擴產與投資",
-        "營收與財報",
-        "客戶與供應鏈"
+        "營收與財報"
       ],
       "score": 5.82,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
+      "summary": "西門子能源表示,釋出的燃氣渦輪製造產能會立即轉給其他客戶,顯示渦輪排程仍搶手,熱段鑄件需求可望延續。",
+      "importance": 4,
+      "reason": "鑄件需求:西門子能源渦輪產能迅速轉單",
+      "title_zh": "西門子能源為空出的渦輪產能找新客戶,分析師看好本季表現",
       "snippet_zh": ""
     },
     {
@@ -57,10 +58,10 @@
         "客戶與供應鏈"
       ],
       "score": 5.42,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
+      "summary": "GE Aerospace 投資美國製造並擴充金屬 3D 列印產能;引擎零件產能增加,列印件也可能取代部分複雜鑄件。",
+      "importance": 4,
+      "reason": "技術趨勢:引擎廠擴充金屬列印,部分鑄件恐被取代",
+      "title_zh": "GE Aerospace 投資美國製造,擴充金屬 3D 列印產能",
       "snippet_zh": ""
     },
     {
@@ -75,122 +76,12 @@
         "智伸科 (Global PMX)"
       ],
       "categories": [
-        "擴產與投資",
-        "營收與財報"
+        "營收與財報",
+        "擴產與投資"
       ],
       "score": 5.33,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "c704d030f41303d7",
-      "title": "長州出島の新工場で協定 三菱重工、三菱造船と県、下関市 1000億円投じ200人新規雇用 ／山口",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85WWdtTjdZUS1YVzdSZWV6U0JMYkI3OWlEMDFDZTJMN3hRNi1PWkNMdjVlMHJTczR1X1dHZGUtSmp3OHJrOFBBLXJNSENJVVRVRURxMTBsazY4US1mem50QmY0YjVrNloz?oc=5",
-      "source": "毎日新聞",
-      "published": "2026-12-25T20:09:49+00:00",
-      "snippet": "下関市沖の人工島「長州出島」の産業用地で、三菱重工（東京都千代田区）などが建設予定の新工場について、県と市、同社と傘下の三菱造船は24日、4者で協定を結んだ。造船能力の拡充に向けて約1000億円を投じ、新たに約200人を雇用する予定だ。",
-      "edition": "ja",
-      "entities": [
-        "三菱重工 (Mitsubishi Heavy Industries)"
-      ],
-      "categories": [
-        "擴產與投資",
-        "客戶與供應鏈"
-      ],
-      "score": 5.25,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "3d2d7bf597a4cc47",
-      "title": "下関市「長州出島」に造船新工場建設へ/三菱重工と三菱造船が県、市と協定",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yRXdmeVFfQXpmNkRGMHA2akZjZXo0Uk5EWWZ3cjNwM28ydkY4RHZTWkE4djBkV25DYVVlM1hPbTh0RnVWWG1ZNEFac0ljcmVtYkZvRi1NRGdSUFJyd2tRN1BBM3RMMUd2dUE?oc=5",
-      "source": "山口新聞 電子版",
-      "published": "2026-12-24T21:00:00+00:00",
-      "snippet": "三菱重工業と傘下の三菱造船は２４日、山口県下関市の沖合人工島「長州出島」で計画している船体ブロックの製造工場に関し、山口県や同市と建設に向けた協定を締結した。 新工場は船舶の建造能力拡大や生産性向上が目的。三菱重工業が約３０億円で取得した長州出島の産業振興用地約１４・４ヘクタールに、三菱造船が最新鋭の設備を導入し、船体ブロックの製造工場を建設する。三菱重工業は下関市内に造船所を構えており、工場機能 ...",
-      "edition": "ja",
-      "entities": [
-        "三菱重工 (Mitsubishi Heavy Industries)"
-      ],
-      "categories": [
-        "擴產與投資",
-        "客戶與供應鏈"
-      ],
-      "score": 5.11,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "6ba28743bb2aac26",
-      "title": "三菱重工と三菱造船、山口県および下関市と新工場建設に関する協定を締結",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DMUp1VzhtUjN5SHBwU1E5ZHZqeDRaQlRMak5HeDc4S2l3Tk5OUV94TGxWbHk4SVl4d3ZJWEJmZFc0UXZlQVRDaWxrZWtWLU5teEJ3?oc=5",
-      "source": "Mitsubishi Heavy Industries, Ltd.",
-      "published": "2026-12-24T16:00:00+00:00",
-      "snippet": "東京, 2026年12月24日 - (JCN Newswire) - 三菱重工業株式会社（本社：東京都千代田区、取締役社長CEO：伊藤 栄作、以下、三菱重工）と三菱重工グループの三菱造船株式会社（本社：東京都港区、取締役社長CEO：上田 伸、以下、三菱造船）は24日、山口県および下関市との4者による調印式を山口県庁で行い、下関市長州出島を含む下関地区への新工場建設に関する協定を締結しました。今回の ...",
-      "edition": "ja",
-      "entities": [
-        "三菱重工 (Mitsubishi Heavy Industries)"
-      ],
-      "categories": [
-        "擴產與投資",
-        "客戶與供應鏈"
-      ],
-      "score": 5.08,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "d8285d88c46f045a",
-      "title": "三菱重工、下関に1000億円投じ造船新工場 建造能力2倍へ",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SZ09MdHhHN19xUENIMzRwbU9OczRLOGRZQVFRMkxLYnFPaFRnRWlndm82WVIwUlBESmRuZVhsVzRMa3BEd21xSjVyMUhWSVFsWE0xMU51WjhPUGxBR1hIQV9sZnlRZ2ZKbnh6WFZoY29kWGpx?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-12-24T08:55:00+00:00",
-      "snippet": "",
-      "edition": "ja",
-      "entities": [
-        "三菱重工 (Mitsubishi Heavy Industries)"
-      ],
-      "categories": [
-        "擴產與投資",
-        "客戶與供應鏈"
-      ],
-      "score": 5.04,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "39e1f56d36e0518a",
-      "title": "三菱重工が「長州出島」新工場で山口県や下関市と協定調印",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rUVV4LUMyTzBYSVhOcmI3RDBFTXVNeGJkQ0pjQTVBX3djd2pKUGZha1N6QURsZmloY0c3emFnT1hLd2kwZDMwcWltSlE0enY2d2UyQ21jc01CSkxvOS1F?oc=5",
-      "source": "NHKニュース",
-      "published": "2026-12-24T08:36:00+00:00",
-      "snippet": "三菱重工業とその子会社が造船業の競争力強化などを目的に、山口県下関市にある人工島「長州出島」の土地を取得して、新たな工場を建設することについて、24日、県庁で協定調印式が行われました。",
-      "edition": "ja",
-      "entities": [
-        "三菱重工 (Mitsubishi Heavy Industries)"
-      ],
-      "categories": [
-        "擴產與投資",
-        "客戶與供應鏈"
-      ],
-      "score": 5.04,
-      "summary": "",
-      "importance": 0,
+      "summary": "股市論壇轉貼的大盤與營收整理,提到智伸科營收成長,沒有精鑄相關細節。",
+      "importance": 1,
       "reason": "",
       "title_zh": "",
       "snippet_zh": ""
@@ -211,10 +102,10 @@
         "客戶與供應鏈"
       ],
       "score": 5.04,
-      "summary": "",
-      "importance": 0,
+      "summary": "三菱重工與山口縣、下關市簽約,投資約 1,000 億日圓興建造船船體分段廠,2030 年後陸續啟用,造船能力拉到 2024 年度的 2 倍;與燃氣渦輪及精鑄件無直接關係。",
+      "importance": 2,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "三菱重工在山口縣下關設新廠,造船能力倍增",
       "snippet_zh": ""
     },
     {
@@ -233,54 +124,10 @@
         "客戶與供應鏈"
       ],
       "score": 4.8,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "5f0b02e3a420ba70",
-      "title": "GE Aerospace to invest $350 million in new southwest Ohio facility - JEC - Connecting the World with Composites",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQM2VrUGJCWTdGVXREa3lPY1p6UVpwTGFsb2dTQ0phZHVNNFNHUnFBT3h3RGlyT092eEpTb0l2cFpxTmFMd1hQTWdsaGo3TnRKQTJCT1hxcVlES3c5QjExOTNlMnA3dUc4Tmt6TVNvaWM0N1h6VC1jYUFBYjd3T2UwNnZBQmF1S25oVlhPWHIzbzdkZE5uZDR2bTRsSTJCSm51X3M3dTRQT2JtVUlUT2M1SUVvMEJZQzEzTEVIZnVVQUx4OVdjdml0SXhBaUhHMkwxd09laDI1Z3J5OEdSY1Vob0Y3eUVULWtOU0RtbDFpRkR3S25KbmRZY3ZWOEphUnRReC1Kd0YzdER3MWR4NjQ0RDgxTFEwTlowN2xYNVZwTjdUdw?oc=5",
-      "source": "JEC - Connecting the World with Composites",
-      "published": "2026-12-22T13:20:43+00:00",
-      "snippet": "GE Aerospace, a world leader in aerospace propulsion, services and systems, with an installed base of around 50,000 civil aircraft engines and 30,000 military aircraft engines, announced plans to ...",
-      "edition": "en",
-      "entities": [
-        "GE Aerospace"
-      ],
-      "categories": [
-        "擴產與投資",
-        "客戶與供應鏈"
-      ],
-      "score": 4.78,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "6861bf3fdb75ec18",
-      "title": "GE Aerospace to invest $350M to build new manufacturing facility, add 250 jobs",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa0lnUDI4NlFFRmtzekNXN2J6RXZWV1dwdFN4TVVPdENhQ0cwelpJcUR6WmhaRGhXUjZYNTE2VXBsMTA3U0tGNGc5OXBLbjdsVTJ6allkbmZCUk5ET2tBUkRtZmZZYWxBNHpWODhVNEM2UE8tN2U2a0VfdTZsNm5JZ29TNWNwaUFCQlNYdEhFbEx4Ul84RERUVlhSZmNkN0pYWkpBUlVocVoyUQ?oc=5",
-      "source": "The Business Journals",
-      "published": "2026-12-22T10:45:00+00:00",
-      "snippet": "",
-      "edition": "en",
-      "entities": [
-        "GE Aerospace"
-      ],
-      "categories": [
-        "擴產與投資",
-        "客戶與供應鏈"
-      ],
-      "score": 4.77,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
+      "summary": "GE Aerospace 將投資 3.5 億美元在俄亥俄州 Fayette 郡興建 44.2 萬平方英尺新廠,預計創造約 250 個工作;引擎產能擴充有利鑄件與零件拉貨。",
+      "importance": 4,
+      "reason": "鑄件需求:GE 投資 3.5 億美元擴建引擎新廠",
+      "title_zh": "GE Aerospace 將投資 3.5 億美元在俄亥俄州 Fayette 郡設新廠",
       "snippet_zh": ""
     },
     {
@@ -299,31 +146,10 @@
         "客戶與供應鏈"
       ],
       "score": 4.55,
-      "summary": "",
-      "importance": 0,
+      "summary": "駐龍前三季 EPS 4.78 元,近七成來自處分利益;本業受波音供應瓶頸影響,營益率降至 17%,顯示波音鏈零件拉貨仍不順。",
+      "importance": 3,
       "reason": "",
       "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "cea671ad5e4bbe1d",
-      "title": "应流股份（603308）股东霍山衡邦投资管理有限公司质押1600万股，占总股本2.2%",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa0h1cjlZS3YyWE0tY3d3cHNhWjhQeFg4NzNoa0dORTdycjBjNC13R2o4RlRUVWJvREFYZGgtdEpBalNrVHFSSXk3cUhsS3RuZ1g4VEZmSmtRNWsxNlcyWmFQU0lYa28yTnhKVDhoWnA4dk1JWkRoY3UzdWtRc25DSjR6ZmR4czRI?oc=5",
-      "source": "搜狐网",
-      "published": "2026-12-25T16:19:25+00:00",
-      "snippet": "",
-      "edition": "zh-CN",
-      "entities": [
-        "應流股份 (Yingliu)"
-      ],
-      "categories": [
-        "擴產與投資"
-      ],
-      "score": 4.23,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "應流股份（603308）股東霍山衡邦投資管理有限公司質押1600萬股，佔總股本2.2%",
       "snippet_zh": ""
     },
     {
@@ -338,35 +164,15 @@
         "Carpenter Technology"
       ],
       "categories": [
+        "營收與財報",
         "原物料與價格",
         "技術與新產品"
       ],
       "score": 4.22,
-      "summary": "",
-      "importance": 0,
+      "summary": "股票評等網站的 Carpenter Technology 股價預測頁,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "ab8ab3718c0edf12",
-      "title": "应流股份股东衡邦投资质押500万股并解押200万股、延期购回1100万股",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLWJpTEJya0tEY012ZFhaWDlJZ05GQUUxNEFORzdHVkc4OWJ0NVhSaTZkRDZ4Q25CbE5ZLTBnc2M0bHVIWC1mNkhLdFBlekQzcnpxeVBRLW90TGV6RUJBTzlHNWxlZHRtdjdENXNpYUdrd2RNOWlwM05MaUlPSEswbUgwMUt0N01hdWloMQ?oc=5",
-      "source": "搜狐网",
-      "published": "2026-12-25T07:59:00+00:00",
-      "snippet": "",
-      "edition": "zh-CN",
-      "entities": [
-        "應流股份 (Yingliu)"
-      ],
-      "categories": [
-        "擴產與投資"
-      ],
-      "score": 4.18,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "應流股份股東衡邦投資質押500萬股並解押200萬股、延期購回1100萬股",
+      "title_zh": "Carpenter Technology 股價預測:該買進 CRS 嗎?",
       "snippet_zh": ""
     },
     {
@@ -381,13 +187,14 @@
         "三菱重工 (Mitsubishi Heavy Industries)"
       ],
       "categories": [
+        "併購與合作",
         "擴產與投資"
       ],
       "score": 3.86,
-      "summary": "",
-      "importance": 0,
+      "summary": "印度 L&T 以 66.2 億盧比買下與三菱電力合資公司的股權,麥格理認為完全持股可加快火力發電設備擴產;對渦輪鑄件的實際影響仍待觀察。",
+      "importance": 3,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "L&T 買下三菱電力合資公司股權獲麥格理看好,66.2 億盧比交易有望加速擴產",
       "snippet_zh": ""
     },
     {
@@ -402,11 +209,12 @@
         "雷虎科技 (Thunder Tiger)"
       ],
       "categories": [
+        "營收與財報",
         "擴產與投資"
       ],
       "score": 3.84,
-      "summary": "",
-      "importance": 0,
+      "summary": "股市論壇轉述雷虎產能滿載,管理層看好全年成長 50% 的目標;與精鑄件的直接關聯有限。",
+      "importance": 2,
       "reason": "",
       "title_zh": "",
       "snippet_zh": ""
@@ -423,12 +231,13 @@
         "精剛精密 (S-Tech)"
       ],
       "categories": [
+        "擴產與投資",
         "客戶與供應鏈"
       ],
       "score": 3.83,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
+      "summary": "精剛訂單能見度到 2027 年第 3 季,鈦合金 VAR 產線滿載並規劃增設一台 6 噸 VAR;燃氣渦輪與航太用特殊合金供應偏緊,精鑄廠買料要提早排程。",
+      "importance": 4,
+      "reason": "鑄件供給:精剛鈦合金滿載,擬增 6 噸 VAR",
       "title_zh": "",
       "snippet_zh": "凱基投顧整理特殊合金廠精剛(1584)法說會之重點摘要：目前訂單能見度至2027第三季，2027年接單有機會逾2,600噸，以油氣、能源、生醫及半導體為成長主軸。鈦合金VAR產線稼動率已達滿載。因應大尺寸鈦材及非紅供應鏈需求，公司規劃新增一臺6噸VAR設備，投產細節尚未揭露。公司持續佈局高附加價值應用。能源業務將深化燃氣渦輪材料供應、中長期佈局SMR/MMR核能材料；航太則推進認證與板材擴產，目標2030年切入Boeing材料供應體系。公司將鞏固油氣業務，拓展能源、生醫及半導體應用，並佈局航太市場；後續關注商機轉單、擴產及客戶認證進展。 最新營運展望正向，2026年前三季營收達16.06億元、每股盈餘0.39元，外銷佔比高達82%，其中歐洲與印度分別佔31%及26%，產品以鈦合金（47%）與鎳基合金（34%）為主。目前公司訂單能見度已延伸至2027年第三季，全年接單量有機會突破2,600噸。由於鈦合金真空電弧重熔（VAR）產線稼動率已達滿載，因應大尺寸鈦材與非紅供應鏈轉單需求，精剛規劃新增一臺6噸VAR設備並擴充板材產能，中長期亦不排除投資電子束設備以強化鈦料回收純化。 產線爆滿！"
     },
@@ -444,11 +253,12 @@
         "奇鋐 (AVC)"
       ],
       "categories": [
+        "營收與財報",
         "客戶與供應鏈"
       ],
       "score": 3.75,
-      "summary": "",
-      "importance": 0,
+      "summary": "台股盤中重挫,AI 供應鏈賣壓沉重,台達電與奇鋐逼近跌停,屬行情消息。",
+      "importance": 1,
       "reason": "",
       "title_zh": "臺股盤中重挫近2,000點！臺達電、奇鋐逼近跌停 AI供應鏈賣壓沉重",
       "snippet_zh": ""
@@ -468,10 +278,10 @@
         "營收與財報"
       ],
       "score": 3.63,
-      "summary": "",
-      "importance": 0,
+      "summary": "日本財經網站的日本鑄造財務資料頁,沒有新消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "日本鑄造(5609)業績與財務資料",
       "snippet_zh": ""
     },
     {
@@ -486,11 +296,12 @@
         "長榮航太 (EGAT)"
       ],
       "categories": [
+        "營收與財報",
         "擴產與投資"
       ],
       "score": 3.58,
-      "summary": "",
-      "importance": 0,
+      "summary": "中東情勢帶動航運股上漲,長榮航太同步走揚,屬股市行情。",
+      "importance": 1,
       "reason": "",
       "title_zh": "中東再升溫！航運股點火撐臺股 長榮航太、新興上漲逾8％ | 股匯投資 | 財經",
       "snippet_zh": "臺股今（21）日出現強勢反彈，10時來到38879點，站回39K線，持續搶攻4萬點大關。目前最強拉抬力道來自航運股，其中長榮航太（2645）、新興（2605）均上漲逾8%；長榮航（2618）上漲7.9%、萬海（2615）漲6%，推測與伊拉克油輪遭無人機攻擊連動。 我是廣告 請繼續往下閱讀 據外媒報導，伊拉克領海內2艘油輪遭無人機襲擊，令外界對中東地區航運安全的憂慮持續升溫。 另外，科技類股也出現上 ..."
@@ -510,10 +321,10 @@
         "營收與財報"
       ],
       "score": 3.57,
-      "summary": "",
-      "importance": 0,
+      "summary": "Howmet 2026 會計年度第 2 季法說會逐字稿頁面,標題未提供新數字。",
+      "importance": 2,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "Howmet Aerospace 2026 會計年度第 2 季法說會逐字稿",
       "snippet_zh": ""
     },
     {
@@ -531,30 +342,9 @@
         "客戶與供應鏈"
       ],
       "score": 3.57,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "2b621e98b09186c6",
-      "title": "RTX普惠攬下1,380萬美元空軍訂單 供應F?15／F?16渦輪葉片續保戰力",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUp1dEI0SDhTYmJqS09EN0ZnSDZPTHNDUkhXZjF0VkNWcFEwVXRwVUZXTktSOUtkaG1aY3lHWklQanB4eURsb3RGcjB2aEhyUS1TWUNHc3pzRFcwUEZTRGFQLWhtUEFnN19fUTE5U3pGYUtXUHkxbGRzZWEwc0Qxa3dRbGl5MS1oeDFJZ3R3?oc=5",
-      "source": "CMoney投資網誌",
-      "published": "2026-12-24T12:04:27+00:00",
-      "snippet": "",
-      "edition": "zh-TW",
-      "entities": [
-        "RTX / Pratt & Whitney"
-      ],
-      "categories": [
-        "客戶與供應鏈"
-      ],
-      "score": 3.56,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
+      "summary": "普惠獲美國空軍 1,380 萬美元訂單,供應 F-15 與 F-16 戰機引擎葉片;軍機維修備料持續帶動熱段葉片需求。",
+      "importance": 4,
+      "reason": "鑄件需求:F-15、F-16 引擎葉片獲空軍採購",
       "title_zh": "",
       "snippet_zh": ""
     },
@@ -570,74 +360,12 @@
         "雷虎科技 (Thunder Tiger)"
       ],
       "categories": [
+        "營收與財報",
         "客戶與供應鏈"
       ],
       "score": 3.54,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "e6d0e50f4fe81bb5",
-      "title": "日本製鉄、山口製鉄所で新スラブ連続鋳造設備が稼働 - 約380億円を投資",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtNmUzMjJpM0EwcDMzTUhwdVBJV0ZRM1VieTktZ3VSNzByaGR1Zkwtdmo1a0x4VGkwd0V6aDVQaGJ1bW92dVhXX0R3cmZJSWhUOWtoWmJUVlR6ZHFwYXptM3FPbmtuRnRM?oc=5",
-      "source": "マイナビニュース",
-      "published": "2026-12-24T07:26:15+00:00",
-      "snippet": "ステンレス鋼は耐食性や耐熱性に優れ、近年ではインフラの長寿命化や維持管理の負担軽減を図る社会インフラ分野のほか、脱炭素社会の実現に向けたLNGや原子力、水素、アンモニアなどの新エネルギー分野にも用途が広がっている。 こうした背景から、極厚・大単重のステンレス厚板や、耐食性・耐熱性に優れた高合金などの需要が高まっているという。 光5CCは、世界最大級のスラブサイズに対応した垂直型の連続鋳造設備。20 ...",
-      "edition": "ja",
-      "entities": [
-        "產業綜合:ロストワックス精密鋳造"
-      ],
-      "categories": [
-        "擴產與投資"
-      ],
-      "score": 3.53,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "6a2c3c32b6a0d552",
-      "title": "AI電力與航太雙引擎驅動 精剛鈦合金稼動率破百、訂單看至3Q27",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YcW5fZlk1MlROTTdFbkNHdHZxQVI3WEFwaGdMQXhLa3RSWHR5T1F3YnRNWEFqWm1XczRCZTJ5MGZuUTZBVjdGNzVEbHU?oc=5",
-      "source": "聚財網",
-      "published": "2026-12-24T01:31:22+00:00",
-      "snippet": "精剛12月23日舉行線上法說會，總經理薄慧雲表示，AI資料中心用電需求大增，加上西方航太供應鏈加速去俄化、去中化，帶動鈦合金與鎳基超合金需求。目前鈦合金真空電弧重熔（VAR）產線稼動率已超過100%，訂單能見度達2027年第3季，並規劃增設一台6噸VAR設 ...",
-      "edition": "zh-TW",
-      "entities": [
-        "精剛精密 (S-Tech)"
-      ],
-      "categories": [
-        "客戶與供應鏈"
-      ],
-      "score": 3.5,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": "精剛12月23日舉行線上法說會，總經理薄慧雲表示，AI資料中心用電需求大增，加上西方航太供應鏈加速去俄化、去中化，帶動鈦合金與鎳基超合金需求。目前鈦合金真空電弧重熔（VAR）產線稼動率已超過100%，訂單能見度達2027年第3季，並規劃增設一臺6噸VAR設 ..."
-    },
-    {
-      "id": "ab3f6b2257b22837",
-      "title": "S-Tech Corp Earnings Call — December 23, 2026",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORFY0SU9nNFBOUDBSV21iQ2pET01yUllMU2NZbzlVTUhNZUt6c0JiTWVyV1NDNnZXRkxRLW8wSDlrcVhpbTJYVlhiR3FWQWU4akthdktYRzRhTy1ncUoxWGVheWJkWGsxMDdzVFpkdWN0dzh4X3BRMWtCNFMycDdvVw?oc=5",
-      "source": "finance.biggo.com",
-      "published": "2026-12-23T18:16:35+00:00",
-      "snippet": "",
-      "edition": "zh-TW",
-      "entities": [
-        "精剛精密 (S-Tech)"
-      ],
-      "categories": [
-        "營收與財報"
-      ],
-      "score": 3.46,
-      "summary": "",
-      "importance": 0,
+      "summary": "股市論壇轉貼法人看好無人載具供應鏈的報導,與精鑄件關聯薄弱。",
+      "importance": 1,
       "reason": "",
       "title_zh": "",
       "snippet_zh": ""
@@ -654,13 +382,14 @@
         "ATI (Allegheny Technologies)"
       ],
       "categories": [
+        "營收與財報",
         "原物料與價格"
       ],
       "score": 3.42,
-      "summary": "",
-      "importance": 0,
+      "summary": "股票評等網站的 ATI 股價預測頁,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "ATI 股價預測:該買進嗎?",
       "snippet_zh": ""
     },
     {
@@ -675,13 +404,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "原物料與價格"
       ],
       "score": 3.41,
-      "summary": "",
-      "importance": 0,
+      "summary": "Howmet 股價行情頁,沒有新聞內容。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "Howmet Aerospace(HWM)即時股價與新聞",
       "snippet_zh": ""
     },
     {
@@ -696,34 +426,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "原物料與價格"
       ],
       "score": 3.41,
-      "summary": "",
-      "importance": 0,
+      "summary": "Howmet 代幣化股票的價格預測頁,與精鑄營運無關。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "e91663113bbe9b24",
-      "title": "【精剛FY2026 Q3 法說會】印度市場佔比飆升至26%，在手訂單直達2027年第三季，鈦合金VAR產線滿載破百",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LekdRbXowNVFPNk5YSXloV3dvVnplQThYTUwybGJubnpPMWFTNU4tQnBJUXNZNUwtVDhvV2dESjA0czllRGpOVXlDdElicUhJc1loYUZIRHNyN1cxd0RXNkUwR1F5dw?oc=5",
-      "source": "BigGo 財經",
-      "published": "2026-12-23T10:14:00+00:00",
-      "snippet": "",
-      "edition": "zh-TW",
-      "entities": [
-        "精剛精密 (S-Tech)"
-      ],
-      "categories": [
-        "客戶與供應鏈"
-      ],
-      "score": 3.41,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
+      "title_zh": "Howmet Aerospace 代幣化股票(RHWM)2026–2030 年價格預測",
       "snippet_zh": ""
     },
     {
@@ -738,13 +448,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "原物料與價格"
       ],
       "score": 3.4,
-      "summary": "",
-      "importance": 0,
+      "summary": "Howmet 股價報價頁,沒有新聞內容。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "Howmet Aerospace(HWM)股價、報價與新聞",
       "snippet_zh": ""
     },
     {
@@ -759,12 +470,13 @@
         "精剛精密 (S-Tech)"
       ],
       "categories": [
+        "擴產與投資",
         "客戶與供應鏈"
       ],
       "score": 3.39,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
+      "summary": "精剛為承接非紅供應鏈的大尺寸鈦材需求,除增設 6 噸 VAR,也規劃投資 E-Beam 產線處理增加的下腳料,預估兩至三年後推動;有助鈦料在地供應與回收。",
+      "importance": 4,
+      "reason": "原料成本:精剛擴鈦熔煉並規劃 E-Beam 回收",
       "title_zh": "",
       "snippet_zh": "精剛下午舉行法說會，為因應大尺寸鈦合金材料需求，以及非紅供應鏈重組帶來的訂單機會，精剛規劃再投資一臺6噸VAR設備，希望藉由擴充熔煉能力，滿足國際客戶對大型鈦合金材料的需求，尤其目前全球鈦材供應鏈面臨供應缺口，非紅供應鏈已積極爭取中；未來鈦合金產能擴大後，生產過程產生的下腳料也會增加，因此規劃投資E-Beam產線，預估約兩至三年後推動。"
     },
@@ -780,34 +492,14 @@
         "Carpenter Technology"
       ],
       "categories": [
+        "營收與財報",
         "技術與新產品"
       ],
       "score": 3.38,
-      "summary": "",
-      "importance": 0,
+      "summary": "Carpenter Technology 2026 會計年度營業現金流年增 37.4%,2027 年第 1 季延續成長;特殊合金大廠財務穩健,有餘力支應投資。",
+      "importance": 2,
       "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "81bf9ca70f7cb2ba",
-      "title": "山口県で新スラブ連続鋳造設備が商業運転開始、投資額は380億円：工場ニュース",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzTWU0VXVaU3pONXFMQVRRTEpqN25uVVRHaDlsOWNkMndfbkFXMkVaM1dGX214b2JScFo2NzN4aGxlYlV6eDRSUDRVU3dDTnVuZzVuYmhaOXBrR051S3dYVEZNX2FnWUNfQ2ZKRU5obw?oc=5",
-      "source": "MONOist",
-      "published": "2026-12-23T05:00:00+00:00",
-      "snippet": "日本製鉄は2026年12月21日、山口製鉄所（山口県光市）において、2023年から建設を進めてきた新スラブ連続鋳造設備（以下、光5CC）が完成し、同日に商業運転を開始したと発表した。",
-      "edition": "ja",
-      "entities": [
-        "產業綜合:ロストワックス精密鋳造"
-      ],
-      "categories": [
-        "擴產與投資"
-      ],
-      "score": 3.38,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
+      "title_zh": "Carpenter Technology 穩健的資產負債表能否推動成長?",
       "snippet_zh": ""
     },
     {
@@ -822,13 +514,14 @@
         "PTC Industries"
       ],
       "categories": [
+        "營收與財報",
         "原物料與價格"
       ],
       "score": 3.34,
-      "summary": "",
-      "importance": 0,
+      "summary": "印度 PTC Industries 股價行情頁,沒有新聞內容。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "PTC Industries 即時股價與走勢",
       "snippet_zh": ""
     },
     {
@@ -843,98 +536,15 @@
         "Carpenter Technology"
       ],
       "categories": [
+        "營收與財報",
         "技術與新產品"
       ],
       "score": 3.29,
-      "summary": "",
+      "summary": "這是 2021 年 2 月的舊聞:Carpenter Technology 的股價預測頁。",
       "importance": 1,
       "reason": "",
       "rerun_of": "2021-02-20 Yahoo Finance",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "3255526429f71b63",
-      "title": "PTC Industries surges on bagging titanium alloy bars, billets order from HAL",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVVZOMm5iZC1PSm1JdTlReVdLZV9ZR0o4WWo0dGxJaWQ0R2ZkRnB1T1F5X3d1RFJETVppVnVmSzIzbDJEUEdmb1dDcFpCdHU0RnRFd2JFdS05WUFrenVENkxmZXBVSFBCbVJXY1AzTlU4VFBVVWFKanJESUM1dDB5S255QUxReEhyZ01ZYVRBVUZqeEpHZE9iTk4wREtQR2Z0VVBv?oc=5",
-      "source": "Udaipur Kiran",
-      "published": "2026-12-22T06:53:38+00:00",
-      "snippet": "AI-generated illustrative image Mumbai, December 22 (Udaipur Kiran): PTC Industries is currently trading at Rs. 27247.20, up by 925.45 points or 3.52% from its previous closing of Rs. 26321.75 on the ...",
-      "edition": "en",
-      "entities": [
-        "PTC Industries"
-      ],
-      "categories": [
-        "客戶與供應鏈"
-      ],
-      "score": 3.24,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "fe11b4452e3d4793",
-      "title": "India's PTC Industries rises; Goldman Sachs retains 'buy' after order from HAL",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU2hTb2hhcmt2VFpCcjlieGxfR0dRSkNMU25OSGNNRWtHRUQ5YTFObnZKYlhlaGJPblJ3Z215RlNkT1FjV0FVc0UzYUg0bUdJMHdvSWJBYWNVTTlJR1hteWRKLW56Qk1VTnUtZU9MaHEtWEpkVUFDTWNIdFdpeFlxTU9RWllpaEhCMXBINFJ4Qk1aZkNFcl9Kc0ZRZDZ4TzlGZ2ttUFhFTU54TC0tRW9JNVZsanZka2tLU1pQdHhNeUdHZWNqbEp6cTdhNWx1elhZYUpoVGpWM1pOUzdtZFE?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-22T05:42:00+00:00",
-      "snippet": "",
-      "edition": "en",
-      "entities": [
-        "PTC Industries"
-      ],
-      "categories": [
-        "客戶與供應鏈"
-      ],
-      "score": 3.24,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "d5540717148a923d",
-      "title": "PTC Industries Secures HAL Order for Aerospace-Grade Titanium Alloys",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSURjMFpWeWtpLU9pMkRfX3JmUzhmb2x4TGY4ZWZDRXA0UkVwSnVnOVNJWUl1VzBiRVVycmc5TTdYV19hSUlVdUk0dXJxbnI2VG1kcG9kbnJaTEtmN2FXbFlId016bVJ5VHpHWGpYNmRlLS1tX0pjZjZ2TGtBdlVWRElCOWFxeUNzc1h4ZDdQcThpUXppZ2l4TmFxWkktaDAxRnRTUg?oc=5",
-      "source": "Machine Maker",
-      "published": "2026-12-22T02:56:48+00:00",
-      "snippet": "",
-      "edition": "en",
-      "entities": [
-        "PTC Industries"
-      ],
-      "categories": [
-        "客戶與供應鏈"
-      ],
-      "score": 3.22,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "785fb3bf7e017f0c",
-      "title": "Howmet Aerospace Tokenized Stock (Reality) (RHWM) Price, MarketCap, Charts and Fundamentals Info",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2eU9XZ1J2ODFyZHpoaElYal8tdDZ4ZHh2VXZhNUNBMG1Ba1VwZkxmREp4TzlSVC1VMkY4LVBGWkozeHgtMVdGaGF5T2daVGlIR2lweG1pUmc4NDBlX2NiRFBtdw?oc=5",
-      "source": "BeInCrypto",
-      "published": "2026-12-23T08:00:00+00:00",
-      "snippet": "",
-      "edition": "en",
-      "entities": [
-        "Howmet Aerospace"
-      ],
-      "categories": [
-        "原物料與價格"
-      ],
-      "score": 3.19,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
+      "title_zh": "Carpenter Technology(CRS)股價預測",
       "snippet_zh": ""
     },
     {
@@ -952,52 +562,10 @@
         "客戶與供應鏈"
       ],
       "score": 3.09,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "cbf5e96e44ca4266",
-      "title": "PTC Industries wins HAL titanium order, pending qualification",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmZ1REhLQjU0WHVNNkx5U0lqejhwdTZGSzNGbURBQ3lhVUNETXhZdlltNk5SS3VqWERReEJITF93bkZoLVZqaXFTV01wNWlQX29tcWdfMmJWMDVtbjQ1MVpBZExFVnhjQjZ4bFczcFdaaG1aQmNYaFZRZzJDbndIQzlETmY3OVBSUjA0SWRmWGdHTk1WeHVncA?oc=5",
-      "source": "Multibagg AI",
-      "published": "2026-12-21T04:15:09+00:00",
-      "snippet": "",
-      "edition": "en",
-      "entities": [
-        "PTC Industries"
-      ],
-      "categories": [
-        "客戶與供應鏈"
-      ],
-      "score": 3.09,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "d6b2ac820633967d",
-      "title": "PTC Industries Receives HAL Order for Titanium Alloy Supply",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU2hGZmQ1TEE4aElPcHFIX2dOWWYxZkRLMlZLZGdxam1saWwxdHd0NFpjX3pGczB3cm1qeXo5Q18xLVhnQ2otbTQ4Wk1RR05wSG5pbFpsLUdEQ3Z4eUpITnF6SXdPRWVVN1NiVG9CTy04LUlpWTR5b2NkSVNKMFZOdA?oc=5",
-      "source": "Multibagg AI",
-      "published": "2026-12-21T04:14:37+00:00",
-      "snippet": "",
-      "edition": "en",
-      "entities": [
-        "PTC Industries"
-      ],
-      "categories": [
-        "客戶與供應鏈"
-      ],
-      "score": 3.09,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
+      "summary": "印度 PTC Industries 取得 HAL 航太級鈦合金材料訂單,另有報導指出仍待資格認證;印度航太鈦材在地化,將多一個競爭者。",
+      "importance": 4,
+      "reason": "競爭格局:印度 PTC 切入 HAL 航太鈦材供應",
+      "title_zh": "PTC Industries 取得 HAL 航太級鈦合金材料訂單",
       "snippet_zh": ""
     },
     {
@@ -1012,13 +580,14 @@
         "PTC Industries"
       ],
       "categories": [
+        "營收與財報",
         "原物料與價格"
       ],
       "score": 3.06,
-      "summary": "",
-      "importance": 0,
+      "summary": "印度媒體比較 Azad、MTAR、PTC Industries 等國防股的投資看法,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "Azad、MTAR、PTC Industries、Raymond 哪檔國防股最值得買?專家看法",
       "snippet_zh": ""
     },
     {
@@ -1033,13 +602,14 @@
         "Doncasters"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.98,
-      "summary": "",
-      "importance": 0,
+      "summary": "Doncasters 母公司 DPC Holdings 的股票分析頁,沒有新消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "DPC Holdings(NYSE:DPC)股票分析",
       "snippet_zh": ""
     },
     {
@@ -1054,11 +624,12 @@
         "鋼研高納 (Gaona)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.92,
-      "summary": "",
-      "importance": 0,
+      "summary": "鋼研高納 12 月 17 日股價微漲 0.08%,屬行情資訊。",
+      "importance": 1,
       "reason": "",
       "title_zh": "12月17日，鋼研高納上漲0.08%，解碼當前機構狀態",
       "snippet_zh": ""
@@ -1075,11 +646,12 @@
         "應流股份 (Yingliu)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.9,
-      "summary": "",
-      "importance": 0,
+      "summary": "應流股份公布 2026 年第二次臨時股東會資料,標題未說明議案內容。",
+      "importance": 2,
       "reason": "",
       "title_zh": "應流股份：應流股份2026年第二次臨時股東會會議資料",
       "snippet_zh": ""
@@ -1099,31 +671,10 @@
         "原物料與價格"
       ],
       "score": 2.85,
-      "summary": "",
-      "importance": 0,
+      "summary": "SMM 週評指出年末鈷市成交清淡,鈷價弱勢整理,等待買方補庫;鈷基合金與人工關節鑄件的原料成本短期壓力有限。",
+      "importance": 3,
       "reason": "",
       "title_zh": "【SMM分析】鈷市場周評：年末成交進入真空期 鈷價弱勢整理等待補庫重啟",
-      "snippet_zh": ""
-    },
-    {
-      "id": "8c3898a7df13e1fb",
-      "title": "長榮航太線上學習系統異常存取 哪些資料已列入調查？",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LbENwdHkwcTYzU1FnRWM2b2VuNXZUS00ydWZQX2JKS0ZtSWlmaHVYVEYtZkdrdEwzZlN3WUFEay01V29TY2xqVTlVeDk3VXNHS3FodENCSUtQUkNFVnc?oc=5",
-      "source": "鉅聞天下",
-      "published": "2026-12-26T10:00:00+00:00",
-      "snippet": "（記者賴麟昀／綜合報導）長榮航太12月24日晚間在公開資訊觀測站公告，發現公司線上學習系統遭異常存取，初步調查涉及員工姓名及公務聯繫資訊。公司已隔離系統並暫停服務，員工訓練改走替代程序，影響範圍仍在查。公告尚未列出受影響人數、涉及的期間或資料是否遭複製。正在等課程通知的員工，可以先依原有公司管道核對 ...",
-      "edition": "zh-TW",
-      "entities": [
-        "長榮航太 (EGAT)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.83,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
       "snippet_zh": ""
     },
     {
@@ -1138,13 +689,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.83,
-      "summary": "",
-      "importance": 0,
+      "summary": "STOXX 定期調整 12 月 21 日生效,影響 Howmet 所屬的多檔因子指數,與營運無關。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "STOXX 12 月 21 日調整指數成分,涉及 Howmet Aerospace",
       "snippet_zh": ""
     },
     {
@@ -1159,11 +711,12 @@
         "應流股份 (Yingliu)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.73,
-      "summary": "",
-      "importance": 0,
+      "summary": "應流股份公告股東部分持股質押、解除質押與延期購回,屬股東資金安排,未涉及葉片或鑄件營運。",
+      "importance": 2,
       "reason": "",
       "title_zh": "應流股份:應流股份關於股東部分股份質押、解除質押及質押延期購回的公告",
       "snippet_zh": ""
@@ -1180,34 +733,14 @@
         "ATI (Allegheny Technologies)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.68,
-      "summary": "",
-      "importance": 0,
+      "summary": "基金持有 ATI 股份的歷史資料頁,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "c45506387be6290d",
-      "title": "長榮航太線上學習系統發生資安事件！涉及員工姓名、公務聯繫資訊 已暫停服務",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpdWtZekZiaFdjUVVac05MdDl1NGxFSUtLR3hlNEJELTdpY3c4YW95QzRuUmRXV0psQS1pQjBjZTV1V3FaRUhSRXZ4Ry1KQQ?oc=5",
-      "source": "屏東小鎮資訊",
-      "published": "2026-12-25T07:05:00+00:00",
-      "snippet": ",長榮航太昨（24）日晚間透過公開資訊觀測站發布重大訊息，證實公司線上學習系統發生異常存取，初步調查涉及員工姓名及公務聯繫資訊，目前已隔離受影響的系統並暫停服務，改採其他方式進行員工訓練，事件影響範圍仍在 ...",
-      "edition": "zh-TW",
-      "entities": [
-        "長榮航太 (EGAT)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.67,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
+      "title_zh": "Allspring 大型成長基金持有 ATI 股份紀錄",
       "snippet_zh": ""
     },
     {
@@ -1222,11 +755,12 @@
         "長榮航太 (EGAT)"
       ],
       "categories": [
+        "客戶與供應鏈",
         "產業動態"
       ],
       "score": 2.64,
-      "summary": "",
-      "importance": 0,
+      "summary": "長榮航太公告線上學習系統遭異常存取,涉及員工姓名與公務聯繫資訊,初步評估對財務與業務無影響。",
+      "importance": 2,
       "reason": "",
       "title_zh": "臺灣長榮航太學習系統遭異常存取 涉員工姓名",
       "snippet_zh": "臺灣長榮航太（2645）12月24日晚8時58分發布重大訊息，證實公司線上學習系統遭異常存取，初步調查涉及員工姓名及公務聯繫資訊，受影響系統已暫停服務並改用替代程序維持相關訓練，公司初步評估事件對財務及業務無影響，員工要提防冒充公司通知的釣魚訊息，受影響人數仍待確認。 長榮航太在公開資訊觀測站重大訊息中列明事實發生日為12月24日，發生緣由是公司發現線上學習系統遭異常存取。經初步調查，涉及資料包含 ..."
@@ -1243,11 +777,12 @@
         "萬澤股份 (Wedge)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.62,
-      "summary": "",
-      "importance": 0,
+      "summary": "萬澤股份公告與子公司互相提供擔保的進展,屬資金調度,未提到葉片產能變化。",
+      "importance": 2,
       "reason": "",
       "title_zh": "[擔保]萬澤股份(000534):萬澤股份關於下屬子公司為公司提供擔保及公司為下屬子公司提供擔保的進展公告",
       "snippet_zh": ""
@@ -1264,13 +799,14 @@
         "PCC (Precision Castparts)"
       ],
       "categories": [
+        "客戶與供應鏈",
         "產業動態"
       ],
       "score": 2.62,
-      "summary": "",
-      "importance": 0,
+      "summary": "PCC 在奧勒岡州 Milwaukie 據點招募多個製造職缺,顯示仍有人力需求,但規模不明。",
+      "importance": 2,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "PCC 奧勒岡州 Milwaukie 據點招募多個製造職缺",
       "snippet_zh": ""
     },
     {
@@ -1285,55 +821,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.57,
-      "summary": "",
-      "importance": 0,
+      "summary": "投資網站討論航太需求強勁是否改變 Howmet 的投資論點,沒有新的產能或訂單資訊。",
+      "importance": 2,
       "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "67a2976affec3dca",
-      "title": "長榮航太 本公司線上學習系統發生資安事件",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12SHVaS19yNzN4WlBUOUhZeWVxa3ptT01BTzlubERDWXBKc1FjLXpQakxTNS02cE5qXzNPUE1IVDZnc1VxbHFjZ1VEQ2Vwc0tQNG9zcW1kaHQ?oc=5",
-      "source": "CMoney",
-      "published": "2026-12-24T13:43:10+00:00",
-      "snippet": "",
-      "edition": "zh-TW",
-      "entities": [
-        "長榮航太 (EGAT)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.57,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "288f6b6c593d9404",
-      "title": "駐龍 2026-12-24 法說會",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOWtYZzBwcnNUWkZ6T0hLRXZ1RFFoNzRQVlphUmFWdDE2S3lFTkhGdGtHV1l6UFczbnhFdDN1M2w5TTRMcXJMQllOOE9BNmFFSkh4NVNnbUFGNmdNVDM0NnNESDBQVW5LWlA5clE4amdlOXU4NHg5TkppUnNUYUNrbEVXLTk?oc=5",
-      "source": "BigGo 財經",
-      "published": "2026-12-24T12:22:53+00:00",
-      "snippet": "",
-      "edition": "zh-TW",
-      "entities": [
-        "駐龍精密 (Drewloong)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.56,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
+      "title_zh": "航太需求強勁是否改變 Howmet 的看多理由?",
       "snippet_zh": ""
     },
     {
@@ -1348,13 +843,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.56,
-      "summary": "",
-      "importance": 0,
+      "summary": "Howmet 單日獲 ETF 淨買入 6,810 萬美元,屬資金流動資訊。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "Howmet Aerospace 週二獲 ETF 淨買入 6,810 萬美元",
       "snippet_zh": ""
     },
     {
@@ -1369,13 +865,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.56,
-      "summary": "",
-      "importance": 0,
+      "summary": "文章比較 Howmet 與 RTX 的長期股票報酬,沒有新的營運消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "Howmet 做對了什麼,而 RTX 沒有?",
       "snippet_zh": ""
     },
     {
@@ -1390,13 +887,14 @@
         "Doncasters"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.55,
-      "summary": "",
-      "importance": 0,
+      "summary": "DPC Holdings 內部人買進約 7,580 萬美元股票,屬持股變動。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "DPC Holdings 內部人買進 7,580 萬美元股票",
       "snippet_zh": ""
     },
     {
@@ -1414,8 +912,8 @@
         "原物料與價格"
       ],
       "score": 2.55,
-      "summary": "",
-      "importance": 0,
+      "summary": "鎳價低迷下,住友金屬礦山的菲律賓舊廠將停產,並擬買下另一廠全部股權;鎳中間料供應正在整併,可留意對鎳基合金成本的影響。",
+      "importance": 3,
       "reason": "",
       "title_zh": "",
       "snippet_zh": ""
@@ -1432,13 +930,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.54,
-      "summary": "",
-      "importance": 0,
+      "summary": "股票網站的 Howmet 競爭同業比較頁,沒有新消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "2026 年 Howmet Aerospace 主要競爭對手",
       "snippet_zh": ""
     },
     {
@@ -1453,11 +952,12 @@
         "鋼研高納 (Gaona)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.54,
-      "summary": "",
-      "importance": 0,
+      "summary": "鋼研高納公告 12 月 25 日召開臨時股東會,未說明營運變化。",
+      "importance": 1,
       "reason": "",
       "title_zh": "鋼研高納：將於2026年12月25日召開2026年第三次臨時股東大會",
       "snippet_zh": ""
@@ -1477,8 +977,8 @@
         "原物料與價格"
       ],
       "score": 2.52,
-      "summary": "",
-      "importance": 0,
+      "summary": "力勤資源股價上漲,市場認為印尼政策支撐鎳價,產業經營可望改善;屬市場看法,尚無價格數據。",
+      "importance": 2,
       "reason": "",
       "title_zh": "港股異動| 力勤資源(02245)盤中漲近5% 近日控股股東完成增持H股印尼託底鎳價行業有望迎經營改善拐點",
       "snippet_zh": ""
@@ -1495,11 +995,12 @@
         "長榮航太 (EGAT)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.5,
-      "summary": "",
-      "importance": 0,
+      "summary": "軍用無人機類股修正,雷虎與長榮航太股價承壓,屬行情消息。",
+      "importance": 1,
       "reason": "",
       "title_zh": "",
       "snippet_zh": ""
@@ -1516,13 +1017,14 @@
         "ATI (Allegheny Technologies)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.5,
-      "summary": "",
-      "importance": 0,
+      "summary": "ATI 股價預測頁,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "ATI 股價預測",
       "snippet_zh": ""
     },
     {
@@ -1537,10 +1039,11 @@
         "時碩工業/天陽航太 (Global Tek)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.48,
-      "summary": "",
+      "summary": "這是 2022 年 1 月的舊聞:時碩工業的股市討論頁。",
       "importance": 1,
       "reason": "",
       "rerun_of": "2022-01-07 CMoney",
@@ -1559,56 +1062,15 @@
         "長榮航太 (EGAT)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.47,
-      "summary": "",
-      "importance": 0,
+      "summary": "法人給予長榮航太買進評等,理由是維修量可望穩定成長;屬投資看法。",
+      "importance": 2,
       "reason": "",
       "title_zh": "",
       "snippet_zh": "臺股23日重挫逾千點，長榮航太（2645）獲得法人給予「買進」評等、目標價上看240元，激勵股價於23日逆勢走揚，終場上漲0.28％收於178元，股價已連續5個交易日走揚，23日再創波段新高。法人預期，長榮航太維修量將穩 ..."
-    },
-    {
-      "id": "b89149b9496791f0",
-      "title": "長榮航太法人按讚- 日報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LT2sxeXFxeDcyanp0YXoyZ0V3a1lRak9zaWpXT1RJdUowOFU0dC1pdmpuOEp0MXpqZXQ2T2Y5TVNEUTRGQXVBYUhTWS1NSDhEU0hMQnltdUtQYTNaaFpv?oc=5",
-      "source": "工商時報",
-      "published": "2026-12-23T19:00:00+00:00",
-      "snippet": "台股23日重挫逾千點，長榮航太（2645）獲得法人給予「買進」評等、目標價上看240元，激勵股價於23日逆勢走揚，終場上漲0.28％收於178元，股價已連續5個交易日走揚，23日再創波段新高。",
-      "edition": "zh-TW",
-      "entities": [
-        "長榮航太 (EGAT)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.46,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": "臺股23日重挫逾千點，長榮航太（2645）獲得法人給予「買進」評等、目標價上看240元，激勵股價於23日逆勢走揚，終場上漲0.28％收於178元，股價已連續5個交易日走揚，23日再創波段新高。"
-    },
-    {
-      "id": "483a9156c7239904",
-      "title": "精剛 2026-12-23 法說會",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWVBfMkNmRDRnUUdFWGNzU0N0bHVRZlBtVjB5UDNGTUlIUWhtLV9fOGtlYWQ4WTY1cklmZWxESl9fV2FyX19TTFAzYi1ORmZMTzd1dmdfRnY4blQ4MVJqdkJZM1ZjRDNhRm1FeDVXbUh1SWQwdTJlMkRHd0UyWlV6c1ByZjc?oc=5",
-      "source": "BigGo 財經",
-      "published": "2026-12-23T17:02:46+00:00",
-      "snippet": "",
-      "edition": "zh-TW",
-      "entities": [
-        "精剛精密 (S-Tech)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.45,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
     },
     {
       "id": "741a6a51b5b71fed",
@@ -1622,97 +1084,14 @@
         "隆達股份 (Longda Superalloy)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.43,
-      "summary": "",
-      "importance": 0,
+      "summary": "隆達股份控股股東提議公司以 5,000 萬至 1 億元人民幣回購股份,屬資本市場操作,不影響高溫合金供應。",
+      "importance": 2,
       "reason": "",
       "title_zh": "隆達股份(688231.SH)控股股東提議5000萬元至1億元回購公司股份",
-      "snippet_zh": ""
-    },
-    {
-      "id": "3ff6e6b12424e7e2",
-      "title": "隆达股份：控股股东浦益龙提议公司0.5亿至1亿元回购股份",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mMlpQR29sdmhqNVJSY01GX0lKZG1CQ2I4LTZRWXpGRjJNdXlVZmY2LXJTTk5XOGdDRWdORi0tLWNBTndONUJCS0YxSlFramVQSU5hUFdmMDBRam5BRVE1TA?oc=5",
-      "source": "东方财富",
-      "published": "2026-12-23T12:24:23+00:00",
-      "snippet": "",
-      "edition": "zh-CN",
-      "entities": [
-        "隆達股份 (Longda Superalloy)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.42,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "隆達股份：控股股東浦益龍提議公司0.5億至1億元回購股份",
-      "snippet_zh": ""
-    },
-    {
-      "id": "66e1809f0e5e6f65",
-      "title": "討論牆 | 台股重挫千點 長榮航太攜三大利多逆勢走揚",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoY2NUalh4Q0x2d0ZNTHp3Vl9US2s5eTZOcnUyYm1Zd0F2UFg1TTdvWWltVktTWTZHYndOQVF2eGN4QzlmVFVGVmhRQXVnbDVxWXhYTDg4Y3ctalpSNmwxZG40SDY?oc=5",
-      "source": "LINE TODAY",
-      "published": "2026-12-23T12:14:44+00:00",
-      "snippet": "台股23日重挫逾千點，長榮航太（2645）則獲得法人看好坐擁三大利多，給予「買進」評等，且目標價上看240元，激勵其股價於23日逆勢走揚，盤中上漲0.85％，暫報179元，股價已連續5個交易日走揚，23日再創波段新高。",
-      "edition": "zh-TW",
-      "entities": [
-        "長榮航太 (EGAT)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.42,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "討論牆 | 臺股重挫千點 長榮航太攜三大利多逆勢走揚",
-      "snippet_zh": "臺股23日重挫逾千點，長榮航太（2645）則獲得法人看好坐擁三大利多，給予「買進」評等，且目標價上看240元，激勵其股價於23日逆勢走揚，盤中上漲0.85％，暫報179元，股價已連續5個交易日走揚，23日再創波段新高。"
-    },
-    {
-      "id": "02bc60b0310c1dc0",
-      "title": "隆达股份(688231.SH)：董事长、总经理浦益龙提议回购5000万至1亿元股份",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdUVCR1doSHBoWXkxMHZobTkxQ1plVVV0bkhsS3V3T1lXUGVKcGd6ZlBJMllUZzBsTVhrNVZDVzRBUHROMGFpalVjUy0xVjV2cDRwT3d0QzNWT1hzSVBCeFhxSGpLcE1kaUNKeDNKdEJRU1VyOVZVeVZFa3FNQmZRamExN3A?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-23T11:48:42+00:00",
-      "snippet": "",
-      "edition": "zh-CN",
-      "entities": [
-        "隆達股份 (Longda Superalloy)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.42,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "隆達股份(688231.SH)：董事長、總經理浦益龍提議回購5000萬至1億元股份",
-      "snippet_zh": ""
-    },
-    {
-      "id": "b643db2f806d7427",
-      "title": "隆达股份：控股股东提议回购5000万至1亿元",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEejcxLS1YWmFGTmNxRjFyZXVWTmtXT09KSEZkMm9QWnE3bnlxUGg3ZHh0X1JuUTRTWnVWMGZhLTRjTzhsaFpzaW5pM1ozN3JWOE9KcXJKS09RN21yWWFnRg?oc=5",
-      "source": "东方财富",
-      "published": "2026-12-23T11:39:10+00:00",
-      "snippet": "",
-      "edition": "zh-CN",
-      "entities": [
-        "隆達股份 (Longda Superalloy)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.42,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "隆達股份：控股股東提議回購5000萬至1億元",
       "snippet_zh": ""
     },
     {
@@ -1727,55 +1106,14 @@
         "Doncasters"
       ],
       "categories": [
+        "併購與合作",
         "產業動態"
       ],
       "score": 2.41,
-      "summary": "",
-      "importance": 0,
+      "summary": "航太媒體頁面記載 Doncasters 完成出售 Nelson Fastener Systems;這是 2018 年完成的交易,應為舊聞重新出現。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "cca4e47a1d045993",
-      "title": "個股：駐龍(4572)12/24受邀參加台新證券舉辦之法人說明會",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcTZyZ1JJSU10UFNnLW1uNkpuT0gtbE5Ib2doN3cyVWN5TlZXdG9JQ2MzNFlqUXJHTllRbUlTSWgxV2otaEpEVHpoYll2czhQMUNvX1F5QmxXakZfZWJsV0hnNElpOXJ6Y2JCUEN5cGVMUHRaaURfTlBpOFNERXY4RWEzT3l0dERG?oc=5",
-      "source": "富聯網",
-      "published": "2026-12-23T08:20:00+00:00",
-      "snippet": "",
-      "edition": "zh-TW",
-      "entities": [
-        "駐龍精密 (Drewloong)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.4,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "個股：駐龍(4572)12/24受邀參加臺新證券舉辦之法人說明會",
-      "snippet_zh": ""
-    },
-    {
-      "id": "91f33d559e154447",
-      "title": "駐龍:本公司受邀參加台新證券舉辦之法人說明會",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FbHAzY1R2eDFzSmhkSEJsSmduZC1wa3RXbTVLZXI4Q1BpbVNfb0FydlpROHp0UHNoN1YzTy1VQnBRNUhlNzdNN0EzU3FVWFk?oc=5",
-      "source": "鉅亨網",
-      "published": "2026-12-23T08:17:09+00:00",
-      "snippet": "",
-      "edition": "zh-TW",
-      "entities": [
-        "駐龍精密 (Drewloong)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.4,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "駐龍:本公司受邀參加臺新證券舉辦之法人說明會",
+      "title_zh": "Doncasters 宣布完成出售 Nelson Fastener Systems",
       "snippet_zh": ""
     },
     {
@@ -1790,11 +1128,12 @@
         "復盛應用 (Fusheng Precision)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.39,
-      "summary": "",
-      "importance": 0,
+      "summary": "復盛應用董事會通過為全資子公司 World Gate 新增背書保證 1.977 億元,餘額增至 5.272 億元,屬集團資金調度。",
+      "importance": 2,
       "reason": "",
       "title_zh": "",
       "snippet_zh": ""
@@ -1811,13 +1150,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.39,
-      "summary": "",
-      "importance": 0,
+      "summary": "Howmet 內部人交易資料頁,沒有新聞內容。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "Howmet Aerospace 近期內部人交易",
       "snippet_zh": ""
     },
     {
@@ -1832,13 +1172,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.39,
-      "summary": "",
-      "importance": 0,
+      "summary": "Howmet 資產負債表資料頁,沒有新聞內容。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "Howmet Aerospace 資產負債表",
       "snippet_zh": ""
     },
     {
@@ -1853,12 +1194,13 @@
         "長榮航太 (EGAT)"
       ],
       "categories": [
+        "擴產與投資",
         "產業動態"
       ],
       "score": 2.37,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
+      "summary": "長榮航太 2027 年維修產能全數預訂,合約價調漲約 3% 至 5%,製造二廠預計明年第 3 季投產;引擎維修與零件製造同步放大,有利鑄件需求。",
+      "importance": 4,
+      "reason": "鑄件需求:長榮航太製造二廠明年第 3 季投產",
       "title_zh": "",
       "snippet_zh": ""
     },
@@ -1874,11 +1216,12 @@
         "長榮航太 (EGAT)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.36,
-      "summary": "",
-      "importance": 0,
+      "summary": "台股重挫時長榮航太、漢翔等五檔航太股逆勢上漲,屬行情消息。",
+      "importance": 2,
       "reason": "",
       "title_zh": "臺股急殺，航太股反向走高 5檔三日全漲，長榮航太領漲逾一成",
       "snippet_zh": "臺股昨日重挫853點、跌幅2.16%，長榮航太 (2645-TW)、漢翔 (2634-TW)等五檔航太股卻全數收紅。其中，長榮航太連續兩個交易日走高，截至22日收盤，近三個交易日累計漲逾一成。"
@@ -1895,13 +1238,14 @@
         "ATI (Allegheny Technologies)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.35,
-      "summary": "",
-      "importance": 0,
+      "summary": "基金持有 ATI 股份的歷史資料頁,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "中型股指數基金持有 ATI 股份紀錄",
       "snippet_zh": ""
     },
     {
@@ -1916,11 +1260,12 @@
         "榮剛材料 (Gloria Material)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.35,
-      "summary": "",
-      "importance": 0,
+      "summary": "榮剛的個股概覽頁,沒有新聞內容。",
+      "importance": 1,
       "reason": "",
       "title_zh": "",
       "snippet_zh": ""
@@ -1937,13 +1282,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.34,
-      "summary": "",
-      "importance": 0,
+      "summary": "Howmet 收盤 243.89 美元、下跌 1.06%,屬股價行情。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "Howmet 跌幅大於大盤的幾項重點",
       "snippet_zh": ""
     },
     {
@@ -1958,34 +1304,14 @@
         "Doncasters"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.33,
-      "summary": "",
-      "importance": 0,
+      "summary": "投資機構持有 DPC Holdings 的歷史資料頁,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "52892ca52fecb5e3",
-      "title": "隆达股份：实控人提议公司5000万元—1亿元回购股份",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0QTRFZEUtQ21FTDdOQ0xXR1MtZVpSLUVkeXV4eDBSX05pT3FwSzRJaGM0VG94VmtLbk5tQ1psUk8zRTlXNUZ3NmtLWjhOd25zRjNScjVmSEhsQkE?oc=5",
-      "source": "36Kr",
-      "published": "2026-12-22T19:47:00+00:00",
-      "snippet": "",
-      "edition": "zh-CN",
-      "entities": [
-        "隆達股份 (Longda Superalloy)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.32,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "隆達股份：實控人提議公司5000萬元—1億元回購股份",
+      "title_zh": "Caspian Capital 持有 DPC Holdings 紀錄",
       "snippet_zh": ""
     },
     {
@@ -2000,11 +1326,12 @@
         "鷹普精密 (Impro Precision)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.32,
-      "summary": "",
-      "importance": 0,
+      "summary": "南向資金增持鷹普精密 8.7 萬股,屬資金流動資訊。",
+      "importance": 1,
       "reason": "",
       "title_zh": "鷹普精密（01286.HK）：12月22日南向資金增持8.7萬股",
       "snippet_zh": ""
@@ -2021,13 +1348,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.32,
-      "summary": "",
-      "importance": 0,
+      "summary": "投資網站以航太與卡車需求強勁為由,估 Howmet 股價可能低估 17%,屬評價觀點。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "航太與卡車需求強勁,Howmet 股價可能低估 17%",
       "snippet_zh": ""
     },
     {
@@ -2042,13 +1370,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.28,
-      "summary": "",
-      "importance": 0,
+      "summary": "回顧 10 年前投資 Howmet 1,000 美元的報酬,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "10 年前投資 Howmet 1,000 美元,現在值多少?",
       "snippet_zh": ""
     },
     {
@@ -2063,76 +1392,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.25,
-      "summary": "",
-      "importance": 0,
+      "summary": "Howmet 股價預測與分析師評等頁,沒有新聞內容。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "a0fc01d1a3e1b673",
-      "title": "長榮航太明年維修業務估價量齊升，合約價漲3~5% | MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOejZ4N3JrbHZZcHRjUnhzNHhVODI1bV95cS1pWEpzVnpraVFGV05vR2IyN2JHbTYtVkVWMGI4R1lYSlYxa1E5dFJrWEtxaVRQSWtRczNNNkpjWXBYMm5yMTRMQndkbzJ0ei1ZNjNBYjRBLUgzSlhhUHFEVmE1a0x0Vw?oc=5",
-      "source": "LINE TODAY",
-      "published": "2026-12-22T06:22:39+00:00",
-      "snippet": "長榮航太(2645)評估明(2027)年航空維修業務預期延續價量齊升，公司明年維修產能已全數被預訂，約8~9成已排定進場時程，預期維修量穩健成長，年度維修合約價格調漲約3~5%；製造業務方面，引擎零件產能規劃每年擴充10~15% ...",
-      "edition": "zh-TW",
-      "entities": [
-        "長榮航太 (EGAT)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.24,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "82d3daf0b239a9d4",
-      "title": "Quick Heal drops 5% after block deal; PTC Industries up as Goldman Sachs stays",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeEFVTG9jQ0kybzlnNF9SR3c0MnJnekItVFU4ZG8wUi1YY2RKdVYyb0RHY3VsUFFpbXdFZFRUNVFlOVNnWEdHa3d5RjNhUTFteU9ybFdXVWpxV2p4Q3JKY0c4NVAtUzVGUl9ULTB6cjRKbkhKeVdiNWwxbWgtcFE2aDctUVI5ZHNJZWl4d0RIX2pGZ0plRlBqcnozSGlvWnZaSUtHQWxn?oc=5",
-      "source": "FlipItMoney",
-      "published": "2026-12-22T05:29:36+00:00",
-      "snippet": "",
-      "edition": "en",
-      "entities": [
-        "PTC Industries"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.24,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "b3cd4b4ca669471c",
-      "title": "Buzzing Stocks: Quick Heal falls 5% post block deal; PTC Industries gains 2% as Goldman Sachs maintains...",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNTBJODZOcEgxTDlNUmx6cVdEZTAzUDdKWVlUQWg1WWVYdmVLNUJfLWVLUzZDTFFPZUNCWVBXU3FKQTlQQk4xcm8xMVp2MEZ1dHItNnF1V0QydjZnd1BZejlkSGpSc19nNEtnbWctaE85VlhfQ0FNZC1JQ0tGQ2w0LTU0TXBObEk3T0x3WDNDQnpBcGY1dno1bE5BdWcwRG9oX1AwSWg2TndPd1lyanpycXZQUnZVM05PMlU1c2M1WXdEQ3l5Smx3U0xieVlVME1iak5WZUkyWGJzUEt3UzRYZXZ0V3JpWEYtM0ZrRzloMVh2Y2hpQlRodFFHclV6Xy1NR2g2c9IBigJBVV95cUxNeXlZSnU4YjNLQ0dIdklnX0xOUHJxeGZrNE1Sc0tkSVJXYzVyTGJSamNGWkVUUkFiVVRSaUVWaEo1OGJfTTR4clIxWjRHNy0zV2VzZWtFY0ZTdERjZGl5YkRMSFNtQW10cVRDRFNsS3dlMTFjUlk4dHV3VndJOXB6NWM3cTg2cEFGQVU5R1JvZi1IbVdOVEwzYnMweGFieHNQZkR4UkVNeWlkRjZXTTR3R1liNDVuak85VEZkOE5FRk9tQXRzMWJ0d3dRbXRGUjVaVk5RTU9YcWxSZGFGVjB5RUxWYl93V0xNX1RwUE02NjEwVkpMc2V5dWdBNld3STRTczUzUW1YaUFGdw?oc=5",
-      "source": "Moneycontrol.com",
-      "published": "2026-12-22T05:10:32+00:00",
-      "snippet": "Shares of Quick Heal Technologies fell 5% after 5.91 lakh shares (1.09% equity) worth Rs 16.2 crore change hands at Rs 276 per share.",
-      "edition": "en",
-      "entities": [
-        "PTC Industries"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.23,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
+      "title_zh": "Howmet Aerospace 股價預測與分析師評等",
       "snippet_zh": ""
     },
     {
@@ -2147,32 +1414,12 @@
         "榮剛材料 (Gloria Material)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.23,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "d597546e944254d8",
-      "title": "長榮航太明年維修業務估價量齊升，合約價漲3~5%",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPQl8wU1dNRmhpeTMyQzNIQXVSN2h1ZHVXWVdFZktpV0FUX2s1VjNJSXpqdjAtTkNrNmk5M0VQenJOWmFyVW5EeUlJdHp2ZW1FN3VUU2lGMTgyZDhsTmJXbG1VWVdKWlZHZzgyRkdYakttbnpGNFhvZV95emllM0dqcWNTQnI1c2NIeXZpNFNESHFnNFdlRkEzaFd6MTNpLXdVbURZODRTSlRCTTVzNEVnN0FTb3JUZTBzbEY3V2pWdlVFRVpzekZhUEczNnUwem95b1VBMG5lZXhTTGQwRkZBZHY4Wnd1MDNLY1UtUUNkcU8tX25hajlRdXJ2UkVpMC0xU2stMDRHM1pzcWpyeHc1eUZObV9fVnNYQml3X3QteVV3T2gxWVZETXpoai1LS1ZBY2M2aUFjOUF6QldlQl95Z21xZHY?oc=5",
-      "source": "Yahoo股市",
-      "published": "2026-12-22T04:25:22+00:00",
-      "snippet": "長榮航太(2645)評估明(2027)年航空維修業務預期延續價量齊升，公司明年維修產能已全數被預訂，約8~9成已排定進場時程，預期維修量穩健成長，年度維修合約價格調漲約3~5%；製造業務方面，引擎零件產能規劃每年擴充10~15% ...",
-      "edition": "zh-TW",
-      "entities": [
-        "長榮航太 (EGAT)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.23,
-      "summary": "",
-      "importance": 0,
+      "summary": "股市論壇網友期待榮剛材料打入 SMR 市場,屬個人意見。",
+      "importance": 1,
       "reason": "",
       "title_zh": "",
       "snippet_zh": ""
@@ -2189,12 +1436,13 @@
         "時碩工業/天陽航太 (Global Tek)"
       ],
       "categories": [
+        "擴產與投資",
         "產業動態"
       ],
       "score": 2.23,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
+      "summary": "時碩工業泰國春武里廠已試量產,並規劃航太級鋁合金與不鏽鋼精密鑄造產線,總投資承諾 3,000 萬美元,鎖定航太、AI 液冷與工業應用;台廠在東南亞多了新的精鑄供給。",
+      "importance": 5,
+      "reason": "鑄件供給:時碩泰國廠規劃航太級精鑄產線",
       "title_zh": "",
       "snippet_zh": "MoneyDJ新聞 2026-12-22 10:03:25 數位內容中心 發佈時碩工業（4566）將泰國春武裡智慧製造園區納入量產佈局，先承接既有車用訂單，同步規劃航太等級鋁合金精密鑄造與不鏽鋼精密鑄造產線，產品鎖定航太、AI液冷與工業應用。 泰國廠總投資承諾3,000萬美元，廠區面積17.76萬平方公尺，已在2026年第3季進入試量產，成為中國加一佈局下的新生產據點。航太佈局由天陽航太承接砂模鑄 ..."
     },
@@ -2210,13 +1458,14 @@
         "ATI (Allegheny Technologies)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.22,
-      "summary": "",
-      "importance": 0,
+      "summary": "ATI 董事的例行持股申報,與營運無關。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "ATI 董事 David J. Morehouse 持股申報(12 月 17 日)",
       "snippet_zh": ""
     },
     {
@@ -2231,11 +1480,12 @@
         "應流股份 (Yingliu)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.2,
-      "summary": "",
-      "importance": 0,
+      "summary": "應流股份 12 月 18 日股價下跌 1.38%,屬行情資訊。",
+      "importance": 1,
       "reason": "",
       "title_zh": "12月18日，應流股份下跌1.38%，解碼當前機構狀態",
       "snippet_zh": ""
@@ -2252,13 +1502,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.19,
-      "summary": "",
-      "importance": 0,
+      "summary": "Howmet 股價上漲 1.53% 至 247.61 美元,屬行情資訊。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "Howmet Aerospace 股價在大盤走強日表現優於同業",
       "snippet_zh": ""
     },
     {
@@ -2273,11 +1524,12 @@
         "圖南股份 (Tunan)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.11,
-      "summary": "",
-      "importance": 0,
+      "summary": "圖南股份股價上漲 5.5%,並提及券商先前評等,屬行情資訊。",
+      "importance": 1,
       "reason": "",
       "title_zh": "圖南股份漲5.50%，中航證券一個月前給出“買入”評級，目標價45.00元",
       "snippet_zh": ""
@@ -2294,11 +1546,12 @@
         "長榮航太 (EGAT)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.09,
-      "summary": "",
-      "importance": 0,
+      "summary": "長榮航太股價盤中上漲近 7%,市場關注無人機與航太維修題材,屬行情消息。",
+      "importance": 1,
       "reason": "",
       "title_zh": "",
       "snippet_zh": ""
@@ -2315,13 +1568,14 @@
         "Doncasters"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.07,
-      "summary": "",
-      "importance": 0,
+      "summary": "DPC Holdings 納入標普全球 BMI 指數,屬指數調整。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "DPC Holdings 納入標普全球 BMI 指數",
       "snippet_zh": ""
     },
     {
@@ -2336,11 +1590,12 @@
         "撫順特鋼 (Fushun Special Steel)"
       ],
       "categories": [
+        "技術與新產品",
         "產業動態"
       ],
       "score": 2.07,
-      "summary": "",
-      "importance": 0,
+      "summary": "中國金屬學會專家到撫順特鋼參加高溫合金生產七十週年研討活動,屬產業交流,沒有新的產品或產能消息。",
+      "importance": 2,
       "reason": "",
       "title_zh": "中國金屬學會高溫材料分會專家學者來撫順特鋼舉行高溫合金生產七十週年紀念暨交流研討活動",
       "snippet_zh": ""
@@ -2357,13 +1612,14 @@
         "產業綜合:Investment Casting"
       ],
       "categories": [
+        "客戶與供應鏈",
         "產業動態"
       ],
       "score": 1.88,
-      "summary": "",
-      "importance": 0,
+      "summary": "付費新聞稿列出五家中國鐵路鑄鋼與精密鑄造供應商排名,屬宣傳內容,參考價值有限。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "五家中國鐵路鑄鋼與精密鑄造零件供應商排名",
       "snippet_zh": ""
     },
     {
@@ -2378,13 +1634,14 @@
         "產業綜合:ロストワックス精密鋳造"
       ],
       "categories": [
+        "擴產與投資",
         "產業動態"
       ],
       "score": 1.86,
-      "summary": "",
-      "importance": 0,
+      "summary": "日本製鐵山口製鐵所(光)的新扁鋼胚連續鑄造設備開始商轉,預計年產約 50 萬噸不鏽鋼與高合金鋼胚;屬煉鋼製程,不是精密鑄造。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "日本製鐵山口製鐵所新連續鑄造設備商轉,年產約 50 萬噸",
       "snippet_zh": ""
     },
     {
@@ -2399,34 +1656,14 @@
         "產業綜合:정밀주조"
       ],
       "categories": [
+        "技術與新產品",
         "產業動態"
       ],
       "score": 1.71,
-      "summary": "",
-      "importance": 0,
+      "summary": "韓國高爾夫媒體說明鍛造與精密鑄造鐵桿的差異,並提到 PING 1969 年的 K1 就採用精鑄凹背設計;屬產品知識介紹。",
+      "importance": 2,
       "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "ee0d1c1c3854c3f2",
-      "title": "日本製鉄 山口製鉄所（光）新スラブ連続鋳造設備が商業運転を開始",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zVS1pQTBsVFJ3RkNER1lkTmI5Y0ZEWTdPQjYwN2ZtckhVNnNyRGY1YjV4amQ2N2JZa0gxRTEwbXBtYms?oc=5",
-      "source": "Digital PR Platform",
-      "published": "2026-12-21T02:46:00+00:00",
-      "snippet": "～高品質・高性能ステンレス鋼の商品対応力・供給体制を強化～ 日本製鉄株式会社（以下、日本製鉄）は、山口製鉄所（光）において、2023年より建設を進めてきた新スラブ連続鋳造設備（以下、光5CC）を竣工し、2026年12月21日(月)に商業運転を開始しました。 ステンレス鋼は、優れた耐食性、耐熱性等の特徴から、産業素材として広く社会の基盤を支えています。近年では、インフラの長寿命化や維持管理負担の軽減 ...",
-      "edition": "ja",
-      "entities": [
-        "產業綜合:ロストワックス精密鋳造"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 1.58,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
+      "title_zh": "鍛造重手感、鑄造重容錯?鐵桿製造工法的常見誤解",
       "snippet_zh": ""
     }
   ],

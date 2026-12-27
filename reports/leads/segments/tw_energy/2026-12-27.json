@@ -1,0 +1,5585 @@
+{
+ "generated": "2026-12-27T13:58:18+00:00",
+ "asof": "2026-12-27",
+ "days": 120,
+ "half_life_days": 45.0,
+ "coverage_start": "2026-08-29",
+ "slices": [
+  "2026-12-27"
+ ],
+ "labels": {
+  "products": {
+   "superalloy": "高溫合金精鑄件",
+   "titanium": "鈦合金精鑄件",
+   "aluminum": "鋁合金精鑄件",
+   "steel": "不鏽鋼 / 特殊鋼精鑄件",
+   "cobalt": "鈷鉻合金精鑄件"
+  },
+  "industries": {
+   "aerospace": "航太與國防",
+   "drone": "無人機",
+   "power": "發電與燃氣渦輪",
+   "valve_pump": "泵浦與閥門",
+   "chemical": "化工與製藥設備",
+   "oil_gas": "油氣能源",
+   "medical": "醫療器材",
+   "semi_equipment": "半導體設備零組件",
+   "ai_server": "AI 伺服器液冷",
+   "automotive": "汽車零組件",
+   "robot": "機器人與工具機",
+   "sports": "運動器材",
+   "marine": "船舶與海水淡化",
+   "other": "其他應用"
+  },
+  "regions": {
+   "TW": "台灣",
+   "CN": "中國大陸",
+   "JP": "日本",
+   "KR": "韓國",
+   "SEA": "東南亞與印度",
+   "US": "北美",
+   "EU": "歐洲",
+   "OTHER": "其他 / 未標示"
+  },
+  "intents": {
+   "tender": "招標採購",
+   "shortage": "缺料與交期",
+   "expansion": "擴產與新廠",
+   "maintenance": "歲修與汰換",
+   "contract": "訂單與專案",
+   "qualification": "認證與在地化",
+   "new_product": "新產品研發",
+   "hiring": "徵才擴編",
+   "policy": "政策與補助"
+  },
+  "levels": {
+   "hot": "熱點",
+   "warm": "溫點",
+   "neutral": "一般",
+   "cold": "冷點"
+  },
+  "trends": {
+   "new": "新興熱點",
+   "persistent": "持續熱點",
+   "intensifying": "升溫熱點",
+   "sporadic": "零星熱點",
+   "diminishing": "降溫",
+   "rising": "升溫中"
+  },
+  "product_industries": {
+   "superalloy": [
+    "aerospace",
+    "power",
+    "automotive",
+    "valve_pump",
+    "oil_gas",
+    "other"
+   ],
+   "titanium": [
+    "aerospace",
+    "medical",
+    "sports",
+    "marine",
+    "valve_pump",
+    "semi_equipment",
+    "other"
+   ],
+   "aluminum": [
+    "aerospace",
+    "drone",
+    "ai_server",
+    "semi_equipment",
+    "automotive",
+    "robot",
+    "sports",
+    "other"
+   ],
+   "steel": [
+    "valve_pump",
+    "power",
+    "chemical",
+    "marine",
+    "automotive",
+    "robot",
+    "semi_equipment",
+    "ai_server",
+    "medical",
+    "aerospace",
+    "sports",
+    "oil_gas",
+    "other"
+   ],
+   "cobalt": [
+    "medical",
+    "valve_pump",
+    "power",
+    "other"
+   ]
+  }
+ },
+ "segment_pages": [
+  {
+   "key": "tw_aero",
+   "name": "台灣航太與國防",
+   "primary": true
+  },
+  {
+   "key": "tw_energy",
+   "name": "台灣燃氣渦輪與能源",
+   "primary": false
+  },
+  {
+   "key": "tw_fluid",
+   "name": "台灣泵浦與閥門",
+   "primary": false
+  },
+  {
+   "key": "tw_medical",
+   "name": "台灣醫療骨科",
+   "primary": false
+  },
+  {
+   "key": "tw_semi_cooling",
+   "name": "台灣半導體設備與液冷",
+   "primary": false
+  },
+  {
+   "key": "tw_sports",
+   "name": "台灣高爾夫與自行車",
+   "primary": false
+  },
+  {
+   "key": "tw_mobility",
+   "name": "台灣汽車與精密機械",
+   "primary": false
+  }
+ ],
+ "thresholds": {
+  "z_hot": 1.96,
+  "z_warm": 1.0,
+  "min_signals": 2,
+  "grades": {
+   "A": 70.0,
+   "B": 45.0,
+   "C": 25.0
+  }
+ },
+ "stats": {
+  "signals": 107,
+  "attributed": 104,
+  "new_signals": 10,
+  "hot_cells": 7,
+  "warm_cells": 0,
+  "leads": 5,
+  "grades": {
+   "A": 0,
+   "B": 2,
+   "C": 2,
+   "D": 3
+  },
+  "enriched": 0,
+  "by_product": {
+   "superalloy": 20,
+   "titanium": 15,
+   "aluminum": 46,
+   "steel": 104,
+   "cobalt": 0
+  },
+  "other_mentions": 2,
+  "accounts": 5,
+  "tiers": {
+   "優先開發": 0,
+   "積極經營": 5,
+   "持續觀察": 0
+  }
+ },
+ "cells": [
+  {
+   "product": "superalloy",
+   "industry": "aerospace",
+   "region": "TW",
+   "heat": 4.971,
+   "count": 4,
+   "z": 5.04,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    4.971
+   ],
+   "signal_ids": [
+    "54c1daa12da5e472",
+    "447bb26d3300531f",
+    "b0aa7bed06dd7455",
+    "5af111b84e396807",
+    "87ea90edba61eb97",
+    "a1a7d400c8f8ec13",
+    "93e5a6eebe69ac26",
+    "b6dac4be0360e035",
+    "e719c9014742376c",
+    "e2f9439ea92a663d",
+    "1fc47d03367edf28",
+    "96b86d3ec80ecad2",
+    "4b407f761b2d7adf",
+    "bd60ab306389b0ef",
+    "9ceac03b4badb61e"
+   ]
+  },
+  {
+   "product": "superalloy",
+   "industry": "power",
+   "region": "TW",
+   "heat": 1.369,
+   "count": 4,
+   "z": 2.38,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    1.369
+   ],
+   "signal_ids": [
+    "6a40e38a314ce5b6",
+    "5e22d3993ecdbaef",
+    "739e3f550518a029",
+    "d8649c12ae975e61"
+   ]
+  },
+  {
+   "product": "superalloy",
+   "industry": "oil_gas",
+   "region": "TW",
+   "heat": 0.024,
+   "count": 0,
+   "z": 1.39,
+   "level": "neutral",
+   "trend": "",
+   "history": [
+    0.024
+   ],
+   "signal_ids": [
+    "9db2291bd7f8497d"
+   ]
+  },
+  {
+   "product": "titanium",
+   "industry": "aerospace",
+   "region": "TW",
+   "heat": 4.971,
+   "count": 4,
+   "z": 5.17,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    4.971
+   ],
+   "signal_ids": [
+    "54c1daa12da5e472",
+    "447bb26d3300531f",
+    "b0aa7bed06dd7455",
+    "5af111b84e396807",
+    "87ea90edba61eb97",
+    "a1a7d400c8f8ec13",
+    "93e5a6eebe69ac26",
+    "b6dac4be0360e035",
+    "e719c9014742376c",
+    "e2f9439ea92a663d",
+    "1fc47d03367edf28",
+    "96b86d3ec80ecad2",
+    "4b407f761b2d7adf",
+    "bd60ab306389b0ef",
+    "9ceac03b4badb61e"
+   ]
+  },
+  {
+   "product": "aluminum",
+   "industry": "aerospace",
+   "region": "TW",
+   "heat": 4.971,
+   "count": 4,
+   "z": 3.71,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    4.971
+   ],
+   "signal_ids": [
+    "54c1daa12da5e472",
+    "447bb26d3300531f",
+    "b0aa7bed06dd7455",
+    "5af111b84e396807",
+    "87ea90edba61eb97",
+    "a1a7d400c8f8ec13",
+    "93e5a6eebe69ac26",
+    "b6dac4be0360e035",
+    "e719c9014742376c",
+    "e2f9439ea92a663d",
+    "1fc47d03367edf28",
+    "96b86d3ec80ecad2",
+    "4b407f761b2d7adf",
+    "bd60ab306389b0ef",
+    "9ceac03b4badb61e"
+   ]
+  },
+  {
+   "product": "aluminum",
+   "industry": "ai_server",
+   "region": "TW",
+   "heat": 2.648,
+   "count": 2,
+   "z": 2.9,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    2.648
+   ],
+   "signal_ids": [
+    "4b698fb980a294e0",
+    "c63d955b17704bab"
+   ]
+  },
+  {
+   "product": "aluminum",
+   "industry": "other",
+   "region": "TW",
+   "heat": 10.566,
+   "count": 9,
+   "z": 5.67,
+   "level": "neutral",
+   "trend": "",
+   "history": [
+    10.566
+   ],
+   "signal_ids": [
+    "aa4801174c53559a",
+    "58bf82123074a5c3",
+    "50dbd9a60bfa2d7d",
+    "0041ebf827fe4a64",
+    "e181347bd69aa63b",
+    "55428f7b71d99765",
+    "4372e65b2de84ee6",
+    "6370e31b53bcd8ec",
+    "10d786182b0bbe33",
+    "ad61f6bc5de7b0dd",
+    "6cfef12579ec0e6a",
+    "92c8fbaa4e5e367f",
+    "6090b685b978d342",
+    "7a6e78d71ff171ff",
+    "b124d95a919d4c83",
+    "d5f74c22a07b5ad4",
+    "62b6f283d47c21fa",
+    "3ae0aab1c7e2b583",
+    "5727722f2e729675",
+    "1fab9c84b246a62d",
+    "679fcfd8d735372c",
+    "a133b1554f612886",
+    "b621bca748439727",
+    "f4e4cfe939448ef7",
+    "c8dc7b4db1efa962",
+    "ef31d375e7aa382b",
+    "bd515e602e6af315",
+    "59a345590decde5d",
+    "146446d9be1e8460"
+   ]
+  },
+  {
+   "product": "steel",
+   "industry": "power",
+   "region": "TW",
+   "heat": 34.084,
+   "count": 26,
+   "z": 6.49,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    34.084
+   ],
+   "signal_ids": [
+    "06f23f6e39cbd334",
+    "b6f046ce7770b04f",
+    "f0fc48cb0204f797",
+    "94d6ef4c2c3bb1bb",
+    "9d5c510a96f911fc",
+    "85131b4f6bc6d44a",
+    "8e3a15c161505259",
+    "721213f6e8125385",
+    "8910078c9b71d24d",
+    "c546d9d7f5f643c0",
+    "95e21982148de982",
+    "aa4801174c53559a",
+    "58bf82123074a5c3",
+    "6d3d27b6aac41f00",
+    "50dbd9a60bfa2d7d",
+    "0041ebf827fe4a64",
+    "739e3f550518a029",
+    "e181347bd69aa63b",
+    "8ed601efb5315b48",
+    "55428f7b71d99765",
+    "4372e65b2de84ee6",
+    "6370e31b53bcd8ec",
+    "f0588a4c291dc62e",
+    "8e5783f9c17443b2",
+    "10d786182b0bbe33",
+    "ad61f6bc5de7b0dd",
+    "d8649c12ae975e61",
+    "6cfef12579ec0e6a",
+    "eae03e2e52744f6b",
+    "92c8fbaa4e5e367f",
+    "6090b685b978d342",
+    "7a6e78d71ff171ff",
+    "b124d95a919d4c83",
+    "d5f74c22a07b5ad4",
+    "62b6f283d47c21fa",
+    "14e65a3fd0c4d8ae",
+    "3ae0aab1c7e2b583",
+    "b7e12d74aee3b17c",
+    "4b698fb980a294e0",
+    "19735fd98136d4a1",
+    "76247e014a3d7a09",
+    "dfc94d32dbd5ca75",
+    "25169f84a87ab413",
+    "85f4a71363dda878",
+    "cd12d865d8c2613b",
+    "5727722f2e729675",
+    "1fab9c84b246a62d",
+    "879571bb3c244f2b",
+    "7b97403bb7984b4e",
+    "dbc31716d3f7cbb2",
+    "c1e5065b64c46412",
+    "d7dd065f0a42ce17",
+    "679fcfd8d735372c",
+    "305a8c0036664420",
+    "a133b1554f612886",
+    "b621bca748439727",
+    "3323bcddee7fd06a",
+    "ffc960a539efb008",
+    "80464797d7861d68",
+    "f4e4cfe939448ef7",
+    "c8dc7b4db1efa962",
+    "a2f52f45fb4a68af",
+    "414c28cb7cce190e",
+    "c9d12bf3fec935a1",
+    "7b425c55458ca386",
+    "8cbc5d2fad6833f2",
+    "7e8893e9f72f6e9d",
+    "4c2620fbb76a06d4",
+    "083808a0f1e4ee8c",
+    "3fab7c8b853160c8",
+    "ef31d375e7aa382b",
+    "bd515e602e6af315",
+    "2abcc9c5cef967a8",
+    "e2e181c1bf1f57e7",
+    "979ba1975639f484",
+    "90b45f1a0376e72b",
+    "5d7079e9a7a67664",
+    "e3aeeedd882d572a",
+    "bad330f3af9e2a2f",
+    "e890d17d4fb7bfa6",
+    "c63d955b17704bab",
+    "4e605910f0b378fc",
+    "26803a665eb43461",
+    "9c8c4328ef72cedb",
+    "c7f176734a0c266a",
+    "59a345590decde5d",
+    "146446d9be1e8460",
+    "b0046efa4fe6c580",
+    "eeab95055cd42d86"
+   ]
+  },
+  {
+   "product": "steel",
+   "industry": "aerospace",
+   "region": "TW",
+   "heat": 4.971,
+   "count": 4,
+   "z": 2.49,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    4.971
+   ],
+   "signal_ids": [
+    "54c1daa12da5e472",
+    "447bb26d3300531f",
+    "b0aa7bed06dd7455",
+    "5af111b84e396807",
+    "87ea90edba61eb97",
+    "a1a7d400c8f8ec13",
+    "93e5a6eebe69ac26",
+    "b6dac4be0360e035",
+    "e719c9014742376c",
+    "e2f9439ea92a663d",
+    "1fc47d03367edf28",
+    "96b86d3ec80ecad2",
+    "4b407f761b2d7adf",
+    "bd60ab306389b0ef",
+    "9ceac03b4badb61e"
+   ]
+  }
+ ],
+ "hotspots": [
+  {
+   "product": "steel",
+   "industry": "power",
+   "region": "TW",
+   "heat": 34.084,
+   "count": 26,
+   "z": 6.49,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    34.084
+   ],
+   "signal_ids": [
+    "06f23f6e39cbd334",
+    "b6f046ce7770b04f",
+    "f0fc48cb0204f797",
+    "94d6ef4c2c3bb1bb",
+    "9d5c510a96f911fc",
+    "85131b4f6bc6d44a",
+    "8e3a15c161505259",
+    "721213f6e8125385",
+    "8910078c9b71d24d",
+    "c546d9d7f5f643c0",
+    "95e21982148de982",
+    "aa4801174c53559a"
+   ]
+  },
+  {
+   "product": "titanium",
+   "industry": "aerospace",
+   "region": "TW",
+   "heat": 4.971,
+   "count": 4,
+   "z": 5.17,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    4.971
+   ],
+   "signal_ids": [
+    "54c1daa12da5e472",
+    "447bb26d3300531f",
+    "b0aa7bed06dd7455",
+    "5af111b84e396807",
+    "87ea90edba61eb97",
+    "a1a7d400c8f8ec13",
+    "93e5a6eebe69ac26",
+    "b6dac4be0360e035",
+    "e719c9014742376c",
+    "e2f9439ea92a663d",
+    "1fc47d03367edf28",
+    "96b86d3ec80ecad2"
+   ]
+  },
+  {
+   "product": "superalloy",
+   "industry": "aerospace",
+   "region": "TW",
+   "heat": 4.971,
+   "count": 4,
+   "z": 5.04,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    4.971
+   ],
+   "signal_ids": [
+    "54c1daa12da5e472",
+    "447bb26d3300531f",
+    "b0aa7bed06dd7455",
+    "5af111b84e396807",
+    "87ea90edba61eb97",
+    "a1a7d400c8f8ec13",
+    "93e5a6eebe69ac26",
+    "b6dac4be0360e035",
+    "e719c9014742376c",
+    "e2f9439ea92a663d",
+    "1fc47d03367edf28",
+    "96b86d3ec80ecad2"
+   ]
+  },
+  {
+   "product": "aluminum",
+   "industry": "aerospace",
+   "region": "TW",
+   "heat": 4.971,
+   "count": 4,
+   "z": 3.71,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    4.971
+   ],
+   "signal_ids": [
+    "54c1daa12da5e472",
+    "447bb26d3300531f",
+    "b0aa7bed06dd7455",
+    "5af111b84e396807",
+    "87ea90edba61eb97",
+    "a1a7d400c8f8ec13",
+    "93e5a6eebe69ac26",
+    "b6dac4be0360e035",
+    "e719c9014742376c",
+    "e2f9439ea92a663d",
+    "1fc47d03367edf28",
+    "96b86d3ec80ecad2"
+   ]
+  },
+  {
+   "product": "aluminum",
+   "industry": "ai_server",
+   "region": "TW",
+   "heat": 2.648,
+   "count": 2,
+   "z": 2.9,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    2.648
+   ],
+   "signal_ids": [
+    "4b698fb980a294e0",
+    "c63d955b17704bab"
+   ]
+  },
+  {
+   "product": "steel",
+   "industry": "aerospace",
+   "region": "TW",
+   "heat": 4.971,
+   "count": 4,
+   "z": 2.49,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    4.971
+   ],
+   "signal_ids": [
+    "54c1daa12da5e472",
+    "447bb26d3300531f",
+    "b0aa7bed06dd7455",
+    "5af111b84e396807",
+    "87ea90edba61eb97",
+    "a1a7d400c8f8ec13",
+    "93e5a6eebe69ac26",
+    "b6dac4be0360e035",
+    "e719c9014742376c",
+    "e2f9439ea92a663d",
+    "1fc47d03367edf28",
+    "96b86d3ec80ecad2"
+   ]
+  },
+  {
+   "product": "superalloy",
+   "industry": "power",
+   "region": "TW",
+   "heat": 1.369,
+   "count": 4,
+   "z": 2.38,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    1.369
+   ],
+   "signal_ids": [
+    "6a40e38a314ce5b6",
+    "5e22d3993ecdbaef",
+    "739e3f550518a029",
+    "d8649c12ae975e61"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "org": "士林電機",
+   "account": true,
+   "score": 57.4,
+   "grade": "積極經營",
+   "product": "steel",
+   "products": [
+    "steel",
+    "aluminum",
+    "superalloy",
+    "titanium"
+   ],
+   "industry": "power",
+   "region": "TW",
+   "top_intent": "contract",
+   "intents": [
+    "contract",
+    "tender",
+    "expansion",
+    "shortage",
+    "qualification"
+   ],
+   "signals": 11,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-12-25",
+   "new": true,
+   "hotspot": {
+    "level": "hot",
+    "trend": "",
+    "z": 3.24
+   },
+   "next_action": "鎖定得標方與其一階供應商,提案配套材料與備料",
+   "pitch": "304 / 316 / 17-4PH / 雙相鋼的閥體、葉輪、結構件;壓力試驗、非破壞檢測與材質證明一次到位",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "c7f176734a0c266a",
+    "dbc31716d3f7cbb2",
+    "a2f52f45fb4a68af",
+    "6cfef12579ec0e6a",
+    "8910078c9b71d24d",
+    "8e5783f9c17443b2",
+    "85131b4f6bc6d44a",
+    "87ea90edba61eb97"
+   ],
+   "signal_score": 51.2,
+   "fit_max": 2,
+   "fit_part": 26.7,
+   "signal_part": 30.7,
+   "value_part": 0.0
+  },
+  {
+   "org": "東元電機",
+   "account": true,
+   "score": 55.0,
+   "grade": "積極經營",
+   "product": "aluminum",
+   "products": [
+    "aluminum",
+    "steel",
+    "superalloy",
+    "titanium"
+   ],
+   "industry": "other",
+   "region": "TW",
+   "top_intent": "expansion",
+   "intents": [
+    "expansion",
+    "contract",
+    "new_product",
+    "qualification",
+    "maintenance"
+   ],
+   "signals": 11,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-12-19",
+   "new": true,
+   "hotspot": {
+    "level": "warm",
+    "trend": "",
+    "z": 1.89
+   },
+   "next_action": "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+   "pitch": "A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "c63d955b17704bab",
+    "93e5a6eebe69ac26",
+    "a1a7d400c8f8ec13",
+    "d5f74c22a07b5ad4",
+    "5727722f2e729675",
+    "447bb26d3300531f",
+    "3ae0aab1c7e2b583",
+    "92c8fbaa4e5e367f"
+   ],
+   "signal_score": 47.3,
+   "fit_max": 2,
+   "fit_part": 26.7,
+   "signal_part": 28.4,
+   "value_part": 0.0
+  },
+  {
+   "org": "華城電機",
+   "account": true,
+   "score": 51.4,
+   "grade": "積極經營",
+   "product": "steel",
+   "products": [
+    "steel",
+    "aluminum",
+    "superalloy",
+    "titanium"
+   ],
+   "industry": "power",
+   "region": "TW",
+   "top_intent": "contract",
+   "intents": [
+    "contract",
+    "expansion",
+    "shortage",
+    "qualification"
+   ],
+   "signals": 13,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-12-26",
+   "new": true,
+   "hotspot": {
+    "level": "hot",
+    "trend": "",
+    "z": 3.24
+   },
+   "next_action": "鎖定得標方與其一階供應商,提案配套材料與備料",
+   "pitch": "304 / 316 / 17-4PH / 雙相鋼的閥體、葉輪、結構件;壓力試驗、非破壞檢測與材質證明一次到位",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "c9d12bf3fec935a1",
+    "3fab7c8b853160c8",
+    "d7dd065f0a42ce17",
+    "26803a665eb43461",
+    "76247e014a3d7a09",
+    "4e605910f0b378fc",
+    "eeab95055cd42d86",
+    "2abcc9c5cef967a8"
+   ],
+   "signal_score": 41.2,
+   "fit_max": 2,
+   "fit_part": 26.7,
+   "signal_part": 24.7,
+   "value_part": 0.0
+  },
+  {
+   "org": "中興電工",
+   "account": true,
+   "score": 47.4,
+   "grade": "積極經營",
+   "product": "aluminum",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industry": "other",
+   "region": "TW",
+   "top_intent": "contract",
+   "intents": [
+    "contract",
+    "qualification",
+    "policy"
+   ],
+   "signals": 8,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-12-24",
+   "new": true,
+   "hotspot": {
+    "level": "warm",
+    "trend": "",
+    "z": 1.89
+   },
+   "next_action": "鎖定得標方與其一階供應商,提案配套材料與備料",
+   "pitch": "A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "146446d9be1e8460",
+    "c8dc7b4db1efa962",
+    "a133b1554f612886",
+    "59a345590decde5d",
+    "50dbd9a60bfa2d7d",
+    "6cfef12579ec0e6a",
+    "f4e4cfe939448ef7",
+    "b621bca748439727"
+   ],
+   "signal_score": 34.5,
+   "fit_max": 2,
+   "fit_part": 26.7,
+   "signal_part": 20.7,
+   "value_part": 0.0
+  },
+  {
+   "org": "台灣汽電共生",
+   "account": true,
+   "score": 45.9,
+   "grade": "積極經營",
+   "product": "superalloy",
+   "products": [
+    "superalloy",
+    "steel"
+   ],
+   "industry": "power",
+   "region": "TW",
+   "top_intent": "tender",
+   "intents": [
+    "tender",
+    "new_product"
+   ],
+   "signals": 2,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-10-07",
+   "new": true,
+   "hotspot": {
+    "level": "neutral",
+    "trend": "",
+    "z": -0.93
+   },
+   "next_action": "立即索取標案 / RFQ 規格,確認投標資格、交期與截止日",
+   "pitch": "真空熔煉澆鑄的葉片、導向葉片、渦輪殼與熱段靜件;等軸晶為主,可談熱均壓、X 光與材質證明",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "d8649c12ae975e61",
+    "739e3f550518a029"
+   ],
+   "signal_score": 9.9,
+   "fit_max": 3,
+   "fit_part": 40.0,
+   "signal_part": 5.9,
+   "value_part": 0.0
+  }
+ ],
+ "signals": [
+  {
+   "id": "eeab95055cd42d86",
+   "title": "【即時新聞】華城受惠美國AI變壓器訂單滿載至2030年，法人估明年EPS上看20元",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQkZITGRuRC1RUmhDazdSVDZBOGJfdkFjd3FrWWVFLUNKUnkzTGFxdWotRlVRY2RkSFNHd2VFamwyanBWbGFPVi1aZ3hjY2xKUEs0UEd0eXdEUGp4cVBvdjA0cUZpZmxvbGNuYkVubzJRbndRdTFKQ21ueEZaMHpNWVRrbXpkaGZiUGtqMHBLMTQ?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.532
+  },
+  {
+   "id": "b0046efa4fe6c580",
+   "title": "AI搶電帶旺台廠！台達電、士電、華城等6檔超前布局誰更有戲？ 營收、訂單全方面解析",
+   "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxOQ0F4SkRZR2JFZDZBRjJmcFM3bXNJOFRBaVUwdnNsU0RvbGZTMXgtei13cWJKOEM3LWxsMUE3R0tVSlZhU3M0QTZTZzhHby1JanhVY0VyQ3BlcjFSMkZOb09UN1pyc2VFOGozVHEwNDlHS2lQUnp6bi1udlNPNWpBSE54WWhCRFFjRXNfVWtUYnNTUEExc1R2QXBKWXZtUTBYaE8xYnBPc2ZQelB0dE9IOXlXNHMzSjZ3Xy1XTFR2VXhWQXdCUWJJbTEtdzFnQU14WXRwcGREZHFqRElxTTU1Z2s1V1NlMGpBcHktbWY1Q1pmazk1QmYyZEZZNnQ2eE0tRXNTMmJyVGc1NHhUMGVDWFVzZFpOUTJTaHJjMVZ5NE9uRTBqZy1RWmdnYmozUW9RV2tXVTM4Q2tETjFvWHdZREVqU3hiNkdZOEl0SUlnNzJSSEM5UGFFTW9YMkNPb3JzeWEyU1hHa1ZtMTc3OXlFTGtkZ0xLN0pra3gzX2oyTm50OHFka0VxNXZLanNIY1ZU?oc=5",
+   "source": "Yahoo股市",
+   "published": "2026-12-25",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機",
+    "士林電機"
+   ],
+   "accounts": [
+    "華城電機",
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.524
+  },
+  {
+   "id": "59a345590decde5d",
+   "title": "1513 中興電- 美國電網供應鏈可望洗牌，台灣重電四雄迎新商機- 股市爆料同學會",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1ekVCYjB4SlBTbkJKUWNXb2hSMkp3Zi0tLTk0Ul9QUGFPeUFHRDdlczlyLWt4VkJnWmNZdkFSQzlSY0ZxQmVqOURKWG9NT0JuZjVEdHQ5cHk?oc=5",
+   "source": "CMoney",
+   "published": "2026-12-24",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "中興電工"
+   ],
+   "accounts": [
+    "中興電工"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.516
+  },
+  {
+   "id": "146446d9be1e8460",
+   "title": "討論牆 | 台電年底加速強韌電網計劃決標 中興電得標金額居機電四雄之冠",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIOVlsOHRmUklNeE1Sa05VY0ZuUTZ5Y050eVdaX1l6MkcwZ1FFRTZSWm1LTzZJek0yOWw1dXNPdjNXTVhZbk4wS3RaQWVWQlExMlNqRndKOXUxaWY2cmxPaHVSemk?oc=5",
+   "source": "LINE TODAY",
+   "published": "2026-12-24",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "中興電工"
+   ],
+   "accounts": [
+    "中興電工"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.719
+  },
+  {
+   "id": "c7f176734a0c266a",
+   "title": "士電三天內連奪台電兩標案 獨拿超高壓設備採購訂單",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wQkFVOVZuVTdzNE5RanVRUXp1TXBhV25ITTNYaEV5YnJ5eHgxQmQzN3h3UDllaXpPSE1iM1g0QTJXNjhXa1E4Vno4cTJTdXd10gFWQVVfeXFMT3VrNEpGS0ZTeGxJWU5CakR6clBYRDFyanItRkRUdVM2VzBpWi1sZDh2V29lZS1TSnVEWlhWTDJHUGJNSUN5cS1ndzdvOEp2blBVbUZ1VWc?oc=5",
+   "source": "UDN",
+   "published": "2026-12-23",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "tender",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "士林電機"
+   ],
+   "accounts": [
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 2.962
+  },
+  {
+   "id": "9c8c4328ef72cedb",
+   "title": "華城變壓器產能增八成，訂單能見度達2030年",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbE9nN2IxVDhyWWVmNjV3THZjS1pkTmpNVnA1M1Iya21Ya25JUDNkLTFkeV83Tmo0dENOeE9PR3RIaVp6ZXRHT19xLXNuQm93djBHOE44Rl9JNWswVGdxS21Ha1J6eHh1WUYwbDRaaGx0bTM2RDZvR2F4c1FKUGRmZ0dBWFJYY3BzM0steVl2OEdPQQ?oc=5",
+   "source": "台視全球資訊網",
+   "published": "2026-12-23",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 2.398
+  },
+  {
+   "id": "26803a665eb43461",
+   "title": "【即時新聞】華城訂單看至2029年，受惠擴充產能與退稅預估EPS達17.4元",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFNTZ192dzc5R0FoMExfNDRNV0VNZG9HNUJsZUZjdHlGT3JJNGs1VzN6dHJtWVRXdjZkcHZZVTNfa2JJeFNodmJOX2doclU1V3FMN1hVU1BDcTJSNjdUQ1JEOFhDODBST2ZpanEwTVZZUGlOYVc1emRaeW9wbVAxREVGQldPemJCRmptaFVTdDA?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-23",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.719
+  },
+  {
+   "id": "9ceac03b4badb61e",
+   "title": "搭上AIDC建置潮！士電、華城、亞力...誰受惠大？「這檔」前3季賺逾1股本、訂單排到2030年 法人喊買卻砍2成目標價：3大逆風曝",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWUnZEbGJObWg1OGFmZHM1YUs5X0ZzQkZIOExuZFd6b3pfX0ZoVWt0SUJEaWtjd29XWjR1THFOU25hMGxheVp2UUxRT3g2N0d5alRMSkxpcEFOb0xhaVdrZ0ZqYVYyZG9LbFE?oc=5",
+   "source": "旺得富理財網",
+   "published": "2026-12-22",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "華城電機",
+    "士林電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "華城電機",
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.5
+  },
+  {
+   "id": "bd60ab306389b0ef",
+   "title": "訂單能見度至2030年！華城手握200億AIDC大單 外資目標價喊到780元",
+   "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQeElCTlRhZTc4MGVzaUFOeFhKTEViU3p1MEtWU2lJUDZPUTB4bWxsWk1oSnIza2dwR3lFa0Nxd0l1QlNzLVM5VGpCSTBsVlJ5bC1RSXlXRkk2U2Flelh5bFltMUthVWVYWlpHTEpELU10VmMtNjhBbmtPZW00M1dZaGpRNHZ1bloyYmtnWGNrODdmWWNFbklwWVQ5d2duWmdWbW44aUpUMWo2UDRDaF9QMHptZk15X0pEbXczYkd1WmNwQ1pnS3VhQmF3bk9McG1pNThiN3dGbUUxNnFIMlFPOHA4M2tpQ19hTUhCUmlhT0JJdVhkQUdBNTZ0N3hEdjM1cDRtbG9jNE9qVVljc0M1UElnUVlWdEdrclhwR2RpTEFMTW5BLVhiY1hINFpZT1FRWjhmaUlMZEx0ZWZZMmdnMjZ1Tm1wYTVEaklSYWZPWnVvTUdDY1RaQ21Fa1RjOVNweWQ3aUZ5QWNmVmsxM1RPOGFIWE9GUndr?oc=5",
+   "source": "Yahoo股市",
+   "published": "2026-12-21",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "華城電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.492
+  },
+  {
+   "id": "4e605910f0b378fc",
+   "title": "【即時新聞】華城受惠變壓器交期飆升至165周，北美在手訂單突破200億元！",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPenA0elU5UHZBUVZaaWlGd1NxMklEdEFHQTFYSm5TWWxkOWJ6dVNPandwMVV2WExlZnpLSmdId1FtQ0UtTlRkMjI2aEZINW8xRVF6ZzIwc195bTNqX24wMENmQnRQRHJ2SUdsalJCSmVPbGtiTDNfQS11NHpITm9CemstUFZhcTFwS0o3VGQwd2o?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-20",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "shortage",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.687
+  },
+  {
+   "id": "c63d955b17704bab",
+   "title": "東元卡位AI數據中心 散熱斬獲千噸建廠大單",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rdzFydkc4ck85amRrVmY2M0QyLXlEbU1fZHM1VFY5a1lVSFJ0YU1CWk9xeVZrTnY0Qm1feExMR1c3aHB0MnEta0pzVVZ0QnVTSWpDT3BycGliajk1cWtFM2ppVGctdkVmaU15bUtzbw?oc=5",
+   "source": "翻爆",
+   "published": "2026-12-19",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "ai_server",
+    "steel": "power"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "東元電機"
+   ],
+   "accounts": [
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 2.122
+  },
+  {
+   "id": "e890d17d4fb7bfa6",
+   "title": "【即時新聞】華城(1519)法說報喜訂單滿手，這「3檔概念股」盤中買氣全面爆發！",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUUVLSm1nQl9fNlRNSWhHN3RwVDc0Rl9fcE1DZGxTYXllcEJoLTNwd2lXLUlOYkxldDFSUkJQZGJBczNHOG9oXzQ0WlhTbmtNQy1OTWU1RHY5ZTJKSlYxWkpRQWxfdVN1WnBHNFZ6TmQxTkpGMV9ZcDJMQlZmcjNtNWdJYXNiUE9uYjFCQkVqZ1c?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-18",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.47
+  },
+  {
+   "id": "e3aeeedd882d572a",
+   "title": "華城訂單能見度看到2030年 17日股價給力一度觸及漲停- 上市櫃",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Vd2drcVJBanExc183dVlGNnVEbnpsX2FzZW5nRGVZTU5YWlhtQXd5UDFLbW1GbVpvNkU1TGlXV29fNFZBUkRNdzJQOFE1bV9IUnFPVDJpLUtmZGtSVDBlTDdVdEFkMTBhdnc?oc=5",
+   "source": "旺得富理財網",
+   "published": "2026-12-17",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.463
+  },
+  {
+   "id": "bad330f3af9e2a2f",
+   "title": "華城訂單能見度看到2030年 17日股價給力 一度觸及漲停",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05c0VqUDBsSUdXcl9sY1JzeGV1OERrU0JrbGtKWF91OE56WXF4TjE1VUJHUGMzdElPYjZTN21iOF9jd2x1TTJidXBDLVdDYkNMX25WUVA1MFptSndOeGc4T0UtdkFMWmlrcHA0dUdB?oc=5",
+   "source": "中時新聞網",
+   "published": "2026-12-17",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.463
+  },
+  {
+   "id": "5d7079e9a7a67664",
+   "title": "華城訂單能見度到2030",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94TnFCYUtGSE9KR0xyNlVqTlVydkpDRmsyMTV4eVBSblhnN3NFb3BPamtzd29HbGR3NzVGOGNaSXdWTFBqZVdMNUROa283VFhBbDhFUXp4QzVFNl9ZcXpr?oc=5",
+   "source": "工商時報",
+   "published": "2026-12-17",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.543
+  },
+  {
+   "id": "979ba1975639f484",
+   "title": "華城訂單能見度達2030年 新廠貢獻營收效益明後年浮現",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GTDBlUWpHZHQ1Vm11SEpHWnR1TGlMY281M1hibjBTNklJanRwZHF2UklUdVpvRG1XelZQcUhfeTJOOGtxelZ6eDVoTTFlaFltYURFZnJqS3ZKRXFWNmo0?oc=5",
+   "source": "自由財經",
+   "published": "2026-12-16",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 2.153
+  },
+  {
+   "id": "96b86d3ec80ecad2",
+   "title": "外資目標價780元！「這重電大廠」在手AIDC訂單看200億元法人估EPS衝刺22.8元…士電、東元也被點名",
+   "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNOWNLenE4enI3YWttWWl3MDFHMTBkNlhEaGptcE1IZ2xyZGFNbXZ4bmFLMldIc0ZMR2pTek1wQVgxVGFicENDZ1NoTkhHczN0OWVUTzIzRF9CZXNFa0FOMnhlblZRRTNQdkZ3UHRrak0tYkozZEUxOUJGTE5iWndvYnFzWFdZUkQ1SUYzVVRQUXd4N24tMzYtN3NYdGxYRm8xQldacEdqRng5djE4cU5FeF9YT3lFczJfLW1WM0F0c3YzZ0huLXFudGFqa3R6VUx4TVBrQ09GNVlmOGkybXlYem15c0Y4Rk9wMVRJdGJ3cldnMWVpc282ajlqNFdqUEdBN2E3aGFHeGNuVWJMTUhGLXNyd1M4WXZobkNodHVCam5lQUhUc3dMNHk5WWUtYlpOUUstNmpMR3J3RW5wU2ZxWXFPR3lMZ3FsX1hldHpaQkFhVjY4MGM5M0NRUmIzTkhNMlJuS191cDRMSFlCTVRySi04Z1p5dFVLNTRjbFJnOUVReWVBYlE5TTdnU0Q2U2I3X3RNN2VR?oc=5",
+   "source": "Yahoo股市",
+   "published": "2026-12-16",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "東元電機",
+    "士林電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "東元電機",
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.456
+  },
+  {
+   "id": "90b45f1a0376e72b",
+   "title": "華城法說會／喊生意只有更好！新產能開出迎高成長 客戶邀赴美設廠",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2aXd6SGt0RDFmQWRmUGo0SS1OSGR1TW42MGZRRmZ0Wmx6WDRyRW9mRjA4cG90ZVhWMG4yaHFBUVNyRmFUUkdhbE5vcGlCWFdNMlREVVlJd3VsQdIBX0FVX3lxTFBZeHc3OWdIY1pfa1hpemMtVnlKUXRrY0NRVFNjdV84S1ExNi1SSTFjYmMtb3lMUENYM1g5R1ZPWHhtOWtUQkcyakx3SWlXSy04U0VHYTZMM1NiNmhVWjVN?oc=5",
+   "source": "經濟日報",
+   "published": "2026-12-16",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 2.026
+  },
+  {
+   "id": "4b407f761b2d7adf",
+   "title": "華城明年AIDC營收比重逾2成 訂單能見度看至2030年",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zbk9qT2hqZTV3c0tGbnFGNEZaVFk4a2RHUVBQZzItMml4R0NXUmtDUmVweDEtX3N4ZWZQalczTHN0ZWl3bFpOQXpjNHRGaVU?oc=5",
+   "source": "鉅亨網",
+   "published": "2026-12-16",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "華城電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.519
+  },
+  {
+   "id": "e2e181c1bf1f57e7",
+   "title": "華城攻台積擴產商機 「只要是台電工程一定會爭取」",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DdVZpZUo2cWwtZEZGdmR4SWI1bEd0ZjZIWGc2dVZXSU05aXlBWWhfRHRLZ0NpUk0yVl9JOWY2b1ZhbXI5S256ZUIyYmpERzlo0gFWQVVfeXFMTUlGZXNzSUZGU0xxcndXeEx3LUtGdjhFNkdpRS1qcnM0VEwya2ZyNm5fZ3BmM2lORllyX1AwcHozRTJ3cld5WVVvLU4zSThVSzFWSlRMNVE?oc=5",
+   "source": "UDN",
+   "published": "2026-12-15",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.995
+  },
+  {
+   "id": "2abcc9c5cef967a8",
+   "title": "【即時新聞】華城11月營收26.3億年增33%，訂單滿載直達2030！",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTk5zZ1dwa3RGTG5vRVlMWWI5UjlaVFUwYm94V1pEdE9KdzVIenQwUTR5WktrNTNySVRZX1FWXzR2c0twZ2M2ZzZWZkI5Y3NfX2hCelhXMklyTElzTi1YdmkxTEtCbVQ3ZEFoS01UZUo5TVBlX09YV3czUW9XcHRDZjNuaDlIQ01YRFR6Vnl2SVc?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-11",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.422
+  },
+  {
+   "id": "ef31d375e7aa382b",
+   "title": "【即時新聞】東元受惠全球電網汰換與AI電力需求攀升，法人看好中長期表現！",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQalcyTHd6dDhQX2lvM1hHYVpNUHpKMlZiRG1xdDRnTmJYcGYwN3BoM3hib09FQXhvbGYtbmVoMUxBVU9UaGdlaUNPLUlZVEhHUFp3RHNMYy16OXgwRnc5RGxFLUdyVGVwa0dITjZ3U2V1dGE3MllqSW9UbHZSdGJjcHFYZ21pcThwbHJjLXpRTlQ?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-03",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "maintenance"
+   ],
+   "region": "TW",
+   "orgs": [
+    "東元電機"
+   ],
+   "accounts": [
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.435
+  },
+  {
+   "id": "bd515e602e6af315",
+   "title": "1504 東元 - 【即時新聞】東元受惠全球電網汰換與AI電力需求攀升，法人看好中長期表現！ - 股市爆料同學會",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UX2lGb2Mwb0VPSW9lMHFobWRDTGJkcG03RTlUbkpCSUd6U0FPajZIQU1mOGYxVV9wQXlwNzVwdkRWVFhwWFVoSmkyNzNXODM4UG9ZMVprQ1o?oc=5",
+   "source": "CMoney",
+   "published": "2026-12-03",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "maintenance"
+   ],
+   "region": "TW",
+   "orgs": [
+    "東元電機"
+   ],
+   "accounts": [
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.435
+  },
+  {
+   "id": "3fab7c8b853160c8",
+   "title": "「開百貨是不是想不開？」華城重電訂單滿到2030年 卻想靠商場打造能源新商模 | 綜合產業 | 產業",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFZktVS1E4TXZlNVNqVGNpSjJ1ZUlxTDlPTkREZmU1SDhqVFlBRXZvR3BwNU9FWFpRTDl2VThZTnZKVTNoR0F6aXJ4VnNRNFRBZUJwSnBLalE5U2s?oc=5",
+   "source": "經濟日報",
+   "published": "2026-12-02",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.225
+  },
+  {
+   "id": "083808a0f1e4ee8c",
+   "title": "【即時新聞】華城(1519)最新訂單排到2030年，卡位AI還能追？",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa3Nsd3hKTlVxVi1hTlctUktGNEdGb0tjVzZWTW1DYnN6ckpkZGVmTVpqdGlFY214aU1FbWUzQ01YNGVBZjBZMjhVd0xkb2F1YWQ1QkFNeHpKTE5Cd1l0RC1JYVFvMWphN0M1dHlNOXBqNE82TGtOSHlqMG1Gb1M3bHJYX3BNZm9WUE0xREEwb1Y?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-11-27",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.34
+  },
+  {
+   "id": "c9d12bf3fec935a1",
+   "title": "華城訂單能見度達2030，台中新廠產能預訂滿 - 頭條新聞 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU1Z0VlJ6VDg1a2VSc0tXM2kyNC1XMXBXeFlXWWtxWGczR0I4UFREdE1reE8tTFlEeDVrdldqT2pZZGp0VmFiTHdMZEhvangtalNBZE5WaTFhYzc4Znl2Q0c1bExaaHBJeFVvdTdMbWVHWXN4bjJwMFd3dWJyNjlNaEw0ZnNrQm9JSWc1LTJYd1VrZw?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-11-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.582
+  },
+  {
+   "id": "8cbc5d2fad6833f2",
+   "title": "華城訂單看到2030年 台中新廠未完工產能已訂光",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZY0owMkpGMTNUdmpjUVVfX2VsNHdoQm9Da3pLX2pCay01UW5KOG1WczMyQnNFbXU1VHQwV052VXNzRS05Z0pQdFVkWXk4dk830gFWQVVfeXFMTndzc21vQWNYV2c2MUNWNDYxTV9vVUMwZjlSLXh1T2RERGc4TWNPWk9SMzUtSzEyZFlCSUt0TDMyU1N5MVFqSFYwZnRhWThmSWxmYUxjWHc?oc=5",
+   "source": "UDN",
+   "published": "2026-11-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.582
+  },
+  {
+   "id": "7e8893e9f72f6e9d",
+   "title": "【即時新聞】華城受惠美國AI基建需求大爆發，新廠產能全訂光訂單直達2030年",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYVdrd3NDSmoyVGNZLTNWODlEMUFCWWJGcEYzWWZUbWlIVGV5TDIxWkxiQmhJYU9kZmc3d29ZM241OWh0WkdjeWN6dWdmMVZ1N3czdlNRNk13OHhYdzdpeGYxSkVRbmh0U18wRjlOVU9BQWlwNm9WTzN0Qmtvd1pkdTV4WVducnZYQkJTY1lsSjQ?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-11-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.475
+  },
+  {
+   "id": "7b425c55458ca386",
+   "title": "華城部分重電訂單看到2030年，變壓器為何得先排隊？",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yRFlSdFBNbTNraGRPaTgxLWJTTEF2S1RIcXhxempKc21Ubk5WUEVGbDNkWFZaSkxVUFVrQ2hYVUluUko0ZWpzUUM1TXpSTk9ocVRXS21CUGtmZkV0RnA4MWlCempyQQ?oc=5",
+   "source": "口袋證券",
+   "published": "2026-11-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.117
+  },
+  {
+   "id": "4c2620fbb76a06d4",
+   "title": "【11:37 即時新聞】華城(1519)盤中勁揚近一成，AI電力訂單與產能滿載成市場焦點",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEtpUGRVWkxlTUxKUkplNEhoeHBSU293UUF0UlhwVm9uR1Q1bDhWQ2F4V2RobHc3dENKOWN6SWV6aWdMTUU5eDlmNHpIbjN3c3FJZFJaVHZCNHhaUlpDMzNyUjRHQUlIMXE5Wi10emN3VWpkUUJfWS1oR1MzeHpISm9uUjJ2UXJzcVVaX2Rn?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-11-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.475
+  },
+  {
+   "id": "1fc47d03367edf28",
+   "title": "訂單能見度到2030年華城︰ 未感受到美國AIDC建設放緩",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rR05pOGNWTjBLb0dtLW5YSWZPdTNJWHdfZVRMYjN5cEhqWnU1UDlUOFdTNW5ISlVNMW03dEFfRV9RVWYxS0ZuRFN2Ym4yU2JHQ1hmb3pR0gFbQVVfeXFMTW5QdlNPVGJVNXp5bU5GbUd2ZU5VTGVRdl9BbkdBZTJLMy1JeU1zYjFVTHJRTS15V3Q2WkhFR1k2X1MtRlV3TUo3VmlRbHJjYnBTNE5LdFJSaGo4MA?oc=5",
+   "source": "自由財經",
+   "published": "2026-11-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "華城電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.117
+  },
+  {
+   "id": "e2f9439ea92a663d",
+   "title": "華城：重電訂單看到2030年 搶攻AIDC供電系統商機",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14eldCR1BHdXNnWVFtbTBNeWstMzBpZUtsRnNKU2YwaXUtZnVKRG1qYUJjMEw2M0kxbDJhczVlWm1lRmFLYkxTalkwb2x3SXBQNDVNUXdMX1NsQdIBX0FVX3lxTE5CSkhZQXpINFVaQW1MR2Y1Vjg1Z21jNUV4dFRuTlM1cHg0TmlBazhYNDBBb1Bhdmg5Q29reTRxZ2t5SDVSWjJaa0dJY3U0dTRIaF9UdUd4OG8yV2xpQklF?oc=5",
+   "source": "經濟日報",
+   "published": "2026-11-25",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "華城電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.1
+  },
+  {
+   "id": "414c28cb7cce190e",
+   "title": "AI算力需求未到頂! 重電廠華城訂單看到2030",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lWWdQYzRfenJwTzl5X0dhYjAxYUJlTEo3bTU4MDhfUlBjdGtxbElFS09PdGZNS3J0Nkw2YlVpQmFpNjl1WG03SEU1X1ZaLUpxd1Z4WFlFTFBjVGs?oc=5",
+   "source": "非凡新聞台",
+   "published": "2026-11-25",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.1
+  },
+  {
+   "id": "c8dc7b4db1efa962",
+   "title": "〈焦點股〉中興電在手訂單維持高檔 漲逾半根停板",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoN21laU13QzJzSE93N3hNM0hFNXNkeW8xNmZyTkkycmpJeXRjRUsxMG5tWDVwUElqUU40QU4waFlMemdKdVpOMGhselowenM?oc=5",
+   "source": "鉅亨網",
+   "published": "2026-11-23",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "中興電工"
+   ],
+   "accounts": [
+    "中興電工"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.066
+  },
+  {
+   "id": "a2f52f45fb4a68af",
+   "title": "台電、美AI基建訂單助攻士電等機電四雄吃飽飽法人看好今年營收、獲利戰新高- 日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aNjlEdm1iUU1ONjA3N0VpMHVoYlI4cGxsLXZFLW9XUlUzanI4YU5iSTVXQnVpTDhWam1xV2lvOEdCMkZ5ZUI3cEs4RFpFRTlPZFlJY1VsMjI0OHJyd1E4?oc=5",
+   "source": "工商時報",
+   "published": "2026-11-23",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "士林電機"
+   ],
+   "accounts": [
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.066
+  },
+  {
+   "id": "f4e4cfe939448ef7",
+   "title": "中興電 在手訂單續增",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zXy0xcU5ybTFyZFltYXI0a0toREpzR0JQUWM1WWhsMHhMZEwxUmE4SFFyNEstYzVrcmZVdVhuVmRXMThZSWlvMmhCRG5RSnJYWXRSaVBlblFES1A1eWRqaHJsaTdGOEg0Y3FR?oc=5",
+   "source": "中時新聞網",
+   "published": "2026-11-22",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "中興電工"
+   ],
+   "accounts": [
+    "中興電工"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.05
+  },
+  {
+   "id": "80464797d7861d68",
+   "title": "【12:07 即時新聞】華城(1519)盤中小漲整理，市場聚焦AI電網訂單能見度",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc3piNlBGdVd5OVNaYmxZNjJSOWo4STFyT1hpbXI5bC1WVUowTTRfNXdxdFlwVWZFNWZGdmpaS2dFOFYxUjM3VG1kRlphRzZ3WWs1V3AzT2hrOTVZN2VxNGdvTE1OZ25ob1RpQkRuUm5fcWItRzFRYWtlYUVzUDZPSDNxSGd4Vk4wdVVpNmxR?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-11-19",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.301
+  },
+  {
+   "id": "ffc960a539efb008",
+   "title": "華城財報／前三季賺一個股本 續創同期新高！北美訂單旺到2030年",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZRXFIMmlmazRROWRaa3ktSmJrNjZkQTlMQnhocTJIblJ2UkxOV3V1RUZVeHdoaG5TQUhBRm0tb0N6d3hxV25fbVhwM0pMdVFBNmc1dGZXVDJpd9IBX0FVX3lxTFBzNV9vYnFKX20zZEdFb1djc3dnU3RqdGVDSUdoMmF5RXlsQ3pSMU8tTW5FbDhIZTNRaUVOWWF5MkdUNHlCNnRlQ3RRVGduQkZzRm9VQVA2eU9fd2VRbDg0?oc=5",
+   "source": "經濟日報",
+   "published": "2026-11-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.27
+  },
+  {
+   "id": "e719c9014742376c",
+   "title": "東元奪日最大AIDC開發案訂單- 產業特刊- 工商時報",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHZTQybm1CXzNnTlU5N05XTHM0YlJvNF9uZWd4TWFRd3liVWFteFV4RkYyaWtoRVl4OTB6V09kZ1otdWZGZ1lOTUptVGMwSER4WDBWbHByYmxJN0xWVEZNSUN6U1BVVDNMMnpn?oc=5",
+   "source": "中時新聞網",
+   "published": "2026-11-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract",
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "東元電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.975
+  },
+  {
+   "id": "b6dac4be0360e035",
+   "title": "東元法說會／AIDC 接單破百億 檳城新廠啟動、明年四大事業群看旺",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuNUtFVW1LbE1QNlNudC1Kc0FQN0JBYUtwbEhwQnc0U0Nfa3R6ZWJnRVc2VGcwYjh3WXhEbTlEdjVHN21jaHJMZTZ3VVFKYXF5M3ZGYUtKamRaQdIBX0FVX3lxTFBUX095MlJ1VkNuZG1TenprM1NqNU5kZU9kakdkYXN0OHhCRndXNnpMbFpxaWdZRjdYcFhKX1VyZmtkZENhMUM3UHEzd3N0RnJveFRzOGJYQ3lEOVMtSm5Z?oc=5",
+   "source": "經濟日報",
+   "published": "2026-11-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "東元電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.2
+  },
+  {
+   "id": "b621bca748439727",
+   "title": "台電訂單補 中興電第三季獲利創高",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6UVJBSDE1MWl5Q1pTWmtfUl9TNF8xZU1ZQ3UzTThJVWEzcDdyWW9jbXExemNkSnJ6Um5id2kyTzBQMXFUQThBWWlwLVZHNFdDLTR1bW04VThMNkJ6QURsU2Y4bU04RVdOYVFJ?oc=5",
+   "source": "中時新聞網",
+   "published": "2026-11-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "中興電工"
+   ],
+   "accounts": [
+    "中興電工"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.9
+  },
+  {
+   "id": "a1a7d400c8f8ec13",
+   "title": "東元奪日最大AIDC開發案訂單- 日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RWF9ETlNmOXpXekRpcmtSdnV1dnRZQVRPRWR4V0ZLWWlSakpaMlhrc3hRb3h6dklRem9HTnZyX0VxTTZmaDliMDlIX0RjQXh0a2Z0cTI1WFZHMklneFRJ?oc=5",
+   "source": "工商時報",
+   "published": "2026-11-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "contract",
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "東元電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.975
+  },
+  {
+   "id": "a133b1554f612886",
+   "title": "台電訂單補中興電第三季獲利創高- 日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rdDNyNHlHSEtPQ0hGTHpBVUpJRWF4STV3WHpBcXlQRG1QdVdPMXNsam5KNkVDbUt6LVhldUNWWFNjSXlPWmpQQUprZGJEMEpXS3NqTXJEQUhHenE4X3ZF?oc=5",
+   "source": "工商時報",
+   "published": "2026-11-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "中興電工"
+   ],
+   "accounts": [
+    "中興電工"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.9
+  },
+  {
+   "id": "93e5a6eebe69ac26",
+   "title": "東元法說會／AIDC 接單破百億 檳城新廠啟動、明年四大事業群看旺｜新聞快訊｜豐雲學堂",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FVWs5VktGTVVRTWI3U0ZsbXY1M1gtUEFrclVWZDJMMUh6OWwyTXRSYXZnUnltTG9pUmZpaFVVeW93SUs0aFR3N0JiRXNLSHEwUnJWaGxKVlhqTW9Cd2l1a3IxU21FX19zNFBIQ1REU054OHhCYUE?oc=5",
+   "source": "永豐金證券",
+   "published": "2026-11-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "東元電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.2
+  },
+  {
+   "id": "3323bcddee7fd06a",
+   "title": "【即時新聞】最新！華城前三季EPS達10.48元賺逾一個股本，訂單滿載至2030年",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMkFsUW9oRnMxLU9RYWh4dHhTYl92TmZmT2pKUzhWQ0phVndaS3J5S0w1cG9HZTMwSW9ULV9tWUk3MnNxaDdDczdpdWRPb3FlWWd3azVZZjA1MUllaHNQZHFnYlMwZUVDYXZ6VlBpZWc4N01vM1hKU3lPdG4wZHVGRXVRUkVRVUtWWW1sb0Zjc1Y?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-11-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.27
+  },
+  {
+   "id": "305a8c0036664420",
+   "title": "台電大單灌爆機電四雄！「其中這檔」手握600億訂單、華城EPS衝10.48元 營運一路旺到2029年",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40MGpiUTNXTHYxanUydzFTUE1kM1dONm9ZM0JJSEJKTEhpUXdVTzBhUDBtUXhhcGJTcWNaWjkzT29HRmlKRWxJOC11MA?oc=5",
+   "source": "FTNN 新聞網",
+   "published": "2026-11-11",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.266
+  },
+  {
+   "id": "679fcfd8d735372c",
+   "title": "【即時新聞】最新！中興電10月營收26.2億創同期新高，在手訂單飆431億元",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWl4ZGxaQTdnWXZ4LWxTZmlnQ0t2NVRnU21GUkRhanNKWGE1YmZUcVBjMGJfTDVnWWtWZnpmVGFLLWRoWS1jTFlsaHVGV1FVdlFsdVFDcHBYeWpzMVBTMDhDSTdwaEZaMXRHQWlILUJXQ0VJZ005cmZlYmxEWEt4MHFzV2hpWnJ4YVVESkRPYmI?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-11-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "中興電工"
+   ],
+   "accounts": [
+    "中興電工"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.262
+  },
+  {
+   "id": "d7dd065f0a42ce17",
+   "title": "變壓器訂單接到2030年，營收何時跟上？華城擴產背後的交貨考驗",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fUHUwMHl4aU8yZ2FRMlhuSUNwWnhKSEh4MERxbnk2QVRsQVFadDNSN3hzOGctY1E4YUNkbXhJU3BmWnNrSzFPdFFTdlNBRGZiVE5xekJxUzdWSHN4alN6Xzh3N0lWQUJfZldITUFidw?oc=5",
+   "source": "理財周刊",
+   "published": "2026-11-05",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.145
+  },
+  {
+   "id": "dbc31716d3f7cbb2",
+   "title": "北美 AI 資料中心訂單增溫，士電 T4 新廠明年投產、變壓器產能增三成",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdV95T1A0dFl5Q3dGdWtybEhfVUh5ODZBWDVmYVo1S24ySkYyX2pEaGx4VDgteC1vWkUwVkpza0JiNWlLNDBGZEZJcksyeFRjZlhadW5xZFZDYU1haHVjYVJQdU5odE1JWWJmZjlwY2wtbGc4SW5GX011YnBFS0ZSckp0azk3WjNCMTdneHhyOW5YRlZULUJYM1d3Vy1Ed3ltVGhZc1o1cXVmZ0lnalZjQnpWTlZrSnpCY0RST1luRWswRTNjajJOSDdyREY1QTZnRERpaVVR?oc=5",
+   "source": "TechNews 科技新報",
+   "published": "2026-11-02",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "士林電機"
+   ],
+   "accounts": [
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.093
+  },
+  {
+   "id": "c1e5065b64c46412",
+   "title": "士電(1503)在手訂單突破600億元，能見度已看到2029至2030年！T4新廠還沒蓋好就被預訂一空，重電真的進入賣方市場了嗎？",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UZTlSc29obWFqQlQ3QUpSdjlMUmpjZUFFVnY1ejhCcE01MnlybFM0N0ZLRjRPN1hudFhHZ3JtdUVkTVF3cVVjQU0yVDYxcGM?oc=5",
+   "source": "鉅亨網",
+   "published": "2026-11-02",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "士林電機"
+   ],
+   "accounts": [
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.093
+  },
+  {
+   "id": "879571bb3c244f2b",
+   "title": "助攻重電產業搶AI商機！中市經發局訪華城重電 力挺35億元投資擴產",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0ycC00THFKU2Y2Qm9pdmpoTFRiNzdybTlaUS1nMFhRT0VzSDEzaG9QMEw3bUlqYVE4QTZ4TEhCOTYzR2Y1NlFQT01HaXNaWDFEM1VWOXZCZ2FYeWU4Rml3?oc=5",
+   "source": "臺中市政府全球資訊網",
+   "published": "2026-11-02",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.029
+  },
+  {
+   "id": "7b97403bb7984b4e",
+   "title": "台中市政府協助華城重電擴展投資以強化AI資料中心商機",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNUVRwTnNUTzJ1QlVnbVBGTDRoN09fbWRkanlHZVZpSFI1N2xMczdueWZnREdEVXFNRmFsenl5c3I4aUt0aW9IVVE2NG5NVEFZZ2c?oc=5",
+   "source": "蕃新聞",
+   "published": "2026-11-02",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.029
+  },
+  {
+   "id": "1fab9c84b246a62d",
+   "title": "華城、士電、中興電、亞力...重電4雄為何挑他？不只訂單看2031年官股投顧：小金雞明年掛牌- 上市櫃",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaZFpxSmVmclpaM25OWktMNEJHQzE0dV9KTVMybWQ3TUVaaVMzV3V3TG5iT0NqbDV4d2JxZXRlTldNUTdjeTV3UnVBMEV4YjdUWEstcVItVERyeDRqSVZsY01Gb3hKMW9XMmc?oc=5",
+   "source": "旺得富理財網",
+   "published": "2026-10-30",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "中興電工",
+    "華城電機",
+    "士林電機"
+   ],
+   "accounts": [
+    "中興電工",
+    "華城電機",
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.221
+  },
+  {
+   "id": "5727722f2e729675",
+   "title": "東元二度登鴻海科技日 40呎貨櫃模組化資料中心搶AI基建訂單",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VMjNTdnljcWpFa3NjNkNvYjNSTy1OY1NrcHY0M1c0YUExVnEzSk1sZVJwTk9lYUQ0Yk9NOEt6RUhLcHlUT0xUVllFTFFfX3M3bjRPeUg4d1E1Z1VobTNlV2dMZFhkRm1NN3N2LXNLUmZveEsxNjZLdW5R?oc=5",
+   "source": "BigGo 財經",
+   "published": "2026-10-29",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "東元電機"
+   ],
+   "accounts": [
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.725
+  },
+  {
+   "id": "cd12d865d8c2613b",
+   "title": "AI基建與擴廠需求爆發，最新訂單逾兩百億為何華城等供應鏈陷修正？-財經焦點情報站",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRERWTGNvVHlrcTR0LVlHNF9lNkpVSGVERENCQTB0YmlqNUdmLTd6RUtzcjRkSWttXzVRUXExMVFXQ3RUTHBDX1dPTFhYZ1JiVzVGR0pTM3Vkc0hHc29FZGstSUdGaksyNVlHR213d2pXWk9ySndxY1VnQld3WHVlUE13?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-10-28",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract",
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.774
+  },
+  {
+   "id": "85f4a71363dda878",
+   "title": "華城、士電訂單排到2030年！009831鎖定AI電網、核能與供電商機",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfQmFYcnJvZmlHVFJBZUlQRkNnUjNzYzZ5clN0emsyUzY0REItRGt1Mm0zeGt3N3FZbWt0LWVjb2pTRk80U2ZJV1FWZHZraTFuYjRJ0gFYQVVfeXFMT2N2LXQ1dGNDLXE4d2VxUW9XaVl1S2cybVhMUE5PVkk3SmRoLV9OYzVUU0VqZVhaR1duNlRvdGVIZjlpbm4tamJ6V3RZazJTN2dkN1lBQ0pGSg?oc=5",
+   "source": "UDN",
+   "published": "2026-10-28",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機",
+    "士林電機"
+   ],
+   "accounts": [
+    "華城電機",
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.714
+  },
+  {
+   "id": "dfc94d32dbd5ca75",
+   "title": "華城北美AI訂單暢旺 法人：明後年迎新一波成長高峰",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oWGNnbURXSEotdVE0U2tJYVZQd1pvbl9jMkh4YmlvT3V3NlpxT2x2TEppcFNmMmJBc05BRGYtZUxIRzZCaDRmV0NETUlyUWJ60gFWQVVfeXFMUFF5OGVXbjNodUxTakx4MGl6cVdHRUFydjROcHhYOHFWTU1UVDFiSUk2WmlmLS1PeFV5WjBvSmtEVm1LUkRlYXZQc3ExWFZ4UFNfX3czRnc?oc=5",
+   "source": "UDN",
+   "published": "2026-10-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.693
+  },
+  {
+   "id": "76247e014a3d7a09",
+   "title": "在手訂單最高看600億元！不是華城、亞力「重電四雄這檔」明後年大爆發 表後儲能、業務工程動能強",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1OTTZISlVYNXU0WU5zSmpWOFNON0tURXFndUxxQ0FFOGQzNHVMRGV3eU4yUUI0TXNOUnNnWUxQNVY2UjRVWWNrSFRyOA?oc=5",
+   "source": "FTNN 新聞網",
+   "published": "2026-10-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.693
+  },
+  {
+   "id": "25169f84a87ab413",
+   "title": "案件得標率從 50% 衝到 87%！華城的「大生管制度」如何讓全員助攻業務？",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15MVRqMkZuOE1YOGlNR1NGVHRuS3hyR2tXamtTNkJIWWQ4ckkxelhscUVkYnF0dWtmLV9kZVEzNE5peW1OTDg3T2lTQnNCMWFZOWxpY1E4RWp4Zk9yTUk4Tw?oc=5",
+   "source": "經理人",
+   "published": "2026-10-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.693
+  },
+  {
+   "id": "87ea90edba61eb97",
+   "title": "北美 AIDC 需求爆！士電急趕新廠產能 明年海外營收看增三成",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IZlJmOUxXVlV1Uk1fSGpYWGZ6ODFUbFMwYkR1ZnVSZDhZMFJQdlF3QlZxMFVab05USm1UTEo0WWJJQndDQmZ4YjI2T2hTcXlVcDNYV2hTQ2VBd9IBX0FVX3lxTFB1cnhqUlpyM3NQUGZUUVJLNk0zdnRfMC1hM083SlgtRkFBeXFsMXQ0N2dvdUkzNHF4WlM5a0lhQnFBTWYwX0RrLTBGS0tjcW9Xb0RDRWl6QVlrMzFKSTA0?oc=5",
+   "source": "經濟日報",
+   "published": "2026-10-21",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "士林電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.855
+  },
+  {
+   "id": "19735fd98136d4a1",
+   "title": "士電在手訂單逾600億",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZT1MtM0ZDTVg0NnhURWxqckxYWkcyX2o0ZGpFbHZVX2xSWHJEZ3NmVDhnSjQxRkdsZUcyVG9wXzRoa3N6a0xWM3JJY2RZd0g3SExLSXpFcmt2d9IBX0FVX3lxTE0yaDVpdlI2dXdnYVFxamJlNDJpZllRSk9CbTVRLWNkMmFta1dza2NIbUI3aTNNazE1OG4xQk14ZDJWT20wazY3THJjTGRqdTZ2cWx0dXhyd1h1T19HbEo0?oc=5",
+   "source": "經濟日報",
+   "published": "2026-10-21",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "士林電機"
+   ],
+   "accounts": [
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.641
+  },
+  {
+   "id": "5af111b84e396807",
+   "title": "北美 AIDC 需求爆！士電急趕新廠產能 明年海外營收看增三成｜新聞快訊｜豐雲學堂",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFSFM2TlNVb0NxODBYQlhGWVJKNjVnMGRnTnl3V0Nva3RDVGlWVmF6VXMwQlFyamdMVUU2MXJjb0hwdHpwQVE1aV8zNnJZeVdsYVVIUG5weUNIUTNpUlFSdHJsc1I1RFlpemJUSEtHS1NFeTN6ZHc?oc=5",
+   "source": "永豐金證券",
+   "published": "2026-10-20",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "士林電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.842
+  },
+  {
+   "id": "4b698fb980a294e0",
+   "title": "東元搶攻AI資料中心散熱商機 冷凍空調綠能科技展秀新品",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9adG9kLU5oZEc4LXFKTmI4NHVpVFpndGE1ZnBxX1B6dXdKR2FlaUE3bjlVNDFuWThoQzJoaXdZQ0lsdkhuNzB4X2QxTjdjZmhQZkHSAVBBVV95cUxPbldlZ2N3RE9MQWJiNFFWRFFDdC0wTHlZdFc0YVBJYXZsWXowbWFKNFNGckh1TFI4NEpkSXZnZm1fVk5zTjc5OGZpU1V1VG0wNg?oc=5",
+   "source": "ETtoday財經雲",
+   "published": "2026-10-20",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "ai_server",
+    "steel": "power"
+   },
+   "intents": [
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "東元電機",
+    "冷凍空調綠能科技"
+   ],
+   "accounts": [
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.526
+  },
+  {
+   "id": "b7e12d74aee3b17c",
+   "title": "EPS一次看》AI缺電不只看重電！安葆、華城、大東電各搶商機法人揭訂單能見度看到2030 - 上市櫃",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XanFoUTZDVWhGRHpQaHdKSGNxaEpsNU9PQUJUUnRzV0lnSFdUMWpMVVVxbkVMWVJyUDBaT2t5aVJOVmJCbEZxaWVlQVNhRHIwVWU2MWx4VXUzaFdlcTFvS0hvR1JJaklOd2c?oc=5",
+   "source": "旺得富理財網",
+   "published": "2026-10-19",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.187
+  },
+  {
+   "id": "3ae0aab1c7e2b583",
+   "title": "AI資料中心建置期縮短到九個月，東元海外專案能否轉成營收？-跟著大資走 澤明",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMnBzWXhSUl9MOXVKYUF3YkZUTEZzMV9BQWZtUWNLdDNrSTZ5TWh1VTJUZEdmYkdsdzU2N29SNThhRHJKa1laamY2ODRrU2ZnTWlYMHFGVnpCRTJVUEI1LWJVd2ZUaHpqWlJfaUt0MzctT1NfMEc2bFBfT2tob2pYTXNEOA?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-10-17",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "東元電機"
+   ],
+   "accounts": [
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.603
+  },
+  {
+   "id": "14e65a3fd0c4d8ae",
+   "title": "重電4雄訂單炸裂！士電手握600億喊330元、「這1檔」明年賺逾1股本 華城產能拚翻倍",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wV2hXQnRFbUVnNndXaGY2R0RRckxURVoxdGR6V0k1a0pJNTZhbi1GYVgtb1JjR1ZJRmdyc3VCbFZZYkp0VHRLU2VwQQ?oc=5",
+   "source": "FTNN 新聞網",
+   "published": "2026-10-17",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機",
+    "士林電機"
+   ],
+   "accounts": [
+    "華城電機",
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.854
+  },
+  {
+   "id": "62b6f283d47c21fa",
+   "title": "東元轉身1》不只賣馬達 70年老店整合機電搶AI訂單",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95SDdEdE5oeDN1TDAyTnQwaFhIZTBVcnY0Vk5WbktqU0N5TTZiVEhuZ3NQLVhuSUpYNXZxQUZaQjliNU9JcWh4b2doVk42ZzFDSFJaMzdlUHdJQkY2cnRDQmpEMlk?oc=5",
+   "source": "民報",
+   "published": "2026-10-16",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "東元電機"
+   ],
+   "accounts": [
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.594
+  },
+  {
+   "id": "d5f74c22a07b5ad4",
+   "title": "東元海外擴產",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16MlBpdDROVzRGdnNMTFVUSE8zVHRfLWRBTXBmRmRJVUhlSzZvcUNfWVZxbTdMYjdjd3lkMlZ5NFdwQnNNeVVyMzdacFRyX2xRYUxwYk1KYXo2UdIBX0FVX3lxTE9EYl84RlptaE9nNzNVZ3Bxa0w0czNtZG9PcC1GVHJ4WFo2VXJqRjlCMlhPcXJTb2daNk5mM0JUS1I4NFhfUTlITW52aFR6LTlacGtxakEtMjFaZTE0MFlJ?oc=5",
+   "source": "經濟日報",
+   "published": "2026-10-15",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "東元電機"
+   ],
+   "accounts": [
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.78
+  },
+  {
+   "id": "b124d95a919d4c83",
+   "title": "東元AI資料中心訂單翻倍 印尼將擴2廠",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EX1l0Q3VfSVBjekN4cGZMMDcxanlnZFMzV3lFRDk0SE5neW44UThycHZVUmJySUVnS3hVUTJtMWhvRW5hODFYVFQ4a2J3Q3g0QnAyOS1R0gFbQVVfeXFMTUxrRXRkTUxhZmNJSllMQ1dTV1FCbWZaSkRvYm5PQlliLWZQM0s2WEZOX0dPLXo5WU53RzFKRjJEaWx3RDZFSk9ZeEp2dmk2a2w4UVRwU2tQeHQtQQ?oc=5",
+   "source": "自由財經",
+   "published": "2026-10-15",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "東元電機"
+   ],
+   "accounts": [
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.585
+  },
+  {
+   "id": "92c8fbaa4e5e367f",
+   "title": "東元國產化儲能系統10月底迎新進展！澳洲3案場建置中、馬來西亞搶攻儲能商機| 魏鑫陽 | 財經",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUMWFneGtrVlVsUVNiT2xTQlluN2ZzLVlxcWtYbUtUODg2ZTlyczZ0bUVHcVlTRTlQTkV0WVVjTTJHUG5SWlFNS1Q1cThRdw?oc=5",
+   "source": "風傳媒",
+   "published": "2026-10-14",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "東元電機"
+   ],
+   "accounts": [
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.576
+  },
+  {
+   "id": "7a6e78d71ff171ff",
+   "title": "搶攻AI資料中心電力商機！東元布局印尼變壓器、馬來西亞擴充模組化設備產能 | 魏鑫陽 | 財經",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OMjNQWlV0cUlDOG5qRzRPRzU0NzEzQ0p2V1MxOHdzMkUzZkFVRFhuaHV2elR4VEVMMWlOOEpkMnoyZjNkN3JCdTFqa1BYZw?oc=5",
+   "source": "風傳媒",
+   "published": "2026-10-14",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "東元電機"
+   ],
+   "accounts": [
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.768
+  },
+  {
+   "id": "6090b685b978d342",
+   "title": "〈智慧能源週〉東元首個國產化表後儲能系統本月底併網 同步進軍澳洲、馬來西亞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pbzU5djB1Vmxzek5GT0Q3X3JYWkdBX1V5dHZtN3owcnRpQksyZlRMajNSd1RDRWJLekw1WGdOMTJYejY1Q3Yyc0o5cG5iclU?oc=5",
+   "source": "鉅亨網",
+   "published": "2026-10-14",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "東元電機"
+   ],
+   "accounts": [
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.576
+  },
+  {
+   "id": "eae03e2e52744f6b",
+   "title": "1503 士電- 士電訂單強勁，市場前景佳- 股市爆料同學會",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hVDBWbzJVQTBTZFFzN29BbUg2cFpmZjZlWUR2b0s5bXRqLUxEU1lMZVIxVkE0bE1JNGxDbUVXM3dVdlo0bnBDMzJGYlZFcmdZUnVUODY0Njg?oc=5",
+   "source": "CMoney",
+   "published": "2026-10-13",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "士林電機"
+   ],
+   "accounts": [
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.17
+  },
+  {
+   "id": "b0aa7bed06dd7455",
+   "title": "士電 1503: 對焦 AI 基建與 T4 新廠，搶攻 345kV 超大容量AIDC商機(20260910法說會)",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aY3J3cFdMUm81R0NsZmJYZ2xodzFrdVJkRF9JMzQ5YTlXVXZkR2k1cDh2alpCcV91c2NhZ0xqNjFKX0M4cW1oLThodUxkT3ZCTGJvNkNiZmFHcktpckHSAWNBVV95cUxOZ2IyLXM3OXRHV2Y4T21WUmx2UU5fdnBIWUZrU0pEc3RhWlkyVm5TNWdSaXdhak1yNXo5OURNelFMODJyRVV3c1NMbTFXeU5kdWVCNHdUVHcxOUFJUUx5ZDFRRW8?oc=5",
+   "source": "vocus.cc",
+   "published": "2026-10-13",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "士林電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.756
+  },
+  {
+   "id": "6cfef12579ec0e6a",
+   "title": "電力需求缺瘋了？「重電4雄」訂單排到2031年 士電手握600億、中興電400億搶大單",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qXzJBTmtmdDBlWDQtbUZSRFlJRkR5R0ktVTVPMF90Unp6QWY4RTU1Z29QTnFLS2x2eDJGc19nckliNDZoS2xmMjRoaw?oc=5",
+   "source": "FTNN 新聞網",
+   "published": "2026-10-13",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "中興電工",
+    "士林電機"
+   ],
+   "accounts": [
+    "中興電工",
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.567
+  },
+  {
+   "id": "d8649c12ae975e61",
+   "title": "台汽電：苗栗風力取得風力發電機組及附屬設備採購與工程建置，不超過約11.98億元",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UaWdCb254R1BRQ25jWGZQUFRZRFVuQzlfRVlnR0tDTFVTRERIOFdZTzdTMUJEY2hQTW5wYVJ2T19vQmtfVS14VDE2RVh6SlhqWFRxZW1vWWs?oc=5",
+   "source": "CMoney",
+   "published": "2026-10-07",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "power",
+    "steel": "power"
+   },
+   "intents": [
+    "tender"
+   ],
+   "region": "TW",
+   "orgs": [
+    "台灣汽電共生"
+   ],
+   "accounts": [
+    "台灣汽電共生"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.862
+  },
+  {
+   "id": "ad61f6bc5de7b0dd",
+   "title": "中興電印度布局再受關注：昔日GIS合作夥伴上市，當地重電訂單能見度拉長",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Ya0RWWHg0ZjFVSl9seXlMM0ZTNnc3SDlzeTdHbG9ycFR3UTkzVTJwdmVMa1ZtYi1vQndiTXh2WTl5LWtFU0Q5X09Ob0ZHR0ZFcTJjZXpB?oc=5",
+   "source": "優分析 UAnalyze",
+   "published": "2026-10-07",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "中興電工"
+   ],
+   "accounts": [
+    "中興電工"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.517
+  },
+  {
+   "id": "447bb26d3300531f",
+   "title": "東元馬來西亞、印尼同步擴產，東南亞AIDC需求漲 - 頭條新聞 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNenhPUlJWMl92TlJ5amVOekdJWHkyUmhtSllUUFhlZ2hKMWR1QlpZd094dDNzTEhBcE0xMWF0SkpyQllNQVdRM1dweVkzblV2Vmtac2pTWWp0R0xraTgwTnEySkowcG9HWDQzcExtV0U3cjZEQzY2Vkc3dWc1aHd6V2QzbGVoSUlUZm5UR05rQkJSZw?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-10-05",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "東元電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.668
+  },
+  {
+   "id": "10d786182b0bbe33",
+   "title": "東元擴大東南亞投資，印尼設變壓器廠、馬來西亞同步擴產",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZU9vcTFCcFFzTW5NeWZUVlRSWl90TkhKcDZsWmkyWFRROUpfN2FaSG9Tb3UteWx3YktIdEN6cllUSUhzc0F3aDl2VEVQU1l4ZGdxWkd2NGhYdnRnMk1RM3oxZm1uU1NWVnd2bTFTMlJ2NVdhZ09qeHpIV3JOdkZWTE1DOU5aUGJYd2swUFZwMEswYXBUeGpjTW1PcnpmS2p0RWh3OEtoSGVmMnZwU3lndTl1ZUFVTFhFRVFlTmg4NmVidnEtdy1pSVV6Z0ttSktEZkE?oc=5",
+   "source": "TechNews 科技新報",
+   "published": "2026-10-05",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "東元電機"
+   ],
+   "accounts": [
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.668
+  },
+  {
+   "id": "f0588a4c291dc62e",
+   "title": "1519 華城 - AI資料中心等不及電網擴建 發電機從備援走向主力電源、WEG... - 股市爆料同學會",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85dmZTZS1sVzRZT2lWWDdpODIxeTVOY3pJU3huNmdJbmxIV3V2UVdiX2hXTEQ3WVltY19HejVzYUNuY2k3NDRSNi1Fa2JvOHdFbDc3bDJ0dW4?oc=5",
+   "source": "CMoney",
+   "published": "2026-10-04",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.197
+  },
+  {
+   "id": "8e5783f9c17443b2",
+   "title": "士電 訂單看到2030",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94cnVVUzBXYUptcE9DSmo1QmRoRDItN3hhREU5TVZDOFdYQ3ladFlObTNnV3RJS2ZwUTFlMnZPb3dZXy11UjdJTXM1UjFJOVpEZ0FWazlQbEZQUHdUVkEw?oc=5",
+   "source": "工商時報",
+   "published": "2026-10-04",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "士林電機"
+   ],
+   "accounts": [
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.494
+  },
+  {
+   "id": "6370e31b53bcd8ec",
+   "title": "東元(1504)砸逾20億元擴產，北美訂單能否帶動營收與毛利率？-黃勢週期經濟學",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRG9mdXUwbEVobjhiTy1zZEpGYUhyc1R0bnpKekZjRHhrLW1Rd3dxNGdMYzZ6RUZmaXFyWU15S2VlQ0hGejktcWRMcHNtbnAtb1I5NnRXWGVMY0F0QnRIS3E5cllCSVBwbk9VOTZka0Y5bFJUVWNETmlnal9Pekk1c3Z4UW51MlU?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-10-03",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "東元電機"
+   ],
+   "accounts": [
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.689
+  },
+  {
+   "id": "4372e65b2de84ee6",
+   "title": "東元(1504)海外重電投資逾20億元，北美訂單何時導入出貨-基本面選股技法 - 邱柏",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMndSRzc5bXY0SkVIWE1BOG5nNFNSSlpTZFdmTVlTSFM1VV9GSnNBdkFzb3FHcjEzYjR3NWN5dnQ4YnZnODMxZ1BiMW5EeWhacVNjRkZiNUxHNlJURzJwRkhiSS1zVmp5eVZqZk16UmhSX0VhVlpqclU1SENVTzlPTWp3?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-10-03",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "東元電機"
+   ],
+   "accounts": [
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.146
+  },
+  {
+   "id": "55428f7b71d99765",
+   "title": "全球電網升級引爆商機！變壓器產能告急，東元最新砸逾20億布局東南亞-財經焦點情報站",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeE5tbnpHQk1waWgtS04tVGdHMmEzWGNCWGxKTUdRLVptMEJ0aFRBN2Q1OXZZU191RHc4ZnZPT2hfY0l5NWd3dHhUMmw5aDc2QmhES2R1M1pxWEplZFVEc3FrRzUzcERNak5aRDNtN1lPUWozTjVzY0FfcExyNFp4dkdn?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-10-02",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "東元電機"
+   ],
+   "accounts": [
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.638
+  },
+  {
+   "id": "8ed601efb5315b48",
+   "title": "1519 華城- AI資料中心把電力需求推爆！變壓器訂單看到2030年 - 股市爆料同學會",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sekJZb1ZaNzFrTGxYQ0hHOEMxWnZYU3ZoOGpHYTYyNjBXTUVheXF0TlFtRDl1X1JnTUZSNGhMNlNwUTFhQXE5QlhMT0dzaDhIOTFpRUpvVks?oc=5",
+   "source": "CMoney",
+   "published": "2026-09-30",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.139
+  },
+  {
+   "id": "e181347bd69aa63b",
+   "title": "欣興洗產地疑雲、中興電被捲司法案件！財經專家解答「為何股價還能起飛」：資本市場最後還是回到利益",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hY0g1ektIYXJ5SmJfNlVrNXk0ZUt5QjhBMEpUekF0VU1lb2xKcXN3WmZYejktOF90dEVVenJsUEpOd2s2Vk1MM21Vcw?oc=5",
+   "source": "FTNN 新聞網",
+   "published": "2026-09-25",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "policy"
+   ],
+   "region": "TW",
+   "orgs": [
+    "中興電工"
+   ],
+   "accounts": [
+    "中興電工"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.043
+  },
+  {
+   "id": "739e3f550518a029",
+   "title": "台汽電啟動風力開發投資案- 日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MT2JWcXN1X3lYM1duTHVGUjBzOFBJZmFYV2o2eGxZS0ZES1FscGlndkJpZTVSX21KX1dCekRRc1lyTjhpbjc4d2YtakV1RXBza0hfNnJMeFV6aTBlUEc4?oc=5",
+   "source": "工商時報",
+   "published": "2026-09-23",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "power",
+    "steel": "power"
+   },
+   "intents": [
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "台灣汽電共生"
+   ],
+   "accounts": [
+    "台灣汽電共生"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.347
+  },
+  {
+   "id": "50dbd9a60bfa2d7d",
+   "title": "營收年增僅4％、毛利率卻飆近28.5％！中興電在手訂單逾400億排到2031年",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CSTFuQTlYRWFJWVZUaENHbU14VkNjVHJnLWRVeHU5Sl9Oa1FzdEx3YmpNTzVtNERFcTRILTJERGdMcG8yeU5CN1FwdzVhM1U3UWx6VGt6am1fdUhjOWZkRG5fQWFzZ0VrYmJlSjdzSQ?oc=5",
+   "source": "理財周刊",
+   "published": "2026-09-21",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "中興電工"
+   ],
+   "accounts": [
+    "中興電工"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.404
+  },
+  {
+   "id": "0041ebf827fe4a64",
+   "title": "AI電力供應鏈升溫，台達電與東元誰先看到訂單-黃勢週期經濟學",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjR3UkxhczhsZEhXY3lMT2diUlhKUWduQnZGV1Rwa1kxWHoxc3JQWlFaWUdzaVlrdzdTeFVhc3BmMUdHWE5vWEtnbDRwX0p6Yll5QUFfWVR3bUxrRjA2cVNIVlA1Ulc2bGN2YWNqUWhhRG5Fa2VNMDBIVVlOR0k4YS1QX1JEUjQ?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-09-21",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "contract",
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "東元電機"
+   ],
+   "accounts": [
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.438
+  },
+  {
+   "id": "aa4801174c53559a",
+   "title": "台電711億撥補點火重電股！中興電訂單一路看到2030年 華城、亞力、東元目標價全曝光",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ENGd3QkJQc0h2aWR3bVR5Zm1HaVZXUldWU0cyaGpNYlRTcVFtdUJ6OXdIMFBTb0ZUc05YR3NHQl9mMS1yVUg1Zy00NA?oc=5",
+   "source": "FTNN 新聞網",
+   "published": "2026-09-19",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "中興電工",
+    "華城電機",
+    "東元電機"
+   ],
+   "accounts": [
+    "中興電工",
+    "華城電機",
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.118
+  },
+  {
+   "id": "6d3d27b6aac41f00",
+   "title": "攜手施耐德、士電！這「重電廠」打入CSP、半導體供應鏈 搶攻AI基礎建設商機",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80QTRZb0N4VHVaaWRLREplMGVDOU9VOWUwV1kxOXZBNEZkZW9rQXR4M3Bsd2kxdlFZSHVlWjdPMkdrRmpEOGpJYUpPTQ?oc=5",
+   "source": "FTNN 新聞網",
+   "published": "2026-09-19",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "士林電機"
+   ],
+   "accounts": [
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.392
+  },
+  {
+   "id": "58bf82123074a5c3",
+   "title": "重電4雄1表評》台電撥補711億元肥到誰？華城、中興電、亞力、東元...法人最新目標價曝光：他訂單看到2030年 - 上市櫃",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYZkFqQTJJcjZydmpkY1EybGZtQWNZQU1kT1o3dUF1MEFvRjhUNGwtWjd4aUZRdk1aWVVuRVgweUNWSG1MRWc5a0RtaUJXUXZ2bzVIZkE4N2k2TlJLZmxaNjlZb1NSTFFLYnc?oc=5",
+   "source": "旺得富理財網",
+   "published": "2026-09-19",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "other",
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "中興電工",
+    "華城電機",
+    "東元電機"
+   ],
+   "accounts": [
+    "中興電工",
+    "華城電機",
+    "東元電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.118
+  },
+  {
+   "id": "c546d9d7f5f643c0",
+   "title": "南亞攜華城 大咬美日 AI 電力訂單",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDeENlYnY0S1lLVEszV0tHcTVDQWFZU3lwa0xCZldzbmE5UGkya1p4ejZlZk1BVEpXTE1UZURXMGlreHlqOWZwWG5aNUxNOUVvQ3FPTGpINmNBQdIBX0FVX3lxTE1iY2M1bDFvYXlCSDVPYzY1bk5aQXdsY1hRTEJsMHVELUJWYk5qZWw0SDdxZkk1X0xkN3NKVGltR2pnTmliZ280T0huSTgxdXZzRGIyOXhnSWM1c1c5cl9v?oc=5",
+   "source": "經濟日報",
+   "published": "2026-09-14",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.363
+  },
+  {
+   "id": "95e21982148de982",
+   "title": "南亞攜華城 大咬美日 AI 電力訂單 [經濟日報]",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbnlabnZEQTJZcWhQckxHRWcyUE1tMVZxSWF3cDluWHcxbW50TGgxZVRmekhKZkxtMU1wM3JFNUppcmZyUk5RZVhSTWdxSHFSQTBvQUZYdVNuSWszQmlaWHdVX01acG9HUTFFX0lyWk5DVTRHTWRIOVAyOFA0TXJaYmJJbi1EQQ?oc=5",
+   "source": "富聯網",
+   "published": "2026-09-14",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.363
+  },
+  {
+   "id": "8910078c9b71d24d",
+   "title": "大型變壓器交期長達3年！士電在手訂單破600億元T3廠產能利用率逼近9成、再擴T4廠搶AI商機",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4c05Da2F2UXpmZG94Q1IxY1lqbGNnVFE5VF81SzlKUUNOZXUzLThjZjk4TER3bUtZLUwxN2FvdF9CX1FuNExXZTBXcw?oc=5",
+   "source": "FTNN 新聞網",
+   "published": "2026-09-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "shortage",
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "士林電機"
+   ],
+   "accounts": [
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.528
+  },
+  {
+   "id": "8e3a15c161505259",
+   "title": "變壓器供不應求，士電在手訂單破 600 億元",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOVpmb2pXN1RLS3dQXzZiOWRiRTJlbTdCMmtuZENEZjE0WExWWldMNlhVQ2xxUnN4RXJROXVWN2o3S1BXYTlMaWpvOHBraEM3M01UalRGUHNqakozMW5rZ25saUQ4Q29MQUJiRU1sUXN6dEl4LW5ROGFPcjRZQ0wycXcwLTNMbjJ2ajZjU3o4SHI?oc=5",
+   "source": "TechNews 科技新報",
+   "published": "2026-09-11",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "shortage",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "士林電機"
+   ],
+   "accounts": [
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.491
+  },
+  {
+   "id": "85131b4f6bc6d44a",
+   "title": "電力新戰場1》AI用電催大變壓器 士電訂單破600億、T4產能提前被預約",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DeXdHalBnNGVXeWJUMm9xMERLZnpoXzlDX3FlUnl1YXZUeEZETkNUM3MzZ0JQbXBmdFJrV0VHeERKOGpRempFaGZ0NERQT3oxSjU4NmRKUHZ3NXJoZ0ZEaDlqTWc?oc=5",
+   "source": "民報",
+   "published": "2026-09-11",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "士林電機"
+   ],
+   "accounts": [
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.491
+  },
+  {
+   "id": "721213f6e8125385",
+   "title": "士電T4廠2027年9月投產，客戶超前下訂單 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObVMyaUpZZ3pCNWQ0aGY3TDNSOWFSZVF4RmNHUzVTN0pkazdvaHRGc1U5S0poUDZELUtIc0N4SEpFd1Jqbkl1YUlsQ2loc1doaTN3VHdUQUJiYU9LenlpTVhnT1Nsd2N5MlEzNkEtR2hjUFNzNHd5UzljWUlLYjRlMTFpc1VORURzcGQ4b29vYzBWUQ?oc=5",
+   "source": "MoneyDJ",
+   "published": "2026-09-11",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "士林電機"
+   ],
+   "accounts": [
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.491
+  },
+  {
+   "id": "f0fc48cb0204f797",
+   "title": "士電在手訂單逾600億，主要集中於明後年交貨- 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOUdianNRRVpPa09RbjU3aDZhMUlyNzJTWXk4a0RlUTBUVlo1T2RoWXV0cFBoaEZUY3VqM285ZTFwWHRFTUtzVUxRZlVGX2FXZXV5V0E3NnJ5V1EwaEpzVGNyaUFvQVFKU0kxWkN5ajJXU25mVkJBQjVGMGNCNU5ha3BPd3Z3NDlhN1JneE9jR2JSQQ?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-09-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "士林電機"
+   ],
+   "accounts": [
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.341
+  },
+  {
+   "id": "b6f046ce7770b04f",
+   "title": "士電在手訂單逾600億元 訂單能見度達2030年",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mWVJlZjFuUTFXenE5d1p5N1RfWWpDUGE3ZTloNkpQUngyUHh1cUQ0bEZRZUx0Y0kxTTgyaGhERmVPZHNuNjYwSEEyb1hvSG5jLUYwYV9yRDJycXhJOUZv0gFkQVVfeXFMUFNJU1JkNnVYUzQ3ZWg5MDlZYkdFZmlWN0s3UG1SaHJ5Y241YVY1a0pYMTZHajZfNHc5MGI0Y1BRZWZOWi0zR1l2THVUeWhOVW13c0hDdVFlenJzcHl0WWFRb1RuNg?oc=5",
+   "source": "自由財經",
+   "published": "2026-09-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "士林電機"
+   ],
+   "accounts": [
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.341
+  },
+  {
+   "id": "9d5c510a96f911fc",
+   "title": "全球電力基建需求爆發！重電設備廠迎擴產與跨國佈局，士電訂單達600億-財經焦點情報站",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaERIV1VJcGtFNUQtbmxYZnFRcHdNcGVka0tpRENhZHZrTy1uOE96aTNEekdRV3pVZEM4bDFtMjY3MFhsSmhfbkFrQmZXQ0RrX2hBTURTNDUxa29USmQ0MU1jbmw0eC1YLW1iaVlFYzh5OWV2a0E5TzFMbndtVklYYkZ3?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-09-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "士林電機"
+   ],
+   "accounts": [
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.483
+  },
+  {
+   "id": "94d6ef4c2c3bb1bb",
+   "title": "士電在手訂單超過600億元 已開始承接2029至2030年訂單",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBac3JYZzM1LVdRM3NJbmxrRUlZNFdBTkwxV1h2OE5NcVViaHFiTGMzTFRjSjhDSVdNYjZ6eElIQ1FhdGluRW1wVHQ5Snp4NzA?oc=5",
+   "source": "鉅亨網",
+   "published": "2026-09-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "士林電機"
+   ],
+   "accounts": [
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.341
+  },
+  {
+   "id": "54c1daa12da5e472",
+   "title": "士電擴變壓器產能3成 因應AIDC和半導體業需求",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51Z0gxeGFBd09YV29mRFNLM0ZHNVRzZktLS1RQaUEyYmpGMm42V3VLTk9McUI0dDl6QXJqMGU4dnZCNVZ0YmJ5bmFBWGwySjNYbS04SUdGN0l0UdIBX0FVX3lxTE4tVXYxRFVYcVlZMU5ENGpldTAxYVl2eXZMVVBKbmFZVnF6OTEwbS1fWFpTMndpTDN5OHRjU3kyUENwVTR2X2ZBVU5YN242cDUxTUdkNVFzb2lSZzlWU0tr?oc=5",
+   "source": "經濟日報",
+   "published": "2026-09-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "titanium",
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "aerospace",
+    "titanium": "aerospace",
+    "aluminum": "aerospace",
+    "steel": "aerospace"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "漢翔",
+    "士林電機"
+   ],
+   "accounts": [
+    "漢翔",
+    "士林電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.455
+  },
+  {
+   "id": "06f23f6e39cbd334",
+   "title": "華城 訂單看到2029",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92dFpWSVFST2ExN09uZzNJWnhjYkt1T1hrc2thOEMxTlVNc0NGS1pHbkw1d1RJVjIyVzlrZUpFZzNLX05JQVA1bm4zVHJkcFQ0S2FKM2xIOVB1V0NqOW9jZFczdnRHUFY0c05B?oc=5",
+   "source": "中時新聞網",
+   "published": "2026-09-06",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "steel"
+   ],
+   "industries": {
+    "steel": "power"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "華城電機"
+   ],
+   "accounts": [
+    "華城電機"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.321
+  },
+  {
+   "id": "6a40e38a314ce5b6",
+   "title": "SpaceX自製燃氣渦輪葉片，資料中心供電延遲可望縮短18個月",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pVENxTlo4WjROc1hKb3gxenRuTkVpbEFTOHU4MkszOG9rVkswN3ZhSldhVENOVGlkVDZGRUdYUEZSejhERjB4emNPRWtrdlhBOXJFbTBpZE5valFSLWZVd3FIQ1FkcXpGTDE0RnRVeWV1bGdLZThMSDZB?oc=5",
+   "source": "BigGo 財經",
+   "published": "2026-08-30",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy"
+   ],
+   "industries": {
+    "superalloy": "power"
+   },
+   "intents": [],
+   "region": "TW",
+   "orgs": [],
+   "accounts": [],
+   "relevance": 1.0,
+   "inferred": false,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.08
+  },
+  {
+   "id": "5e22d3993ecdbaef",
+   "title": "「買不到就自己造！」馬斯克自建燃氣渦輪葉片廠 破解AI缺電瓶頸",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCVmdJX1JKSVRQcmNTTkFXeWVSUU1SVTd4em1Pb1hTbS16eVZGdUZCMVU0Nm5WQlRlV3JMN3lvRHBtU3RlY2tUYm1PX1VacUNaalNkMEh1THg4R0lLMTBqSnBaTnk4LVltY01QMnFmRQ?oc=5",
+   "source": "知新聞",
+   "published": "2026-08-30",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy"
+   ],
+   "industries": {
+    "superalloy": "power"
+   },
+   "intents": [],
+   "region": "TW",
+   "orgs": [],
+   "accounts": [],
+   "relevance": 1.0,
+   "inferred": false,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.08
+  }
+ ],
+ "segment": {
+  "key": "tw_energy",
+  "name": "台灣燃氣渦輪與能源",
+  "description": "台灣發電、重電與燃氣機組維修供應鏈;天然氣機組更新與電網強韌計畫帶動熱段零件、汽輪機與耐熱鑄件需求",
+  "subsegments": {
+   "turbine": "渦輪機組與維修",
+   "power": "重電與電力設備",
+   "other": "其他未歸戶業者"
+  },
+  "days": 120,
+  "half_life_days": 45.0
+ },
+ "links": [],
+ "title": "台灣航太與國防",
+ "accounts": [
+  {
+   "org": "士林電機",
+   "ticker": "1503",
+   "subsegment": "power",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 0,
+    "aluminum": 1,
+    "steel": 2,
+    "cobalt": 0
+   },
+   "note": "重電與汽車電裝;結構件(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.73,
+    "titanium": 0.73,
+    "aluminum": 1.4,
+    "steel": 9.88,
+    "cobalt": 0.0
+   },
+   "signal_score": 51.2,
+   "signals": 11,
+   "top_intent": "contract",
+   "last_signal": "2026-12-25",
+   "opportunity": 57.4,
+   "fit_part": 26.7,
+   "signal_part": 30.7,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "積極經營",
+   "best_product": "steel",
+   "next_action": "鎖定得標方與其一階供應商,提案配套材料與備料",
+   "pitch": "304 / 316 / 17-4PH / 雙相鋼的閥體、葉輪、結構件;壓力試驗、非破壞檢測與材質證明一次到位",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "c7f176734a0c266a",
+    "dbc31716d3f7cbb2",
+    "a2f52f45fb4a68af",
+    "6cfef12579ec0e6a",
+    "8910078c9b71d24d",
+    "8e5783f9c17443b2",
+    "85131b4f6bc6d44a",
+    "87ea90edba61eb97"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 27
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 27 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "c7f176734a0c266a": "inferred",
+    "dbc31716d3f7cbb2": "inferred",
+    "a2f52f45fb4a68af": "inferred",
+    "6cfef12579ec0e6a": "inferred",
+    "8910078c9b71d24d": "inferred",
+    "8e5783f9c17443b2": "inferred",
+    "85131b4f6bc6d44a": "inferred",
+    "87ea90edba61eb97": "inferred"
+   }
+  },
+  {
+   "org": "東元電機",
+   "ticker": "1504",
+   "subsegment": "power",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 0,
+    "aluminum": 2,
+    "steel": 2,
+    "cobalt": 0
+   },
+   "note": "馬達與機電;機殼與葉輪(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 3.4,
+    "titanium": 3.4,
+    "aluminum": 10.48,
+    "steel": 10.48,
+    "cobalt": 0.0
+   },
+   "signal_score": 47.3,
+   "signals": 11,
+   "top_intent": "expansion",
+   "last_signal": "2026-12-19",
+   "opportunity": 55.0,
+   "fit_part": 26.7,
+   "signal_part": 28.4,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "積極經營",
+   "best_product": "aluminum",
+   "next_action": "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+   "pitch": "A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "c63d955b17704bab",
+    "93e5a6eebe69ac26",
+    "a1a7d400c8f8ec13",
+    "d5f74c22a07b5ad4",
+    "5727722f2e729675",
+    "447bb26d3300531f",
+    "3ae0aab1c7e2b583",
+    "92c8fbaa4e5e367f"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 25
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 25 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "c63d955b17704bab": "inferred",
+    "93e5a6eebe69ac26": "inferred",
+    "a1a7d400c8f8ec13": "inferred",
+    "d5f74c22a07b5ad4": "inferred",
+    "5727722f2e729675": "inferred",
+    "447bb26d3300531f": "inferred",
+    "3ae0aab1c7e2b583": "inferred",
+    "92c8fbaa4e5e367f": "inferred"
+   }
+  },
+  {
+   "org": "華城電機",
+   "ticker": "1519",
+   "subsegment": "power",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 0,
+    "aluminum": 1,
+    "steel": 2,
+    "cobalt": 0
+   },
+   "note": "變壓器與重電;不鏽鋼接頭與閥件(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.35,
+    "titanium": 0.35,
+    "aluminum": 0.6,
+    "steel": 11.93,
+    "cobalt": 0.0
+   },
+   "signal_score": 41.2,
+   "signals": 13,
+   "top_intent": "contract",
+   "last_signal": "2026-12-26",
+   "opportunity": 51.4,
+   "fit_part": 26.7,
+   "signal_part": 24.7,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "積極經營",
+   "best_product": "steel",
+   "next_action": "鎖定得標方與其一階供應商,提案配套材料與備料",
+   "pitch": "304 / 316 / 17-4PH / 雙相鋼的閥體、葉輪、結構件;壓力試驗、非破壞檢測與材質證明一次到位",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "c9d12bf3fec935a1",
+    "3fab7c8b853160c8",
+    "d7dd065f0a42ce17",
+    "26803a665eb43461",
+    "76247e014a3d7a09",
+    "4e605910f0b378fc",
+    "eeab95055cd42d86",
+    "2abcc9c5cef967a8"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 48
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 48 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "c9d12bf3fec935a1": "inferred",
+    "3fab7c8b853160c8": "inferred",
+    "d7dd065f0a42ce17": "inferred",
+    "26803a665eb43461": "inferred",
+    "76247e014a3d7a09": "inferred",
+    "4e605910f0b378fc": "inferred",
+    "eeab95055cd42d86": "inferred",
+    "2abcc9c5cef967a8": "inferred"
+   }
+  },
+  {
+   "org": "中興電工",
+   "ticker": "1513",
+   "subsegment": "power",
+   "fit": {
+    "superalloy": 1,
+    "titanium": 0,
+    "aluminum": 2,
+    "steel": 2,
+    "cobalt": 0
+   },
+   "note": "重電與氫能;開關設備殼體與接頭(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 0.0,
+    "aluminum": 5.75,
+    "steel": 5.75,
+    "cobalt": 0.0
+   },
+   "signal_score": 34.5,
+   "signals": 8,
+   "top_intent": "contract",
+   "last_signal": "2026-12-24",
+   "opportunity": 47.4,
+   "fit_part": 26.7,
+   "signal_part": 20.7,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "積極經營",
+   "best_product": "aluminum",
+   "next_action": "鎖定得標方與其一階供應商,提案配套材料與備料",
+   "pitch": "A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "146446d9be1e8460",
+    "c8dc7b4db1efa962",
+    "a133b1554f612886",
+    "59a345590decde5d",
+    "50dbd9a60bfa2d7d",
+    "6cfef12579ec0e6a",
+    "f4e4cfe939448ef7",
+    "b621bca748439727"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 14
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 14 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "146446d9be1e8460": "inferred",
+    "c8dc7b4db1efa962": "inferred",
+    "a133b1554f612886": "inferred",
+    "59a345590decde5d": "inferred",
+    "50dbd9a60bfa2d7d": "inferred",
+    "6cfef12579ec0e6a": "inferred",
+    "f4e4cfe939448ef7": "inferred",
+    "b621bca748439727": "inferred"
+   }
+  },
+  {
+   "org": "台灣汽電共生",
+   "ticker": "8926",
+   "subsegment": "turbine",
+   "fit": {
+    "superalloy": 3,
+    "titanium": 0,
+    "aluminum": 0,
+    "steel": 2,
+    "cobalt": 0
+   },
+   "note": "燃氣電廠投資、興建與維運;熱段與大修備品(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 1.21,
+    "titanium": 0.0,
+    "aluminum": 0.0,
+    "steel": 1.21,
+    "cobalt": 0.0
+   },
+   "signal_score": 9.9,
+   "signals": 2,
+   "top_intent": "tender",
+   "last_signal": "2026-10-07",
+   "opportunity": 45.9,
+   "fit_part": 40.0,
+   "signal_part": 5.9,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "積極經營",
+   "best_product": "superalloy",
+   "next_action": "立即索取標案 / RFQ 規格,確認投標資格、交期與截止日",
+   "pitch": "真空熔煉澆鑄的葉片、導向葉片、渦輪殼與熱段靜件;等軸晶為主,可談熱均壓、X 光與材質證明",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "d8649c12ae975e61",
+    "739e3f550518a029"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 2
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 2 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "d8649c12ae975e61": "inferred",
+    "739e3f550518a029": "inferred"
+   }
+  }
+ ],
+ "other_mentions": [
+  {
+   "org": "漢翔",
+   "signal_score": 19.8,
+   "signals": 4,
+   "last_signal": "2026-12-22",
+   "product": "superalloy",
+   "evidence": [
+    "87ea90edba61eb97",
+    "93e5a6eebe69ac26",
+    "a1a7d400c8f8ec13"
+   ]
+  },
+  {
+   "org": "冷凍空調綠能科技",
+   "signal_score": 1.9,
+   "signals": 1,
+   "last_signal": "2026-10-20",
+   "product": "aluminum",
+   "evidence": [
+    "4b698fb980a294e0"
+   ]
+  }
+ ],
+ "segment_cells": [
+  {
+   "subsegment": "turbine",
+   "product": "superalloy",
+   "heat": 1.209,
+   "count": 2,
+   "z": -0.93,
+   "level": "neutral",
+   "signal_ids": [
+    "739e3f550518a029",
+    "d8649c12ae975e61"
+   ]
+  },
+  {
+   "subsegment": "turbine",
+   "product": "titanium",
+   "heat": 0.0,
+   "count": 0,
+   "z": -1.01,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "turbine",
+   "product": "aluminum",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.63,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "turbine",
+   "product": "steel",
+   "heat": 1.209,
+   "count": 2,
+   "z": 0.01,
+   "level": "neutral",
+   "signal_ids": [
+    "739e3f550518a029",
+    "d8649c12ae975e61"
+   ]
+  },
+  {
+   "subsegment": "turbine",
+   "product": "cobalt",
+   "heat": 0.0,
+   "count": 0,
+   "z": -1.16,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "power",
+   "product": "superalloy",
+   "heat": 4.971,
+   "count": 4,
+   "z": 1.04,
+   "level": "warm",
+   "signal_ids": [
+    "54c1daa12da5e472",
+    "447bb26d3300531f",
+    "b0aa7bed06dd7455",
+    "5af111b84e396807",
+    "87ea90edba61eb97",
+    "a1a7d400c8f8ec13",
+    "93e5a6eebe69ac26",
+    "b6dac4be0360e035",
+    "e719c9014742376c",
+    "e2f9439ea92a663d",
+    "1fc47d03367edf28",
+    "96b86d3ec80ecad2"
+   ]
+  },
+  {
+   "subsegment": "power",
+   "product": "titanium",
+   "heat": 4.971,
+   "count": 4,
+   "z": 1.0,
+   "level": "warm",
+   "signal_ids": [
+    "54c1daa12da5e472",
+    "447bb26d3300531f",
+    "b0aa7bed06dd7455",
+    "5af111b84e396807",
+    "87ea90edba61eb97",
+    "a1a7d400c8f8ec13",
+    "93e5a6eebe69ac26",
+    "b6dac4be0360e035",
+    "e719c9014742376c",
+    "e2f9439ea92a663d",
+    "1fc47d03367edf28",
+    "96b86d3ec80ecad2"
+   ]
+  },
+  {
+   "subsegment": "power",
+   "product": "aluminum",
+   "heat": 18.185,
+   "count": 15,
+   "z": 1.89,
+   "level": "warm",
+   "signal_ids": [
+    "54c1daa12da5e472",
+    "aa4801174c53559a",
+    "58bf82123074a5c3",
+    "50dbd9a60bfa2d7d",
+    "0041ebf827fe4a64",
+    "e181347bd69aa63b",
+    "55428f7b71d99765",
+    "4372e65b2de84ee6",
+    "6370e31b53bcd8ec",
+    "447bb26d3300531f",
+    "10d786182b0bbe33",
+    "ad61f6bc5de7b0dd"
+   ]
+  },
+  {
+   "subsegment": "power",
+   "product": "steel",
+   "heat": 37.846,
+   "count": 28,
+   "z": 3.24,
+   "level": "hot",
+   "signal_ids": [
+    "06f23f6e39cbd334",
+    "b6f046ce7770b04f",
+    "f0fc48cb0204f797",
+    "94d6ef4c2c3bb1bb",
+    "9d5c510a96f911fc",
+    "54c1daa12da5e472",
+    "85131b4f6bc6d44a",
+    "8e3a15c161505259",
+    "721213f6e8125385",
+    "8910078c9b71d24d",
+    "c546d9d7f5f643c0",
+    "95e21982148de982"
+   ]
+  },
+  {
+   "subsegment": "power",
+   "product": "cobalt",
+   "heat": 0.0,
+   "count": 0,
+   "z": 0.67,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "superalloy",
+   "heat": 0.184,
+   "count": 2,
+   "z": -1.03,
+   "level": "neutral",
+   "signal_ids": [
+    "6a40e38a314ce5b6",
+    "5e22d3993ecdbaef",
+    "9db2291bd7f8497d"
+   ]
+  },
+  {
+   "subsegment": "other",
+   "product": "titanium",
+   "heat": 0.0,
+   "count": 0,
+   "z": -1.08,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "aluminum",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.7,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "steel",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.1,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "cobalt",
+   "heat": 0.0,
+   "count": 0,
+   "z": -1.22,
+   "level": "neutral",
+   "signal_ids": []
+  }
+ ],
+ "signal_materials": {
+  "146446d9be1e8460": [],
+  "26803a665eb43461": [],
+  "2abcc9c5cef967a8": [],
+  "3ae0aab1c7e2b583": [],
+  "3fab7c8b853160c8": [],
+  "447bb26d3300531f": [],
+  "4e605910f0b378fc": [],
+  "50dbd9a60bfa2d7d": [],
+  "5727722f2e729675": [],
+  "59a345590decde5d": [],
+  "6cfef12579ec0e6a": [],
+  "739e3f550518a029": [],
+  "76247e014a3d7a09": [],
+  "85131b4f6bc6d44a": [],
+  "87ea90edba61eb97": [],
+  "8910078c9b71d24d": [],
+  "8e5783f9c17443b2": [],
+  "92c8fbaa4e5e367f": [],
+  "93e5a6eebe69ac26": [],
+  "a133b1554f612886": [],
+  "a1a7d400c8f8ec13": [],
+  "a2f52f45fb4a68af": [],
+  "b621bca748439727": [],
+  "c63d955b17704bab": [],
+  "c7f176734a0c266a": [],
+  "c8dc7b4db1efa962": [],
+  "c9d12bf3fec935a1": [],
+  "d5f74c22a07b5ad4": [],
+  "d7dd065f0a42ce17": [],
+  "d8649c12ae975e61": [],
+  "dbc31716d3f7cbb2": [],
+  "eeab95055cd42d86": [],
+  "f4e4cfe939448ef7": []
+ }
+}

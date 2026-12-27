@@ -1,0 +1,1772 @@
+{
+ "generated": "2026-12-27T13:59:14+00:00",
+ "asof": "2026-12-27",
+ "days": 120,
+ "half_life_days": 45.0,
+ "coverage_start": "2026-08-29",
+ "slices": [
+  "2026-12-27"
+ ],
+ "labels": {
+  "products": {
+   "superalloy": "高溫合金精鑄件",
+   "titanium": "鈦合金精鑄件",
+   "aluminum": "鋁合金精鑄件",
+   "steel": "不鏽鋼 / 特殊鋼精鑄件",
+   "cobalt": "鈷鉻合金精鑄件"
+  },
+  "industries": {
+   "aerospace": "航太與國防",
+   "drone": "無人機",
+   "power": "發電與燃氣渦輪",
+   "valve_pump": "泵浦與閥門",
+   "chemical": "化工與製藥設備",
+   "oil_gas": "油氣能源",
+   "medical": "醫療器材",
+   "semi_equipment": "半導體設備零組件",
+   "ai_server": "AI 伺服器液冷",
+   "automotive": "汽車零組件",
+   "robot": "機器人與工具機",
+   "sports": "運動器材",
+   "marine": "船舶與海水淡化",
+   "other": "其他應用"
+  },
+  "regions": {
+   "TW": "台灣",
+   "CN": "中國大陸",
+   "JP": "日本",
+   "KR": "韓國",
+   "SEA": "東南亞與印度",
+   "US": "北美",
+   "EU": "歐洲",
+   "OTHER": "其他 / 未標示"
+  },
+  "intents": {
+   "tender": "招標採購",
+   "shortage": "缺料與交期",
+   "expansion": "擴產與新廠",
+   "maintenance": "歲修與汰換",
+   "contract": "訂單與專案",
+   "qualification": "認證與在地化",
+   "new_product": "新產品研發",
+   "hiring": "徵才擴編",
+   "policy": "政策與補助"
+  },
+  "levels": {
+   "hot": "熱點",
+   "warm": "溫點",
+   "neutral": "一般",
+   "cold": "冷點"
+  },
+  "trends": {
+   "new": "新興熱點",
+   "persistent": "持續熱點",
+   "intensifying": "升溫熱點",
+   "sporadic": "零星熱點",
+   "diminishing": "降溫",
+   "rising": "升溫中"
+  },
+  "product_industries": {
+   "superalloy": [
+    "aerospace",
+    "power",
+    "automotive",
+    "valve_pump",
+    "oil_gas",
+    "other"
+   ],
+   "titanium": [
+    "aerospace",
+    "medical",
+    "sports",
+    "marine",
+    "valve_pump",
+    "semi_equipment",
+    "other"
+   ],
+   "aluminum": [
+    "aerospace",
+    "drone",
+    "ai_server",
+    "semi_equipment",
+    "automotive",
+    "robot",
+    "sports",
+    "other"
+   ],
+   "steel": [
+    "valve_pump",
+    "power",
+    "chemical",
+    "marine",
+    "automotive",
+    "robot",
+    "semi_equipment",
+    "ai_server",
+    "medical",
+    "aerospace",
+    "sports",
+    "oil_gas",
+    "other"
+   ],
+   "cobalt": [
+    "medical",
+    "valve_pump",
+    "power",
+    "other"
+   ]
+  }
+ },
+ "segment_pages": [
+  {
+   "key": "tw_aero",
+   "name": "台灣航太與國防",
+   "primary": true
+  },
+  {
+   "key": "tw_energy",
+   "name": "台灣燃氣渦輪與能源",
+   "primary": false
+  },
+  {
+   "key": "tw_fluid",
+   "name": "台灣泵浦與閥門",
+   "primary": false
+  },
+  {
+   "key": "tw_medical",
+   "name": "台灣醫療骨科",
+   "primary": false
+  },
+  {
+   "key": "tw_semi_cooling",
+   "name": "台灣半導體設備與液冷",
+   "primary": false
+  },
+  {
+   "key": "tw_sports",
+   "name": "台灣高爾夫與自行車",
+   "primary": false
+  },
+  {
+   "key": "tw_mobility",
+   "name": "台灣汽車與精密機械",
+   "primary": false
+  }
+ ],
+ "thresholds": {
+  "z_hot": 1.96,
+  "z_warm": 1.0,
+  "min_signals": 2,
+  "grades": {
+   "A": 70.0,
+   "B": 45.0,
+   "C": 25.0
+  }
+ },
+ "stats": {
+  "signals": 17,
+  "attributed": 16,
+  "new_signals": 1,
+  "hot_cells": 3,
+  "warm_cells": 0,
+  "leads": 6,
+  "grades": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 5
+  },
+  "enriched": 0,
+  "by_product": {
+   "superalloy": 0,
+   "titanium": 12,
+   "aluminum": 5,
+   "steel": 11,
+   "cobalt": 0
+  },
+  "other_mentions": 0,
+  "accounts": 6,
+  "tiers": {
+   "優先開發": 0,
+   "積極經營": 3,
+   "持續觀察": 3
+  }
+ },
+ "cells": [
+  {
+   "product": "titanium",
+   "industry": "sports",
+   "region": "TW",
+   "heat": 7.629,
+   "count": 7,
+   "z": 5.17,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    7.629
+   ],
+   "signal_ids": [
+    "abbe8d44e3142be4",
+    "c3bff6a97e065542",
+    "1d19e2ebc9ab6db5",
+    "880a48c40d6804cc",
+    "89e25513aaac0a73",
+    "103dbb898d9c052d",
+    "d851ce95e57ef5ed",
+    "e8fe4233b9272924",
+    "7c13955ea933c0e8",
+    "137a5b0b9f929f9b",
+    "397fdcbf99cd2344",
+    "c333fc8db84b83d3"
+   ]
+  },
+  {
+   "product": "aluminum",
+   "industry": "sports",
+   "region": "TW",
+   "heat": 3.999,
+   "count": 4,
+   "z": 5.42,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    3.999
+   ],
+   "signal_ids": [
+    "1740482151893977",
+    "c926c0e5d74ec535",
+    "f1f056eada6b20c2",
+    "75b269c66f66bfad",
+    "4dee64c56883e379"
+   ]
+  },
+  {
+   "product": "steel",
+   "industry": "sports",
+   "region": "TW",
+   "heat": 7.232,
+   "count": 6,
+   "z": 6.32,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    7.232
+   ],
+   "signal_ids": [
+    "abbe8d44e3142be4",
+    "c3bff6a97e065542",
+    "1d19e2ebc9ab6db5",
+    "880a48c40d6804cc",
+    "89e25513aaac0a73",
+    "103dbb898d9c052d",
+    "e8fe4233b9272924",
+    "7c13955ea933c0e8",
+    "137a5b0b9f929f9b",
+    "397fdcbf99cd2344",
+    "c333fc8db84b83d3"
+   ]
+  }
+ ],
+ "hotspots": [
+  {
+   "product": "steel",
+   "industry": "sports",
+   "region": "TW",
+   "heat": 7.232,
+   "count": 6,
+   "z": 6.32,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    7.232
+   ],
+   "signal_ids": [
+    "abbe8d44e3142be4",
+    "c3bff6a97e065542",
+    "1d19e2ebc9ab6db5",
+    "880a48c40d6804cc",
+    "89e25513aaac0a73",
+    "103dbb898d9c052d",
+    "e8fe4233b9272924",
+    "7c13955ea933c0e8",
+    "137a5b0b9f929f9b",
+    "397fdcbf99cd2344",
+    "c333fc8db84b83d3"
+   ]
+  },
+  {
+   "product": "aluminum",
+   "industry": "sports",
+   "region": "TW",
+   "heat": 3.999,
+   "count": 4,
+   "z": 5.42,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    3.999
+   ],
+   "signal_ids": [
+    "1740482151893977",
+    "c926c0e5d74ec535",
+    "f1f056eada6b20c2",
+    "75b269c66f66bfad",
+    "4dee64c56883e379"
+   ]
+  },
+  {
+   "product": "titanium",
+   "industry": "sports",
+   "region": "TW",
+   "heat": 7.629,
+   "count": 7,
+   "z": 5.17,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    7.629
+   ],
+   "signal_ids": [
+    "abbe8d44e3142be4",
+    "c3bff6a97e065542",
+    "1d19e2ebc9ab6db5",
+    "880a48c40d6804cc",
+    "89e25513aaac0a73",
+    "103dbb898d9c052d",
+    "d851ce95e57ef5ed",
+    "e8fe4233b9272924",
+    "7c13955ea933c0e8",
+    "137a5b0b9f929f9b",
+    "397fdcbf99cd2344",
+    "c333fc8db84b83d3"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "org": "復盛應用",
+   "account": true,
+   "score": 52.4,
+   "grade": "積極經營",
+   "product": "titanium",
+   "products": [
+    "titanium",
+    "steel"
+   ],
+   "industry": "sports",
+   "region": "TW",
+   "top_intent": "expansion",
+   "intents": [
+    "expansion",
+    "qualification"
+   ],
+   "signals": 2,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-12-01",
+   "new": true,
+   "hotspot": {
+    "level": "hot",
+    "trend": "",
+    "z": 2.26
+   },
+   "next_action": "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+   "pitch": "Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "880a48c40d6804cc",
+    "89e25513aaac0a73",
+    "abbe8d44e3142be4"
+   ],
+   "signal_score": 20.6,
+   "fit_max": 3,
+   "fit_part": 40.0,
+   "signal_part": 12.4,
+   "value_part": 0.0
+  },
+  {
+   "org": "明安國際",
+   "account": true,
+   "score": 52.0,
+   "grade": "積極經營",
+   "product": "titanium",
+   "products": [
+    "titanium",
+    "steel"
+   ],
+   "industry": "sports",
+   "region": "TW",
+   "top_intent": "new_product",
+   "intents": [
+    "new_product"
+   ],
+   "signals": 2,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-12-16",
+   "new": true,
+   "hotspot": {
+    "level": "hot",
+    "trend": "",
+    "z": 2.26
+   },
+   "next_action": "安排研發端技術拜訪,提供試樣與材料數據",
+   "pitch": "Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "c333fc8db84b83d3",
+    "103dbb898d9c052d",
+    "7c13955ea933c0e8",
+    "137a5b0b9f929f9b",
+    "e8fe4233b9272924",
+    "397fdcbf99cd2344"
+   ],
+   "signal_score": 20.0,
+   "fit_max": 3,
+   "fit_part": 40.0,
+   "signal_part": 12.0,
+   "value_part": 0.0
+  },
+  {
+   "org": "鉅明",
+   "account": true,
+   "score": 51.0,
+   "grade": "積極經營",
+   "product": "titanium",
+   "products": [
+    "titanium",
+    "steel"
+   ],
+   "industry": "sports",
+   "region": "TW",
+   "top_intent": "qualification",
+   "intents": [
+    "qualification",
+    "new_product"
+   ],
+   "signals": 2,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-11-28",
+   "new": true,
+   "hotspot": {
+    "level": "hot",
+    "trend": "",
+    "z": 2.26
+   },
+   "next_action": "準備材料認證文件(AS9100、NADCAP、ISO 13485、材質證明),爭取第二供應商資格",
+   "pitch": "Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "1d19e2ebc9ab6db5",
+    "c3bff6a97e065542"
+   ],
+   "signal_score": 18.3,
+   "fit_max": 3,
+   "fit_part": 40.0,
+   "signal_part": 11.0,
+   "value_part": 0.0
+  },
+  {
+   "org": "大田精密",
+   "products": [
+    "titanium"
+   ],
+   "industry": "sports",
+   "region": "TW",
+   "top_intent": "",
+   "intents": [],
+   "signals": 0,
+   "first_seen": "",
+   "last_signal": "",
+   "new": false,
+   "hotspot": {
+    "level": "hot",
+    "trend": "",
+    "z": 2.26
+   },
+   "need": "",
+   "evidence": [],
+   "account": true,
+   "score": 40.0,
+   "grade": "持續觀察",
+   "signal_score": 0.0,
+   "fit_max": 3,
+   "fit_part": 40.0,
+   "signal_part": 0.0,
+   "value_part": 0.0,
+   "product": "titanium",
+   "next_action": "首次拜訪:以鈦合金精鑄件的應用案例切入,確認採購與研發窗口",
+   "pitch": "Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證"
+  },
+  {
+   "org": "巨大",
+   "account": true,
+   "score": 38.9,
+   "grade": "持續觀察",
+   "product": "aluminum",
+   "products": [
+    "aluminum"
+   ],
+   "industry": "sports",
+   "region": "TW",
+   "top_intent": "qualification",
+   "intents": [
+    "qualification",
+    "new_product"
+   ],
+   "signals": 2,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-12-17",
+   "new": true,
+   "hotspot": {
+    "level": "neutral",
+    "trend": "",
+    "z": 0.18
+   },
+   "next_action": "準備材料認證文件(AS9100、NADCAP、ISO 13485、材質證明),爭取第二供應商資格",
+   "pitch": "A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "75b269c66f66bfad",
+    "c926c0e5d74ec535"
+   ],
+   "signal_score": 20.4,
+   "fit_max": 2,
+   "fit_part": 26.7,
+   "signal_part": 12.2,
+   "value_part": 0.0
+  },
+  {
+   "org": "美利達",
+   "account": true,
+   "score": 35.2,
+   "grade": "持續觀察",
+   "product": "aluminum",
+   "products": [
+    "aluminum"
+   ],
+   "industry": "sports",
+   "region": "TW",
+   "top_intent": "new_product",
+   "intents": [
+    "new_product",
+    "contract"
+   ],
+   "signals": 3,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-12-23",
+   "new": true,
+   "hotspot": {
+    "level": "neutral",
+    "trend": "",
+    "z": 0.18
+   },
+   "next_action": "安排研發端技術拜訪,提供試樣與材料數據",
+   "pitch": "A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "f1f056eada6b20c2",
+    "1740482151893977",
+    "4dee64c56883e379"
+   ],
+   "signal_score": 14.3,
+   "fit_max": 2,
+   "fit_part": 26.7,
+   "signal_part": 8.6,
+   "value_part": 0.0
+  }
+ ],
+ "signals": [
+  {
+   "id": "4dee64c56883e379",
+   "title": "9914 美利達 - 巨大走出雙重危機！劉素娟親赴美國救火、半年推53項新品如何帶領自行車龍頭突圍？ - 股市爆料同學會",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53cUVyUVdoWFBTclVmRFF1dWpGTVNHM3BETEVpTFhUNXJmUFlCZ1JhdkNDMDkyOTdnR1hFS2FHbUNBTS1jc1NJZ2liZkFqRzZub1JPWHExYm4?oc=5",
+   "source": "CMoney",
+   "published": "2026-12-23",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "sports"
+   },
+   "intents": [
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "美利達"
+   ],
+   "accounts": [
+    "美利達"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.423
+  },
+  {
+   "id": "75b269c66f66bfad",
+   "title": "捷安特解禁恢復輸美！經部：企業將人權保障落實於營運及供應鏈管理",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ydmJfaFc4RDRsZzdsZWxQdU5iVVBBQUxzMDhITkRUVHdPWXJfbU1Qa2VnbHA0NlZCb1VMLWhZaUliLXhjNXpmRWdLWll6a2Nv0gFWQVVfeXFMTklXaWdPcXhNRjljbzJRSXUzRjVnd1Z2MEtfVXlqZjMtdWdGZ3F0ZGpxb25teGJFWDlMVDlpYThsNTZ4Z2w0cU9fQVl4NnNMbXZxZGpmTWc?oc=5",
+   "source": "UDN",
+   "published": "2026-12-17",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "sports"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "巨大"
+   ],
+   "accounts": [
+    "巨大"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.543
+  },
+  {
+   "id": "c333fc8db84b83d3",
+   "title": "明安迎客戶新品年營運回溫- 日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13OWVTVFJvOFI4aXo2RTlQYlRfNVJYOVRZUDF4bm9kaVpCNXVRSVp6N3FDUXA2VEVvQ29McTdYcHdkZ0drYktLbldfS2lhWTdRcm9HNGtwd0oxRXk3RWtF?oc=5",
+   "source": "工商時報",
+   "published": "2026-12-16",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "steel"
+   ],
+   "industries": {
+    "titanium": "sports",
+    "steel": "sports"
+   },
+   "intents": [
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "明安國際"
+   ],
+   "accounts": [
+    "明安國際"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.266
+  },
+  {
+   "id": "7c13955ea933c0e8",
+   "title": "明安迎客戶新品年 營運回溫",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4N05yX2hPWkJ0VENhd0FxVE02T0hiaXpRcFJxZ01SZjRyeG1CZnpScmNNSm9tQ180bHNobjc4QjdkODIyd1BlZFBPVzhLVGJpNHVBbUJFNGE2QjFJZXlad2Nmd0NQUzVheTA0?oc=5",
+   "source": "中時新聞網",
+   "published": "2026-12-15",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "steel"
+   ],
+   "industries": {
+    "titanium": "sports",
+    "steel": "sports"
+   },
+   "intents": [
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "明安國際"
+   ],
+   "accounts": [
+    "明安國際"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.247
+  },
+  {
+   "id": "397fdcbf99cd2344",
+   "title": "【明安FY2026 Q3 法說會】營收年減3.3% EPS腰斬至1.54元，總座周益男：2027年新品年重啟成長",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLRVdQekQzRWVsYUdIV2VtbGtlbTNGVk5lSjl4Ti1hM29idkRTUDRfcGRlVjVvc290dTNfR3p5YjU5X0wxN0hvZldwQUIxd0xZRjhDd3Z0VmpXSks4TWZmRTk4OElhZw?oc=5",
+   "source": "BigGo 財經",
+   "published": "2026-12-15",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "steel"
+   ],
+   "industries": {
+    "titanium": "sports",
+    "steel": "sports"
+   },
+   "intents": [
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "明安國際"
+   ],
+   "accounts": [
+    "明安國際"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.374
+  },
+  {
+   "id": "137a5b0b9f929f9b",
+   "title": "明安迎2027年高爾夫新品大年小白球成長動能明確- 產業",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sTVdER3VXeGJEZmlMdFBDSlpmVzVreHYyc2xiSTktcG12NmRObVp2c3BZTEZncmFId0hrR3VSZ1RkTUFkYnN2OTNxcEtjUHNWOXRJWmpvWktfQjVqVTh3?oc=5",
+   "source": "工商時報",
+   "published": "2026-12-15",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "steel"
+   ],
+   "industries": {
+    "titanium": "sports",
+    "steel": "sports"
+   },
+   "intents": [
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "明安國際"
+   ],
+   "accounts": [
+    "明安國際"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.247
+  },
+  {
+   "id": "e8fe4233b9272924",
+   "title": "明安明年迎Driver新品大年，小白球成長亦明確",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPdzRPVTUwWXFtSXAxQ0V3WVVjVXJIbWhYMUNYYXV0R0ZlRGNKNEdxTVlHbDZYemVsVFYxblpYSzFHbm96cExOalJqanA5NVRGS0w3SF95Y2lGMVhlSEpTamxKT1ZhcVhxYjk4MzljZThIcUxoLTFLN1BlWnR6d1k5VWFCcWZsYUlpMUpKMVpPa0l2THhKMkRQTEF6T1NTd1RXaDFwbUxsbjJqa3N2ZTJDeUJQOEl4VmszcWYtLW9iMjFWbmJjcjJISlJUS29uSm5PcjJDZ1JCMDVLdXYzOEhJV1FEY09TWGt5NTdQT0dsUkpXYzRUTHNDdnlqc3JtSFZoRGFtUmxzSU1sbG41QXY0VTRYbV84aTY0MDltaXlvMV9RbDhPbHRjdUVQc3FmeTF0?oc=5",
+   "source": "Yahoo股市",
+   "published": "2026-12-14",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "steel"
+   ],
+   "industries": {
+    "titanium": "sports",
+    "steel": "sports"
+   },
+   "intents": [
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "明安國際"
+   ],
+   "accounts": [
+    "明安國際"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.228
+  },
+  {
+   "id": "d851ce95e57ef5ed",
+   "title": "Moots鈦合金自行車「County Line」搭碳纖維前叉！標配38mm寬胎、最大可裝42mm，奪BESPOKED Osaka公路車部門亞軍",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RTEd0QnB5NU1fUEtZUldLYXBsNFhaSFhXSlN5LTk0ckJITjZiNE9fU0gxOHk1aHUtV3FvUDlyX0QyUWNIeXhYTDVLVDBjdjdVbVR3?oc=5",
+   "source": "www.carnews.com",
+   "published": "2026-12-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium"
+   ],
+   "industries": {
+    "titanium": "sports"
+   },
+   "intents": [],
+   "region": "TW",
+   "orgs": [],
+   "accounts": [],
+   "relevance": 1.0,
+   "inferred": false,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.397
+  },
+  {
+   "id": "103dbb898d9c052d",
+   "title": "明安Q4旺季盼出貨回溫，新品報價牽動獲利- 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQalFEVHhsYXhhOTAxaXJ5N0Z5SGFpS21ZNWoyVFJZYlRhTmlZOG02dXY2cUFfdVdYdGkzYWpHRTZiRkFPMl8xNnZCeWJ0allia1A2VUtqcEtlbFdCMHJoMDlUdUtTQ1NYYmZvRHBReGtFU3dLUVJHQ3I0RFpLTEpMRlBWcnR0aTVWT2NFNVBsNFFudw?oc=5",
+   "source": "MoneyDJ",
+   "published": "2026-12-02",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "steel"
+   ],
+   "industries": {
+    "titanium": "sports",
+    "steel": "sports"
+   },
+   "intents": [
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "明安國際"
+   ],
+   "accounts": [
+    "明安國際"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.021
+  },
+  {
+   "id": "89e25513aaac0a73",
+   "title": "復盛應用：高爾夫球具市場持穩配合客戶續擴越南產能| 產經",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tZDJlZTlRR19DM0dfd2l5dUg4Vm54LVdEZDlzZzZrRU9MYm5pMGRpLXdyV2JHTzQ4eEZpb0RMT21QVi03STF2dkNXQkFQZVd6LTNFYnFLNEpUeGF6SkE?oc=5",
+   "source": "中央社 CNA",
+   "published": "2026-12-01",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "steel"
+   ],
+   "industries": {
+    "titanium": "sports",
+    "steel": "sports"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "復盛應用"
+   ],
+   "accounts": [
+    "復盛應用"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.608
+  },
+  {
+   "id": "880a48c40d6804cc",
+   "title": "復盛應用明年看審慎正向，續擴越南產能",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPcWp0QkdVRHp4YldlM01XTVplc25yZHFhVmNLcVRZWDhrenFaTWduUkVQRFhZMnFsNVlCd0hGWmNSek1TTjE2R3RfSDNnLXFYYW5td1pyb214dkpnYVBNbHBZM0FJRmZVTXZtUHRFcjUxd1FqMUpjQmliYnRzV3dHX2RNb1BRYktrcHNLSmRBSExfMHBaRFRVZkktdEFlZThtdUVUakVKanAwN0M5YlY3dmtwQ3g5MW9vWXhGTmV5UUZaTUJpb1QwcUVzYzVVVmp4eHhWT2djRG0wWDJoSTBtOGRCOFlvOXRCQ0puYVF3SWdGcXJrdlRNWUctUGZwTDhXZkE5SjBnOU9NQWdwajFLTS1oN1p6X0FPWFpheFV6U0I3c2oyX0lZVg?oc=5",
+   "source": "Yahoo股市",
+   "published": "2026-12-01",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "steel"
+   ],
+   "industries": {
+    "titanium": "sports",
+    "steel": "sports"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "復盛應用"
+   ],
+   "accounts": [
+    "復盛應用"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.608
+  },
+  {
+   "id": "1d19e2ebc9ab6db5",
+   "title": "鉅明拓無人機、3C零組件供應鏈- 日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kSnVvMWlVSUg1T1dHZHptR2dMQjctVGw3UTVPbHhPdDNBOElzQk0tNTU3UWd1N2U0aHAwdXJzRGR1bmQwSFZlTF91ZkY4dS15VnZiV3NPNU56NU9vcmww?oc=5",
+   "source": "工商時報",
+   "published": "2026-11-28",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "steel"
+   ],
+   "industries": {
+    "titanium": "sports",
+    "steel": "sports"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "鉅明"
+   ],
+   "accounts": [
+    "鉅明"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.152
+  },
+  {
+   "id": "c3bff6a97e065542",
+   "title": "【鉅明 FY2026 Q3 法說會】客戶新產品週期改兩年 鉅明Q3毛利率飆8.36個百分點 全年獲利看增",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vR0FvN2RaajBKLWVrZnp1S0R1WkxTYWxoelNmbWhjbm9ZSVRSUWxRNkE2RWx5Z3JfdmhLZmEtdzFmaFczRmtnamtYcmdZOUMwcTlIR2VRNU9DTURHZ1J0RkJsczlGZw?oc=5",
+   "source": "BigGo 財經",
+   "published": "2026-11-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "steel"
+   ],
+   "industries": {
+    "titanium": "sports",
+    "steel": "sports"
+   },
+   "intents": [
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "鉅明"
+   ],
+   "accounts": [
+    "鉅明"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.93
+  },
+  {
+   "id": "f1f056eada6b20c2",
+   "title": "歐洲銷售回溫，美利達拚新品- 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM1Eta2g0Ul8yTFM4WlhhRTZ0TEgyUWhORkhlMng2LWV2b2V6RHl2LW9WazVTQ2hZM1U4dVFoYmt1T19jUVNhWVI2ZEFBblFzV2otM19lNXcwQURfWENSNFB5SVN0X2NTdkZHVHhpWDVsSDN5ZDlGRFJXWnBuTTdSRGY0T20wZ1d1VHZXS25mMVBldw?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-11-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "sports"
+   },
+   "intents": [
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "美利達"
+   ],
+   "accounts": [
+    "美利達"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.75
+  },
+  {
+   "id": "c926c0e5d74ec535",
+   "title": "巨大集團營收連2季成長 自有品牌新品熱銷帶動毛利率優化",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWFlkVV9id094MVFGRnFBUXh6TDVjMV9aS0ltem9QSllnZzQtcC1zUThkN2JMR0ZLUTkwd01uWVlSR0RyeWdqOFZyeHFoNFNtdmpKRXNQdldodm9kSVpJNHhqaVEyU1dGNmxnWGIxUW4zSDB5ZkRVVUFzMkl5UXJFWWZWTEpMb2drYXRLb0Z3?oc=5",
+   "source": "DIGITIMES",
+   "published": "2026-11-09",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "sports"
+   },
+   "intents": [
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "巨大"
+   ],
+   "accounts": [
+    "巨大"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.716
+  },
+  {
+   "id": "1740482151893977",
+   "title": "桂盟訂單回升，美利達續去庫存 - 頭條新聞 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcVVZdm51UGN2dHB6RjJzOUtmNTVBMFllSzUycDdONUcxWjFuNWdoVjVPalpCakRjaTNCRHpLZlJGRHAwM1VqYWtPWUFuSjNlTDVaZXJ0UktDa0NLY3c5VThfSDhCaV82eGFtRDBFSVl5MGRfWm9IRkhuaGJiOGVlVHNmZnhiczFjd3RubkkxQVFsZw?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-10-13",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum"
+   ],
+   "industries": {
+    "aluminum": "sports"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "美利達"
+   ],
+   "accounts": [
+    "美利達"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.567
+  },
+  {
+   "id": "abbe8d44e3142be4",
+   "title": "高爾夫球具大廠也切入 AI 市場？復盛應用跨進伺服器散熱供應鏈 | 產業熱點 | 產業",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80bW00VGpla3dxQkVmRWxWQVVSdG5wbEN1VWEzQ19mV3dxV3ZNQWZCUlZnem5hcV9LekpmalZ4cHNZT3lIUVVGbkhFcDNqRHVyWDVSOHVzSWdsdw?oc=5",
+   "source": "經濟日報",
+   "published": "2026-09-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "steel"
+   ],
+   "industries": {
+    "titanium": "sports",
+    "steel": "sports"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "復盛應用"
+   ],
+   "accounts": [
+    "復盛應用"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.341
+  }
+ ],
+ "segment": {
+  "key": "tw_sports",
+  "name": "台灣高爾夫與自行車",
+  "description": "台灣高爾夫球頭與自行車品牌、零件廠;本身多有鑄造能力,可談外包製程、特殊合金與新材料打樣",
+  "subsegments": {
+   "golf": "高爾夫球頭",
+   "bike": "自行車與零件",
+   "other": "其他未歸戶業者"
+  },
+  "days": 120,
+  "half_life_days": 45.0
+ },
+ "links": [],
+ "title": "台灣航太與國防",
+ "accounts": [
+  {
+   "org": "復盛應用",
+   "ticker": "6670",
+   "subsegment": "golf",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 3,
+    "aluminum": 0,
+    "steel": 3,
+    "cobalt": 0
+   },
+   "note": "球頭大廠;自有鑄造,可談外包與新合金(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 2.35,
+    "aluminum": 0.0,
+    "steel": 2.35,
+    "cobalt": 0.0
+   },
+   "signal_score": 20.6,
+   "signals": 2,
+   "top_intent": "expansion",
+   "last_signal": "2026-12-01",
+   "opportunity": 52.4,
+   "fit_part": 40.0,
+   "signal_part": 12.4,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "積極經營",
+   "best_product": "titanium",
+   "next_action": "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+   "pitch": "Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "880a48c40d6804cc",
+    "89e25513aaac0a73",
+    "abbe8d44e3142be4"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 3
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 3 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "880a48c40d6804cc": "inferred",
+    "89e25513aaac0a73": "inferred",
+    "abbe8d44e3142be4": "inferred"
+   }
+  },
+  {
+   "org": "明安國際",
+   "ticker": "8938",
+   "subsegment": "golf",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 3,
+    "aluminum": 0,
+    "steel": 3,
+    "cobalt": 0
+   },
+   "note": "球頭與碳纖維;自有鑄造(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 2.8,
+    "aluminum": 0.0,
+    "steel": 2.8,
+    "cobalt": 0.0
+   },
+   "signal_score": 20.0,
+   "signals": 2,
+   "top_intent": "new_product",
+   "last_signal": "2026-12-16",
+   "opportunity": 52.0,
+   "fit_part": 40.0,
+   "signal_part": 12.0,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "積極經營",
+   "best_product": "titanium",
+   "next_action": "安排研發端技術拜訪,提供試樣與材料數據",
+   "pitch": "Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "c333fc8db84b83d3",
+    "103dbb898d9c052d",
+    "7c13955ea933c0e8",
+    "137a5b0b9f929f9b",
+    "e8fe4233b9272924",
+    "397fdcbf99cd2344"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 6
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 6 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "c333fc8db84b83d3": "inferred",
+    "103dbb898d9c052d": "inferred",
+    "7c13955ea933c0e8": "inferred",
+    "137a5b0b9f929f9b": "inferred",
+    "e8fe4233b9272924": "inferred",
+    "397fdcbf99cd2344": "inferred"
+   }
+  },
+  {
+   "org": "鉅明",
+   "ticker": "8928",
+   "subsegment": "golf",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 3,
+    "aluminum": 0,
+    "steel": 3,
+    "cobalt": 0
+   },
+   "note": "球頭代工;自有鑄造(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 2.08,
+    "aluminum": 0.0,
+    "steel": 2.08,
+    "cobalt": 0.0
+   },
+   "signal_score": 18.3,
+   "signals": 2,
+   "top_intent": "qualification",
+   "last_signal": "2026-11-28",
+   "opportunity": 51.0,
+   "fit_part": 40.0,
+   "signal_part": 11.0,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "積極經營",
+   "best_product": "titanium",
+   "next_action": "準備材料認證文件(AS9100、NADCAP、ISO 13485、材質證明),爭取第二供應商資格",
+   "pitch": "Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "1d19e2ebc9ab6db5",
+    "c3bff6a97e065542"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 2
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 2 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "1d19e2ebc9ab6db5": "inferred",
+    "c3bff6a97e065542": "inferred"
+   }
+  },
+  {
+   "org": "大田精密",
+   "ticker": "8924",
+   "subsegment": "golf",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 3,
+    "aluminum": 0,
+    "steel": 3,
+    "cobalt": 0
+   },
+   "note": "球頭與鈦合金鑄件;同業合作可能大於採購(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 0.0,
+    "aluminum": 0.0,
+    "steel": 0.0,
+    "cobalt": 0.0
+   },
+   "signal_score": 0.0,
+   "signals": 0,
+   "top_intent": "",
+   "last_signal": "",
+   "opportunity": 40.0,
+   "fit_part": 40.0,
+   "signal_part": 0.0,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "持續觀察",
+   "best_product": "titanium",
+   "next_action": "首次拜訪:以鈦合金精鑄件的應用案例切入,確認採購與研發窗口",
+   "pitch": "Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 0
+   },
+   "material_terms": [],
+   "material_summary": "近期沒有新聞;材料依產品適配度推估",
+   "evidence_basis": {}
+  },
+  {
+   "org": "巨大",
+   "ticker": "9921",
+   "subsegment": "bike",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 1,
+    "aluminum": 2,
+    "steel": 1,
+    "cobalt": 0
+   },
+   "note": "自行車品牌;接頭與零件(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 0.0,
+    "aluminum": 2.26,
+    "steel": 0.0,
+    "cobalt": 0.0
+   },
+   "signal_score": 20.4,
+   "signals": 2,
+   "top_intent": "qualification",
+   "last_signal": "2026-12-17",
+   "opportunity": 38.9,
+   "fit_part": 26.7,
+   "signal_part": 12.2,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "持續觀察",
+   "best_product": "aluminum",
+   "next_action": "準備材料認證文件(AS9100、NADCAP、ISO 13485、材質證明),爭取第二供應商資格",
+   "pitch": "A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "75b269c66f66bfad",
+    "c926c0e5d74ec535"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 2
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 2 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "75b269c66f66bfad": "inferred",
+    "c926c0e5d74ec535": "inferred"
+   }
+  },
+  {
+   "org": "美利達",
+   "ticker": "9914",
+   "subsegment": "bike",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 1,
+    "aluminum": 2,
+    "steel": 1,
+    "cobalt": 0
+   },
+   "note": "自行車品牌;接頭與零件(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 0.0,
+    "aluminum": 1.74,
+    "steel": 0.0,
+    "cobalt": 0.0
+   },
+   "signal_score": 14.3,
+   "signals": 3,
+   "top_intent": "new_product",
+   "last_signal": "2026-12-23",
+   "opportunity": 35.2,
+   "fit_part": 26.7,
+   "signal_part": 8.6,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "持續觀察",
+   "best_product": "aluminum",
+   "next_action": "安排研發端技術拜訪,提供試樣與材料數據",
+   "pitch": "A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "f1f056eada6b20c2",
+    "1740482151893977",
+    "4dee64c56883e379"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 3
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 3 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "f1f056eada6b20c2": "inferred",
+    "1740482151893977": "inferred",
+    "4dee64c56883e379": "inferred"
+   }
+  }
+ ],
+ "other_mentions": [],
+ "segment_cells": [
+  {
+   "subsegment": "golf",
+   "product": "superalloy",
+   "heat": 0.0,
+   "count": 0,
+   "z": 0.31,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "golf",
+   "product": "titanium",
+   "heat": 7.232,
+   "count": 6,
+   "z": 2.26,
+   "level": "hot",
+   "signal_ids": [
+    "abbe8d44e3142be4",
+    "c3bff6a97e065542",
+    "1d19e2ebc9ab6db5",
+    "880a48c40d6804cc",
+    "89e25513aaac0a73",
+    "103dbb898d9c052d",
+    "e8fe4233b9272924",
+    "7c13955ea933c0e8",
+    "137a5b0b9f929f9b",
+    "397fdcbf99cd2344",
+    "c333fc8db84b83d3"
+   ]
+  },
+  {
+   "subsegment": "golf",
+   "product": "aluminum",
+   "heat": 0.0,
+   "count": 0,
+   "z": 0.76,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "golf",
+   "product": "steel",
+   "heat": 7.232,
+   "count": 6,
+   "z": 2.21,
+   "level": "hot",
+   "signal_ids": [
+    "abbe8d44e3142be4",
+    "c3bff6a97e065542",
+    "1d19e2ebc9ab6db5",
+    "880a48c40d6804cc",
+    "89e25513aaac0a73",
+    "103dbb898d9c052d",
+    "e8fe4233b9272924",
+    "7c13955ea933c0e8",
+    "137a5b0b9f929f9b",
+    "397fdcbf99cd2344",
+    "c333fc8db84b83d3"
+   ]
+  },
+  {
+   "subsegment": "golf",
+   "product": "cobalt",
+   "heat": 0.0,
+   "count": 0,
+   "z": 0.31,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "bike",
+   "product": "superalloy",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.87,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "bike",
+   "product": "titanium",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.01,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "bike",
+   "product": "aluminum",
+   "heat": 3.999,
+   "count": 4,
+   "z": 0.18,
+   "level": "neutral",
+   "signal_ids": [
+    "1740482151893977",
+    "c926c0e5d74ec535",
+    "f1f056eada6b20c2",
+    "75b269c66f66bfad",
+    "4dee64c56883e379"
+   ]
+  },
+  {
+   "subsegment": "bike",
+   "product": "steel",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.06,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "bike",
+   "product": "cobalt",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.87,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "superalloy",
+   "heat": 0.0,
+   "count": 0,
+   "z": -1.28,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "titanium",
+   "heat": 0.397,
+   "count": 1,
+   "z": -0.36,
+   "level": "neutral",
+   "signal_ids": [
+    "d851ce95e57ef5ed"
+   ]
+  },
+  {
+   "subsegment": "other",
+   "product": "aluminum",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.83,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "steel",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.46,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "cobalt",
+   "heat": 0.0,
+   "count": 0,
+   "z": -1.28,
+   "level": "neutral",
+   "signal_ids": []
+  }
+ ],
+ "signal_materials": {
+  "103dbb898d9c052d": [],
+  "137a5b0b9f929f9b": [],
+  "1740482151893977": [],
+  "1d19e2ebc9ab6db5": [],
+  "397fdcbf99cd2344": [],
+  "4dee64c56883e379": [],
+  "75b269c66f66bfad": [],
+  "7c13955ea933c0e8": [],
+  "880a48c40d6804cc": [],
+  "89e25513aaac0a73": [],
+  "abbe8d44e3142be4": [],
+  "c333fc8db84b83d3": [],
+  "c3bff6a97e065542": [],
+  "c926c0e5d74ec535": [],
+  "e8fe4233b9272924": [],
+  "f1f056eada6b20c2": []
+ }
+}

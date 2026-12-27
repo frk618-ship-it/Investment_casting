@@ -132,7 +132,7 @@ products:
   - key: cobalt
     name: 鈷鉻合金精鑄件
     editions: [zh-TW, en]
-    keywords: [鈷鉻, 钴铬, 鈷基合金, 人工關節, 人工关节, 人工膝關節, 骨科植入, cobalt chrome, cobalt-chrome, cobalt chromium, CoCrMo, Stellite, orthopedic implant, knee implant, コバルトクロム]
+    keywords: [鈷鉻, 钴铬, 鈷基合金, 人工關節, 人工关节, 人工膝關節, 人工髖關節, 人工膝關節, 骨科植入, cobalt chrome, cobalt-chrome, cobalt chromium, CoCrMo, Stellite, orthopedic implant, knee implant, コバルトクロム]
     search: [鈷鉻合金, 人工關節, cobalt chrome]
     industries: [medical, valve_pump, power]
     pitch: CoCrMo 人工關節股骨件等耐磨件;ISO 13485、清潔度與追溯文件
@@ -154,7 +154,7 @@ industries:
   oil_gas: {name: 油氣能源, search: [天然氣, 油氣, oil and gas, LNG],
     keywords: [石油, 天然氣, 天然气, 油氣, 油气, LNG, 煉油, oil and gas, offshore, subsea, pipeline, refinery]}
   medical: {name: 醫療器材, search: [醫療器材, 植入物, orthopedic, medical implant],
-    keywords: [醫療, 医疗, 植入物, 人工關節, 骨科, 牙科, 手術器械, 微創, implant, implants, orthopedic, dental, medical device, surgical, 医療機器, 의료기기]}
+    keywords: [醫療, 医疗, 植入物, 人工關節, 膝關節, 髖關節, 骨科, 牙科, 手術器械, 微創, implant, implants, orthopedic, dental, medical device, surgical, 医療機器, 의료기기]}
   semi_equipment: {name: 半導體設備零組件, search: [半導體設備, 設備零組件, semiconductor equipment],
     keywords: [半導體設備, 半导体设备, 設備零組件, 零組件, 腔體, 腔体, 真空閥, semiconductor equipment, vacuum chamber, 半導体製造装置]}
   ai_server: {name: AI 伺服器液冷, search: [液冷, 水冷板, liquid cooling],

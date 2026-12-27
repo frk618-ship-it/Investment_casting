@@ -1,0 +1,991 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>精密鑄造廠財務指標儀表板</title>
+<meta name="description" content="比較台日美中港韓 16 家精密鑄造與高溫合金相關廠商的營收成長、毛利率、ROE、現金流與評價,附精鑄營收比重標示與自動風險訊號。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="精密鑄造產業新聞摘要">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="精密鑄造廠財務指標儀表板">
+<meta property="og:description" content="比較台日美中港韓 16 家精密鑄造與高溫合金相關廠商的營收成長、毛利率、ROE、現金流與評價,附精鑄營收比重標示與自動風險訊號。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="精密鑄造廠財務指標儀表板">
+<meta name="twitter:description" content="比較台日美中港韓 16 家精密鑄造與高溫合金相關廠商的營收成長、毛利率、ROE、現金流與評價,附精鑄營收比重標示與自動風險訊號。">
+<meta property="og:url" content="https://frk618-ship-it.github.io/investment_casting/financials/">
+<meta property="og:image" content="https://frk618-ship-it.github.io/investment_casting/financials/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://frk618-ship-it.github.io/investment_casting/financials/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&amp;family=Geist+Mono:wght@400;500&amp;family=Noto+Sans+TC:wght@400;500;700&amp;display=swap">
+<style>
+/* Hallmark · restyle · app screen · brand: 鑫科材料 (TTMC) navy, teal and orange, kept · posture: restrained · layout: kept */
+/* critique: one body face, labels in sentence case and untracked, no emoji status icons, no dot-joined meta, solid tokens instead of alpha colours, instant focus rings */
+:root {
+  color-scheme: light;
+  /* palette from the 鑫科材料 (TTMC) logo via the data-viz method: cool-grey chrome, navy accent,
+     the first four validated categorical slots for compared companies, a de-emphasis grey for context marks */
+  --page: #f3f4f6;
+  --surface: #fbfcfd;
+  --ink-1: #131415;
+  --ink-2: #4d4e4f;
+  --ink-3: #7c7d80;
+  --grid: #e4e6ea;
+  --axis: #c3c6cc;
+  --border: #dfe1e5;
+  --wash: #eef2f7;
+  --focus-wash: #e4eaf2;
+  --on-accent: #fbfcfd; --focus: #1f5fa8;
+  --font: "Geist", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --space-3xs:2px; --space-2xs:4px; --space-xs:8px; --space-sm:12px; --space-md:16px; --space-lg:24px; --space-xl:40px; --space-2xl:64px; --space-3xl:96px; --space-4xl:144px;
+  --radius-s: 4px; --radius: 6px; --ease-out: cubic-bezier(.16,1,.3,1); --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --other-mark: #b4b6ba;
+  --accent: #173c66; --accent-2: #005a7f; --hero: #e4eaf2; --brand-orange: #f39043;
+  --s1: #1f5fa8; --s2: #ee8a2e; --s3: #0f8fa6; --s4: #eda100;
+  --good: #006300; --critical: #c62f2f;
+  --ord-1: #173c66; --ord-2: #1f5fa8; --ord-3: #8fb3dd;  /* ordinal blue steps: target share high -> low */
+}
+* { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+body { margin: 0; background: var(--page); color: var(--ink-1); font: 15px/1.55 var(--font); font-synthesis: none; -webkit-font-smoothing: antialiased; }
+:where(a, button, summary, select, input, [tabindex]):focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: var(--radius-s); }
+h1, h2, h3 { text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: var(--space-lg) var(--space-md) var(--space-xl); }
+header h1 { font-size: 26px; line-height: 1.15; letter-spacing: -.02em; margin: 0 0 var(--space-2xs); font-weight: 700; }
+header { position: relative; padding: 0 0 var(--space-md); border-bottom: 3px solid var(--accent); }
+header::after { content: ""; position: absolute; left: 0; bottom: -3px; width: 96px; height: 3px; background: var(--brand-orange); }
+header .sub { color: var(--ink-2); font-size: 13px; display: flex; flex-wrap: wrap; gap: var(--space-3xs) var(--space-md); font-variant-numeric: tabular-nums; }
+.topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-xs) var(--space-md); }
+.fold > summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: var(--space-xs); color: var(--ink-2); font-size: 13px; }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary::before { content: "▸"; color: var(--ink-3); transition: transform var(--dur-micro) var(--ease-out); }
+.fold[open] > summary::before { transform: rotate(90deg); }
+.fold > summary h2 { margin: 0; }
+#banners-fold { margin-top: var(--space-sm); }
+.card.notes { align-self: start; }
+.banner { margin-top: var(--space-sm); padding: var(--space-xs) var(--space-sm); border-radius: 4px; background: var(--wash); border: 0; color: var(--ink-2); font-size: 13px; }
+.filters { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-lg); align-items: center; margin: var(--space-lg) 0 var(--space-md); }
+.fgroup { display: flex; gap: var(--space-xs); align-items: center; flex-wrap: wrap; }
+.fgroup > span { color: var(--ink-3); font-size: 12px; margin-right: var(--space-3xs); }
+.chip { min-height: 32px; border: 1px solid transparent; background: var(--surface); color: var(--ink-2); border-radius: 4px; padding: var(--space-2xs) var(--space-sm); font: inherit; font-size: 13px; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out); }
+.chip:hover { background: var(--wash); }
+.chip:active { transform: translateY(1px); }
+.chip[aria-pressed="true"] { color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, var(--surface)); border-color: var(--accent); font-weight: 600; }
+select { min-height: 32px; font: inherit; font-size: 13px; color: var(--ink-1); background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: var(--space-2xs) var(--space-xs); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--space-sm); margin-bottom: var(--space-md); }
+.tile { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: var(--space-sm) var(--space-md); }
+header h1::before { content: ""; display: inline-block; width: 12px; height: 22px; margin-right: var(--space-sm); vertical-align: -3px; border-radius: 2px; background: var(--accent); }
+.tile .k { color: var(--ink-2); font-size: 12px; }
+.tile .v { font-size: 26px; font-weight: 700; letter-spacing: -.01em; margin: var(--space-3xs) 0; font-variant-numeric: tabular-nums; }
+.tile .r { display: flex; flex-wrap: wrap; gap: 0 var(--space-sm); }
+.tile .r { color: var(--ink-3); font-size: 12px; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr)); gap: var(--space-md); margin-bottom: var(--space-md); }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: var(--space-md); min-width: 0; }
+.card h2 { font-size: 17px; line-height: 1.3; margin: 0 0 var(--space-3xs); font-weight: 700; }
+.card .hint { color: var(--ink-3); font-size: 12px; margin: 0 0 var(--space-sm); }
+.card .ctl { display: flex; gap: var(--space-xs); flex-wrap: wrap; align-items: center; margin-bottom: var(--space-xs); }
+.legend { display: flex; flex-wrap: wrap; gap: var(--space-2xs) var(--space-md); font-size: 12px; color: var(--ink-2); margin: var(--space-2xs) 0 var(--space-xs); }
+.legend i { display: inline-block; width: 14px; height: 2px; vertical-align: middle; margin-right: var(--space-2xs); border-radius: 1px; }
+.legend i.dot { width: 9px; height: 9px; border-radius: 50%; }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart { overflow-x: auto; }
+.chart svg { min-width: 480px; }
+svg text { fill: var(--ink-2); font-size: 11px; }
+svg .muted { fill: var(--ink-3); }
+svg .strong { fill: var(--ink-1); font-weight: 600; }
+svg text.lbl { paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; }
+.gridline { stroke: var(--grid); stroke-width: 1; }
+.baseline { stroke: var(--axis); stroke-width: 1; }
+.tablewrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+th, td { padding: var(--space-xs) var(--space-sm); text-align: right; white-space: nowrap; border-bottom: 1px solid var(--grid); }
+th { position: sticky; top: 0; background: var(--surface); color: var(--ink-2); font-weight: 600; font-size: 12px; cursor: pointer; user-select: none; }
+th.grp { cursor: default; color: var(--ink-3); font-weight: 500; text-align: center; border-bottom: none; }
+th:first-child, td:first-child { text-align: left; position: sticky; left: 0; background: var(--surface); z-index: 1; }
+td.best { font-weight: 700; }
+tr.focus td { background: var(--focus-wash); }
+tr.focus td:first-child { background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
+td .t { color: var(--ink-3); font-size: 11px; }
+.neg { color: var(--critical); }
+.signals { display: grid; gap: var(--space-xs); padding: 0; margin: 0; list-style: none; }
+.signals li { padding: var(--space-xs) var(--space-sm); border-radius: 4px; background: var(--wash); font-size: 13px; }
+.signals li b { font-weight: 700; margin-right: var(--space-xs); }
+.signals li.lv-risk b, .sc .r { color: var(--critical); } .signals li.lv-good b, .sc .g { color: var(--good); } .signals li.lv-warn b, .sc .y { color: var(--ink-1); }
+.sc span + span { margin-left: var(--space-xs); }
+.notes { color: var(--ink-2); font-size: 12.5px; }
+.notes li { margin: var(--space-2xs) 0; }
+#tip { position: fixed; pointer-events: none; z-index: 10; background: var(--surface); color: var(--ink-1); border: 1px solid var(--border);
+  border-radius: 4px; padding: var(--space-xs) var(--space-sm); font-size: 12px; display: none; min-width: 140px; max-width: 280px; }
+#tip .h { color: var(--ink-2); margin-bottom: var(--space-2xs); }
+#tip .row { display: flex; align-items: center; gap: var(--space-xs); justify-content: space-between; }
+#tip .row b { font-variant-numeric: tabular-nums; }
+#tip .key { display: inline-block; width: 12px; height: 2px; margin-right: var(--space-xs); vertical-align: middle; }
+.empty { color: var(--ink-3); padding: var(--space-lg) 0; text-align: center; }
+h3.section { font-size: 17px; margin: var(--space-lg) 0 var(--space-sm); font-weight: 700; }
+/* Loading skeleton: chart boxes hold their final height while empty, so nothing jumps when data arrives. */
+.sk:empty { border-radius: 4px; background: var(--grid); animation: sk 1.2s ease-in-out infinite alternate; }
+#tiles.sk:empty { min-height: 86px; }
+#rank.sk:empty { min-height: 330px; }
+#scatter.sk:empty { min-height: 380px; }
+/* quadrant: 1px ink cross, plain corner tags and axis words (diagram-design quadrant, Hallmark: no tracked caps) */
+svg .qaxis { stroke: var(--ink-1); stroke-width: 1; }
+svg .qword { fill: var(--ink-1); font-size: 12px; font-weight: 600; }
+svg .qtag { fill: var(--ink-3); font-size: 12px; }
+#trend.sk:empty, #monthly.sk:empty { min-height: 280px; }
+.tablewrap .sk:empty { display: block; min-height: 420px; }
+@keyframes sk { from { opacity: .45; } to { opacity: .9; } }
+@media (prefers-reduced-motion: reduce) { .sk:empty { animation: none; } }
+/* chart motion: axes and labels fade in; bars and bubbles are tweened in script (see tween()) */
+.fade-in { animation: fadein var(--dur-long) var(--ease-out) both; animation-delay: var(--d, 0s); }
+@keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+.bub-in { transition: transform var(--dur-short) var(--ease-out); }
+.bar { transition: opacity var(--dur-micro) var(--ease-out); }
+@media (prefers-reduced-motion: reduce) { .fade-in { animation: none; } .bub-in, .bar, .chip, .fold > summary::before { transition: none; } }
+/* target-revenue share: badge in the table, bubble size in the scatter */
+.tf { display: inline-flex; align-items: center; gap: var(--space-2xs); margin-left: var(--space-xs); padding: 0 var(--space-xs); border-radius: 3px; font-size: 10.5px; font-weight: 600; line-height: 17px; vertical-align: 1px;
+  color: var(--ink-2); background: var(--page); border: 1px solid var(--border); }
+.tf::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--tf); }
+.tf.pure { --tf: var(--ord-1); } .tf.major { --tf: var(--ord-2); } .tf.diversified { --tf: var(--ord-3); }
+.legend .bub { display: inline-flex; align-items: center; gap: var(--space-2xs); }
+.legend .bub svg { width: auto; min-width: 0; display: inline-block; overflow: visible; }
+
+/* Hallmark redesign: wider screen and a larger focus company; tiles and panels stay cards (by request) */
+.wrap { max-width: 1320px; }
+.tiles { grid-template-columns: minmax(200px, 1.6fr) repeat(auto-fit, minmax(130px, 1fr)); }
+.tile:first-child .v { font-size: 34px; letter-spacing: -.02em; line-height: 1.1; }
+.tile .v { font-size: 28px; }
+.card h2 { font-size: 19px; letter-spacing: -.01em; }
+@media (max-width: 720px) { .tiles { grid-template-columns: 1fr 1fr; } .tile:first-child { grid-column: 1 / -1; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header data-enter>
+    <div class="topbar"><h1 id="title">精密鑄造廠財務指標儀表板</h1></div>
+    <div class="sub" id="sub"></div>
+    <details class="fold" id="banners-fold" hidden>
+      <summary>資料提醒 <span id="banner-count"></span>(點擊展開)</summary>
+      <div id="banners"></div>
+    </details>
+  </header>
+
+  <div class="filters" role="toolbar" aria-label="篩選">
+    <div class="fgroup" id="f-market"><span>市場</span></div>
+    <div class="fgroup" id="f-type"><span>精鑄比重</span></div>
+    <div class="fgroup"><span>焦點公司</span><select id="f-focus" aria-label="焦點公司"></select></div>
+  </div>
+
+  <div class="tiles sk" id="tiles"></div>
+
+  <div class="grid2">
+    <section class="card">
+      <h2>指標排名</h2>
+      <p class="hint" id="rank-hint"></p>
+      <div class="ctl"><select id="rank-metric" aria-label="排名指標"></select></div>
+      <div id="rank" class="chart sk"></div>
+    </section>
+    <section class="card">
+      <h2>獲利能力 × 成長四象限</h2>
+      <p class="hint">橫軸:近四季營收年增(成長);縱軸:近四季營業利益率(獲利)。右上象限為成長快且獲利高。圖示為各公司 logo,藍框為焦點公司;滑鼠移上可看數值與精鑄比重。<span id="scatter-mid"></span></p>
+      <div id="scatter" class="chart sk"></div>
+    </section>
+  </div>
+
+  <div class="grid2">
+    <section class="card">
+      <h2>季度趨勢</h2>
+      <p class="hint">最多選 4 家公司比較;金額以目前匯率換算(固定匯率)。</p>
+      <div class="ctl"><select id="trend-metric" aria-label="趨勢指標"></select></div>
+      <div class="ctl" id="trend-pick"></div>
+      <div id="trend" class="chart sk"></div>
+    </section>
+    <section class="card" id="monthly-card">
+      <h2>台股月營收年增率</h2>
+      <p class="hint">台灣上市櫃公司每月 10 日前公布前月營收,是最即時的營運指標。</p>
+      <div id="monthly" class="chart sk"></div>
+    </section>
+  </div>
+
+  <section class="card" id="ccc-card" style="margin-bottom:var(--space-lg)">
+    <h2>現金轉換循環(CCC)比較</h2>
+    <p class="hint">CCC = 應收帳款天數 + 存貨天數 − 應付帳款天數:從付錢買料到收回貨款要多少天,越短代表資金越快回籠、營運資金壓力越小。依最新一季、短到長排序;各段以單季金額與期初期末平均餘額計算。台股的應收、應付帳款含票據與關係人科目(取自公開資訊觀測站完整資產負債表),其他市場依 Yahoo Finance 的應收、應付帳款。</p>
+    <div class="legend" aria-hidden="true"><span><i class="dot" style="background:var(--s1)"></i>應收帳款天數(DSO)</span><span><i class="dot" style="background:var(--s2)"></i>存貨天數(DIO)</span><span><i class="dot" style="background:var(--s3)"></i>應付帳款天數(DPO,往左扣除)</span><span><i class="dot" style="background:var(--ink-1)"></i>CCC</span></div>
+    <div id="ccc" class="chart sk"></div>
+  </section>
+
+  <h3 class="section">完整比較表</h3>
+  <p class="hint" style="color:var(--ink-3);font-size:12px;margin:-6px 0 8px">點欄位標題排序;粗體為目前篩選範圍內的最佳值;金額單位 <span id="unit2"></span>;† = 季度資料不足 4 季,營收年增為最近 2–3 季合計比較去年同期(滑鼠移上可看說明)。</p>
+  <div class="tablewrap"><table id="table" class="sk"></table></div>
+
+  <div class="grid2" style="margin-top:16px">
+    <section class="card">
+      <h2 id="sig-title">重點訊號</h2>
+      <p class="hint">依規則門檻自動判斷,分為風險、注意、優勢三級。</p>
+      <ul class="signals" id="signals"></ul>
+    </section>
+    <section class="card notes">
+      <details class="fold">
+        <summary><h2>資料與計算說明</h2>(點擊展開)</summary>
+        <ul id="notes"></ul>
+      </details>
+    </section>
+  </div>
+</div>
+<div id="tip" role="status" aria-live="polite"></div>
+
+<script>
+const D = {"title": "精密鑄造廠財務指標儀表板", "news_url": "https://frk618-ship-it.github.io/investment_casting/news/", "site_url": "https://frk618-ship-it.github.io/investment_casting/financials/", "generated": "2026-12-27 21:59", "display_currency": "TWD", "unit_label": "億台幣", "fx": {"base": "TWD", "rates": {"USD": 32.0, "JPY": 0.21, "CNY": 4.45, "HKD": 4.1, "KRW": 0.022, "TWD": 1.0}, "source": "設定檔參考匯率", "asof": ""}, "metrics": [{"key": "revenue_ttm", "label": "近四季營收", "kind": "amt", "better": "high", "group": "規模與成長"}, {"key": "revenue_ttm_yoy", "label": "近四季營收年增", "kind": "pct", "better": "high", "group": "規模與成長"}, {"key": "revenue_yoy", "label": "單季營收年增", "kind": "pct", "better": "high", "group": "規模與成長"}, {"key": "market_cap", "label": "市值", "kind": "amt", "better": "high", "group": "規模與成長"}, {"key": "gross_margin_ttm", "label": "毛利率", "kind": "pct", "better": "high", "group": "獲利能力"}, {"key": "operating_margin_ttm", "label": "營業利益率", "kind": "pct", "better": "high", "group": "獲利能力"}, {"key": "net_margin_ttm", "label": "淨利率", "kind": "pct", "better": "high", "group": "獲利能力"}, {"key": "roe_ttm", "label": "ROE", "kind": "pct", "better": "high", "group": "獲利能力"}, {"key": "roa_ttm", "label": "ROA", "kind": "pct", "better": "high", "group": "獲利能力"}, {"key": "asset_turnover_ttm", "label": "總資產週轉率", "kind": "x", "better": "high", "group": "營運效率"}, {"key": "dso", "label": "應收帳款天數", "kind": "days", "better": "low", "group": "營運效率"}, {"key": "dio", "label": "存貨天數", "kind": "days", "better": "low", "group": "營運效率"}, {"key": "dpo", "label": "應付帳款天數", "kind": "days", "better": "high", "group": "營運效率"}, {"key": "ccc", "label": "現金轉換循環", "kind": "days", "better": "low", "group": "營運效率"}, {"key": "current_ratio", "label": "流動比率", "kind": "x", "better": "high", "group": "財務結構"}, {"key": "debt_ratio", "label": "負債比率", "kind": "pct", "better": "low", "group": "財務結構"}, {"key": "net_debt_to_equity", "label": "淨負債/權益", "kind": "pct", "better": "low", "group": "財務結構"}, {"key": "interest_coverage_ttm", "label": "利息保障倍數", "kind": "x", "better": "high", "group": "財務結構"}, {"key": "ocf_to_net_income_ttm", "label": "營業現金流/淨利", "kind": "x", "better": "high", "group": "現金流量"}, {"key": "fcf_margin_ttm", "label": "自由現金流/營收", "kind": "pct", "better": "high", "group": "現金流量"}, {"key": "capex_to_revenue_ttm", "label": "資本支出/營收", "kind": "pct", "better": null, "group": "現金流量"}, {"key": "pe_ttm", "label": "本益比", "kind": "x", "better": "low", "group": "評價"}, {"key": "pb", "label": "股價淨值比", "kind": "x", "better": "low", "group": "評價"}, {"key": "ev_ebitda_ttm", "label": "EV/EBITDA", "kind": "x", "better": "low", "group": "評價"}, {"key": "fscore", "label": "Piotroski F-score", "kind": "score", "better": "high", "group": "綜合評分"}, {"key": "zscore", "label": "Altman Z''", "kind": "x", "better": "high", "group": "綜合評分"}], "trend_metrics": [{"key": "revenue", "label": "單季營收", "kind": "amt"}, {"key": "revenue_yoy", "label": "單季營收年增", "kind": "pct"}, {"key": "gross_margin", "label": "單季毛利率", "kind": "pct"}, {"key": "operating_margin", "label": "單季營業利益率", "kind": "pct"}, {"key": "net_margin", "label": "單季淨利率", "kind": "pct"}, {"key": "roe_ttm", "label": "ROE(近四季)", "kind": "pct"}, {"key": "dio", "label": "存貨天數", "kind": "days"}, {"key": "ccc", "label": "現金轉換循環", "kind": "days"}, {"key": "debt_ratio", "label": "負債比率", "kind": "pct"}], "companies": [{"ticker": "HWM", "name": "Howmet Aerospace", "short": "Howmet", "logo": "", "market": "US", "region": "美國", "currency": "USD", "fx_rate": 32.0, "casting_focus": "major", "focus_label": "精鑄為主要事業之一", "segment": "航空引擎與燃氣渦輪葉片、結構鑄件、扣件", "latest_quarter": "2026Q3", "yoy_quarters": null, "close": 249.84, "close_date": "2026-12-24", "is_focus": true, "note": "Howmet Aerospace(HWM):2025Q2 部分損益/現金流量為年度合計減其餘三季推得;Yahoo Finance 季度損益不完整,近四季指標改用截至 2025Q4 的年度財報", "latest": {"revenue_ttm": 3113.92, "revenue_ttm_yoy": null, "revenue_yoy": 0.29392053614169455, "market_cap": 31792.1822129664, "gross_margin_ttm": 0.36625218374267804, "operating_margin_ttm": 0.2801356489569417, "net_margin_ttm": 0.210975233788922, "roe_ttm": 0.37652453003209535, "roa_ttm": 0.16788649466410435, "asset_turnover_ttm": 0.7957639939485628, "dso": 36.391971883092864, "dio": 115.2970588235294, "dpo": 56.84338235294118, "ccc": 94.84564835368109, "current_ratio": 1.8586907449209933, "debt_ratio": 0.5661144578313253, "net_debt_to_equity": 0.6830961471711211, "interest_coverage_ttm": 15.011173184357542, "ocf_to_net_income_ttm": 1.1685338528981977, "fcf_margin_ttm": 0.19833521734662418, "capex_to_revenue_ttm": 0.04819648545884287, "pe_ttm": 48.796875, "pb": 17.242375809704964, "ev_ebitda_ttm": 33.86444898869508, "fscore": null, "zscore": 4.483831434677256}, "trend": {"2025Q1": {"revenue": null, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q2": {"revenue": null, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q3": {"revenue": 668.48, "revenue_yoy": null, "gross_margin": 0.3465773097175682, "operating_margin": 0.2594542843465773, "net_margin": 0.18382000957395883, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.5398586382750291}, "2025Q4": {"revenue": 693.76, "revenue_yoy": null, "gross_margin": 0.34870848708487084, "operating_margin": 0.26614391143911437, "net_margin": 0.17158671586715868, "roe_ttm": null, "dio": 123.56232294617563, "ccc": 100.33292243997155, "debt_ratio": 0.521155738438143}, "2026Q1": {"revenue": 740.16, "revenue_yoy": null, "gross_margin": 0.3692174664937311, "operating_margin": 0.2853437094682231, "net_margin": 0.25075659316904453, "roe_ttm": null, "dio": 119.58190541466757, "ccc": 93.98046940631474, "debt_ratio": 0.5774087395729701}, "2026Q2": {"revenue": 815.04, "revenue_yoy": null, "gross_margin": 0.37338044758539457, "operating_margin": 0.2791519434628975, "net_margin": 0.20965842167255594, "roe_ttm": null, "dio": 118.86513157894737, "ccc": 91.24161579965816, "debt_ratio": 0.5674288732925817}, "2026Q3": {"revenue": 864.96, "revenue_yoy": 0.29392053614169455, "gross_margin": 0.3710691823899371, "operating_margin": 0.2878283388827229, "net_margin": 0.2097669256381798, "roe_ttm": 0.37652453003209535, "dio": 115.2970588235294, "ccc": 94.84564835368109, "debt_ratio": 0.5661144578313253}}, "monthly": {}, "signals": [{"level": "優勢", "topic": "成長", "message": "2026Q3 營收年增 29.4%,成長動能強"}, {"level": "優勢", "topic": "獲利", "message": "近四季 ROE 37.7%,高於 15.0% 門檻"}], "signal_counts": {"風險": 0, "注意": 0, "優勢": 2}, "fscore_details": [["ROA 為正", true], ["營業現金流為正", true], ["ROA 較去年提升", null], ["營業現金流 > 淨利(盈餘品質)", true], ["長期負債比重下降", false], ["流動比率提升", false], ["未增發股本", true], ["毛利率提升", null], ["資產週轉率提升", null]], "zone": "安全區"}, {"ticker": "6670", "name": "復盛應用", "short": "", "logo": "", "market": "TW", "region": "台灣", "currency": "TWD", "fx_rate": 1.0, "casting_focus": "major", "focus_label": "精鑄為主要事業之一", "segment": "高爾夫球頭(精密鑄造、鍛造)與運動器材", "latest_quarter": "2026Q3", "yoy_quarters": 4, "close": 290.0, "close_date": "2026-12-24", "is_focus": false, "note": "", "latest": {"revenue_ttm": 327.82833, "revenue_ttm_yoy": 0.10086423134768085, "revenue_yoy": 0.254709755301894, "market_cap": 404.2223, "gross_margin_ttm": 0.2509064119016194, "operating_margin_ttm": 0.1543706732117996, "net_margin_ttm": 0.10920590664022234, "roe_ttm": 0.2385708667618108, "roa_ttm": 0.1284140456685867, "asset_turnover_ttm": 1.1758891951847015, "dso": 59.89942526404512, "dio": 74.81522807571548, "dpo": 52.24112409061928, "ccc": 82.47352924914132, "current_ratio": 2.3735158633031737, "debt_ratio": 0.3552965754371148, "net_debt_to_equity": -0.36031209877918785, "interest_coverage_ttm": 55.69640049020139, "ocf_to_net_income_ttm": 1.0699733162312899, "fcf_margin_ttm": 0.08713783216966026, "capex_to_revenue_ttm": 0.029709573910223074, "pe_ttm": 11.288439081354612, "pb": 2.4849737158752228, "ev_ebitda_ttm": 5.537428925570076, "fscore": 6.0, "zscore": 6.674506590018066}, "trend": {"2023Q4": {"revenue": 70.12278, "revenue_yoy": -0.23917618590012402, "gross_margin": 0.26473536844945394, "operating_margin": 0.1614073201319172, "net_margin": 0.09986540750380975, "roe_ttm": 0.21187808290299498, "dio": 52.48385544756666, "ccc": 56.26137861103334, "debt_ratio": 0.3785187853693278}, "2024Q1": {"revenue": 63.69633, "revenue_yoy": -0.10119567617756142, "gross_margin": 0.261698279947997, "operating_margin": 0.16377835269316143, "net_margin": 0.14604012507470995, "roe_ttm": 0.21115067352999475, "dio": 55.21553166354471, "ccc": 67.22429471838717, "debt_ratio": 0.3303014858224256}, "2024Q2": {"revenue": 61.42405, "revenue_yoy": 0.214622161141377, "gross_margin": 0.25465253430862994, "operating_margin": 0.14979067645327848, "net_margin": 0.12122808574165982, "roe_ttm": 0.26164202907665957, "dio": 54.34778435468236, "ccc": 65.1703888478372, "debt_ratio": 0.39875256275010057}, "2024Q3": {"revenue": 70.24701, "revenue_yoy": 0.3443742575724027, "gross_margin": 0.2669902960994354, "operating_margin": 0.16521301048969914, "net_margin": 0.11774294735106874, "roe_ttm": 0.26984998231405477, "dio": 56.55920359750904, "ccc": 61.73883815581237, "debt_ratio": 0.3781610041594582}, "2024Q4": {"revenue": 88.32953, "revenue_yoy": 0.25964101822546115, "gross_margin": 0.27813450382901395, "operating_margin": 0.17367679868782274, "net_margin": 0.14646358924359723, "roe_ttm": 0.29398481795381504, "dio": 54.56450911074991, "ccc": 57.697218570710824, "debt_ratio": 0.36190210049769367}, "2025Q1": {"revenue": 84.79513, "revenue_yoy": 0.33124043410350335, "gross_margin": 0.26076308863492514, "operating_margin": 0.173635915175789, "net_margin": 0.14382123124287916, "roe_ttm": 0.28439575541712037, "dio": 51.678334308334435, "ccc": 61.69282918958241, "debt_ratio": 0.29586800907233124}, "2025Q2": {"revenue": 65.7198, "revenue_yoy": 0.06993596156554305, "gross_margin": 0.2408587670686764, "operating_margin": 0.13112958347408238, "net_margin": 0.0481135061275293, "roe_ttm": 0.29541047942732274, "dio": 54.31936891531292, "ccc": 69.92692279589849, "debt_ratio": 0.4030292904232562}, "2025Q3": {"revenue": 58.94733, "revenue_yoy": -0.16085638378060507, "gross_margin": 0.2407086122475776, "operating_margin": 0.11871750594980299, "net_margin": 0.08241255371532519, "roe_ttm": 0.2471570709162863, "dio": 70.9621848622152, "ccc": 75.11131504643569, "debt_ratio": 0.34471788168896567}, "2025Q4": {"revenue": 88.4353, "revenue_yoy": 0.0011974477844498566, "gross_margin": 0.2676936698354616, "operating_margin": 0.18071901152594044, "net_margin": 0.1243683235088251, "roe_ttm": 0.20660610817089597, "dio": 60.70974661655888, "ccc": 64.58400083978901, "debt_ratio": 0.38255438362473854}, "2026Q1": {"revenue": 84.68855, "revenue_yoy": -0.0012569118061379614, "gross_margin": 0.24002524544345133, "operating_margin": 0.149378516930565, "net_margin": 0.11458101478889413, "roe_ttm": 0.17266862865396188, "dio": 63.072597180504516, "ccc": 77.2091974245379, "debt_ratio": 0.3372398579314055}, "2026Q2": {"revenue": 80.74269, "revenue_yoy": 0.22859001396839318, "gross_margin": 0.2566515928562697, "operating_margin": 0.1557044978313207, "net_margin": 0.10602024777722913, "roe_ttm": 0.2392185573352707, "dio": 64.46542691221835, "ccc": 76.57093531734644, "debt_ratio": 0.4017013370228117}, "2026Q3": {"revenue": 73.96179, "revenue_yoy": 0.254709755301894, "gross_margin": 0.2370214403951013, "operating_margin": 0.12712631752152023, "net_margin": 0.08839942894837997, "roe_ttm": 0.2385708667618108, "dio": 74.81522807571548, "ccc": 82.47352924914132, "debt_ratio": 0.3552965754371148}}, "monthly": {"2024-12": {"yoy": 0.24739445889811296, "revenue": 32.14306}, "2025-01": {"yoy": 0.36741787145720006, "revenue": 36.68268}, "2025-02": {"yoy": 0.15902849876784386, "revenue": 18.67662}, "2025-03": {"yoy": 0.4184389330666112, "revenue": 29.41231}, "2025-04": {"yoy": 0.0354525969374091, "revenue": 21.42047}, "2025-05": {"yoy": 0.11387913975378083, "revenue": 21.82889}, "2025-06": {"yoy": 0.06306180724320543, "revenue": 22.49729}, "2025-07": {"yoy": -0.10553053035300908, "revenue": 18.91387}, "2025-08": {"yoy": -0.28494124575276336, "revenue": 18.45631}, "2025-09": {"yoy": -0.0756607953109133, "revenue": 21.57343}, "2025-10": {"yoy": -8.483723597896287e-05, "revenue": 25.10477}, "2025-11": {"yoy": 0.016375382598941668, "revenue": 30.92502}, "2025-12": {"yoy": 0.025160330099250006, "revenue": 32.95179}, "2026-01": {"yoy": -0.1363569946361607, "revenue": 31.68074}, "2026-02": {"yoy": 0.29323025258317625, "revenue": 24.15317}, "2026-03": {"yoy": -0.01751035535801171, "revenue": 28.89729}, "2026-04": {"yoy": 0.2891640566243412, "revenue": 27.6145}, "2026-05": {"yoy": 0.32031221010321653, "revenue": 28.82095}, "2026-06": {"yoy": 0.0785463493603007, "revenue": 24.26437}, "2026-07": {"yoy": 0.25089577119859663, "revenue": 23.65928}, "2026-08": {"yoy": 0.45015932220470933, "revenue": 26.76459}, "2026-09": {"yoy": 0.0914569449549747, "revenue": 23.54647}, "2026-10": {"yoy": 0.20929887029437033, "revenue": 30.35917}, "2026-11": {"yoy": 0.20523414374509708, "revenue": 37.27189}}, "signals": [{"level": "優勢", "topic": "成長", "message": "2026Q3 營收年增 25.5%,成長動能強"}, {"level": "優勢", "topic": "獲利", "message": "近四季 ROE 23.9%,高於 15.0% 門檻"}, {"level": "優勢", "topic": "財務結構", "message": "淨現金部位(現金大於有息負債)"}, {"level": "優勢", "topic": "月營收", "message": "2026-11 單月營收創資料期間新高"}], "signal_counts": {"風險": 0, "注意": 0, "優勢": 4}, "fscore_details": [["ROA 為正", true], ["營業現金流為正", true], ["ROA 較去年提升", false], ["營業現金流 > 淨利(盈餘品質)", true], ["長期負債比重下降", true], ["流動比率提升", true], ["未增發股本", true], ["毛利率提升", false], ["資產週轉率提升", false]], "zone": "安全區"}, {"ticker": "8924", "name": "大田", "short": "", "logo": "", "market": "TW", "region": "台灣", "currency": "TWD", "fx_rate": 1.0, "casting_focus": "major", "focus_label": "精鑄為主要事業之一", "segment": "高爾夫球頭與鈦合金鑄件", "latest_quarter": "2026Q3", "yoy_quarters": 4, "close": 36.4, "close_date": "2026-12-24", "is_focus": false, "note": "", "latest": {"revenue_ttm": 42.85785, "revenue_ttm_yoy": 0.014904643670321738, "revenue_yoy": -0.3513850632611446, "market_cap": 30.5032, "gross_margin_ttm": 0.1128078053378786, "operating_margin_ttm": 0.025752808411994534, "net_margin_ttm": -0.0008138532380882382, "roe_ttm": -0.0009054999908489464, "roa_ttm": -0.0006081547307437647, "asset_turnover_ttm": 0.74725356155409, "dso": 58.700070030871444, "dio": 57.080360589881764, "dpo": 29.621123442491356, "ccc": 86.15930717826186, "current_ratio": 2.2472819247190823, "debt_ratio": 0.3278393662991095, "net_debt_to_equity": -0.3618933581604766, "interest_coverage_ttm": 4.20937486647011, "ocf_to_net_income_ttm": null, "fcf_margin_ttm": -0.01087385391474374, "capex_to_revenue_ttm": 0.0777262508501943, "pe_ttm": null, "pb": 0.7903986741351937, "ev_ebitda_ttm": 5.548064696863457, "fscore": 3.0, "zscore": 6.183796338350401}, "trend": {"2023Q4": {"revenue": 10.80879, "revenue_yoy": -0.49090521157587896, "gross_margin": 0.15957382833786204, "operating_margin": 0.08393631479564317, "net_margin": 0.09592840641736956, "roe_ttm": 0.09742591351472994, "dio": 66.84175332095258, "ccc": 96.97346499739702, "debt_ratio": 0.26700386714380414}, "2024Q1": {"revenue": 10.02744, "revenue_yoy": -0.2291464711186687, "gross_margin": 0.17601102574535474, "operating_margin": 0.09442390081616045, "net_margin": 0.09777670073318813, "roe_ttm": 0.1109922725462453, "dio": 77.57983888048412, "ccc": 105.91777058270864, "debt_ratio": 0.3202406258586034}, "2024Q2": {"revenue": 13.98275, "revenue_yoy": 0.45615270142347897, "gross_margin": 0.16716740269260338, "operating_margin": 0.10572955963598005, "net_margin": 0.1231939353846704, "roe_ttm": 0.11319862889470667, "dio": 57.226743065222074, "ccc": 82.84492620639354, "debt_ratio": 0.2736127848638031}, "2024Q3": {"revenue": 12.57544, "revenue_yoy": 0.22605163763568958, "gross_margin": 0.14460965182927993, "operating_margin": 0.07555759480383986, "net_margin": 0.07277359678866108, "roe_ttm": 0.11750025809281901, "dio": 52.58612603433514, "ccc": 89.76304458830913, "debt_ratio": 0.2209999081840969}, "2024Q4": {"revenue": 9.7891, "revenue_yoy": -0.09433895930996905, "gross_margin": 0.14968996128346834, "operating_margin": 0.06487521835510926, "net_margin": 0.11488594457100244, "roe_ttm": 0.11794846862310308, "dio": 59.88430272580814, "ccc": 101.09893280502175, "debt_ratio": 0.21405664050015477}, "2025Q1": {"revenue": 8.75722, "revenue_yoy": -0.126674405431496, "gross_margin": 0.17427448436832693, "operating_margin": 0.05639689307794026, "net_margin": 0.06513596780713514, "roe_ttm": 0.11189920990111948, "dio": 73.05775795664813, "ccc": 113.38927767956747, "debt_ratio": 0.2816622077510836}, "2025Q2": {"revenue": 10.09322, "revenue_yoy": -0.27816631206307774, "gross_margin": 0.161360794672067, "operating_margin": 0.0703848722211544, "net_margin": 0.13522641931910728, "roe_ttm": 0.10612832918372199, "dio": 67.40596687132364, "ccc": 99.42596522947396, "debt_ratio": 0.2929936562824358}, "2025Q3": {"revenue": 13.58891, "revenue_yoy": 0.08059121589383755, "gross_margin": 0.192359063383303, "operating_margin": 0.11979842386181085, "net_margin": 0.1047008185351143, "roe_ttm": 0.11409328243437418, "dio": 57.3935907283489, "ccc": 79.82913988488235, "debt_ratio": 0.3289155396294981}, "2025Q4": {"revenue": 13.88326, "revenue_yoy": 0.41823661010715996, "gross_margin": 0.20043707313700096, "operating_margin": 0.12631615341065427, "net_margin": 0.09820964240387345, "roe_ttm": 0.11257027863976388, "dio": 59.22889111700873, "ccc": 86.3279645344504, "debt_ratio": 0.28264330457098014}, "2026Q1": {"revenue": 10.11224, "revenue_yoy": 0.1547317527708565, "gross_margin": 0.11501111524251798, "operating_margin": 0.029981487781144435, "net_margin": 0.004312595428905959, "roe_ttm": 0.105715521334539, "dio": 71.75250887786868, "ccc": 114.29714869341862, "debt_ratio": 0.3189580944290464}, "2026Q2": {"revenue": 10.04838, "revenue_yoy": -0.004442586211337862, "gross_margin": 0.05681811396463907, "operating_margin": -0.03919338241587201, "net_margin": -0.052514932755329716, "roe_ttm": 0.06217290265431757, "dio": 57.074034946108924, "ccc": 92.0056361834565, "debt_ratio": 0.2791582713986055}, "2026Q3": {"revenue": 8.81397, "revenue_yoy": -0.3513850632611446, "gross_margin": 0.03608249177158534, "operating_margin": -0.06345835077723205, "net_margin": -0.10372964736662367, "roe_ttm": -0.0009054999908489464, "dio": 57.080360589881764, "ccc": 86.15930717826186, "debt_ratio": 0.3278393662991095}}, "monthly": {"2024-12": {"yoy": -0.3271389354887906, "revenue": 2.64717}, "2025-01": {"yoy": -0.26776989269755125, "revenue": 3.08717}, "2025-02": {"yoy": 0.08610691286634253, "revenue": 2.64454}, "2025-03": {"yoy": -0.10393491369608221, "revenue": 3.02551}, "2025-04": {"yoy": -0.2863934452699881, "revenue": 3.09362}, "2025-05": {"yoy": -0.3332861684949977, "revenue": 3.20412}, "2025-06": {"yoy": -0.21608849747610348, "revenue": 3.79548}, "2025-07": {"yoy": -0.25049186714717053, "revenue": 4.23236}, "2025-08": {"yoy": 0.27952134734978884, "revenue": 4.85769}, "2025-09": {"yoy": 0.43637176335366057, "revenue": 4.49886}, "2025-10": {"yoy": 0.41749430578317503, "revenue": 4.74845}, "2025-11": {"yoy": 0.28763673378972787, "revenue": 4.88277}, "2025-12": {"yoy": 0.6062587593543294, "revenue": 4.25204}, "2026-01": {"yoy": 0.32706653666626706, "revenue": 4.09688}, "2026-02": {"yoy": -0.20972645526254097, "revenue": 2.08991}, "2026-03": {"yoy": 0.29745067773697653, "revenue": 3.92545}, "2026-04": {"yoy": 0.3006251575823793, "revenue": 4.02364}, "2026-05": {"yoy": 0.022358713156810595, "revenue": 3.27576}, "2026-06": {"yoy": -0.2757227017399644, "revenue": 2.74898}, "2026-07": {"yoy": -0.38223827840731883, "revenue": 2.61459}, "2026-08": {"yoy": -0.39658767850562715, "revenue": 2.93119}, "2026-09": {"yoy": -0.273551521941114, "revenue": 3.26819}, "2026-10": {"yoy": -0.30620307679348, "revenue": 3.29446}, "2026-11": {"yoy": -0.47071641711569456, "revenue": 2.58437}}, "signals": [{"level": "注意", "topic": "成長", "message": "2026Q3 營收年減 35.1%"}, {"level": "風險", "topic": "獲利", "message": "毛利率 3.6%,較去年同季下滑 15.6 個百分點"}, {"level": "風險", "topic": "獲利", "message": "毛利率已連續 3 季下滑"}, {"level": "風險", "topic": "獲利", "message": "近四季 ROE 為負(-0.1%)"}, {"level": "注意", "topic": "營運效率", "message": "應收帳款天數 59 天,較去年同季增加 20.2%"}, {"level": "注意", "topic": "現金流", "message": "近四季自由現金流為負(營業現金流不足以支應資本支出)"}, {"level": "優勢", "topic": "財務結構", "message": "淨現金部位(現金大於有息負債)"}, {"level": "注意", "topic": "月營收", "message": "2026 年累計營收年減 17.2%"}, {"level": "風險", "topic": "綜合評分", "message": "Piotroski F-score 3/9,基本面轉弱"}], "signal_counts": {"風險": 4, "注意": 4, "優勢": 1}, "fscore_details": [["ROA 為正", false], ["營業現金流為正", true], ["ROA 較去年提升", false], ["營業現金流 > 淨利(盈餘品質)", true], ["長期負債比重下降", false], ["流動比率提升", false], ["未增發股本", true], ["毛利率提升", false], ["資產週轉率提升", false]], "zone": "安全區"}, {"ticker": "8938", "name": "明安", "short": "", "logo": "", "market": "TW", "region": "台灣", "currency": "TWD", "fx_rate": 1.0, "casting_focus": "major", "focus_label": "精鑄為主要事業之一", "segment": "高爾夫球頭、碳纖維與運動器材", "latest_quarter": "2026Q3", "yoy_quarters": 4, "close": 42.0, "close_date": "2026-12-24", "is_focus": false, "note": "", "latest": {"revenue_ttm": 150.74031, "revenue_ttm_yoy": -0.00026754096099201874, "revenue_yoy": 0.09390049557692692, "market_cap": 65.93433, "gross_margin_ttm": 0.14081608297077272, "operating_margin_ttm": 0.04609112187708782, "net_margin_ttm": 0.042607713888872856, "roe_ttm": 0.08451081734382976, "roa_ttm": 0.04677412765236002, "asset_turnover_ttm": 1.0977854332751524, "dso": 67.62729173368955, "dio": 77.55013960873022, "dpo": 41.86445448926763, "ccc": 103.31297685315214, "current_ratio": 2.0000172691176115, "debt_ratio": 0.43203337606301195, "net_debt_to_equity": -0.03463346604467719, "interest_coverage_ttm": 10.66362870214303, "ocf_to_net_income_ttm": 2.1071340713407136, "fcf_margin_ttm": 0.059052485695432096, "capex_to_revenue_ttm": 0.030727679941748826, "pe_ttm": 10.071942446043165, "pb": 0.8536258006181228, "ev_ebitda_ttm": 4.169128565073402, "fscore": 6.0, "zscore": 4.7010979326516145}, "trend": {"2023Q4": {"revenue": 36.27014, "revenue_yoy": -0.3893585831826939, "gross_margin": 0.15202643276259756, "operating_margin": 0.05419223636853897, "net_margin": 0.012231273438701918, "roe_ttm": 0.01046278508449728, "dio": 71.26577612845834, "ccc": 96.31517691436153, "debt_ratio": 0.5149403913497619}, "2024Q1": {"revenue": 37.84041, "revenue_yoy": -0.24078265150977085, "gross_margin": 0.17280045327204435, "operating_margin": 0.09003496526596831, "net_margin": 0.10988755142980745, "roe_ttm": 0.036205216187714724, "dio": 64.59143982234757, "ccc": 96.92055984537362, "debt_ratio": 0.5024288829800928}, "2024Q2": {"revenue": 31.40153, "revenue_yoy": 0.010238623465734564, "gross_margin": 0.15555834381318362, "operating_margin": 0.03907707681759456, "net_margin": 0.10168644648843543, "roe_ttm": 0.059273299229437186, "dio": 66.1653313790976, "ccc": 100.77746862359837, "debt_ratio": 0.46389400312025214}, "2024Q3": {"revenue": 28.75603, "revenue_yoy": 0.11441369135392443, "gross_margin": 0.12422994411954641, "operating_margin": -0.009719352775748251, "net_margin": -0.02391880937667682, "roe_ttm": 0.11015229960547637, "dio": 76.72475829575276, "ccc": 100.6602089456373, "debt_ratio": 0.4750866054474498}, "2024Q4": {"revenue": 43.92983, "revenue_yoy": 0.21118446192928952, "gross_margin": 0.165373733520025, "operating_margin": 0.07345737509113967, "net_margin": 0.08566320425096113, "roe_ttm": 0.1516010484033426, "dio": 62.828622413370354, "ccc": 81.69619658310145, "debt_ratio": 0.49590737204567853}, "2025Q1": {"revenue": 45.51584, "revenue_yoy": 0.2028368614399263, "gross_margin": 0.16576141404838404, "operating_margin": 0.07892109647981889, "net_margin": 0.1455093435603957, "roe_ttm": 0.1822163167595208, "dio": 57.790490727546, "ccc": 86.63484583681563, "debt_ratio": 0.490110886534256}, "2025Q2": {"revenue": 33.31713, "revenue_yoy": 0.06100339696823687, "gross_margin": 0.12439366776189906, "operating_margin": 0.022347963344981996, "net_margin": -0.0988092311672704, "roe_ttm": 0.09183820775077602, "dio": 61.84887689479441, "ccc": 97.90464455344937, "debt_ratio": 0.4435053610335438}, "2025Q3": {"revenue": 28.01785, "revenue_yoy": -0.025670441990775505, "gross_margin": 0.16336050053804985, "operating_margin": 0.045545964447664615, "net_margin": 0.07566747626959242, "roe_ttm": 0.12990816908032887, "dio": 86.88356757906287, "ccc": 107.15825424789224, "debt_ratio": 0.4607525940493701}, "2025Q4": {"revenue": 47.21572, "revenue_yoy": 0.07479860495704171, "gross_margin": 0.16308657370892576, "operating_margin": 0.09014264740641464, "net_margin": 0.08563990975886844, "roe_ttm": 0.12196771735591473, "dio": 59.9902093724306, "ccc": 82.40677809715277, "debt_ratio": 0.4593797309309171}, "2026Q1": {"revenue": 41.01452, "revenue_yoy": -0.0988956811518803, "gross_margin": 0.13856068533777793, "operating_margin": 0.04985136971004415, "net_margin": 0.049886723043449, "roe_ttm": 0.06404899973866615, "dio": 57.18295660645225, "ccc": 97.6708824065429, "debt_ratio": 0.45127854249492855}, "2026Q2": {"revenue": 31.86133, "revenue_yoy": -0.04369524025628857, "gross_margin": 0.11756131963103864, "operating_margin": 0.004335035605858261, "net_margin": 0.0008072481594459491, "roe_ttm": 0.11110313646771895, "dio": 61.718516755958504, "ccc": 99.84054138732535, "debt_ratio": 0.4037605461557309}, "2026Q3": {"revenue": 30.64874, "revenue_yoy": 0.09390049557692692, "gross_margin": 0.1337004392350224, "operating_margin": 0.016603945219281446, "net_margin": 0.010028144713290008, "roe_ttm": 0.08451081734382976, "dio": 77.55013960873022, "ccc": 103.31297685315214, "debt_ratio": 0.43203337606301195}}, "monthly": {"2024-12": {"yoy": 0.24524962656467109, "revenue": 16.2394}, "2025-01": {"yoy": -0.014629098716181566, "revenue": 17.43601}, "2025-02": {"yoy": 0.4967904551127691, "revenue": 12.90407}, "2025-03": {"yoy": 0.3168396043865267, "revenue": 15.17576}, "2025-04": {"yoy": 0.09304869564930018, "revenue": 13.22954}, "2025-05": {"yoy": 0.11476247353440949, "revenue": 11.04102}, "2025-06": {"yoy": -0.036965792403942155, "revenue": 9.04657}, "2025-07": {"yoy": -0.06669824587373252, "revenue": 9.45738}, "2025-08": {"yoy": -0.07931828955291442, "revenue": 8.62351}, "2025-09": {"yoy": 0.07353014258335366, "revenue": 9.93696}, "2025-10": {"yoy": 0.14625548955606438, "revenue": 13.62202}, "2025-11": {"yoy": 0.06211811596495109, "revenue": 16.78837}, "2025-12": {"yoy": 0.03484919393573649, "revenue": 16.80533}, "2026-01": {"yoy": -0.013064915654441567, "revenue": 17.20821}, "2026-02": {"yoy": -0.16287031920936568, "revenue": 10.80238}, "2026-03": {"yoy": -0.14311177825690446, "revenue": 13.00393}, "2026-04": {"yoy": -0.17961395483138487, "revenue": 10.85333}, "2026-05": {"yoy": -0.08307656357836501, "revenue": 10.12377}, "2026-06": {"yoy": 0.20309686433642815, "revenue": 10.8839}, "2026-07": {"yoy": 0.156035815416109, "revenue": 10.93307}, "2026-08": {"yoy": 0.17803539394051837, "revenue": 10.1588}, "2026-09": {"yoy": -0.03821691946027761, "revenue": 9.5572}, "2026-10": {"yoy": -0.030597517842434474, "revenue": 13.20522}, "2026-11": {"yoy": -0.042726006157834284, "revenue": 16.07107}}, "signals": [{"level": "注意", "topic": "獲利品質", "message": "業外收支侵蝕稅前淨利比重 39.1%,本業獲利需另行評估"}, {"level": "優勢", "topic": "財務結構", "message": "淨現金部位(現金大於有息負債)"}, {"level": "注意", "topic": "月營收", "message": "2026 年累計營收年減 3.2%"}], "signal_counts": {"風險": 0, "注意": 2, "優勢": 1}, "fscore_details": [["ROA 為正", true], ["營業現金流為正", true], ["ROA 較去年提升", false], ["營業現金流 > 淨利(盈餘品質)", true], ["長期負債比重下降", false], ["流動比率提升", true], ["未增發股本", true], ["毛利率提升", false], ["資產週轉率提升", true]], "zone": "安全區"}, {"ticker": "5609.T", "name": "日本鑄造", "short": "", "logo": "", "market": "JP", "region": "日本", "currency": "JPY", "fx_rate": 0.21, "casting_focus": "major", "focus_label": "精鑄為主要事業之一", "segment": "鑄鋼、特殊合金鑄件(含低膨脹合金)", "latest_quarter": "2026Q3", "yoy_quarters": 2, "close": 1026.0, "close_date": "2026-12-25", "is_focus": false, "note": "日本鑄造(5609.T):2025Q2 部分損益/現金流量為年度合計減其餘三季推得", "latest": {"revenue_ttm": 26.9136, "revenue_ttm_yoy": 0.08765205799033504, "revenue_yoy": 0.2966777408637873, "market_cap": 10.3876153164, "gross_margin_ttm": 0.18484706616729088, "operating_margin_ttm": 0.07256554307116105, "net_margin_ttm": 0.02231585518102372, "roe_ttm": 0.024126877003543108, "roa_ttm": 0.013187319884726224, "asset_turnover_ttm": 0.5909394812680115, "dso": 62.69199974378684, "dio": 132.29327598314606, "dpo": 31.60748771067416, "ccc": 163.37778801625873, "current_ratio": 1.8621648460774578, "debt_ratio": 0.4486700779053151, "net_debt_to_equity": 0.19188963210702342, "interest_coverage_ttm": 10.28888888888889, "ocf_to_net_income_ttm": null, "fcf_margin_ttm": null, "capex_to_revenue_ttm": null, "pe_ttm": 37.02607704022346, "pb": 0.41358557558528425, "ev_ebitda_ttm": null, "fscore": null, "zscore": 3.35713575837229}, "trend": {"2025Q1": {"revenue": null, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q2": {"revenue": 6.2811, "revenue_yoy": null, "gross_margin": 0.14577064526914077, "operating_margin": 0.009361417586091608, "net_margin": 0.002340354396522902, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q3": {"revenue": 6.321, "revenue_yoy": null, "gross_margin": 0.13388704318936878, "operating_margin": 0.015946843853820596, "net_margin": 0.07142857142857142, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.4581680656765981}, "2025Q4": {"revenue": 6.2601, "revenue_yoy": null, "gross_margin": 0.1070110701107011, "operating_margin": -0.014089231801408923, "net_margin": -0.01341831600134183, "roe_ttm": null, "dio": 127.74314682688696, "ccc": 196.61519168276035, "debt_ratio": 0.4591473834926793}, "2026Q1": {"revenue": 6.9468, "revenue_yoy": null, "gross_margin": 0.2097944377267231, "operating_margin": 0.11698911729141476, "net_margin": -0.008464328899637243, "roe_ttm": null, "dio": 120.34597360367252, "ccc": 190.0640700906846, "debt_ratio": 0.45781511045108597}, "2026Q2": {"revenue": 5.5104, "revenue_yoy": -0.12270143764627217, "gross_margin": 0.11471036585365854, "operating_margin": -0.03467987804878049, "net_margin": -0.025914634146341462, "roe_ttm": null, "dio": 138.46588463194146, "ccc": 214.33626283969033, "debt_ratio": 0.4467207215851845}, "2026Q3": {"revenue": 8.1963, "revenue_yoy": 0.2966777408637873, "gross_margin": 0.2703048936715347, "operating_margin": 0.17320010248526774, "net_margin": 0.10812195746861389, "roe_ttm": 0.024126877003543108, "dio": 132.29327598314606, "ccc": 163.37778801625873, "debt_ratio": 0.4486700779053151}}, "monthly": {}, "signals": [{"level": "優勢", "topic": "成長", "message": "2026Q3 營收年增 29.7%,成長動能強"}, {"level": "優勢", "topic": "獲利", "message": "毛利率 27.0%,較去年同季提升 13.6 個百分點"}], "signal_counts": {"風險": 0, "注意": 0, "優勢": 2}, "fscore_details": [["ROA 為正", true], ["營業現金流為正", null], ["ROA 較去年提升", null], ["營業現金流 > 淨利(盈餘品質)", null], ["長期負債比重下降", true], ["流動比率提升", true], ["未增發股本", true], ["毛利率提升", null], ["資產週轉率提升", null]], "zone": "安全區"}, {"ticker": "5471.T", "name": "大同特殊鋼", "short": "", "logo": "", "market": "JP", "region": "日本", "currency": "JPY", "fx_rate": 0.21, "casting_focus": "diversified", "focus_label": "多角化(精鑄占比較低)", "segment": "特殊鋼、高合金;含精密鑄造品", "latest_quarter": "2026Q3", "yoy_quarters": 2, "close": 2060.0, "close_date": "2026-12-25", "is_focus": false, "note": "大同特殊鋼(5471.T):2025Q2 部分損益/現金流量為年度合計減其餘三季推得", "latest": {"revenue_ttm": 1310.9922, "revenue_ttm_yoy": 0.16222552627601505, "revenue_yoy": 0.17569839673014553, "market_cap": 864.8766617819999, "gross_margin_ttm": 0.1752573356271685, "operating_margin_ttm": 0.07958903187982354, "net_margin_ttm": 0.06075779855898456, "roe_ttm": 0.08134196005601509, "roa_ttm": 0.04329369975653714, "asset_turnover_ttm": 0.7125620213923154, "dso": 94.130739818815, "dio": 155.6878114317168, "dpo": 51.38529173185005, "ccc": 198.43325951868175, "current_ratio": 1.7948040994528394, "debt_ratio": 0.4339183762006752, "net_debt_to_equity": 0.2769399899180235, "interest_coverage_ttm": 55.25258799171843, "ocf_to_net_income_ttm": null, "fcf_margin_ttm": null, "capex_to_revenue_ttm": null, "pe_ttm": 10.871859826894658, "pb": 0.8316778293574906, "ev_ebitda_ttm": null, "fscore": null, "zscore": 4.580613015860457}, "trend": {"2025Q1": {"revenue": null, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q2": {"revenue": 298.9392, "revenue_yoy": null, "gross_margin": 0.17342924581319547, "operating_margin": 0.060828088119590874, "net_margin": 0.0450713723727099, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q3": {"revenue": 298.5087, "revenue_yoy": null, "gross_margin": 0.17913146250008793, "operating_margin": 0.06897788908664973, "net_margin": 0.045875044847939105, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.4044102254829642}, "2025Q4": {"revenue": 306.0351, "revenue_yoy": null, "gross_margin": 0.19205934221270698, "operating_margin": 0.08733213935264288, "net_margin": 0.060591089061352764, "roe_ttm": null, "dio": 149.2420557235311, "ccc": 197.0046030579094, "debt_ratio": 0.39972425873068246}, "2026Q1": {"revenue": 310.5879, "revenue_yoy": null, "gross_margin": 0.15660011223875753, "operating_margin": 0.07363132948836706, "net_margin": 0.07327973819971738, "roe_ttm": null, "dio": 148.09297312789104, "ccc": 197.634526417126, "debt_ratio": 0.4004332188981527}, "2026Q2": {"revenue": 343.413, "revenue_yoy": 0.1487720579970777, "gross_margin": 0.1786155445484009, "operating_margin": 0.08018100654314193, "net_margin": 0.05540879349354858, "roe_ttm": null, "dio": 149.53430706521738, "ccc": 190.12948264462176, "debt_ratio": 0.4201071669853269}, "2026Q3": {"revenue": 350.9562, "revenue_yoy": 0.17569839673014553, "gross_margin": 0.17383109345268727, "operating_margin": 0.07753018752767439, "net_margin": 0.05505558813322004, "roe_ttm": 0.08134196005601509, "dio": 155.6878114317168, "ccc": 198.43325951868175, "debt_ratio": 0.4339183762006752}}, "monthly": {}, "signals": [], "signal_counts": {"風險": 0, "注意": 0, "優勢": 0}, "fscore_details": [["ROA 為正", true], ["營業現金流為正", null], ["ROA 較去年提升", null], ["營業現金流 > 淨利(盈餘品質)", null], ["長期負債比重下降", true], ["流動比率提升", false], ["未增發股本", true], ["毛利率提升", null], ["資產週轉率提升", null]], "zone": "安全區"}, {"ticker": "7013.T", "name": "IHI", "short": "", "logo": "", "market": "JP", "region": "日本", "currency": "JPY", "fx_rate": 0.21, "casting_focus": "diversified", "focus_label": "多角化(精鑄占比較低)", "segment": "航空引擎、能源與產業機械;集團內有精密鑄造事業", "latest_quarter": "2026Q3", "yoy_quarters": 2, "close": 2703.0, "close_date": "2026-12-25", "is_focus": false, "note": "IHI(7013.T):2025Q2 部分損益/現金流量為年度合計減其餘三季推得", "latest": {"revenue_ttm": 3589.0449, "revenue_ttm_yoy": 0.09201556503108654, "revenue_yoy": 0.07691693715745229, "market_cap": 6022.008432934199, "gross_margin_ttm": 0.24272513280622374, "operating_margin_ttm": 0.12349647673674966, "net_margin_ttm": 0.11121493631913047, "roe_ttm": 0.30104675970141453, "roa_ttm": 0.07793888443990114, "asset_turnover_ttm": 0.7007951181688048, "dso": 133.61687655952764, "dio": 180.15687604736323, "dpo": 113.76626645610212, "ccc": 200.00748615078874, "current_ratio": 1.256637482836012, "debt_ratio": 0.7053776813139889, "net_debt_to_equity": 0.38571781599599264, "interest_coverage_ttm": 16.46665342075634, "ocf_to_net_income_ttm": 0.5969885413049655, "fcf_margin_ttm": 0.02290954900006963, "capex_to_revenue_ttm": 0.04348449360441269, "pe_ttm": 15.076133638239725, "pb": 3.9712215649916005, "ev_ebitda_ttm": 10.5072605302996, "fscore": null, "zscore": 2.5783502537643574}, "trend": {"2025Q1": {"revenue": null, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q2": {"revenue": 709.3611, "revenue_yoy": null, "gross_margin": 0.22195677208688214, "operating_margin": 0.06184001349947157, "net_margin": 0.034343721413536775, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q3": {"revenue": 789.306, "revenue_yoy": null, "gross_margin": 0.2496887138828287, "operating_margin": 0.12919704145160432, "net_margin": 0.11789230032458894, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.7577238910889521}, "2025Q4": {"revenue": 872.9448, "revenue_yoy": null, "gross_margin": 0.22252506687708087, "operating_margin": 0.07959575450818883, "net_margin": 0.0700092376975039, "roe_ttm": null, "dio": 152.25937499033068, "ccc": 180.44543266185588, "debt_ratio": 0.759069063245094}, "2026Q1": {"revenue": 1079.5323, "revenue_yoy": null, "gross_margin": 0.22990761832693657, "operating_margin": 0.12254918171508161, "net_margin": 0.14779900518029893, "roe_ttm": null, "dio": 121.95498558892179, "ccc": 136.66032193767506, "debt_ratio": 0.7193681520605429}, "2026Q2": {"revenue": 786.5508, "revenue_yoy": 0.10881580622337483, "gross_margin": 0.23866099939126628, "operating_margin": 0.19548362292683447, "net_margin": 0.14288689300169805, "roe_ttm": null, "dio": 169.38952045883335, "ccc": 187.56964239622303, "debt_ratio": 0.7059090968188599}, "2026Q3": {"revenue": 850.017, "revenue_yoy": 0.07691693715745229, "gross_margin": 0.28350915334634486, "operating_margin": 0.10317217185068063, "net_margin": 0.07776268004051684, "roe_ttm": 0.30104675970141453, "dio": 180.15687604736323, "ccc": 200.00748615078874, "debt_ratio": 0.7053776813139889}}, "monthly": {}, "signals": [{"level": "優勢", "topic": "獲利", "message": "毛利率 28.4%,較去年同季提升 3.4 個百分點"}, {"level": "優勢", "topic": "獲利", "message": "近四季 ROE 30.1%,高於 15.0% 門檻"}, {"level": "風險", "topic": "現金流", "message": "近四季營業現金流僅為淨利的 0.60 倍,盈餘含金量偏低"}, {"level": "風險", "topic": "財務結構", "message": "負債比率 70.5%,高於 60.0%"}, {"level": "注意", "topic": "綜合評分", "message": "Altman Z'' = 2.58(灰色地帶)"}], "signal_counts": {"風險": 2, "注意": 1, "優勢": 2}, "fscore_details": [["ROA 為正", true], ["營業現金流為正", true], ["ROA 較去年提升", null], ["營業現金流 > 淨利(盈餘品質)", false], ["長期負債比重下降", true], ["流動比率提升", true], ["未增發股本", true], ["毛利率提升", null], ["資產週轉率提升", null]], "zone": "灰色地帶"}, {"ticker": "CRS", "name": "Carpenter Technology", "short": "Carpenter", "logo": "", "market": "US", "region": "美國", "currency": "USD", "fx_rate": 32.0, "casting_focus": "diversified", "focus_label": "多角化(精鑄占比較低)", "segment": "特殊合金、高溫合金與粉末", "latest_quarter": "2026Q3", "yoy_quarters": null, "close": 329.29, "close_date": "2026-12-24", "is_focus": false, "note": "", "latest": {"revenue_ttm": 1020.384, "revenue_ttm_yoy": null, "revenue_yoy": 0.08791059015946567, "market_cap": 5219.2123592128, "gross_margin_ttm": 0.3121334713206009, "operating_margin_ttm": 0.23363753253677047, "net_margin_ttm": 0.17856806849186188, "roe_ttm": 0.27816316560820714, "roa_ttm": 0.1593418125341057, "asset_turnover_ttm": 0.8923309406875708, "dso": 81.40135617639689, "dio": 143.74527126776158, "dpo": 55.45891769699207, "ccc": 169.6877097471664, "current_ratio": 3.9403208556149734, "debt_ratio": 0.4170961625764414, "net_debt_to_equity": 0.2472970496609859, "interest_coverage_ttm": 19.521052631578947, "ocf_to_net_income_ttm": 1.0864067439409906, "fcf_margin_ttm": 0.1068774108570891, "capex_to_revenue_ttm": 0.08712014300498636, "pe_ttm": 28.885087719298248, "pb": 7.472071936292835, "ev_ebitda_ttm": 18.87514128211045, "fscore": null, "zscore": 7.254456115677488}, "trend": {"2025Q1": {"revenue": null, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q2": {"revenue": null, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q3": {"revenue": 234.784, "revenue_yoy": null, "gross_margin": 0.294943437372223, "operating_margin": 0.20894098405342784, "net_margin": 0.1669619735586752, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.43824584092645935}, "2025Q4": {"revenue": 232.96, "revenue_yoy": null, "gross_margin": 0.29986263736263735, "operating_margin": 0.21318681318681318, "net_margin": 0.1445054945054945, "roe_ttm": null, "dio": 143.2931135962331, "ccc": 173.34610363548805, "debt_ratio": 0.43343891790086464}, "2026Q1": {"revenue": 259.68, "revenue_yoy": null, "gross_margin": 0.3102895871842267, "operating_margin": 0.22982131854590265, "net_margin": 0.17190388170055454, "roe_ttm": null, "dio": 135.4403028408076, "ccc": 159.39996840299648, "debt_ratio": 0.43801473186377105}, "2026Q2": {"revenue": 272.32, "revenue_yoy": null, "gross_margin": 0.31598119858989426, "operating_margin": 0.24312573443008226, "net_margin": 0.19071680376028202, "roe_ttm": null, "dio": 130.27540371070262, "ccc": 154.62130025641588, "debt_ratio": 0.41963890263918924}, "2026Q3": {"revenue": 255.424, "revenue_yoy": 0.08791059015946567, "gross_margin": 0.32109746930593835, "operating_margin": 0.24605362064645453, "net_margin": 0.20345778000501127, "roe_ttm": 0.27816316560820714, "dio": 143.74527126776158, "ccc": 169.6877097471664, "debt_ratio": 0.4170961625764414}}, "monthly": {}, "signals": [{"level": "優勢", "topic": "獲利", "message": "近四季 ROE 27.8%,高於 15.0% 門檻"}], "signal_counts": {"風險": 0, "注意": 0, "優勢": 1}, "fscore_details": [["ROA 為正", true], ["營業現金流為正", true], ["ROA 較去年提升", null], ["營業現金流 > 淨利(盈餘品質)", true], ["長期負債比重下降", true], ["流動比率提升", false], ["未增發股本", false], ["毛利率提升", null], ["資產週轉率提升", null]], "zone": "安全區"}, {"ticker": "ATI", "name": "ATI", "short": "", "logo": "", "market": "US", "region": "美國", "currency": "USD", "fx_rate": 32.0, "casting_focus": "diversified", "focus_label": "多角化(精鑄占比較低)", "segment": "鎳基合金、鈦合金材料與鍛件", "latest_quarter": "2026Q3", "yoy_quarters": null, "close": 224.32, "close_date": "2026-12-24", "is_focus": false, "note": "ATI(ATI):Yahoo Finance 季度損益不完整,近四季指標改用截至 2025Q4 的年度財報", "latest": {"revenue_ttm": 1604.288, "revenue_ttm_yoy": null, "revenue_yoy": 0.2649489115948467, "market_cap": 9749.671484416, "gross_margin_ttm": 0.24460446004707384, "operating_margin_ttm": 0.1651773247696174, "net_margin_ttm": 0.1108229943750748, "roe_ttm": 0.2993373201874899, "roa_ttm": 0.10513269312644874, "asset_turnover_ttm": 0.9486541463645395, "dso": 44.22455573505654, "dio": 145.3660158121706, "dpo": 56.34589123143268, "ccc": 133.24468031579445, "current_ratio": 2.77396449704142, "debt_ratio": 0.6170331249550909, "net_debt_to_equity": 0.663821004737558, "interest_coverage_ttm": 7.552631578947368, "ocf_to_net_income_ttm": 1.3146148308135348, "fcf_margin_ttm": 0.0839948936849244, "capex_to_revenue_ttm": 0.061694658315713885, "pe_ttm": 55.11547911547911, "pb": 15.194356367843605, "ev_ebitda_ttm": 31.721145546512783, "fscore": null, "zscore": 4.461765830654089}, "trend": {"2025Q1": {"revenue": null, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q2": {"revenue": null, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q3": {"revenue": 360.16, "revenue_yoy": null, "gross_margin": 0.22683251888049755, "operating_margin": 0.14278098622834295, "net_margin": 0.09773434029320302, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.6350370799768125}, "2025Q4": {"revenue": 376.672, "revenue_yoy": null, "gross_margin": 0.2322657378302608, "operating_margin": 0.1450174156826098, "net_margin": 0.08206609463936794, "roe_ttm": null, "dio": 141.80756888347904, "ccc": 142.31531702251425, "debt_ratio": 0.6241469919209349}, "2026Q1": {"revenue": 368.48, "revenue_yoy": null, "gross_margin": 0.22831089882761615, "operating_margin": 0.14832826747720365, "net_margin": 0.10264871906209293, "roe_ttm": null, "dio": 153.18724679270764, "ccc": 143.89723129974905, "debt_ratio": 0.6396133050572209}, "2026Q2": {"revenue": 403.552, "revenue_yoy": null, "gross_margin": 0.24565855205772738, "operating_margin": 0.1697724209023868, "net_margin": 0.1197367377686147, "roe_ttm": null, "dio": 155.76671397035636, "ccc": 140.29659386656374, "debt_ratio": 0.6518148077157644}, "2026Q3": {"revenue": 455.584, "revenue_yoy": 0.2649489115948467, "gross_margin": 0.2670506426915783, "operating_margin": 0.19140268314953993, "net_margin": 0.13331460279553276, "roe_ttm": 0.2993373201874899, "dio": 145.3660158121706, "ccc": 133.24468031579445, "debt_ratio": 0.6170331249550909}}, "monthly": {}, "signals": [{"level": "優勢", "topic": "成長", "message": "2026Q3 營收年增 26.5%,成長動能強"}, {"level": "優勢", "topic": "獲利", "message": "毛利率 26.7%,較去年同季提升 4.0 個百分點"}, {"level": "優勢", "topic": "獲利", "message": "近四季 ROE 29.9%,高於 15.0% 門檻"}, {"level": "風險", "topic": "財務結構", "message": "負債比率 61.7%,高於 60.0%"}], "signal_counts": {"風險": 1, "注意": 0, "優勢": 3}, "fscore_details": [["ROA 為正", true], ["營業現金流為正", true], ["ROA 較去年提升", null], ["營業現金流 > 淨利(盈餘品質)", true], ["長期負債比重下降", true], ["流動比率提升", true], ["未增發股本", true], ["毛利率提升", null], ["資產週轉率提升", null]], "zone": "安全區"}, {"ticker": "603308.SS", "name": "應流股份", "short": "", "logo": "", "market": "CN", "region": "中國大陸", "currency": "CNY", "fx_rate": 4.45, "casting_focus": "major", "focus_label": "精鑄為主要事業之一", "segment": "高溫合金葉片與機匣、泵閥鑄件", "latest_quarter": "2026Q3", "yoy_quarters": 3, "close": 26.35, "close_date": "2026-12-25", "is_focus": false, "note": "應流股份(603308.SS):2025Q1、2025Q3 部分損益/現金流量為年度合計減其餘三季推得", "latest": {"revenue_ttm": 166.4550535, "revenue_ttm_yoy": 0.38740647044652343, "revenue_yoy": 0.5095828559419131, "market_cap": 854.1434049165752, "gross_margin_ttm": 0.3388011376897007, "operating_margin_ttm": 0.1603929408487439, "net_margin_ttm": 0.1138613091130934, "roe_ttm": null, "roa_ttm": null, "asset_turnover_ttm": null, "dso": 133.48142189268327, "dio": 300.67256124026335, "dpo": 141.51376853364295, "ccc": 292.6402145993037, "current_ratio": 1.4231232146454602, "debt_ratio": 0.5260667065311275, "net_debt_to_equity": 0.49626324267263316, "interest_coverage_ttm": 4.089519770718177, "ocf_to_net_income_ttm": 0.4716796265086097, "fcf_margin_ttm": -0.10079870329680318, "capex_to_revenue_ttm": 0.15450476305304844, "pe_ttm": 42.5, "pb": 2.8452383259562204, "ev_ebitda_ttm": null, "fscore": null, "zscore": 2.42310316817811}, "trend": {"2025Q1": {"revenue": 29.4844985, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q2": {"revenue": 32.0859685, "revenue_yoy": null, "gross_margin": 0.35861742805114327, "operating_margin": 0.1811234714638581, "net_margin": 0.13344215868067064, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.5847240166373935}, "2025Q3": {"revenue": 32.8194175, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q4": {"revenue": 35.497917, "revenue_yoy": null, "gross_margin": 0.3281647624563436, "operating_margin": 0.09281351776218306, "net_margin": 0.06861349920898176, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.5838337094413272}, "2026Q1": {"revenue": 39.5481735, "revenue_yoy": 0.34132088086897605, "gross_margin": 0.3372355615866811, "operating_margin": 0.1930354002315682, "net_margin": 0.13521085872650984, "roe_ttm": null, "dio": 379.29494977190654, "ccc": 316.977034794419, "debt_ratio": 0.5982424814060149}, "2026Q2": {"revenue": 41.865333, "revenue_yoy": 0.3047863273941691, "gross_margin": 0.34315482454182317, "operating_margin": 0.16096084796459162, "net_margin": 0.10743690967416884, "roe_ttm": null, "dio": 361.0981202545165, "ccc": 322.6481354909993, "debt_ratio": 0.6038827164368562}, "2026Q3": {"revenue": 49.54363, "revenue_yoy": 0.5095828559419131, "gross_margin": 0.3439928503422135, "operating_margin": 0.18227675283381536, "net_margin": 0.1346677564805001, "roe_ttm": null, "dio": 300.67256124026335, "ccc": 292.6402145993037, "debt_ratio": 0.5260667065311275}}, "monthly": {}, "signals": [{"level": "優勢", "topic": "成長", "message": "2026Q3 營收年增 51.0%,成長動能強"}, {"level": "注意", "topic": "獲利品質", "message": "業外收支侵蝕稅前淨利比重 33.1%,本業獲利需另行評估"}, {"level": "風險", "topic": "現金流", "message": "近四季營業現金流僅為淨利的 0.47 倍,盈餘含金量偏低"}, {"level": "注意", "topic": "現金流", "message": "近四季自由現金流為負(營業現金流不足以支應資本支出)"}, {"level": "注意", "topic": "綜合評分", "message": "Altman Z'' = 2.42(灰色地帶)"}], "signal_counts": {"風險": 1, "注意": 3, "優勢": 1}, "fscore_details": [["ROA 為正", null], ["營業現金流為正", true], ["ROA 較去年提升", null], ["營業現金流 > 淨利(盈餘品質)", false], ["長期負債比重下降", null], ["流動比率提升", null], ["未增發股本", null], ["毛利率提升", null], ["資產週轉率提升", null]], "zone": "灰色地帶"}, {"ticker": "300034.SZ", "name": "鋼研高納", "short": "", "logo": "", "market": "CN", "region": "中國大陸", "currency": "CNY", "fx_rate": 4.45, "casting_focus": "major", "focus_label": "精鑄為主要事業之一", "segment": "高溫合金材料與精密鑄件", "latest_quarter": "2026Q3", "yoy_quarters": 3, "close": 12.29, "close_date": "2026-12-25", "is_focus": false, "note": "鋼研高納(300034.SZ):2025Q1 部分損益/現金流量為年度合計減其餘三季推得", "latest": {"revenue_ttm": 177.844695, "revenue_ttm_yoy": 0.1068282625682564, "revenue_yoy": 0.06339236342497423, "market_cap": 435.86226361251494, "gross_margin_ttm": 0.20892478687654978, "operating_margin_ttm": 0.06779564895371211, "net_margin_ttm": 0.02004546466792276, "roe_ttm": null, "roa_ttm": null, "asset_turnover_ttm": null, "dso": 185.201, "dio": 175.07884862584376, "dpo": 253.22549800517217, "ccc": 107.05435062067158, "current_ratio": 1.9918662310467836, "debt_ratio": 0.4544200417329709, "net_debt_to_equity": -0.06541946100784678, "interest_coverage_ttm": 10.30442239739322, "ocf_to_net_income_ttm": 9.349672146085663, "fcf_margin_ttm": 0.15067553965835193, "capex_to_revenue_ttm": 0.03674298300266983, "pe_ttm": 123.26980942828484, "pb": 2.5267537262265307, "ev_ebitda_ttm": null, "fscore": null, "zscore": 4.483730886835268}, "trend": {"2025Q1": {"revenue": 41.7162135, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q2": {"revenue": 39.11995, "revenue_yoy": null, "gross_margin": 0.23854396541917872, "operating_margin": 0.09275418041178478, "net_margin": 0.009954840177454214, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.44066404892992117}, "2025Q3": {"revenue": 43.939567, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q4": {"revenue": 39.73939, "revenue_yoy": null, "gross_margin": 0.22470381402432196, "operating_margin": 0.03240263375960225, "net_margin": -0.04156177913148642, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.45669929091928957}, "2026Q1": {"revenue": 44.95479, "revenue_yoy": 0.07763352011802316, "gross_margin": 0.2659589000415751, "operating_margin": 0.1315208568430639, "net_margin": 0.06671299320939993, "roe_ttm": null, "dio": 223.44004324742733, "ccc": 82.54174151464008, "debt_ratio": 0.4408042694914312}, "2026Q2": {"revenue": 46.425515, "revenue_yoy": 0.18674781026049359, "gross_margin": 0.1635128010965522, "operating_margin": 0.04015834827034229, "net_margin": 0.034004811793687154, "roe_ttm": null, "dio": 178.76576028665588, "ccc": 103.5629341594622, "debt_ratio": 0.4449362821630609}, "2026Q3": {"revenue": 46.725, "revenue_yoy": 0.06339236342497423, "gross_margin": 0.18575238095238095, "operating_margin": 0.06404646571428571, "net_margin": 0.013672761904761905, "roe_ttm": null, "dio": 175.07884862584376, "ccc": 107.05435062067158, "debt_ratio": 0.4544200417329709}}, "monthly": {}, "signals": [{"level": "注意", "topic": "獲利品質", "message": "業外收支侵蝕稅前淨利比重 57.7%,本業獲利需另行評估"}, {"level": "優勢", "topic": "財務結構", "message": "淨現金部位(現金大於有息負債)"}], "signal_counts": {"風險": 0, "注意": 1, "優勢": 1}, "fscore_details": [["ROA 為正", null], ["營業現金流為正", true], ["ROA 較去年提升", null], ["營業現金流 > 淨利(盈餘品質)", true], ["長期負債比重下降", null], ["流動比率提升", null], ["未增發股本", null], ["毛利率提升", null], ["資產週轉率提升", null]], "zone": "安全區"}, {"ticker": "300855.SZ", "name": "圖南股份", "short": "", "logo": "", "market": "CN", "region": "中國大陸", "currency": "CNY", "fx_rate": 4.45, "casting_focus": "major", "focus_label": "精鑄為主要事業之一", "segment": "高溫合金母合金與精密鑄件", "latest_quarter": "2026Q3", "yoy_quarters": 3, "close": 27.5, "close_date": "2026-12-25", "is_focus": false, "note": "圖南股份(300855.SZ):2025Q1 部分損益/現金流量為年度合計減其餘三季推得", "latest": {"revenue_ttm": 80.639607, "revenue_ttm_yoy": 0.7992384855876993, "revenue_yoy": 1.006925441967717, "market_cap": 484.031673125, "gross_margin_ttm": 0.3841767073592013, "operating_margin_ttm": 0.31141283773865613, "net_margin_ttm": 0.23263194722662772, "roe_ttm": null, "roa_ttm": null, "asset_turnover_ttm": null, "dso": 97.19956554527751, "dio": 438.0808041427386, "dpo": 269.517758326313, "ccc": 265.7626113617031, "current_ratio": 2.097215585769515, "debt_ratio": 0.4498223061834553, "net_debt_to_equity": 0.1924573312985669, "interest_coverage_ttm": 40.34172423969955, "ocf_to_net_income_ttm": -0.5193584091788943, "fcf_margin_ttm": -0.24956669679702184, "capex_to_revenue_ttm": 0.12874733876121197, "pe_ttm": 25.700934579439252, "pb": 4.769911877949096, "ev_ebitda_ttm": null, "fscore": null, "zscore": 5.499175535788211}, "trend": {"2025Q1": {"revenue": 12.7160085, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q2": {"revenue": 13.922359, "revenue_yoy": null, "gross_margin": 0.28168937103259584, "operating_margin": 0.1828080751257743, "net_margin": 0.16390069743209465, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.23001625548330895}, "2025Q3": {"revenue": 11.5789, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q4": {"revenue": 11.8776285, "revenue_yoy": null, "gross_margin": 0.2798125231817109, "operating_margin": 0.1816633135141413, "net_margin": 0.11961313236897415, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.33329568368984225}, "2026Q1": {"revenue": 15.242407, "revenue_yoy": 0.19867857905253827, "gross_margin": 0.4343495092343355, "operating_margin": 0.3474947887167689, "net_margin": 0.278986412710276, "roe_ttm": null, "dio": 595.2914516129032, "ccc": 363.44165697014193, "debt_ratio": 0.38920829050448036}, "2026Q2": {"revenue": 30.2815825, "revenue_yoy": 1.175032442418702, "gross_margin": 0.3843067811928257, "operating_margin": 0.333215280278037, "net_margin": 0.22559791913120789, "roe_ttm": null, "dio": 310.5767819337469, "ccc": 180.82449988144197, "debt_ratio": 0.435226265558567}, "2026Q3": {"revenue": 23.237989, "revenue_yoy": 1.006925441967717, "gross_margin": 0.4044411932547175, "operating_margin": 0.3256536742486624, "net_margin": 0.26916021003366514, "roe_ttm": null, "dio": 438.0808041427386, "ccc": 265.7626113617031, "debt_ratio": 0.4498223061834553}}, "monthly": {}, "signals": [{"level": "優勢", "topic": "成長", "message": "2026Q3 營收年增 100.7%,成長動能強"}, {"level": "風險", "topic": "現金流", "message": "近四季營業現金流僅為淨利的 -0.52 倍,盈餘含金量偏低"}, {"level": "注意", "topic": "現金流", "message": "近四季自由現金流為負(營業現金流不足以支應資本支出)"}, {"level": "風險", "topic": "現金流", "message": "近四季營業現金流為負"}], "signal_counts": {"風險": 2, "注意": 1, "優勢": 1}, "fscore_details": [["ROA 為正", null], ["營業現金流為正", false], ["ROA 較去年提升", null], ["營業現金流 > 淨利(盈餘品質)", false], ["長期負債比重下降", null], ["流動比率提升", null], ["未增發股本", null], ["毛利率提升", null], ["資產週轉率提升", null]], "zone": "安全區"}, {"ticker": "000534.SZ", "name": "萬澤股份", "short": "", "logo": "", "market": "CN", "region": "中國大陸", "currency": "CNY", "fx_rate": 4.45, "casting_focus": "diversified", "focus_label": "多角化(精鑄占比較低)", "segment": "醫藥與高溫合金葉片雙主業", "latest_quarter": "2026Q3", "yoy_quarters": 3, "close": 13.6, "close_date": "2026-12-25", "is_focus": false, "note": "", "latest": {"revenue_ttm": 57.5613285, "revenue_ttm_yoy": 0.003203271100073346, "revenue_yoy": -0.12106011282656559, "market_cap": 308.3787618832, "gross_margin_ttm": null, "operating_margin_ttm": null, "net_margin_ttm": null, "roe_ttm": null, "roa_ttm": null, "asset_turnover_ttm": null, "dso": 228.7525065970204, "dio": 446.4177733938287, "dpo": 329.16727030073787, "ccc": 346.0030096901113, "current_ratio": 1.4296016864529013, "debt_ratio": 0.5642745520445345, "net_debt_to_equity": 0.7138063397721645, "interest_coverage_ttm": null, "ocf_to_net_income_ttm": null, "fcf_margin_ttm": null, "capex_to_revenue_ttm": null, "pe_ttm": 39.50043566656985, "pb": 3.6039148863937758, "ev_ebitda_ttm": null, "fscore": null, "zscore": null}, "trend": {"2025Q1": {"revenue": 14.909102, "revenue_yoy": null, "gross_margin": 0.7548920116047231, "operating_margin": 0.30193770221707517, "net_margin": 0.21695847610406047, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.5888947426457075}, "2025Q2": {"revenue": 12.9223995, "revenue_yoy": null, "gross_margin": 0.702890241088739, "operating_margin": 0.19856469380938113, "net_margin": 0.16087688668037234, "roe_ttm": null, "dio": 407.3349471014762, "ccc": 295.55596963262366, "debt_ratio": 0.593788467689564}, "2025Q3": {"revenue": 14.025243, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q4": {"revenue": 15.5705055, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2026Q1": {"revenue": 16.0102545, "revenue_yoy": 0.07385773469119727, "gross_margin": 0.7110603394842974, "operating_margin": 0.2872163899705654, "net_margin": 0.2153207089868559, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.6438499215864073}, "2026Q2": {"revenue": 13.653223, "revenue_yoy": 0.056554783033909484, "gross_margin": 0.7102544212454451, "operating_margin": 0.16241273214390478, "net_margin": 0.15615486907377107, "roe_ttm": null, "dio": 503.29936826262093, "ccc": 310.8127055786383, "debt_ratio": 0.5769364555142731}, "2026Q3": {"revenue": 12.3273455, "revenue_yoy": -0.12106011282656559, "gross_margin": 0.6125319923904137, "operating_margin": 0.11057977972630036, "net_margin": 0.06703800100354128, "roe_ttm": null, "dio": 446.4177733938287, "ccc": 346.0030096901113, "debt_ratio": 0.5642745520445345}}, "monthly": {}, "signals": [{"level": "注意", "topic": "成長", "message": "2026Q3 營收年減 12.1%"}, {"level": "注意", "topic": "獲利品質", "message": "業外收支侵蝕稅前淨利比重 468.7%,本業獲利需另行評估"}], "signal_counts": {"風險": 0, "注意": 2, "優勢": 0}, "fscore_details": [["ROA 為正", null], ["營業現金流為正", null], ["ROA 較去年提升", null], ["營業現金流 > 淨利(盈餘品質)", null], ["長期負債比重下降", null], ["流動比率提升", null], ["未增發股本", null], ["毛利率提升", null], ["資產週轉率提升", null]], "zone": ""}, {"ticker": "688231.SS", "name": "隆達股份", "short": "", "logo": "", "market": "CN", "region": "中國大陸", "currency": "CNY", "fx_rate": 4.45, "casting_focus": "diversified", "focus_label": "多角化(精鑄占比較低)", "segment": "鑄造與變形高溫合金、合金管材", "latest_quarter": "2026Q3", "yoy_quarters": 3, "close": 16.75, "close_date": "2026-12-25", "is_focus": false, "note": "隆達股份(688231.SS):2025Q1 部分損益/現金流量為年度合計減其餘三季推得", "latest": {"revenue_ttm": 113.466278, "revenue_ttm_yoy": 0.5340163846795305, "revenue_yoy": 0.38132677008088955, "market_cap": 238.20641253837502, "gross_margin_ttm": 0.17675484076423129, "operating_margin_ttm": 0.08880925749587026, "net_margin_ttm": 0.051550076005842015, "roe_ttm": null, "roa_ttm": null, "asset_turnover_ttm": null, "dso": 168.9307572336782, "dio": 172.05669952592504, "dpo": 120.02183456008291, "ccc": 220.96562219952034, "current_ratio": 1.9761266306868968, "debt_ratio": 0.4296198705470889, "net_debt_to_equity": 0.21355268542731692, "interest_coverage_ttm": 8.367843936882405, "ocf_to_net_income_ttm": -3.374927411275143, "fcf_margin_ttm": -0.33451429992266074, "capex_to_revenue_ttm": 0.16053653535722745, "pe_ttm": 46.72740764711462, "pb": 1.8565112302919529, "ev_ebitda_ttm": null, "fscore": null, "zscore": 4.007833386537441}, "trend": {"2025Q1": {"revenue": 15.3067985, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q2": {"revenue": 21.5774715, "revenue_yoy": null, "gross_margin": 0.1583614326636928, "operating_margin": 0.0679754252021605, "net_margin": 0.05053569182098097, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.27662247582154403}, "2025Q3": {"revenue": 21.389192, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q4": {"revenue": 24.0738325, "revenue_yoy": null, "gross_margin": 0.12575247003151657, "operating_margin": 0.029419115132582233, "net_margin": 0.005700878952281487, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.3480611290154902}, "2026Q1": {"revenue": 25.2175715, "revenue_yoy": 0.647475237882043, "gross_margin": 0.19090256173160847, "operating_margin": 0.11182363456370095, "net_margin": 0.08395022296258782, "roe_ttm": null, "dio": 171.78406315089256, "ccc": 203.83555199877662, "debt_ratio": 0.3809791585349449}, "2026Q2": {"revenue": 34.6294105, "revenue_yoy": 0.6048873242631789, "gross_margin": 0.22352924546607572, "operating_margin": 0.12892497837928832, "net_margin": 0.07674960710058867, "roe_ttm": null, "dio": 150.06910839383625, "ccc": 166.8274863491745, "debt_ratio": 0.39442769165427904}, "2026Q3": {"revenue": 29.5454635, "revenue_yoy": 0.38132677008088955, "gross_margin": 0.15141360026387807, "operating_margin": 0.07053903723663026, "net_margin": 0.03171853607915137, "roe_ttm": null, "dio": 172.05669952592504, "ccc": 220.96562219952034, "debt_ratio": 0.4296198705470889}}, "monthly": {}, "signals": [{"level": "優勢", "topic": "成長", "message": "2026Q3 營收年增 38.1%,成長動能強"}, {"level": "注意", "topic": "獲利品質", "message": "業外收支侵蝕稅前淨利比重 112.8%,本業獲利需另行評估"}, {"level": "風險", "topic": "現金流", "message": "近四季營業現金流僅為淨利的 -3.37 倍,盈餘含金量偏低"}, {"level": "注意", "topic": "現金流", "message": "近四季自由現金流為負(營業現金流不足以支應資本支出)"}, {"level": "風險", "topic": "現金流", "message": "近四季營業現金流為負"}], "signal_counts": {"風險": 2, "注意": 2, "優勢": 1}, "fscore_details": [["ROA 為正", null], ["營業現金流為正", false], ["ROA 較去年提升", null], ["營業現金流 > 淨利(盈餘品質)", false], ["長期負債比重下降", null], ["流動比率提升", null], ["未增發股本", null], ["毛利率提升", null], ["資產週轉率提升", null]], "zone": "安全區"}, {"ticker": "1286.HK", "name": "鷹普精密", "short": "", "logo": "", "market": "HK", "region": "香港", "currency": "HKD", "fx_rate": 4.1, "casting_focus": "major", "focus_label": "精鑄為主要事業之一", "segment": "熔模鑄件、砂型鑄件、精密加工件", "latest_quarter": "2025Q4", "yoy_quarters": 4, "close": 4.65, "close_date": "2026-12-24", "is_focus": false, "note": "鷹普精密(1286.HK):Yahoo Finance 季度損益不完整,近四季指標改用截至 2025Q4 的年度財報", "latest": {"revenue_ttm": 208.91509, "revenue_ttm_yoy": 0.08720138175448255, "revenue_yoy": null, "market_cap": 359.81101203225, "gross_margin_ttm": 0.27477534054624775, "operating_margin_ttm": 0.17217853435096528, "net_margin_ttm": 0.1425144588646038, "roe_ttm": null, "roa_ttm": null, "asset_turnover_ttm": null, "dso": 88.51892359714178, "dio": 106.45233704292527, "dpo": 63.688160200250316, "ccc": 131.28310043981674, "current_ratio": 1.6039259102787944, "debt_ratio": 0.401137493492917, "net_debt_to_equity": 0.3022569080129037, "interest_coverage_ttm": 10.05804746410208, "ocf_to_net_income_ttm": 1.7333433400212894, "fcf_margin_ttm": 0.06956131794979482, "capex_to_revenue_ttm": 0.17746517017990418, "pe_ttm": 12.077922077922079, "pb": 1.5657787568639816, "ev_ebitda_ttm": 8.00515616515245, "fscore": null, "zscore": 4.393423806626249}, "trend": {"2025Q2": {"revenue": null, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.40298316962368147}, "2025Q4": {"revenue": null, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": 106.45233704292527, "ccc": 131.28310043981674, "debt_ratio": 0.401137493492917}, "2026Q2": {"revenue": null, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.3736356209269945}}, "monthly": {}, "signals": [], "signal_counts": {"風險": 0, "注意": 0, "優勢": 0}, "fscore_details": [["ROA 為正", null], ["營業現金流為正", true], ["ROA 較去年提升", null], ["營業現金流 > 淨利(盈餘品質)", true], ["長期負債比重下降", null], ["流動比率提升", null], ["未增發股本", null], ["毛利率提升", null], ["資產週轉率提升", null]], "zone": "安全區"}, {"ticker": "034020.KS", "name": "斗山能源", "short": "", "logo": "", "market": "KR", "region": "韓國", "currency": "KRW", "fx_rate": 0.022, "casting_focus": "diversified", "focus_label": "多角化(精鑄占比較低)", "segment": "發電設備與燃氣渦輪;含鑄鍛件", "latest_quarter": "2026Q3", "yoy_quarters": null, "close": 54900.0, "close_date": "2026-12-24", "is_focus": false, "note": "斗山能源(034020.KS):Yahoo Finance 季度損益不完整,近四季指標改用截至 2025Q4 的年度財報", "latest": {"revenue_ttm": 4024.96314, "revenue_ttm_yoy": null, "revenue_yoy": 0.14665378123107442, "market_cap": 7719.446175803999, "gross_margin_ttm": 0.17415517996520088, "operating_margin_ttm": 0.05580983780139661, "net_margin_ttm": 0.011885793319339566, "roe_ttm": 0.028707405040898554, "roa_ttm": 0.007873388110034015, "asset_turnover_ttm": 0.6624200756732913, "dso": 89.92032384909668, "dio": 77.00817965073409, "dpo": 121.18723196471558, "ccc": 45.74127153511519, "current_ratio": 0.9973364611001835, "debt_ratio": 0.5928372592008399, "net_debt_to_equity": 0.3969966531388772, "interest_coverage_ttm": 2.64589806730841, "ocf_to_net_income_ttm": 1.6921785756987684, "fcf_margin_ttm": -0.013039478418676897, "capex_to_revenue_ttm": 0.03315236322884686, "pe_ttm": 161.47058823529412, "pb": 4.713151074389801, "ev_ebitda_ttm": 24.061114656126655, "fscore": null, "zscore": 1.1402645090799788}, "trend": {"2025Q1": {"revenue": null, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q2": {"revenue": null, "revenue_yoy": null, "gross_margin": null, "operating_margin": null, "net_margin": null, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": null}, "2025Q3": {"revenue": 853.677, "revenue_yoy": null, "gross_margin": 0.15568930637700207, "operating_margin": 0.03532129833649027, "net_margin": -0.012905536871673947, "roe_ttm": null, "dio": null, "ccc": null, "debt_ratio": 0.5609651995569171}, "2025Q4": {"revenue": 1069.18482, "revenue_yoy": null, "gross_margin": 0.1635977959357859, "operating_margin": 0.04363683352706036, "net_margin": 0.014974080907733053, "roe_ttm": null, "dio": 59.65788049247489, "ccc": 27.11900192470297, "debt_ratio": 0.5635055187827323}, "2026Q1": {"revenue": 937.4486, "revenue_yoy": null, "gross_margin": 0.17463489731597018, "operating_margin": 0.05480095655377799, "net_margin": 0.00017788708628931762, "roe_ttm": null, "dio": 69.69244474959824, "ccc": 24.0244703996826, "debt_ratio": 0.5663498118404025}, "2026Q2": {"revenue": 1039.45776, "revenue_yoy": null, "gross_margin": 0.18761926410554672, "operating_margin": 0.06651275565059998, "net_margin": 0.03335987409435474, "roe_ttm": null, "dio": 70.99674700124507, "ccc": 34.64069350449947, "debt_ratio": 0.5770471443222664}, "2026Q3": {"revenue": 978.87196, "revenue_yoy": 0.14665378123107442, "gross_margin": 0.17092977103971801, "operating_margin": 0.05870677917876001, "net_margin": -0.0030781553902105847, "roe_ttm": 0.028707405040898554, "dio": 77.00817965073409, "ccc": 45.74127153511519, "debt_ratio": 0.5928372592008399}}, "monthly": {}, "signals": [{"level": "注意", "topic": "獲利品質", "message": "業外收支侵蝕稅前淨利比重 226.2%,本業獲利需另行評估"}, {"level": "注意", "topic": "現金流", "message": "近四季自由現金流為負(營業現金流不足以支應資本支出)"}, {"level": "風險", "topic": "財務結構", "message": "流動比率 1.00 倍,短期償債能力偏弱"}, {"level": "風險", "topic": "財務結構", "message": "利息保障倍數 2.6 倍,低於 3 倍"}, {"level": "注意", "topic": "綜合評分", "message": "Altman Z'' = 1.14(灰色地帶)"}], "signal_counts": {"風險": 2, "注意": 3, "優勢": 0}, "fscore_details": [["ROA 為正", true], ["營業現金流為正", true], ["ROA 較去年提升", null], ["營業現金流 > 淨利(盈餘品質)", true], ["長期負債比重下降", true], ["流動比率提升", false], ["未增發股本", true], ["毛利率提升", null], ["資產週轉率提升", null]], "zone": "灰色地帶"}], "missing": ["鉅明(8928)", "時碩工業(4566)", "公準(3178)", "精剛(1584)", "榮剛(5009)"], "industry_notes": ["鎳、鈷、鈦等原料占成本比重高,長約多附原料附加費機制;原料大漲時營收會被墊高、毛利率可能反而下降,應搭配毛利額判讀。", "航太與燃氣渦輪件需要長時間認證(AS9100、Nadcap、客戶首件),換供應商不易;良率與認證進度比單季營收更能說明競爭力。", "高爾夫球頭廠有明顯季節性與新品週期,品牌客戶集中,跨公司比較時要對齊季節。", "擴產期資本支出/折舊比偏高、自由現金流可能轉負,需評估新產能稼動與客戶認證進度。", "應收帳款與存貨天數偏長是航太供應鏈的常態,重點在與自己過去相比是否惡化。", "業外收支(匯兌、金融資產評價、處分利益)占稅前比重過高時,本業獲利能力需另行評估。", "跨國比較時注意會計準則與財年差異:日本公司多為 3 月制財年、美國公司採 US GAAP;本工具一律依季末日期對齊到日曆季度。"]};
+const SLOTS = ["--s1", "--s2", "--s3", "--s4"];
+const SVGNS = "http://www.w3.org/2000/svg";
+const metricsByKey = Object.fromEntries(D.metrics.map(m => [m.key, m]));
+const trendByKey = Object.fromEntries(D.trend_metrics.map(m => [m.key, m]));
+const focusDefault = (D.companies.find(c => c.is_focus) || D.companies[0] || {}).ticker;
+const state = {
+  market: "all", type: "all", focus: focusDefault,
+  rank: "gross_margin_ttm", trendMetric: "gross_margin",
+  trendSel: {}, sortKey: null, sortDir: -1,
+};
+
+// ---------- helpers ----------
+const $ = id => document.getElementById(id);
+function rowOf(cls, parts) { const d = el("div", {class: cls}); d.append(...parts.map(t => el("span", {}, t))); return d; }
+function el(tag, attrs = {}, text) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+  if (text !== undefined) n.textContent = text;
+  return n;
+}
+function sv(tag, attrs = {}, text) {
+  const n = document.createElementNS(SVGNS, tag);
+  for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+  if (text !== undefined) n.textContent = text;
+  return n;
+}
+function fmt(v, kind) {
+  if (v === null || v === undefined || Number.isNaN(v)) return "—";
+  switch (kind) {
+    case "pct": return (v * 100).toFixed(1) + "%";
+    case "days": return Math.round(v).toLocaleString() + " 天";
+    case "amt": return v.toLocaleString(undefined, {maximumFractionDigits: Math.abs(v) >= 100 ? 0 : 1});
+    case "score": return v.toFixed(0) + "/9";
+    case "x": return v.toFixed(2);
+    default: return v.toLocaleString(undefined, {maximumFractionDigits: 2});
+  }
+}
+function fmtAxis(v, kind) {
+  if (kind === "pct") return (v * 100).toFixed(Math.abs(v) < 0.1 && v !== 0 ? 1 : 0) + "%";
+  if (kind === "amt") return Math.abs(v) >= 1000 ? (v / 1000).toFixed(1) + "k" : v.toFixed(Math.abs(v) < 10 && v !== 0 ? 1 : 0);
+  if (kind === "days") return Math.round(v).toString();
+  return v.toFixed(Math.abs(v) < 10 ? 1 : 0);
+}
+function niceTicks(min, max, count = 5) {
+  if (min === max) { min -= 1; max += 1; }
+  const step0 = (max - min) / count;
+  const mag = Math.pow(10, Math.floor(Math.log10(step0)));
+  const step = [1, 2, 2.5, 5, 10].map(m => m * mag).find(s => s >= step0) || 10 * mag;
+  const lo = Math.floor(min / step) * step, hi = Math.ceil(max / step) * step;
+  const ticks = [];
+  for (let t = lo; t <= hi + step / 2; t += step) ticks.push(+t.toPrecision(12));
+  return ticks;
+}
+function cssVar(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+function visible() {
+  return D.companies.filter(c => (state.market === "all" || c.market === state.market)
+    && (state.type === "all" || c.casting_focus === state.type));
+}
+function val(c, key) { const v = c.latest[key]; return v === undefined ? null : v; }
+function shortName(c) { return c.short || (c.name.length > 12 ? c.name.slice(0, 11) + "…" : c.name); }
+function rankOf(list, c, key) {
+  const m = metricsByKey[key];
+  const vals = list.filter(x => val(x, key) !== null);
+  if (val(c, key) === null || !m.better) return null;
+  vals.sort((a, b) => m.better === "high" ? val(b, key) - val(a, key) : val(a, key) - val(b, key));
+  return [vals.indexOf(c) + 1, vals.length];
+}
+
+// ---------- tooltip ----------
+const tip = $("tip");
+function showTip(evt, header, rows) {
+  tip.replaceChildren();
+  tip.appendChild(el("div", {class: "h"}, header));
+  for (const r of rows) {
+    const row = el("div", {class: "row"});
+    const left = el("span");
+    if (r.color) { const k = el("span", {class: "key"}); k.style.background = r.color; left.appendChild(k); }
+    left.appendChild(document.createTextNode(r.label));
+    row.append(left, el("b", {}, r.value));
+    tip.appendChild(row);
+  }
+  tip.style.display = "block";
+  const x = evt.clientX + 14, y = evt.clientY + 14;
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.min(x, window.innerWidth - w - 8) + "px";
+  tip.style.top = (y + h > window.innerHeight ? evt.clientY - h - 10 : y) + "px";
+}
+function hideTip() { tip.style.display = "none"; }
+
+// ---------- filters ----------
+function buildFilters() {
+  const markets = [["all", "全部"], ...[...new Map(D.companies.map(c => [c.market, c.region])).entries()]];
+  for (const [k, label] of markets) {
+    const b = el("button", {class: "chip", type: "button", "aria-pressed": String(state.market === k)}, label);
+    b.onclick = () => { state.market = k; syncChips("f-market", k); renderAll(); };
+    b.dataset.k = k; $("f-market").appendChild(b);
+  }
+  const types = [["all", "全部"], ["pure", "精鑄專業"], ["major", "主要事業"], ["diversified", "多角化"]]
+    .filter(([k]) => k === "all" || D.companies.some(c => c.casting_focus === k));
+  for (const [k, label] of types) {
+    const b = el("button", {class: "chip", type: "button", "aria-pressed": String(state.type === k)}, label);
+    b.onclick = () => { state.type = k; syncChips("f-type", k); renderAll(); };
+    b.dataset.k = k; $("f-type").appendChild(b);
+  }
+  for (const c of D.companies) $("f-focus").appendChild(el("option", {value: c.ticker}, `${c.name}(${c.ticker})`));
+  $("f-focus").value = state.focus;
+  $("f-focus").onchange = e => { state.focus = e.target.value; addTrend(state.focus, true); renderAll(); };
+
+  let group = null, og;
+  for (const m of D.metrics) {
+    if (m.group !== group) { group = m.group; og = el("optgroup", {label: group}); $("rank-metric").appendChild(og); }
+    og.appendChild(el("option", {value: m.key}, m.kind === "amt" ? `${m.label}(${D.unit_label})` : m.label));
+  }
+  $("rank-metric").value = state.rank;
+  $("rank-metric").onchange = e => { state.rank = e.target.value; renderRank(); };
+  for (const m of D.trend_metrics) $("trend-metric").appendChild(el("option", {value: m.key}, m.kind === "amt" ? `${m.label}(${D.unit_label})` : m.label));
+  $("trend-metric").value = state.trendMetric;
+  $("trend-metric").onchange = e => { state.trendMetric = e.target.value; renderTrend(); };
+}
+function syncChips(id, k) { for (const b of $(id).querySelectorAll(".chip")) b.setAttribute("aria-pressed", String(b.dataset.k === k)); }
+
+// Trend selection: colour follows the company while it stays selected (never repainted by rank).
+function addTrend(ticker, front) {
+  if (state.trendSel[ticker]) return;
+  const used = new Set(Object.values(state.trendSel));
+  let slot = SLOTS.find(s => !used.has(s));
+  if (!slot) {
+    if (!front) return;
+    const drop = Object.keys(state.trendSel).find(t => t !== state.focus) || Object.keys(state.trendSel)[0];
+    slot = state.trendSel[drop]; delete state.trendSel[drop];
+  }
+  state.trendSel[ticker] = slot;
+}
+
+// ---------- header, tiles ----------
+function renderHeader() {
+  $("title").textContent = D.title;
+  document.title = D.title;
+  const fx = D.fx;
+  const rates = Object.entries(fx.rates).filter(([k]) => k !== fx.base).map(([k, v]) => `1 ${k} = ${v.toFixed(k === "JPY" ? 4 : 3)} ${fx.base}`).join("、");
+  $("sub").replaceChildren(...[`${D.companies.length} 家公司`, `金額換算 ${D.unit_label}`, `匯率:${rates || "無"}(${fx.source}${fx.asof ? " " + fx.asof : ""})`, `產生時間 ${D.generated}`].map(t => el("span", {}, t)));
+  const notes = [...new Set(D.companies.map(c => c.note).filter(Boolean))];
+  for (const n of notes) $("banners").appendChild(el("div", {class: "banner"}, n));
+  if (D.missing.length) $("banners").appendChild(el("div", {class: "banner"}, "尚無資料(請先執行 fetch):" + D.missing.join("、")));
+  const nBanners = $("banners").children.length;
+  $("banners-fold").hidden = nBanners === 0;
+  $("banner-count").textContent = `${nBanners} 則`;
+  $("unit2").textContent = D.unit_label;
+}
+
+const TILE_KEYS = ["revenue_ttm", "revenue_ttm_yoy", "gross_margin_ttm", "operating_margin_ttm", "roe_ttm", "debt_ratio"];
+function renderTiles() {
+  const list = visible();
+  const c = D.companies.find(x => x.ticker === state.focus);
+  $("tiles").replaceChildren();
+  if (!c) return;
+  const head = el("div", {class: "tile"});
+  head.append(el("div", {class: "k"}, c.focus_label ? `${c.region}${c.focus_label}` : c.region), el("div", {class: "v"}, c.name),
+    rowOf("r", [c.ticker, `最新季 ${c.latest_quarter}`, c.currency]));
+  $("tiles").appendChild(head);
+  for (const key of TILE_KEYS) {
+    const m = metricsByKey[key];
+    const t = el("div", {class: "tile"});
+    const r = list.includes(c) ? rankOf(list, c, key) : null;
+    t.append(el("div", {class: "k"}, key === "revenue_ttm_yoy" ? yoyLabel(c).replace("(季度資料不足 4 季)", "") : m.kind === "amt" ? `${m.label}(${D.unit_label})` : m.label),
+      el("div", {class: "v"}, fmt(val(c, key), m.kind)),
+      el("div", {class: "r"}, r ? `篩選範圍內第 ${r[0]} / ${r[1]} 名` : "—"));
+    $("tiles").appendChild(t);
+  }
+}
+
+// ---------- motion ----------
+// Charts are redrawn on every filter / metric change; each one remembers where its marks were
+// and tweens them to the new spot, so bars re-sort and bubbles glide instead of jumping.
+const REDUCE = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const easeOut = t => 1 - Math.pow(1 - t, 3);
+const easeBack = t => { const c = 1.5; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
+const lerp = (a, b, t) => a + (b - a) * t;
+function tween(dur, delay, step) {
+  if (REDUCE) { step(1); return; }
+  step(0);
+  const t0 = performance.now() + delay;
+  const frame = now => { const t = Math.min(1, Math.max(0, (now - t0) / dur)); step(t); if (t < 1) requestAnimationFrame(frame); };
+  requestAnimationFrame(frame);
+}
+let rankPrev = {}, rankPrevKey = null, scatterPrev = {}, linePrev = {};
+
+// ---------- ranking bars ----------
+// A bar with a 4px rounded data end and a square end on the baseline (y from 6 to 6 + h).
+function barPath(x, w, h, neg) {
+  const r = Math.min(4, w, h / 2), t = 6, b = 6 + h;
+  return neg
+    ? `M${x + w},${t} H${x + r} Q${x},${t} ${x},${t + r} V${b - r} Q${x},${b} ${x + r},${b} H${x + w} Z`
+    : `M${x},${t} H${x + w - r} Q${x + w},${t} ${x + w},${t + r} V${b - r} Q${x + w},${b} ${x + w - r},${b} H${x} Z`;
+}
+function renderRank() {
+  const m = metricsByKey[state.rank];
+  const box = $("rank"); box.replaceChildren();
+  const prev = rankPrev, sameMetric = rankPrevKey === m.key;
+  rankPrev = {}; rankPrevKey = m.key;
+  const rows = visible().filter(c => val(c, m.key) !== null);
+  const missing = visible().filter(c => val(c, m.key) === null);
+  $("rank-hint").textContent = (m.better === "high" ? "數值越高越好" : m.better === "low" ? "數值越低越好" : "高低需搭配情境判讀")
+    + ";焦點公司以藍色標示,＊ = 多角化公司(指標反映全公司)。";
+  if (!rows.length) { box.appendChild(el("div", {class: "empty"}, "篩選範圍內沒有此指標的資料")); return; }
+  rows.sort((a, b) => m.better === "low" ? val(a, m.key) - val(b, m.key) : val(b, m.key) - val(a, m.key));
+  const W = 560, L = 150, R = 64, rowH = 28, top = 8;
+  const H = top + rows.length * rowH + 22;
+  const vals = rows.map(c => val(c, m.key));
+  const ticks = niceTicks(Math.min(0, ...vals), Math.max(0, ...vals), 4);
+  const lo = ticks[0], hi = ticks[ticks.length - 1];
+  const x = v => L + (v - lo) / (hi - lo) * (W - L - R);
+  const svg = sv("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `${m.label} 排名`});
+  const axes = sv("g", {class: sameMetric ? "" : "fade-in"}); svg.appendChild(axes);
+  for (const t of ticks) {
+    axes.appendChild(sv("line", {x1: x(t), x2: x(t), y1: top - 4, y2: H - 20, class: t === 0 ? "baseline" : "gridline"}));
+    axes.appendChild(sv("text", {x: x(t), y: H - 6, "text-anchor": "middle", class: "muted"}, fmtAxis(t, m.kind)));
+  }
+  const x0 = x(0);
+  rows.forEach((c, i) => {
+    const y = top + i * rowH, v = val(c, m.key);
+    const x1 = x(v), bx = Math.min(x0, x1), bw = Math.max(Math.abs(x1 - x0), 1.5);
+    const isF = c.ticker === state.focus;
+    const label = shortName(c) + (c.casting_focus === "diversified" ? "＊" : "");
+    // one group per company, moved as a whole when the order changes
+    const g = sv("g", {transform: `translate(0 ${y})`}); svg.appendChild(g);
+    g.appendChild(sv("text", {x: L - 8, y: rowH / 2 + 4, "text-anchor": "end", class: isF ? "strong" : ""}, label));
+    const neg = v < 0;
+    const bar = sv("path", {class: "bar", d: barPath(bx, bw, rowH - 12, neg), fill: isF ? cssVar("--s1") : cssVar("--other-mark")});
+    g.appendChild(bar);
+    const vt = sv("text", {y: rowH / 2 + 4, "text-anchor": neg ? "end" : "start", class: isF ? "strong" : ""}, fmt(v, m.kind));
+    g.appendChild(vt);
+    // tween from the previous render's bar (re-sort / new metric) or grow from the zero line
+    const p = prev[c.ticker];
+    const from = p ? {y: p.y, bx: p.bx, bw: p.bw, v: sameMetric ? p.v : 0} : {y, bx: x0, bw: 0, v: 0};
+    rankPrev[c.ticker] = {y, bx, bw, v};
+    tween(p ? 550 : 700, p ? 0 : i * 45, t => {
+      const e = easeOut(t), cbx = lerp(from.bx, bx, e), cbw = Math.max(lerp(from.bw, bw, e), 0.5);
+      g.setAttribute("transform", `translate(0 ${lerp(from.y, y, e)})`);
+      bar.setAttribute("d", barPath(cbx, cbw, rowH - 12, neg));
+      vt.setAttribute("x", neg ? cbx - 5 : cbx + cbw + 5);
+      vt.textContent = fmt(lerp(from.v, v, e), m.kind);
+      vt.setAttribute("opacity", p ? 1 : Math.min(1, t * 2));
+    });
+    const hit = sv("rect", {x: 0, y, width: W, height: rowH, fill: "transparent", tabindex: 0});
+    const rows2 = [{label: m.kind === "amt" ? `${m.label}(${D.unit_label})` : m.label, value: fmt(v, m.kind)},
+      {label: "市場 / 幣別", value: `${c.region} / ${c.currency}`}, {label: "最新季", value: c.latest_quarter}];
+    hit.addEventListener("pointermove", e => { bar.setAttribute("opacity", "0.8"); showTip(e, `${c.name}(${c.ticker})`, rows2); });
+    hit.addEventListener("pointerleave", () => { bar.removeAttribute("opacity"); hideTip(); });
+    hit.addEventListener("focus", () => { const b = hit.getBoundingClientRect(); showTip({clientX: b.left + L, clientY: b.top}, `${c.name}(${c.ticker})`, rows2); });
+    hit.addEventListener("blur", hideTip);
+    svg.appendChild(hit);
+  });
+  box.appendChild(svg);
+  if (missing.length) box.appendChild(el("div", {class: "hint", style: "margin-top:6px"}, "無資料:" + missing.map(c => c.name).join("、")));
+}
+
+// ---------- cash conversion cycle: DSO + DIO to the right of zero, DPO to the left, CCC marked ----------
+function renderCCC() {
+  const box = $("ccc"); box.replaceChildren(); box.classList.remove("sk");
+  const rows = visible().filter(c => val(c, "ccc") !== null);
+  const missing = visible().filter(c => val(c, "ccc") === null);
+  if (!rows.length) { box.appendChild(el("div", {class: "empty"}, "篩選範圍內沒有現金轉換循環的資料")); return; }
+  rows.sort((a, b) => val(a, "ccc") - val(b, "ccc"));
+  const parts = c => ({dso: val(c, "dso") || 0, dio: val(c, "dio") || 0, dpo: val(c, "dpo") || 0, ccc: val(c, "ccc")});
+  const W = 980, L = 150, R = 96, rowH = 30, top = 8, H = top + rows.length * rowH + 22;
+  const hiV = Math.max(0, ...rows.map(c => { const p = parts(c); return Math.max(p.dso + p.dio, p.ccc); }));
+  const loV = Math.min(0, ...rows.map(c => { const p = parts(c); return Math.min(-p.dpo, p.ccc); }));
+  const ticks = niceTicks(loV, hiV, 6), lo = ticks[0], hi = ticks[ticks.length - 1];
+  const x = v => L + (v - lo) / (hi - lo) * (W - L - R);
+  const svg = sv("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "各公司現金轉換循環比較"});
+  for (const t of ticks) {
+    svg.appendChild(sv("line", {x1: x(t), x2: x(t), y1: top - 4, y2: H - 20, class: t === 0 ? "baseline" : "gridline"}));
+    svg.appendChild(sv("text", {x: x(t), y: H - 6, "text-anchor": "middle", class: "muted"}, fmtAxis(t, "days")));
+  }
+  const bh = rowH - 12;
+  rows.forEach((c, i) => {
+    const y = top + i * rowH, p = parts(c), isF = c.ticker === state.focus;
+    const g = sv("g", {transform: `translate(0 ${y})`}); svg.appendChild(g);
+    g.appendChild(sv("text", {x: L - 8, y: rowH / 2 + 4, "text-anchor": "end", class: isF ? "strong" : ""}, shortName(c) + (c.casting_focus === "diversified" ? "＊" : "")));
+    const seg = (a, b, color) => { if (Math.abs(b - a) < 0.01) return;
+      g.appendChild(sv("rect", {x: Math.min(x(a), x(b)), y: 6, width: Math.max(Math.abs(x(b) - x(a)), 1), height: bh, fill: cssVar(color), opacity: isF ? 1 : .72})); };
+    seg(0, p.dso, "--s1"); seg(p.dso, p.dso + p.dio, "--s2"); seg(-p.dpo, 0, "--s3");
+    const cx = x(p.ccc);
+    g.appendChild(sv("path", {d: `M${cx},${3} L${cx + 5},${rowH / 2} L${cx},${rowH - 3} L${cx - 5},${rowH / 2} Z`, fill: cssVar("--ink-1"), stroke: cssVar("--surface") || "#fff", "stroke-width": 1.5}));
+    const end = x(Math.max(p.dso + p.dio, p.ccc));
+    g.appendChild(sv("text", {x: end + 8, y: rowH / 2 + 4, class: isF ? "strong" : ""}, "CCC " + fmt(p.ccc, "days")));
+    const tipRows = [{label: "應收帳款天數(DSO)", value: fmt(val(c, "dso"), "days")}, {label: "存貨天數(DIO)", value: fmt(val(c, "dio"), "days")},
+      {label: "應付帳款天數(DPO)", value: val(c, "dpo") === null ? "無資料(以 DSO+DIO 計)" : fmt(val(c, "dpo"), "days")},
+      {label: "現金轉換循環", value: fmt(p.ccc, "days")}, {label: "最新季", value: c.latest_quarter}];
+    const hit = sv("rect", {x: 0, y, width: W, height: rowH, fill: "transparent", tabindex: 0});
+    hit.addEventListener("pointermove", e => showTip(e, `${c.name}(${c.ticker})`, tipRows));
+    hit.addEventListener("pointerleave", hideTip);
+    hit.addEventListener("focus", () => { const b = hit.getBoundingClientRect(); showTip({clientX: b.left + L, clientY: b.top}, `${c.name}(${c.ticker})`, tipRows); });
+    hit.addEventListener("blur", hideTip);
+    svg.appendChild(hit);
+  });
+  box.appendChild(svg);
+  if (missing.length) box.appendChild(el("div", {class: "hint", style: "margin-top:6px"}, "無資料:" + missing.map(c => c.name).join("、")));
+}
+
+// ---------- target-revenue share (pure / major / diversified) ----------
+const FOCUS_TEXT = {pure: "專業廠", major: "主要事業之一", diversified: "多角化(指標含非精鑄部門)"};
+const TF = {pure: {short: "專業廠", r: 17}, major: {short: "主要事業", r: 13.5}, diversified: {short: "多角化", r: 10}};
+// revenue YoY over fewer than 4 quarters (short Yahoo history): "近 N 季" instead of "近四季"
+const yoyShort = c => c.yoy_quarters && c.yoy_quarters < 4;
+const yoyLabel = c => yoyShort(c) ? `近 ${c.yoy_quarters} 季營收年增(季度資料不足 4 季)` : "近四季營收年增";
+const tfBadge = c => TF[c.casting_focus] ? el("span", {class: "tf " + c.casting_focus, title: "精鑄營收比重:" + c.focus_label}, TF[c.casting_focus].short) : null;
+
+// ---------- profit x growth quadrant ----------
+// Drawn to diagram-design's standard quadrant: a thin ink cross through the centre, single-ended
+// arrows with one word at each tip (never on the lines, never at the midpoint), r=4 dots with
+// labels 8px away that stay off the axes, a corner tag per quadrant, no coloured quadrant fills,
+// and one accent item (the focus company, in the dashboard's accent so it matches the ranking).
+// The cross splits the companies in view into two equal halves on each axis (the median; with an
+// odd count, halfway between the middle company and its upper neighbour, so no company sits on a
+// line) and the range is symmetric around it, so the cross is the centre. Exact values are in the
+// tooltip and the table.
+const split = a => { const s = [...a].sort((p, q) => p - q), m = s.length >> 1;
+  return s.length === 1 ? s[0] : s.length % 2 ? (s[m] + s[m + 1]) / 2 : (s[m - 1] + s[m]) / 2; };
+function renderScatter() {
+  const box = $("scatter"); box.replaceChildren();
+  const pts = visible().filter(c => val(c, "revenue_ttm_yoy") !== null && val(c, "operating_margin_ttm") !== null);
+  if (!pts.length) { box.appendChild(el("div", {class: "empty"}, "資料不足(需至少 8 季資料才能計算近四季年增)")); return; }
+  const xs = pts.map(c => val(c, "revenue_ttm_yoy")), ys = pts.map(c => val(c, "operating_margin_ttm"));
+  const mx = split(xs), my = split(ys);
+  const dx = Math.max(...xs.map(v => Math.abs(v - mx)), 0.01) * 1.3, dy = Math.max(...ys.map(v => Math.abs(v - my)), 0.01) * 1.3;
+  const W = 560, H = 380, PL = 24, PR = 76, PT = 44, PB = 24;      // room for the arrow-tip words
+  const cx0 = PL + (W - PL - PR) / 2, cy0 = PT + (H - PT - PB) / 2;
+  const X = v => cx0 + (v - mx) / dx * (W - PL - PR) / 2;
+  const Y = v => cy0 - (v - my) / dy * (H - PT - PB) / 2;
+  $("scatter-mid").textContent = `十字把篩選範圍內的公司在兩個軸上各分成數量相同的兩半(約為中位數):營收年增 ${fmt(mx, "pct")}、營業利益率 ${fmt(my, "pct")}。`;
+  const legend = el("div", {class: "legend"});
+  const key = (stroke, w, text) => { const i = el("span", {class: "bub"}), d = sv("svg", {width: 16, height: 16, viewBox: "0 0 16 16", "aria-hidden": "true"});
+    d.appendChild(sv("circle", {cx: 8, cy: 8, r: 6.5, fill: cssVar("--surface"), stroke, "stroke-width": w})); i.append(d, document.createTextNode(text)); return i; };
+  legend.append(key(cssVar("--accent"), 2.5, "焦點公司(藍框)"), key(cssVar("--axis"), 1, "其他公司"), el("span", {}, "圖示為公司 logo"), el("span", {}, "＊ 多角化(利益率含非精鑄部門)"), el("span", {}, "† 季度資料不足 4 季"));
+  box.appendChild(legend);
+  const svg = sv("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "獲利能力與成長四象限:橫軸營收成長,縱軸營業利益率,十字為中位數"});
+  const defs = sv("defs"); svg.appendChild(defs);
+  const mk = sv("marker", {id: "qa", viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 7, markerHeight: 7, orient: "auto-start-reverse"});
+  mk.appendChild(sv("path", {d: "M0,0 L10,5 L0,10 z", fill: cssVar("--ink-1")})); defs.appendChild(mk);
+  // quadrant corner tags (eyebrow style), numbered from the top-right; the words match the axis words
+  const tags = [[W - PR - 8, PT + 14, "end", "成長快、獲利高"], [PL + 8, PT + 14, "start", "成長慢、獲利高"],
+                [W - PR - 8, H - PB - 8, "end", "成長快、獲利低"], [PL + 8, H - PB - 8, "start", "成長慢、獲利低"]];
+  const tagBoxes = [];
+  for (const [x, y, anchor, t] of tags) {
+    svg.appendChild(sv("text", {x, y, "text-anchor": anchor, class: "qtag"}, t));
+    const w = [...t].reduce((n, ch) => n + (ch.charCodeAt(0) > 0x2e80 ? 12 : 7.5), 0);
+    tagBoxes.push({x1: anchor === "end" ? x - w : x, x2: anchor === "end" ? x : x + w, y1: y - 11, y2: y + 3});
+  }
+  // the cross: 1px ink, single-ended arrows
+  svg.appendChild(sv("line", {x1: PL, y1: cy0, x2: W - PR, y2: cy0, class: "qaxis", "marker-end": "url(#qa)"}));
+  svg.appendChild(sv("line", {x1: cx0, y1: H - PB, x2: cx0, y2: PT, class: "qaxis", "marker-end": "url(#qa)"}));
+  svg.appendChild(sv("text", {x: W - PR + 12, y: cy0, "text-anchor": "start", "dominant-baseline": "middle", class: "qword"}, "成長"));
+  svg.appendChild(sv("text", {x: cx0, y: PT - 12, "text-anchor": "middle", class: "qword"}, "獲利"));
+  const labels = [];
+  const order = [...pts].sort((a, b) => (a.ticker === state.focus) - (b.ticker === state.focus));
+  const prev = scatterPrev; scatterPrev = {};
+  let longest = 0;
+  order.forEach((c, i) => {
+    const cx = X(val(c, "revenue_ttm_yoy")), cy = Y(val(c, "operating_margin_ttm"));
+    // each company is its logo in a small round badge (one size for all; monogram without a logo);
+    // the focus company gets an accent ring
+    const isF = c.ticker === state.focus, r = 11;
+    const g = sv("g", {transform: `translate(${cx} ${cy})`}); svg.appendChild(g);
+    const body = sv("g", {class: "bub-in"}); g.appendChild(body);
+    body.appendChild(sv("circle", {cx: 0, cy: 0, r, fill: cssVar("--surface"), stroke: isF ? cssVar("--accent") : cssVar("--axis"), "stroke-width": isF ? 2.5 : 1}));
+    const inner = r - (isF ? 2.5 : 1.5);
+    if (c.logo) {
+      const id = "lg-" + c.ticker.replace(/[^A-Za-z0-9]/g, "_");
+      const clip = sv("clipPath", {id}); clip.appendChild(sv("circle", {cx: 0, cy: 0, r: inner})); defs.appendChild(clip);
+      body.appendChild(sv("image", {href: c.logo, x: -inner * 0.9, y: -inner * 0.9, width: inner * 1.8, height: inner * 1.8,
+        preserveAspectRatio: "xMidYMid meet", "clip-path": `url(#${id})`}));
+    } else {
+      body.appendChild(sv("text", {x: 0, y: 4, "text-anchor": "middle", class: "strong", "font-size": 11}, [...shortName(c)][0] || ""));
+    }
+    labels.push({c, cx, cy, r, isF, text: shortName(c) + (c.casting_focus === "diversified" ? "＊" : "") + (yoyShort(c) ? "†" : "")});
+    const hit = sv("circle", {cx: 0, cy: 0, r: r + 3, fill: "transparent", tabindex: 0});
+    const rows = [{label: "精鑄比重", value: c.focus_label || "—"},
+      {label: yoyLabel(c), value: fmt(val(c, "revenue_ttm_yoy"), "pct")},
+      {label: "營業利益率", value: fmt(val(c, "operating_margin_ttm"), "pct")},
+      {label: `近四季營收(${D.unit_label})`, value: fmt(val(c, "revenue_ttm"), "amt")}];
+    const grow = on => { body.style.transform = on ? "scale(1.25)" : ""; };
+    hit.addEventListener("pointermove", e => { grow(true); showTip(e, `${c.name}(${c.ticker})`, rows); });
+    hit.addEventListener("pointerleave", () => { grow(false); hideTip(); });
+    hit.addEventListener("focus", () => { grow(true); const b = hit.getBoundingClientRect(); showTip({clientX: b.right, clientY: b.top}, `${c.name}(${c.ticker})`, rows); });
+    hit.addEventListener("blur", () => { grow(false); hideTip(); });
+    g.appendChild(hit);
+    // known dot: glide from where it was; new dot: pop in at its spot, one after another
+    const p = prev[c.ticker];
+    scatterPrev[c.ticker] = {cx, cy};
+    const delay = p ? 0 : i * 50, dur = p ? 600 : 500;
+    longest = Math.max(longest, delay + dur);
+    tween(dur, delay, t => {
+      if (p) { const e = easeOut(t); g.setAttribute("transform", `translate(${lerp(p.cx, cx, e)} ${lerp(p.cy, cy, e)})`); }
+      else g.setAttribute("transform", `translate(${cx} ${cy}) scale(${Math.max(0, easeBack(t))})`);
+    });
+  });
+  // labels are placed for the final positions, so they appear once the dots have settled
+  const lbls = sv("g", {class: "fade-in", style: `--d:${REDUCE ? 0 : longest / 1000}s`}); svg.appendChild(lbls);
+  placeLabels(lbls, labels, W, {x: cx0, y: cy0}, tagBoxes);
+  box.appendChild(svg);
+}
+
+// Labels go on top of the dots; each takes the first spot (right, left, above, below) that
+// overlaps no dot, no label or reserved box (quadrant tags) and neither axis line. Focus company first.
+function placeLabels(svg, labels, W, cross, reserved = []) {
+  const textW = t => [...t].reduce((w, ch) => w + (ch.charCodeAt(0) > 0x2e80 ? 11 : 6.5), 0);
+  const hit = (a, b) => a.x1 < b.x2 && b.x1 < a.x2 && a.y1 < b.y2 && b.y1 < a.y2;
+  const discs = labels.map(l => ({x1: l.cx - l.r, x2: l.cx + l.r, y1: l.cy - l.r, y2: l.cy + l.r, own: l}));
+  const onAxis = b => cross && ((b.x1 < cross.x && b.x2 > cross.x) || (b.y1 < cross.y && b.y2 > cross.y));
+  const placed = [...reserved];   // e.g. the quadrant tags
+  for (const l of [...labels].sort((a, b) => b.isF - a.isF)) {
+    const w = textW(l.text), h = 13, gap = l.r + 5;   // just clear of the badge
+    const spots = [
+      {x: l.cx + gap, y: l.cy + 4, anchor: "start"}, {x: l.cx - gap, y: l.cy + 4, anchor: "end"},
+      {x: l.cx, y: l.cy - gap, anchor: "middle"}, {x: l.cx, y: l.cy + gap + 10, anchor: "middle"},
+      {x: l.cx + gap - 2, y: l.cy - gap + 2, anchor: "start"}, {x: l.cx + gap - 2, y: l.cy + gap + 6, anchor: "start"},
+    ];
+    const boxOf = sp => { const x1 = sp.anchor === "start" ? sp.x : sp.anchor === "end" ? sp.x - w : sp.x - w / 2;
+      return {x1, x2: x1 + w, y1: sp.y - 10, y2: sp.y - 10 + h}; };
+    const free = sp => { const b = boxOf(sp);
+      return b.x1 >= 0 && b.x2 <= W && !placed.some(p => hit(b, p)) && !discs.some(d => d.own !== l && hit(b, d)); };
+    const sp = spots.find(s => free(s) && !onAxis(boxOf(s))) || spots.find(free) || spots[l.cx < W - 110 ? 0 : 1];
+    placed.push(boxOf(sp));
+    svg.appendChild(sv("text", {x: sp.x, y: sp.y, "text-anchor": sp.anchor, class: "lbl" + (l.isF ? " strong" : "")}, l.text));
+  }
+}
+
+// ---------- line chart (trend & monthly) ----------
+function lineChart(box, series, xLabels, kind, ariaLabel) {
+  box.replaceChildren();
+  const all = series.flatMap(s => xLabels.map(x => s.values[x]).filter(v => v !== null && v !== undefined));
+  if (!all.length) { box.appendChild(el("div", {class: "empty"}, "沒有可顯示的資料")); return; }
+  const legend = el("div", {class: "legend"});
+  for (const s of series) { const item = el("span"); const k = el("i"); k.style.background = s.color; item.append(k, document.createTextNode(s.name)); legend.appendChild(item); }
+  box.appendChild(legend);
+  const W = 560, H = 280, L = 48, R = 76, T = 10, B = 28;
+  const yt = niceTicks(Math.min(kind === "amt" ? 0 : Math.min(0, ...all), ...all), Math.max(...all), 5);
+  const X = i => L + (xLabels.length === 1 ? (W - L - R) / 2 : i / (xLabels.length - 1) * (W - L - R));
+  const Y = v => H - B - (v - yt[0]) / (yt[yt.length - 1] - yt[0]) * (H - T - B);
+  const svg = sv("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": ariaLabel});
+  for (const t of yt) { svg.appendChild(sv("line", {x1: L, x2: W - R, y1: Y(t), y2: Y(t), class: t === 0 && yt[0] < 0 ? "baseline" : "gridline"}));
+    svg.appendChild(sv("text", {x: L - 6, y: Y(t) + 4, "text-anchor": "end", class: "muted"}, fmtAxis(t, kind))); }
+  svg.appendChild(sv("line", {x1: L, x2: W - R, y1: H - B, y2: H - B, class: "baseline"}));
+  const every = Math.ceil(xLabels.length / 6);
+  const last = xLabels.length - 1;
+  xLabels.forEach((xl, i) => { if ((i % every === 0 && last - i >= every * 0.75) || i === last)
+    svg.appendChild(sv("text", {x: X(i), y: H - B + 16, "text-anchor": "middle", class: "muted"}, xl)); });
+  // previous render of this chart: lines whose company stays and whose periods match morph to the new values
+  const prev = linePrev[box.id] || {}, now = {}, anims = [];
+  const sameX = prev.xKey === xLabels.join();
+  const ends = [];
+  series.forEach((s, si) => {
+    const ys = xLabels.map(xl => { const v = s.values[xl]; return v === null || v === undefined ? null : Y(v); });
+    const pathOf = yy => { let d = "", pen = false;
+      yy.forEach((y, i) => { if (y === null) { pen = false; return; } d += (pen ? "L" : "M") + X(i).toFixed(1) + " " + y.toFixed(1); pen = true; });
+      return d; };
+    const path = sv("path", {d: pathOf(ys), fill: "none", stroke: s.color, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round"});
+    svg.appendChild(path);
+    now[s.name] = ys;
+    const old = sameX && prev.lines && prev.lines[s.name];
+    const morph = old && old.every((y, i) => (y === null) === (ys[i] === null));
+    const lastI = ys.map((y, i) => y === null ? -1 : i).filter(i => i >= 0).pop();
+    let dot = null, end = null;
+    if (lastI !== undefined) {
+      dot = sv("circle", {cx: X(lastI), cy: ys[lastI], r: 4, fill: s.color, stroke: cssVar("--surface"), "stroke-width": 2});
+      svg.appendChild(dot);
+      end = {y: ys[lastI], x: X(lastI), name: s.short, morph}; ends.push(end);
+    }
+    anims.push(() => {
+      if (morph) {
+        tween(550, 0, t => { const e = easeOut(t), yy = ys.map((y, i) => y === null ? null : lerp(old[i], y, e));
+          path.setAttribute("d", pathOf(yy)); if (dot) dot.setAttribute("cy", yy[lastI]); });
+        return;
+      }
+      // draw the line left to right, then pop its end dot and fade in its name
+      const len = path.getTotalLength(), delay = si * 180, dur = 900;
+      path.style.strokeDasharray = `${len} ${len}`;
+      tween(dur, delay, t => { path.style.strokeDashoffset = len * (1 - easeOut(t)); if (t === 1) path.style.strokeDasharray = ""; });
+      if (dot) tween(350, delay + dur * 0.85, t => dot.setAttribute("r", 4 * Math.max(0, easeBack(t))));
+      if (end) end.fade = (delay + dur) / 1000;
+    });
+  });
+  linePrev[box.id] = {xKey: xLabels.join(), lines: now};
+  ends.sort((a, b) => a.y - b.y);
+  for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 13) ends[i].y = ends[i - 1].y + 13;
+  const endTexts = ends.map(e => { const t = sv("text", {x: W - R + 8, y: e.y + 4, class: e.morph ? "" : "fade-in"}, e.name); svg.appendChild(t); return [t, e]; });
+  const cross = sv("line", {y1: T, y2: H - B, stroke: cssVar("--axis"), "stroke-width": 1, visibility: "hidden"});
+  svg.appendChild(cross);
+  const hov = series.map(s => { const c = sv("circle", {r: 4, fill: s.color, stroke: cssVar("--surface"), "stroke-width": 2, visibility: "hidden"}); svg.appendChild(c); return c; });
+  const hit = sv("rect", {x: L - 10, y: T, width: W - L - R + 20, height: H - T - B, fill: "transparent"});
+  hit.addEventListener("pointermove", e => {
+    const pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY;
+    const p = pt.matrixTransform(svg.getScreenCTM().inverse());
+    const i = Math.max(0, Math.min(xLabels.length - 1, Math.round((p.x - L) / ((W - L - R) / Math.max(1, xLabels.length - 1)))));
+    cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("visibility", "visible");
+    series.forEach((s, k) => { const v = s.values[xLabels[i]], none = v === null || v === undefined;
+      hov[k].setAttribute("visibility", none ? "hidden" : "visible"); if (!none) { hov[k].setAttribute("cx", X(i)); hov[k].setAttribute("cy", Y(v)); } });
+    showTip(e, xLabels[i], series.map(s => ({label: s.name, value: fmt(s.values[xLabels[i]], kind), color: s.color})));
+  });
+  hit.addEventListener("pointerleave", () => { cross.setAttribute("visibility", "hidden"); hov.forEach(c => c.setAttribute("visibility", "hidden")); hideTip(); });
+  svg.appendChild(hit);
+  box.appendChild(svg);
+  anims.forEach(a => a());  // after insertion: path lengths need a rendered path
+  for (const [t, e] of endTexts) t.style.setProperty("--d", (REDUCE ? 0 : e.fade || 0) + "s");
+}
+
+function renderTrend() {
+  const pick = $("trend-pick"); pick.replaceChildren();
+  const list = visible();
+  for (const c of list) {
+    const on = !!state.trendSel[c.ticker];
+    const b = el("button", {class: "chip", type: "button", "aria-pressed": String(on)});
+    if (on) { const k = el("i"); k.style.cssText = `display:inline-block;width:10px;height:2px;margin-right:5px;vertical-align:middle;background:${cssVar(state.trendSel[c.ticker])}`; b.appendChild(k); }
+    b.appendChild(document.createTextNode(shortName(c)));
+    b.onclick = () => { if (on) delete state.trendSel[c.ticker]; else addTrend(c.ticker, true); renderTrend(); };
+    pick.appendChild(b);
+  }
+  const m = trendByKey[state.trendMetric];
+  const sel = list.filter(c => state.trendSel[c.ticker]);
+  const periods = [...new Set(sel.flatMap(c => Object.keys(c.trend)))].sort();
+  const series = sel.map(c => ({name: `${c.name}(${c.ticker})`, short: shortName(c), color: cssVar(state.trendSel[c.ticker]),
+    values: Object.fromEntries(periods.map(p => [p, c.trend[p] ? c.trend[p][m.key] : null]))}));
+  if (!series.length) { $("trend").replaceChildren(el("div", {class: "empty"}, "請在上方選擇公司")); return; }
+  lineChart($("trend"), series, periods, m.kind, m.label + " 季度趨勢");
+}
+
+function renderMonthly() {
+  const tw = D.companies.filter(c => Object.keys(c.monthly).length).slice(0, 4);
+  $("monthly-card").style.display = tw.length ? "" : "none";
+  if (!tw.length) return;
+  const months = [...new Set(tw.flatMap(c => Object.keys(c.monthly)))].sort().slice(-24);
+  const series = tw.map((c, i) => ({name: `${c.name}(${c.ticker})`, short: shortName(c), color: cssVar(SLOTS[i]),
+    values: Object.fromEntries(months.map(mo => [mo, c.monthly[mo] ? c.monthly[mo].yoy : null]))}));
+  lineChart($("monthly"), series, months, "pct", "台股月營收年增率");
+}
+
+// ---------- table ----------
+function renderTable() {
+  const tbl = $("table"); tbl.replaceChildren();
+  const list = visible();
+  const thead = el("thead"), g = el("tr"), h = el("tr");
+  g.appendChild(el("th", {class: "grp"}, ""));
+  h.appendChild(el("th", {}, "公司"));
+  g.appendChild(el("th", {class: "grp"}, "")); h.appendChild(el("th", {}, "最新季"));
+  g.appendChild(el("th", {class: "grp"}, "")); h.appendChild(el("th", {}, "訊號"));
+  let group = null, span = null;
+  for (const m of D.metrics) {
+    if (m.group !== group) { group = m.group; span = el("th", {class: "grp", colspan: 0}, group); g.appendChild(span); }
+    span.setAttribute("colspan", String(+span.getAttribute("colspan") + 1));
+    const th = el("th", {scope: "col", tabindex: 0, title: m.better === "low" ? "越低越好" : m.better === "high" ? "越高越好" : ""},
+      (m.kind === "amt" ? m.label + "(" + D.unit_label + ")" : m.label) + (state.sortKey === m.key ? (state.sortDir < 0 ? " ▼" : " ▲") : ""));
+    const sort = () => { if (state.sortKey === m.key) state.sortDir *= -1; else { state.sortKey = m.key; state.sortDir = m.better === "low" ? 1 : -1; } renderTable(); };
+    th.onclick = sort; th.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); sort(); } };
+    h.appendChild(th);
+  }
+  thead.append(g, h); tbl.appendChild(thead);
+  const rows = [...list];
+  if (state.sortKey) rows.sort((a, b) => { const va = val(a, state.sortKey), vb = val(b, state.sortKey);
+    if (va === null) return 1; if (vb === null) return -1; return (va - vb) * state.sortDir; });
+  const best = {};
+  for (const m of D.metrics) { if (!m.better) continue; const vs = list.map(c => val(c, m.key)).filter(v => v !== null);
+    if (vs.length > 1) best[m.key] = m.better === "high" ? Math.max(...vs) : Math.min(...vs); }
+  const tbody = el("tbody");
+  for (const c of rows) {
+    const tr = el("tr", {class: c.ticker === state.focus ? "focus" : ""});
+    const name = el("td");
+    name.append(document.createTextNode(c.name + (c.casting_focus === "diversified" ? "＊" : "")));
+    const badge = tfBadge(c); if (badge) name.appendChild(badge);
+    name.append(el("br"), el("span", {class: "t"}, `${c.ticker}(${c.region})`));
+    tr.appendChild(name);
+    tr.appendChild(el("td", {}, c.latest_quarter));
+    const sc = c.signal_counts;
+    const scTd = el("td", {class: "sc", title: "風險、注意、優勢的訊號數"});
+    scTd.append(el("span", {class: "r"}, `風險 ${sc["風險"] || 0}`), el("span", {class: "y"}, `注意 ${sc["注意"] || 0}`), el("span", {class: "g"}, `優勢 ${sc["優勢"] || 0}`));
+    tr.appendChild(scTd);
+    for (const m of D.metrics) {
+      const v = val(c, m.key);
+      const short = m.key === "revenue_ttm_yoy" && v !== null && yoyShort(c);
+      const td = el("td", short ? {title: yoyLabel(c)} : {}, fmt(v, m.kind) + (short ? "†" : ""));
+      if (v !== null && best[m.key] === v) td.classList.add("best");
+      if (v !== null && v < 0 && ["pct", "amt"].includes(m.kind)) td.classList.add("neg");
+      tr.appendChild(td);
+    }
+    tbody.appendChild(tr);
+  }
+  tbl.appendChild(tbody);
+}
+
+// ---------- signals & notes ----------
+function renderSignals() {
+  const c = D.companies.find(x => x.ticker === state.focus);
+  $("sig-title").textContent = c ? `重點訊號(${c.name})` : "重點訊號";
+  const ul = $("signals"); ul.replaceChildren();
+  if (!c || !c.signals.length) { ul.appendChild(el("li", {}, "未觸發任何規則門檻。")); return; }
+  const lv = {"風險": "lv-risk", "注意": "lv-warn", "優勢": "lv-good"};
+  for (const s of c.signals) { const li = el("li", {class: lv[s.level] || ""}); li.append(el("b", {}, s.level), `${s.topic}:${s.message}`); ul.appendChild(li); }
+}
+function renderNotes() {
+  const ul = $("notes");
+  const items = [
+    "資料來源:台股為 FinMind(公開資訊觀測站財報),日本/美國/中國大陸為 Yahoo Finance;各公司最新季度可能不同,請對照「最新季」欄位。",
+    "近四季(TTM)= 最近四季加總;ROE/ROA 以期初(去年同季)與期末平均權益/資產計算;天數指標以單季營收或營業成本 × 91.25 計算。",
+    "金額依標示匯率換算為 " + D.unit_label + ",趨勢圖使用同一匯率(固定匯率),因此反映營運變化而非匯率變動。",
+    "＊ 多角化公司(如重工、特殊鋼集團)的指標反映整家公司,不等於其精鑄事業的表現。",
+    "各國會計準則、財年(日本多為 3 月制)不同,季度一律依季末日期對齊日曆季度。",
+    ...D.industry_notes,
+    "本儀表板僅為財務資料的量化整理,不構成投資建議。",
+  ];
+  for (const t of items) ul.appendChild(el("li", {}, t));
+}
+
+function renderAll() {
+  renderTiles(); renderRank(); renderScatter(); renderTrend(); renderCCC(); renderTable(); renderSignals();
+}
+
+renderHeader();
+buildFilters();
+addTrend(state.focus, true);
+for (const c of D.companies) if (Object.keys(state.trendSel).length < 3) addTrend(c.ticker, false);
+renderAll();
+renderMonthly();
+renderNotes();
+</script>
+<!--fabnav--><style>
+:root{--logo-wash:rgba(255,255,255,.2);--logo-ink:var(--fg,var(--ink-1,var(--ink,#131415)));--logo-font:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+.corner-logo{position:absolute;top:10px;right:max(14px,env(safe-area-inset-right));z-index:30;display:flex;align-items:center;gap:10px;
+  padding:4px 12px 4px 4px;background:var(--logo-wash);border-radius:6px}  /* 80% transparent, no border or shadow */
+.corner-logo img{display:block;height:auto}.corner-logo .cl-mark{width:46px}
+.corner-logo .cl-name{font:700 15px/1.2 var(--logo-font);letter-spacing:.04em;white-space:nowrap;color:var(--logo-ink)}  /* the wordmark: tracking allowed */
+@media (max-width:720px){.corner-logo{padding:4px;top:8px}.corner-logo .cl-name{display:none}.corner-logo .cl-mark{width:38px}}
+/* keep page headers clear of the logo: the dashboard's title row, the alert page's header, the news pages' brand row */
+@media (min-width:721px){header.top,header>.topbar,header>.sub,header.mast{padding-right:280px}}
+@media (max-width:720px){header.top,header>.topbar,header>.sub,header>.brand,header.mast{padding-right:52px}}
+@media print{.corner-logo{position:static;width:max-content;margin:0 0 0 auto}}
+</style><div class="corner-logo"><img class="cl-mark" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEYAAAA6CAYAAAANzi8+AAAPh0lEQVR42u2be3Bc1X3HP3f37kO7d19e7UorW/ghy0g2yGYcF4zxRAkQjDGOgRRPW5x2GNK00KYk/IH/SNIOzAQnnVDaDOkDpjOAS3FDFIOxMbbBKtgRYKsYGSwb+SFsWU+vpH3v3mf/WO1qJa1kyetA3Po3c+fePfec7/3d3/09zzkrUEjX3HkWp1vkclD7tioAqu5W8Tj6LwumrkU48Wo9APUbuy8LZiKqcvbNa8Y3m7hSSRClkjEsFlDFqmK3Lr9gLBbQhCAL1+0GHsdh7EMTgiXjjmI8DjyFqjlKxlQNCa87CTyOO/jwF6MxgpDa/iB7xgisFGGP0PYH2cPitebLyqu5rPOOYP+xyQVj91T9vlvQ8R7MX8RzxgomHenmKl3hzveqYH4fBHMF+JgvRzBXfcyXYEqKckUJZvrpv9VfOT0BROLEExBwBc7EMHC6JQZiEKiunPaz5HDvBKHGk1Du8Wx+kzBL7IGimbDFk82GI3IEj9UzKd6MBWP3VIHRP+GBhhp3fvz81oRt1pTZpjMzmEx4a6pwVviDn+54f3cCb7Dz5ff7pfq08+O3uouOL/N5SQ0N58fbZjmoufUbGGq88PkkTzbT1n7yjoXMfWBe06xNpzf25+9Z/ZX0fd7O0Nvty/Te+N3XU3a0C7lzCO2IqVJiwVdvLk0w6Uj3hCLS4pG4cOxU/JXlm8a0R2yj157MyMV8fvyzlv/avLJdcTQ0PpZsa17iaGhcgycDkZvH9c1itB5s3rV87cr78nieDMJj549QvngpRrQXwS25P35rf+SV4Hoijbcm25rnOlavXPPr723but396AOocY32X/6b8a+N38UzfzHMn6hMj/UdwTO7Ji/sy2ZKmtO69aXm1+v9iO1h1Ho/Yr1r1D81dSID1PsRj3Yhb2kh+s1Y8656F6bWg9lzvuiOoecw2sOon/WQrne17M7ddzQ0rtmgNH+yPbFsGRYFrPD14KkokWqSbc2722PoyyM29vZbDdzwo1nP73liy8rvEhkVdA53UQj7vfOwkqi3UL54KXL4MgpGDvfik3ybTm9cwekRX3Nw/zvGTytuzTG6qfWuhVTMred0uBc/bI8LwSdbEjvo2PED6je++tKCbV0PrG9cD/DQXzW/cGTuo3+KpacHJRTaEH1mq6OhcU2yrXk3QLKtefcP1zBr+8eyAf5KlEj8vhW4c+zkhJzw1lRx7pVfP/HCyvuT72UFu6WF6JPdd12HVLsYp2zQBZsO7n8HZ4V/pn5m+nmM1V+ZL/WdFf7c1x2d17AK+fvxBDhcgX/4QzxcU1U3nWmD9hh6UydyHlMO95KwCu5j7++/dx7WZFvz7i0tRNtj6ACkhoYPb+wtywmlqRP5yeij91Mxtx5LTw9yuBclEmfu176OZ3bN7y6PkcO9eRu9cPxU7utmq9OEjFM2EIU4FgtITkjGBgA423283j9OM3N9nbJR2LxpX6UCsHxV49plJ7ftIWVmgeXUkGP1yjVNncg7jpLK9d3g6U0VmugjO0fePd1/Ig9oqPExfH/heYzmtE6Vq7SHUfNCLAzBCaswxkQqbviDXL+7r6es8LxpJz1HTJVSThjXz8FaqG3R+q+swCkbmMyeLy/BK/N5Z9K93o84xuyKzM84GhrXYJrtyjnyRSHsaMePffM6JAA3NSF3xpkfdLQr2y9PQ/GhK65Wag+jTjcT/oud1gieDPV+xB9V7fxk+arGtcn3WnZHK+sWapyL5AS8t9+aN8PlqxrXLgvvPETCKpQ0IfZF10oTfMxkM3oeqydRf89tRGzUuzBtXpmNRk2dyJjrFtdaZD3v6701VVtaiOYi2vN/RIB4xzGS5SGs/sr8oYRClzI//IXUSpP6mGLlRMpV1nqweVeh6f18D3kzyeE4h091Pzn40DdyZljvwpS4b+fZDdFntnLh2Md8vv8djjc1vXTtM687j/1q+7RLmhnXSoWUGhrG4836hYPNuzAn5On6mHk+zEdyGqOMdaIYahyPtfKh/2Tgo7WZfDpwWqnxjdWsDLUWWT8iSl7h6fLjidte7cz1/U1DrlMFeLzAfDYdHH778tdKkzjf1l0tuyb1H8V8zMHmXQCdQ2iERjTGKRtHu5BbR+7BxhsAjgQbl7buyra99gnxaP3G1Sha3kkn32ve3aFYTdlwH7zWeeDhazf86pdbf7iGWUUZqPjWApTIjEK2MObXdBfcCivZ8dWrxQJpNYiR2LF99Y4nNry77imSwm0Eqk1F+xeqeK69GL4mBLGL/bRtXcWSe3+MYt2EeeQjCqKEHHBl8QZi+bwlh61E4kVzmZzvOdH0nTvmp/reOklzaaaUTZzi+ep2EjoTIxs5JCcY0d6ifqVYqj4e32IBTYVMOrLlTvybP08PUGCBGGocx4V4Fl+ULiqQkn1MInoxMxme+KKmGCZTECc8+vev//n3b38uRTwBUX0Iq+6aIX/DYzCFWPrxf379wc0ND32CdCOIqlp8zODwlKjTsIqpfYzXfyka5UNwm2A4INz/s5dxXPM3OLwmjKivhMCWxUz324V7fvE/VN+yCrHShBGdOX9+b5Degf6ZCSY3H5OIqjjdIssWhS75VdTAKsIVN+B3OxDNQGWIkqmyjr6hfywZMzwMw2EVaVaJeYyqXdp7+N2lry8XPl/VLh9mST5G1ch+mRKEU+rYyTAuFVOc3grv1XWlL7NWuvIFc1VjJhHMZ6+I07LR6RwA4WhyRmOmc8wUsxjlEs2RzUfljlRiYWh0djBXEuzHW68x3G5m6cNfZZZJJzzcTyjgyYfFnKMTzdA3lLz4BLpiQ7Je4NTxF6mp+zZxuRyrJVPSJ5QVG1ZLhnMnnp0R5vgolnuHnoEIfm92l1bf6acR7AFO/tZFpvdbWcEs/pMoquZgdjlUB81Ten7RDEc+62E4PHlGnM1Sr8XJDmPvd3qE258LkeBudP3EJWS+YzGF2FHj4A9ahGzm+0+IavdFM9wVS0JF36OQ+oaSnOvXqKlIsuPpymy4rqlI4vO6ULWx4Xmy0BYKeBgOhydNq70WH2kVjASvPbH+OYx1TyFJYBd9l7x+ncMUbPaf/uX6f2fO2vtRnWA2xCnLmdxk2MVCtN/toDdjAMnRPOZUnwP6YohCnLlBEy5XxZT+pWcgckV50enkO592HATgLJS7WGe3oIoc+w/3aKrc+BHOyvJ8OV9CEfalk9Mtoijw0fGeKadPAE785heP3Jzq3HaEAEBaQRwblaRy+/+rmFwQlQDsltFJt7FfPpapxWtLYqj/94VisYBgJAEuJMucJ3tS8a5BdhfPYyQniEKcq1Skuk6rwbztCaKUP3K/NSE4oa3wGrJr14UUT2R3YReOLYZdeM7tBBdECdWQiCcglXDapBF1zz2jEKMYz+OxcjwoClPtLh9rSoneo5RXJUhn/JjMHrTM+VERmj0Yagdl5hSyWobVnEJmAYbakQvkaJnzGGYPXncSJTq6WdnrTo4ZW0i65sg/K3c222ajR/ZhdjZgqB1YzSnKPQtIDh872YuNrsOdzP5aNkDkeMwtzRpqB7rmwGb3kMsOjMQONOfdCJkOjMxxRM+NYAGUfqDomtPYAF9x3T0EklvIiD4MsxOz1oqQ+ojulj2UL5zD2XdexO9qRVOjnD3wHo4KG47Yy2hqFKtDAqUNbMvo2rsZaU7NPiPYhWYVIX0YkylOWfdWzrSewFM+hCCf4fxv9+MN9GORGrCFf4JaVodZa8UQLDjjL5JxbMQcexlHfxNpPUzPoQ8O+W6wYJ+/BEFuwyI1QPTVPH+G/CG2SBO6HkZPtZHILMZu2os73ITiqqX7v/8FX0hHT7Whp9rAFiASryZxummhT02cGqSzuGCkmp+QEmejaj7EzPsIohPFmE3i/GlcVXZm1T1IUnNg99ThW3A9ipwkbFqHnJxH3wcv4LlmNqrpK3j97Yg2c/mpt9qSsYiBZ0EtRtl9JEwSwfqbMNur0SyL8M4RQU2iiQE0NYqiutB1EUwhDKuJaHopNskBvuWY7dXYApX07XsTS9167J461KGdCPYA7qAVPX0OQXSSKbsfVbNjNvowO+djMrpI+p7AMfh3WOetIWb6M8psJ7GljhA2HsLrThJu3zFeMBN9jNUyjCCksCmf5duqb1nBuQOHUJQerJZhEtE4Z/a9jNUyjE/y4a7QqVs0gJHObv0Q7AHOHTh0YeHtldQslTl34FBe5dV0B2q6A5PShpEewOK9GTV5Fil6CJu1Jx8djfQAHkc/uuYgGRtATXdg0Tqou9OFw5XdnJjjUTHX0nW4EyM9MGG3g6x4Rx2H4xq82tPIihfZtWoq5ztOY+Z8G5twFLunjox9JYLeh0k5h0Vaht/Vilq2AkHvQ9dFpDk1I5q1F1UTUf13oWoiosWHkglTWX4cSypCetat+Bc1gtKGptvRdDuq5kPXRUSbGV0dpLvlPWwN36Pr3TfwhXRskgNBPgO2ALEBDafUiax40U1+Ptr5IeW1s9HVQVTv9yH+LrrJjy+UXdc2mXoQzXFQk6iaHavejinTgu6sg+QnCPYANmc1ujqIzR7CYpZJdh1e6EwMTK4x5jI/sqkBWcs6yIwcQjHXkpb9xO13oWsORHstDleAvg/2YrbPzWuZrjnyX9JkqyNjWUTngS5Eey0p/aZ8O0D/h6/jcAUQ7bXIipfqW1agCUupuPH2rMbF3h6JJkuRyu3olgYMo4y+D/YCcO7AIWTFi5Y5j2LO8mO4bs0e6YGsRpgasOptWLw303W4E8W6CcEewEgPYJgWkJFDQA+ZdNESZ+JKpDTLOyE7FM3J/LlYe7aOSo5EhTiRZBCHse+R0Bt/+2z0j39OSr8pf398/1yb2eif8IevwpXG4agDj6Of9m3rWHLvXzOkbBr5E1bRbHYMb+N/F/IimpMXX4m0e6ow1P5xxhbHUEfPxdqzAhnNKCUnGIlUtYRGTzSOSSK/Iji+f2HbZDWaKMSRnA50NfLIaizPDo4ko8VWGQvxc9fjf+eeLYq/gznfwv0tk2zWqQuhzaT/mHuT9KmW0PJO/mJ8TfXsi2wwEqesOqcswAwQxOLX8QQ4jLKRKlcipWenE3O4hf0nwy2G6XF48pnvZLwWwy7Gq2pMmfkWCdf+SlTNcamL4YXjzsQwSESz/y24yAaAi5LkBF2LnOzFli8JNCFYEmaBv/l0EPvkzreA7lhI4/jOM6G0gmi3oHZFyjxoqW0Aj6zmxtc+xVcKJsDyCuI5R1kqn12DqOWu7PgLMd6Y2pSA1j5K/l9zWkHE6fITzU7A5yaCSqW3zpRVMDKpXyqf5a6sDC4ky5wULBT8L9r5LDLuFoeoAAAAAElFTkSuQmCC" alt="TTMC"><span class="cl-name">鑫科材料科技股份有限公司</span></div><style>
+/* taste-skill 2.5 motion layer · pairing: geist (display and text Geist, figures Geist Mono; Chinese in Noto Sans TC) */
+:root{--m-in:150ms;--m-out:120ms;--m-press:90ms;--m-image:600ms;--m-ease:cubic-bezier(.2,.8,.2,1);--m-ease-enter:cubic-bezier(.22,1,.36,1);
+  --m-lift:-2px;--m-shadow:0 10px 24px rgba(19,20,21,.08)}
+/* buttons: the fill steps toward the ink and the box rises 1px; a press sinks it 1px and shrinks it 1.5% */
+:is(.btn,.chip,button.f,.g-btn,.tab,.extlinks a,.seg button){transition:background-color var(--m-out) var(--m-ease),color var(--m-out) var(--m-ease),
+  border-color var(--m-out) var(--m-ease),transform var(--m-press) var(--m-ease)}
+:is(.btn,.chip,button.f,.g-btn,.tab,.extlinks a,.seg button):active{transform:translateY(1px) scale(.985)}
+/* linked cards lift 2px, their border darkens a step and a soft shadow comes in; cards without a link stay still */
+:is(.card:has(a[href]),.lead-story,button.card,.hs,.ilist .irow){transition:transform var(--m-out) var(--m-ease),box-shadow var(--m-out) var(--m-ease),border-color var(--m-out) var(--m-ease)}
+/* underlines draw left to right under titles and section links */
+:is(.card h3 a,.lead-title a,.secnav a,.wordmark){text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;
+  transition:background-size var(--m-out) var(--m-ease),color var(--m-out) var(--m-ease)}
+:is(.card h3 a,.lead-title a,.secnav a):focus-visible{background-size:100% 1px}
+@media (hover:hover) and (pointer:fine){
+  :is(.btn,.chip,button.f,.g-btn,.tab,.extlinks a):hover{transform:translateY(-1px);transition-duration:var(--m-in)}
+  :is(.btn,.chip,button.f,.g-btn,.tab,.extlinks a):active{transform:translateY(1px) scale(.985)}
+  :is(.card:has(a[href]),.lead-story,button.card,.hs):hover{transform:translateY(var(--m-lift));box-shadow:var(--m-shadow);transition-duration:var(--m-in)}
+  :is(.card h3 a,.lead-title a,.secnav a):hover{background-size:100% 1px;transition-duration:var(--m-in)}
+}
+/* the hero's entrance, once on load: the title rises out of its mask, then the line above it, the lead and the
+   buttons fade up 12px, 60ms apart; the hero's picture settles from .98. CSS only, so the page is whole without script */
+[data-enter] h1{animation:m-rise 700ms var(--m-ease-enter) both}
+[data-enter] :is(.dateline,.lede,.actions,.sub,.meta,.extlinks,.tabs){animation:m-up 520ms var(--m-ease-enter) both;animation-delay:calc(350ms + var(--m-i,0) * 60ms)}
+[data-enter] .lede{--m-i:1}[data-enter] .actions,[data-enter] .meta{--m-i:2}[data-enter] .extlinks,[data-enter] .tabs{--m-i:3}
+[data-enter] :is(.lead-story,[data-enter-media]){animation:m-settle 900ms var(--m-ease-enter) both}
+@keyframes m-rise{from{transform:translateY(.45em);clip-path:inset(0 0 100% 0)}to{transform:none;clip-path:inset(0 0 -20% 0)}}
+@keyframes m-up{from{opacity:0;transform:translateY(12px)}}
+@keyframes m-settle{from{transform:scale(.98)}}
+/* the dealt moment: a statement that lights up as it scrolls through the screen */
+.m-highlight .m-w{color:var(--faint,#7c7d80);transition:color 300ms var(--m-ease)}.m-highlight .m-w.on{color:inherit}
+@media (prefers-reduced-motion:reduce){
+  [data-enter] *,[data-enter] h1{animation:none!important}
+  :is(.btn,.chip,button.f,.g-btn,.tab,.extlinks a,.card,.lead-story,.hs){transform:none!important}
+  .m-highlight .m-w{color:inherit}
+}
+</style><script>
+(function(){
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.querySelectorAll('[data-moment="word-highlight"]').forEach(function(p){
+    // split the statement into clauses; each lights up as the paragraph passes the middle of the screen
+    var parts = p.textContent.split(/(?<=[,;:、。!?,;:])/);
+    if (parts.length < 3) return;
+    p.textContent = '';
+    var spans = parts.map(function(t){ var s = document.createElement('span'); s.className = 'm-w'; s.textContent = t; p.appendChild(s); return s; });
+    p.classList.add('m-highlight');
+    var ticking = false;
+    function update(){
+      ticking = false;
+      var r = p.getBoundingClientRect(), vh = innerHeight;
+      var progress = (vh * 0.85 - r.top) / (r.height + vh * 0.35);
+      var lit = Math.max(0, Math.min(spans.length, Math.round(progress * spans.length)));
+      spans.forEach(function(s, i){ s.classList.toggle('on', i < lit); });
+    }
+    addEventListener('scroll', function(){ if (!ticking) { ticking = true; requestAnimationFrame(update); } }, {passive: true});
+    addEventListener('resize', update);
+    update();
+  });
+})();
+</script><style>
+:root{--fab-accent:var(--accent,#173c66);--fab-accent-2:var(--accent-2,#005a7f);--fab-surface:var(--surface,#fbfcfd);--fab-ink:var(--fg,var(--ink-1,var(--ink,#131415)));
+  --fab-on:#fbfcfd;--fab-on-soft:rgba(251,252,253,.2);--fab-scrim:rgba(19,20,21,.18);--fab-font:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --fab-ease:cubic-bezier(.16,1,.3,1);--fab-micro:120ms;--fab-short:220ms}
+.fabnav{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:300;display:grid;justify-items:end;gap:8px;
+  font-family:var(--fab-font)}
+.fabnav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.fab-main{position:relative;width:56px;height:56px;border-radius:50%;border:0;padding:0;cursor:pointer;background:var(--fab-accent);color:var(--fab-on);display:grid;place-items:center;
+  animation:fab-float 3.2s var(--fab-ease) infinite;transition:background-color var(--fab-short) var(--fab-ease)}
+.fab-main:hover{background:var(--fab-accent-2)}
+.fab-main:active{transform:translateY(1px)}
+.fab-main:focus-visible{outline:3px solid var(--fab-accent-2);outline-offset:3px}
+.fab-main .ic-x{position:absolute;opacity:0;transform:rotate(-90deg) scale(.5);transition:opacity var(--fab-short) var(--fab-ease),transform var(--fab-short) var(--fab-ease)}
+.fab-main .ic-m{transition:opacity var(--fab-short) var(--fab-ease),transform var(--fab-short) var(--fab-ease)}
+.fabnav.open .fab-main{animation:none;background:var(--fab-ink)}
+.fabnav.open .fab-main .ic-m{opacity:0;transform:rotate(90deg) scale(.5)}
+.fabnav.open .fab-main .ic-x{opacity:1;transform:none}
+.fab-hint{position:absolute;right:68px;top:50%;transform:translate(6px,-50%);opacity:0;pointer-events:none;white-space:nowrap;background:var(--fab-ink);color:var(--fab-surface);
+  font-size:13px;font-weight:600;padding:4px 12px;border-radius:6px;transition:opacity var(--fab-short) var(--fab-ease),transform var(--fab-short) var(--fab-ease)}
+.fab-main:hover .fab-hint{opacity:1;transform:translate(0,-50%);transition-delay:800ms}
+.fab-main:focus-visible .fab-hint{opacity:1;transform:translate(0,-50%);transition-delay:0ms}
+.fabnav.open .fab-hint{opacity:0}
+/* the closed menu still occupies its box above the button: let clicks pass through it to the page;
+   only the round button, and the links once the menu is open, take clicks */
+.fabnav,.fab-list,.fab-list li{pointer-events:none}.fab-main{pointer-events:auto}
+.fab-list{display:grid;justify-items:end;gap:8px;margin:0;padding:0;list-style:none}
+.fab-list a{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--fab-ink);background:var(--fab-surface);border:2px solid color-mix(in srgb,var(--fab-accent) 25%,transparent);
+  border-radius:999px;padding:4px 8px 4px 16px;font-size:14px;font-weight:600;white-space:nowrap;
+  opacity:0;transform:translateY(12px);pointer-events:none;
+  transition:opacity var(--fab-short) var(--fab-ease),transform var(--fab-short) var(--fab-ease),border-color var(--fab-micro) var(--fab-ease);transition-delay:calc((var(--n) - var(--i)) * 30ms)}
+.fab-list a .fi{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--fab-accent) 14%,var(--fab-surface));color:var(--fab-accent)}
+.fab-list a:hover{border-color:var(--fab-accent)}
+.fab-list a:focus-visible{border-color:var(--fab-accent);outline:2px solid var(--fab-accent-2);outline-offset:2px}
+.fab-list a[aria-current=page]{background:var(--fab-accent);color:var(--fab-on);border-color:var(--fab-accent)}
+.fab-list a[aria-current=page] .fi{background:var(--fab-on-soft);color:var(--fab-on)}
+.fabnav.open .fab-list a{opacity:1;transform:none;pointer-events:auto;transition-delay:calc(var(--i) * 40ms)}
+.fab-scrim{position:fixed;inset:0;z-index:299;background:var(--fab-scrim);opacity:0;pointer-events:none;transition:opacity var(--fab-short) var(--fab-ease)}
+.fab-scrim.on{opacity:1;pointer-events:auto}
+@keyframes fab-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){.fab-main{animation:none}.fab-list a,.fab-main,.fab-main .ic-m,.fab-main .ic-x,.fab-hint,.fab-scrim{transition:none}}
+@media print{.fabnav,.fab-scrim{display:none}}
+</style><div class="fab-scrim" id="fab-scrim"></div><nav class="fabnav" id="fabnav" aria-label="切換頁面"><ul class="fab-list"><li><a href="https://frk618-ship-it.github.io/investment_casting/news/index.html" style="--i:9;--n:9">新聞摘要<span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 13h7M7 16h4"/></svg></span></a></li><li><a href="https://frk618-ship-it.github.io/investment_casting/news/papers.html" style="--i:8;--n:9">技術文獻庫<span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7"/></svg></span></a></li><li><a href="https://frk618-ship-it.github.io/investment_casting/news/forecast.html" style="--i:7;--n:9">商情預測<span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16"/><path d="M5 15l4-5 4 3 6-7"/><path d="M15 6h4v4"/></svg></span></a></li><li><a href="https://frk618-ship-it.github.io/investment_casting/news/quiz.html" style="--i:6;--n:9">精鑄小遊戲<span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10" r="6"/><circle cx="12" cy="10" r="2.5"/><path d="M7 15l5 6 5-6"/></svg></span></a></li><li><a href="https://frk618-ship-it.github.io/investment_casting/financials/" style="--i:5;--n:9" aria-current=page>財務儀表板<span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><rect x="6" y="11" width="3" height="7"/><rect x="11" y="7" width="3" height="11"/><rect x="16" y="4" width="3" height="14"/></svg></span></a></li><li><a href="https://frk618-ship-it.github.io/investment_casting/metals/" style="--i:4;--n:9">金屬行情預警<span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg></span></a></li><li><a href="https://frk618-ship-it.github.io/investment_casting/leads/" style="--i:3;--n:9">商機雷達<span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 12l5-5"/><circle cx="16.5" cy="9.5" r="1" fill="currentColor"/></svg></span></a></li><li><a href="https://frk618-ship-it.github.io/investment_casting/tenders/" style="--i:2;--n:9">政府標案<span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4l6 6M11 7l6 6M12.5 5.5l-6 6 4 4 6-6"/><path d="M8.5 13.5L3 19l2 2 5.5-5.5"/><path d="M13 21h8"/></svg></span></a></li><li><a href="https://frk618-ship-it.github.io/investment_casting/news/companies.html" style="--i:1;--n:9">公司追蹤<span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5l8-2v18M12 7h8v14"/><path d="M7 8h2M7 12h2M7 16h2M15 11h2M15 15h2M2 21h20"/></svg></span></a></li><li><a href="https://frk618-ship-it.github.io/investment_casting/news/search.html" style="--i:0;--n:9">全站搜尋<span class="fi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></span></a></li></ul><button type="button" class="fab-main" aria-expanded="false" aria-label="切換頁面"><svg viewBox="0 0 24 24" aria-hidden="true" class='ic-m'><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" class='ic-x'><path d="M6 6l12 12M18 6L6 18"/></svg><span class="fab-hint">切換頁面</span></button></nav><script>
+(function(){
+  const nav = document.getElementById('fabnav'), main = nav.querySelector('.fab-main'), scrim = document.getElementById('fab-scrim');
+  const links = [...nav.querySelectorAll('.fab-list a')];
+  const set = open => { nav.classList.toggle('open', open); scrim.classList.toggle('on', open); main.setAttribute('aria-expanded', String(open));
+    main.setAttribute('aria-label', open ? '關閉頁面選單' : '切換頁面'); links.forEach(a => a.tabIndex = open ? 0 : -1);
+    if (open) (links.find(a => !a.hasAttribute('aria-current')) || links[0]).focus({preventScroll: true}); };
+  main.addEventListener('click', () => set(!nav.classList.contains('open')));
+  scrim.addEventListener('click', () => set(false));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); main.focus(); } });
+  links.forEach(a => a.addEventListener('click', () => set(false)));
+  set(false);
+})();
+</script><!--/fabnav-->
+</body>
+</html>

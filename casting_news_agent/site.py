@@ -702,7 +702,7 @@ def render_forecasts(config: Config, generated: str) -> str:
                        f'同一軸比較不同單位的指標</p>{index_lines(tr["years"], tr.get("kinds") or ["實績"] * len(tr["years"]), tr["series"])}</div>')
         sh = f.get("share") or {}
         if sh.get("value") is not None:
-            charts += f'<div class="ch"><h3>市場集中度</h3>{meter(float(sh["value"]), sh.get("label", ""), sh.get("note", ""))}</div>'
+            charts += f'<div class="ch"><h3>市場占比</h3>{meter(float(sh["value"]), sh.get("label", ""), sh.get("note", ""))}</div>'
         charts = f'<div class="ch-grid">{charts}</div>' if charts else ""
         groups = "".join(
             f'<article class="card fc"><h3>{icon(FORECAST_ICONS.get(g.get("title", ""), "info"))}{esc(g.get("title", ""))}</h3>'
