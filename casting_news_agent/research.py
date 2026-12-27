@@ -129,6 +129,10 @@ def paper_id(p: Paper) -> str:
     return "p-" + hashlib.sha1(key.encode("utf-8")).hexdigest()[:16]
 
 
+# Repository uploads that are advertising (market reports, sourcing guides), and jewellery or craft history
+OFF_TOPIC = re.compile(r"\bmarket\b.*\b20\d\d\b|sourcing guide|jewel|zargarlik|\bancient\b", re.I)
+
+
 def _match(low: str, term: str) -> bool:
     """Like processing._contains, but English words of 4+ letters also match with endings
     (powder -> powders, alloy -> alloyed, target -> targets); short acronyms stay exact (ITO, HIP, SPS)."""
@@ -146,7 +150,7 @@ def relevance(p: Paper) -> str:
     related: a study of the alloys an investment caster pours, whose abstract involves casting them.
     Alloy studies with no casting step are neither.
     """
-    if NOT_A_PAPER.match(p.title.strip()):
+    if NOT_A_PAPER.match(p.title.strip()) or OFF_TOPIC.search(p.title):
         return ""
     title = p.title.lower()
     if any(_match(title, t) for t in STRONG_TERMS):

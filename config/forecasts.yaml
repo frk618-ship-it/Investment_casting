@@ -21,7 +21,7 @@ forecasts:
     section: 精密鑄造市場規模與成長率
     published: "2026-02-02"
     url: https://www.mordorintelligence.com/industry-reports/investment-casting-market
-    scope: 全球精密鑄造件市場。各機構的涵蓋範圍、基準年與計算方式不同,數字只適合看量級與方向,不能直接相減比較
+    scope: 全球精密鑄造件市場。各機構的涵蓋範圍、基準年與計算方式不同,數字只適合看量級與方向,不能直接相減比較。Mordor 的規模與成長率已對照其 2026/2 新聞稿;其餘機構與航太占比取自公開搜尋摘要,引用前請查原報告
     figures:
       - {label: "2025 年市場規模", value: "約 175–196 億美元", note: "Mordor 175.3 億、360iResearch 178.2 億、Fortune BI 196.4 億"}
       - {label: "2030–2031 年預測", value: "約 224–265 億美元", note: "360iResearch 224.2 億(2030)、Mordor 238.2 億(2031)、GIA 265 億(2030)"}

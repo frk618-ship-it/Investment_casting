@@ -1,1 +1,765 @@
-[]
+[
+ {
+  "id": "p-0f5e5166212d346f",
+  "title": "Formation of casting defects and methods for their prevention in the production of gas turbine engine blades from directionally solidified and single-crystal nickel-based superalloys",
+  "link": "https://doi.org/10.15407/mom2026.04.019",
+  "published": "2026-12-30T00:00:00+00:00",
+  "venue": "Metaloznavstvo ta obrobka metalìv",
+  "authors": [
+   "V.O. Noha",
+   "Yu. H. Kvasnytska",
+   "В.И. Вейс",
+   "K. H. Kvasnytska",
+   "V. O. Bozhko"
+  ],
+  "abstract": "Increasing the design service life and the turbine inlet gas temperature of next-generation gas turbine engines (GTEs) imposes stringent requirements on the structural stability and high-temperature strength of cast turbine blades. The use of directionally solidified and single-crystal castings makes it possible to significantly reduce thermal stresses and improve resistance to creep and thermal fatigue. However, the complex geometry of these components makes them highly sensitive to deviations from the prescribed technological parameters. This study presents analytical and experimental investigations of the main types of casting defects occurring during the production of complex-shaped GTE blades with directionally solidified and single-crystal structures from nickel-based superalloys, particularly the CM88 alloy. The mechanisms responsible for the formation of such defects as non-metallic inclusions and melt contamination, stray grains, interdendritic microporosity, interdendritic segregation, and distortion of the solidification front have been systematized and analyzed. Particular attention is paid to the influence of gaseous impurities (O, N) and metallic impurities of non-ferrous metals, introduced through charge materials and closed-loop production foundry returns, on the formation of low-melting-point compounds and the reduction of the alloy's long-term strength. The effectiveness of CM88 melt refining using ceramic filters of various thicknesses (20–40 mm), with pore diameters of 2–5 mm, was experimentally investigated in the UVNK-8P vacuum directional solidification furnace. It was established that at filter thicknesses of 20–30 mm, the melt flows freely through the filter, whereas at a thickness of 40 mm, premature channel blockage occurs. The use of filtration reduces the volume fraction of non-metallic inclusions by 25–30% (to 0.80–2.20 wt.%) and decreases their average maximum length from 92 μm to 28 μm. The results of quantitative metallographic analysis of microporosity in CM88 alloy castings from different heats, performed over an area of 1.25 mm2, are presented. Cases of microporosity exceeding the permissible limits were identified, reaching 0.60% in specimen No. 2. The influence of temperature and solidification rate parameters on the shape of the solidification front was demonstrated. It was shown that a concave solidification front leads to a reduction in long-term strength and causes specimen fracture along a crystallographic plane inclined at 45° to the axis, whereas a planar front minimizes segregation. A set of technological recommendations is proposed to eliminate casting defects and increase the yield of acceptable castings. These recommendations include melt filtration, optimization of the temperature gradient, and the application of vacuum homogenization combined with hot isostatic pressing (HIP). Keywords: directional solidification, gas turbine engine blades, nickel-based superalloys, casting defects, microporosity.",
+  "doi": "10.15407/mom2026.04.019",
+  "source": "OpenAlex",
+  "topics": [
+   "熔煉與澆鑄",
+   "定向凝固與單晶",
+   "高溫合金",
+   "缺陷與品質檢測",
+   "熱處理與熱均壓"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-bace528d6bc91ba5",
+  "title": "基于石膏型精密铸造的项目制实验教学设计",
+  "link": "https://cjournal.hep.com.cn/1672-4550/CN/1342089988556612513",
+  "published": "2026-12-27T00:00:00+00:00",
+  "venue": "实验科学与技术",
+  "authors": [
+   "王亚军",
+   "江书宇",
+   "陈泽军",
+   "辜诚",
+   "周燕",
+   "游国强",
+   "陈先华"
+  ],
+  "abstract": "针对传统实验教学中存在的突出问题，该文以培养学生的实践创新能力为实验设计理念，以制作创意奖杯为实验目标，综合运用计算机仿真和石膏型精密铸造技术，开设了基于计算机仿真技术的创意奖杯项目制实验课程，探索了材料成型及控制工程专业创新型实验教学新模式。学生自主设计浇注系统，并对创意奖杯铸造过程进行计算机仿真模拟，预测铸造缺陷，进行工艺优化，获得合理的浇注工艺方案。运用石膏型精密铸造技术，经过制蜡样、组蜡模、种蜡树、灌浆料、制石膏型、合金熔炼、真空吸铸等工序，最终制得创意奖杯。实验教学设计以创意奖杯的制作为目标，不失趣味性又包含石膏型精密铸造等专业技术，实现了理论与实验课程深度交叉融合，提升了学生的工程实践和动手能力，激发了学生的创新热情，为卓越的工程实践创新型人才培养奠定了坚实基础。",
+  "doi": "",
+  "source": "OpenAlex",
+  "topics": [
+   "蠟模與脫蠟",
+   "熔煉與澆鑄",
+   "缺陷與品質檢測",
+   "模擬與數位製造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "基於石膏型精密鑄造的項目制實驗教學設計",
+  "abstract_zh": "針對傳統實驗教學中存在的突出問題，該文以培養學生的實踐創新能力為實驗設計理念，以製作創意獎盃為實驗目標，綜合運用計算機仿真和石膏型精密鑄造技術，開設了基於計算機仿真技術的創意獎盃項目制實驗課程，探索了材料成型及控制工程專業創新型實驗教學新模式。學生自主設計澆注系統，並對創意獎盃鑄造過程進行計算機仿真模擬，預測鑄造缺陷，進行工藝優化，獲得合理的澆注工藝方案。運用石膏型精密鑄造技術，經過制蠟樣、組蠟模、種蠟樹、灌漿料、制石膏型、合金熔鍊、真空吸鑄等工序，最終制得創意獎盃。實驗教學設計以創意獎盃的製作為目標，不失趣味性又包含石膏型精密鑄造等專業技術，實現了理論與實驗課程深度交叉融合，提升了學生的工程實踐和動手能力，激發了學生的創新熱情，為卓越的工程實踐創新型人才培養奠定了堅實基礎。",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-53e346c1fbf07bcb",
+  "title": "Comparative Evaluation of Gating Configurations for Investment Casting of a Thin-Walled SUS 304 Stainless Steel Closed Impeller",
+  "link": "https://doi.org/10.4271/05-20-01-0002",
+  "published": "2026-12-22T00:00:00+00:00",
+  "venue": "SAE International Journal of Materials and Manufacturing",
+  "authors": [
+   "Minh Tri Ho",
+   "Thanh Tan Nguyen",
+   "Van-Thuc Nguyen",
+   "Hieu Giang Le"
+  ],
+  "abstract": "Impellers work under high mechanical stress, severe erosion or corrosion, cavitation, and extreme temperatures, which degrade their structural integrity and shorten service life. They demand exceptionally strict standards for manufacturing processes. Defects such as shrinkage porosity and gas porosity that form during the investment casting process could shorten the impeller’s life. Therefore, controlling the parameters of casting design, especially the gating system, is important to minimize these defects and ensure reliability. In this study, four gating configurations, namely top gate (TG), bottom horizontal gate (BHG), bottom vertical gate (BVG), and bottom side gate (BSG), are designed, simulated using ProCAST finite element software, and evaluated against multiple quality criteria such as melt velocity, turbulence kinetic energy, air entrainment, oxide inclusion, shrinkage, and casting yield. Shrinkage tendency is further characterized using the Niyama criterion. Simulation and experimental validation show that all four redesigned gating systems improve on the initial design. Under equal weighting of all criteria, BHG, which uses a tangential gate layout that directs metal flow along the cavity wall, is the preferred configuration: it reduces macroshrinkage from 0.246 cm3 to 0.000138 cm3, microshrinkage by 35% based on the Niyama criterion, and air entrainment by 54% relative to the initial design. However, the preferred configuration changes with industrial priority: TG when yield dominates, BSG when surface finish is critical, and BHG when internal soundness is critical. A sensitivity analysis under different pouring rates showed that the performance of BHG and BSG remained consistent, whereas BVG and TG were highly sensitive to the pouring rate. The results provide a reference for selecting gating systems for similar thin-walled stainless steel impeller castings.",
+  "doi": "10.4271/05-20-01-0002",
+  "source": "OpenAlex",
+  "topics": [
+   "熔煉與澆鑄",
+   "缺陷與品質檢測",
+   "模擬與數位製造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-4d46a7339cc9bc94",
+  "title": "ProCAST–GA Optimisation of Al6082 Investment Castingfor Grain Refinement under Different Cooling Conditions",
+  "link": "https://doi.org/10.7494/jcme.2026.10.4.137-151",
+  "published": "2026-12-22T00:00:00+00:00",
+  "venue": "Journal of Casting & Materials Engineering",
+  "authors": [
+   "Si Chen",
+   "Yan Wu",
+   "Junpeng Xiao",
+   "Yihang Yuan",
+   "Conghao Yang"
+  ],
+  "abstract": "To optimise the investment casting process for Al6082 alloy, this study optimised casting parameters by integrating ProCAST simulations and a genetic algorithm (GA). With the objective of minimising the mean grain radius, the optimal combinations of pouring temperature and mass flow rate were determined for air-cooling, oil-cooling, and water-cooling conditions. The GA-predicted grain radii were compared with additional ProCAST simulations, showing relative differences of 3.14–4.91%. Utilising these optimised parameters, simulations were conducted to analyse the shrinkage porosity volume fraction, stress distribution, and solidification microstructure of the castings under various cooling rates. The results indicated that water-cooling yielded the fastest solidification rate, the maximum number of grains, and the lowest volume of shrinkage porosity; however, it simultaneously induced the highest equivalent stress. These numerical results demonstrate the potential of the proposed approach, which can be used as a preliminary tool to screen pouring parameters and assess their effects on melt flow, stress distribution, and microstructure evolution before experimental casting trials.",
+  "doi": "10.7494/jcme.2026.10.4.137-151",
+  "source": "OpenAlex",
+  "topics": [
+   "熔煉與澆鑄",
+   "缺陷與品質檢測",
+   "模擬與數位製造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-2526864aa1b6b8de",
+  "title": "A critical review on service degradation and rejuvenation heat treatment of nickel-based superalloy turbine blades",
+  "link": "https://doi.org/10.1080/00084433.2026.2773907",
+  "published": "2026-12-14T00:00:00+00:00",
+  "venue": "Canadian Metallurgical Quarterly",
+  "authors": [
+   "Farbod Roozban",
+   "Amir Pourlotfi",
+   "Seyed Hossein Razavi",
+   "Yazdan Shajari",
+   "Zahra-sadat Seyedroufi"
+  ],
+  "abstract": "This review critically synthesises service-induced microstructural degradation and subsequent rejuvenation heat treatments in polycrystalline, directionally solidified, and single-crystal nickel-based superalloy turbine blades to ensure structural reliability. Prolonged high-temperature exposure triggers synergistic degradation mechanisms, including γ′ precipitate coarsening, stress-assisted rafting, brittle TCP phase formation, intergranular carbide transformation, and dislocation accumulation, collectively compromising creep and fatigue resistance. Optimally tailored rejuvenation cycles integrating near-solvus solutionising, controlled cooling, and multi-step aging effectively reverse this damage, refining γ/γ′ morphology and restoring mechanical property envelopes. Refurbishment efficacy, however, remains strongly architecture-dependent: single-crystal components exhibit narrow processing windows, in which high stored deformation energy markedly increases the risk of catastrophic recrystallisation and stray-grain nucleation. Critical evaluation of the literature reveals a persistent over-reliance on qualitative microstructural characterisation and a lack of quantitative frameworks directly linking heat-treatment paths to remaining useful service life. Future research should prioritise alloy-specific process maps, extend machine-learning-based predictive models beyond IN738LC to advanced systems such as MAR-M247 and CM88Y, and establish ‘rejuvenation tolerance’ as an intrinsic design paradigm for cost-effective component life extension.",
+  "doi": "10.1080/00084433.2026.2773907",
+  "source": "OpenAlex",
+  "topics": [
+   "定向凝固與單晶",
+   "高溫合金",
+   "缺陷與品質檢測",
+   "熱處理與熱均壓"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "related",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-1860a66cd65811f1",
+  "title": "Effect of Pouring and Mold Shell Temperatures on Porosity in Complex Investment Castings of Stainless Steel 304",
+  "link": "https://doi.org/10.14456/jrame.2026.35",
+  "published": "2026-12-13T00:00:00+00:00",
+  "venue": "Journal of Research and Applications in Mechanical Engineering",
+  "authors": [
+   "Thanh Tan Nguyen"
+  ],
+  "abstract": "Investment casting offers a powerful combination of precision, design freedom, material versatility, and potential cost savings, making it an ideal choice for demanding applications across various industries. However, this technology also faces significant challenges that affect part quality, primarily due to the formation of porosity and air entrainment. These defects originate from inadequate solidification control and turbulent flow behavior during the mold filling process. This study aimed to investigate the effect of pouring and firing temperatures on the appearance of porosity in stainless steel 304 complex casting parts, to minimize casting defects. The casting geometry is characterized by intricate features and thin cross-sections, making it highly sensitive to thermal and flow behaviors. Six pouring temperatures (1580 °C, 1600 °C, 1620 °C, 1640 °C, 1660 °C and 1680 °C) and six firing temperatures (950 °C, 1000 °C, 1020 °C, 1040 °C, 1060 °C and 1080 °C) were evaluated. ProCAST software was used to analyze porosity formation and air entrainment, revealing that a pouring temperature of 1640 °C and shell temperature of 1040 °C achieved a minimal porosity (0.01 cm³) while reducing the air entrainment (0.5 mg/cm³). Additionally, the study also clarified that the relationship between pouring/shell temperature and casting defects is non-linear, with “trade-off” effects always happening in casting. Experimental validation via X-ray and microscopy inspection confirmed the simulation trends. The study recommends minimizing defects in thin-walled investment casting parts through precise thermal control, enhancing product quality and manufacturing efficiency.",
+  "doi": "10.14456/jrame.2026.35",
+  "source": "OpenAlex",
+  "topics": [
+   "熔煉與澆鑄",
+   "缺陷與品質檢測",
+   "模擬與數位製造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-b558e0099cc2f5fd",
+  "title": "Systematic investigation of low angle grain boundary degradation and intermediate layer formation in nickel-based single crystal superalloy turbine blades",
+  "link": "https://doi.org/10.1016/j.jallcom.2026.193099",
+  "published": "2026-12-13T00:00:00+00:00",
+  "venue": "Journal of Alloys and Compounds",
+  "authors": [
+   "Keehyun Park",
+   "Paul A. Withey"
+  ],
+  "abstract": "Grain boundary defects formed during directional solidification of nickel-based single crystal superalloy turbine blades severely compromise high temperature structural integrity. Systematic characterisation of CMSX-10 (6 wt.% Re) and CMSX-4 (3 wt.% Re) across misorientation angles from 1.6° to 23.9° indicates that the microstructural modification of the boundary starts below the conventional industrial defect tolerance limits (approximately 7-8°). In CMSX-10, isolated Re-rich boundary particles were first detected at 3.2°, followed at 4.6° by a localised decoration of particles within γ′ phase, which may introduce structural and compositional heterogeneity. With increasing misorientation, the boundary region progressively evolves into a continuous layer composed of heavily elongated γ′ precipitates extending perpendicularly from the boundary line. In contrast, CMSX-4 showed isolated Re-rich particles of lower number density, with an incipient γ′ elongation appearing only at 11.0°. This comparison suggests that intermediate layer development depends on both the bulk Re content and the misorientation angle, although the two alloys also differ in other alloying elements. High resolution microstructural observations are consistent with boundary evolution by epitaxial extension of γ′ from the parent matrix to encapsulate the pre-existing Re-rich particles. The proposed mechanism, in which the Re-rich particles act as solute sinks and deplete the adjacent matrix, is inferred from the microstructure and was not measured directly. These observations suggest that tolerance criteria for low angle boundaries may need to consider chemistry as well as misorientation.",
+  "doi": "10.1016/j.jallcom.2026.193099",
+  "source": "OpenAlex",
+  "topics": [
+   "定向凝固與單晶",
+   "高溫合金",
+   "缺陷與品質檢測"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-5be0a3c36f3902e1",
+  "title": "Exploring and benchmarking wax & ceramic properties for producing investment castings",
+  "link": "https://doi.org/10.1080/13640461.2026.2775228",
+  "published": "2026-12-12T00:00:00+00:00",
+  "venue": "International Journal of Cast Metals Research",
+  "authors": [
+   "Abhishek Suchak",
+   "Sanket Pandya",
+   "Nikunj Maheta",
+   "Amit V. Sata",
+   "Abhilash Edacherian"
+  ],
+  "abstract": "Investment casting is a relatively complex process as it mainly relies on various sub-processes including wax pattern making, ceramic shell making, dewaxing, preheating, melting as well as pouring. These sub-processes are primarily driven by various process parameters, and quality of raw material that are used in executing each sub-process. Investment casting process mainly deals with raw material related to wax, ceramic as well as metal/alloys. Quality of raw material plays a very critical role in the final quality of investment castings that are used in various industrial sectors. It was observed that most investment casting foundries usually conduct quality checks on raw material related to metal/alloy especially foundries located in India. It is equally important to conduct various quality checks on wax as well as ceramic that are used in making patterns as well as mould. This paper aims to establish benchmarking values related to various quality parameters such as softening point, and penetration for wax as well as value of permeability, and breaking strength for ceramic shell that can be set at shop floor to avoid unnecessary rejection during pattern making as well as ceramic mould making. The standard testing procedures set by the Investment Casting Institute (ICI) – U.S.A. were followed for determining the softening point and penetration of wax, as well as for measuring permeability and breaking strength of the ceramic shell. The recent patent on investment casting shell composition was also studied to determine benchmark values for ceramic shell properties. The results from each testing method were compiled for various types of specimens obtained from investment casting industries, known for manufacturing high valued investment casting. In this work, benchmarking values of these quality parameters have been derived that will help investment casting foundries to set at shop floor to avoid overall rejections occurring at pattern making as well as mould making. These values will surely help foundrymen to set a benchmark of quality for high valued investment casting.",
+  "doi": "10.1080/13640461.2026.2775228",
+  "source": "OpenAlex",
+  "topics": [
+   "蠟模與脫蠟",
+   "陶瓷殼模",
+   "熔煉與澆鑄"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-db115bcb742080a8",
+  "title": "Additive manufacturing-assisted investment casting of 316L stainless steel diamond triply periodic minimal surface cold plates for electronic device cooling",
+  "link": "https://doi.org/10.1016/j.applthermaleng.2026.134187",
+  "published": "2026-12-10T00:00:00+00:00",
+  "venue": "Applied Thermal Engineering",
+  "authors": [
+   "Zero Hung",
+   "Yuhao Pan",
+   "Sukhoiri Khoiruddin",
+   "Chih-Fu Cheng",
+   "Jui-Yu Hsu",
+   "Cheng-Fu Huang",
+   "Sheng‐Chan Lee",
+   "Yiin‐Kuen Fuh"
+  ],
+  "abstract": "",
+  "doi": "10.1016/j.applthermaleng.2026.134187",
+  "source": "OpenAlex",
+  "topics": [
+   "3D 列印與快速鑄造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-8d556bea3701a316",
+  "title": "Effect of hot isostatic pressing pressure on pore closure, microstructural evolution, and mechanical properties of cast K4169 superalloy",
+  "link": "https://doi.org/10.1016/j.mtcomm.2026.116893",
+  "published": "2026-12-10T00:00:00+00:00",
+  "venue": "Materials Today Communications",
+  "authors": [
+   "Chaorong Tian",
+   "Yuhong Hu",
+   "Wei Li",
+   "Ming Yang",
+   "Yilong Liang",
+   "Xing Ran"
+  ],
+  "abstract": "To clarify how hot isostatic pressing (HIP) pressure affects pore closure, microstructural evolution and mechanical performance of as-cast K4169 superalloy, HIP experiments were carried out at 110, 140 and 170 MPa with fixed temperature and holding duration (1140 °C, 3 h). Characterizations including industrial CT, SEM, TEM and EBSD were conducted, alongside tensile tests at room temperature and 650 °C. The as-cast alloy shows severe dendritic segregation, where Laves phases and island segregations concentrate at interdendritic zones. HIP treatment can effectively reduce internal pores and alleviate microstructural segregation in the material. The average grain size drops from the as-cast 1024.78 μm to 924.43, 393.76 and 299.71 μm after HIP. The γ″ strengthening precipitates are also refined after HIP. At room temperature, the 110 MPa sample reaches the maximum ultimate tensile strength (UTS, 803.6 ± 3.6 MPa), while the 140 MPa one obtains the highest elongation (43.5 ± 4.3%). At 650 °C, the 140 MPa specimen has the peak UTS (543.8 ± 40.0 MPa), and the 110 MPa counterpart owns the best ductility (18.34 ± 0.6%). In summary, higher HIP pressure cannot steadily boost pore closure. Instead, elevated HIP pressure facilitates grain refinement, and grain size reduction enables synchronous improvement in both strength and ductility.",
+  "doi": "10.1016/j.mtcomm.2026.116893",
+  "source": "OpenAlex",
+  "topics": [
+   "定向凝固與單晶",
+   "高溫合金",
+   "熱處理與熱均壓"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-b48d57e8fe69746e",
+  "title": "Control of the porosity of compacts obtained by constrained compression of waxy material powders in a centrifugal force field",
+  "link": "https://doi.org/10.17073/0368-0797-2026-6-576-584",
+  "published": "2026-12-07T00:00:00+00:00",
+  "venue": "Izvestiya Ferrous Metallurgy",
+  "authors": [
+   "Нина Анатольевна Богданова",
+   "Сергей Геннадьевич Жилин",
+   "V. V. Predein"
+  ],
+  "abstract": "Investment casting is widely used to produce thin-walled, complex-geometry castings for critical applications from a wide range of metals and alloys. Producing patterns with a porosity of 0 – 10 % via the compression of wax-based powders offers a comprehensive solution to the thermophysical defects that often arise during investment casting operations. The advantages of this method include the elimination of surface defects on the patterns, increased durability of the ceramic shell mold, and improved environmental performance. A drawback is the elastic recovery (springback) of the compacted material, which can reach 1.5 % of the compact’s dimensions. When producing compacts via direct uniaxial constrained compression, elastic recovery is minimized by maintaining the load after the compaction phase is complete. For patterns shaped as bodies of revolution, it is more effective to perform compaction within a centrifugal force field. This study addresses the practical challenge of controlling centrifugal molding parameters to achieve a uniform porosity distribution within the target range (0 – 10 %) throughout the compact. Results from numerical and experimental modeling of the centrifugal compaction process are presented. Curves illustrating the relationship between average compact density and mold rotation speed, as well as the decay of angular velocity over time following compaction, are provided, along with the resulting porosity range. Ultimately, the patterns in the form of bodies of revolution were successfully produced with the required dimensions, geometry, and porosity levels.",
+  "doi": "10.17073/0368-0797-2026-6-576-584",
+  "source": "OpenAlex",
+  "topics": [
+   "蠟模與脫蠟",
+   "陶瓷殼模",
+   "缺陷與品質檢測",
+   "模擬與數位製造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-8ad6ae5e0f583e40",
+  "title": "Binder jetting-enabled integrated alumina ceramic molds for high-precision investment casting of hollow columnar Ni-based superalloy turbine blades",
+  "link": "https://doi.org/10.1016/j.jmatprotec.2026.119617",
+  "published": "2026-12-06T00:00:00+00:00",
+  "venue": "Journal of Materials Processing Technology",
+  "authors": [
+   "Ruilong Peng",
+   "Yazhou Li",
+   "Qiang Yang",
+   "Hengyang Wang",
+   "Dichen Li",
+   "Jian Zhang",
+   "Fu Wang"
+  ],
+  "abstract": "",
+  "doi": "10.1016/j.jmatprotec.2026.119617",
+  "source": "OpenAlex",
+  "topics": [
+   "高溫合金",
+   "3D 列印與快速鑄造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-cfb267df343a714a",
+  "title": "Additive manufacturing-assisted investment casting of aluminum alloy lattice structures: defect characterization and mechanical performance",
+  "link": "https://doi.org/10.1108/rpj-05-2026-0291",
+  "published": "2026-12-04T00:00:00+00:00",
+  "venue": "Rapid Prototyping Journal",
+  "authors": [
+   "Νικόλαος Βουνελάκης",
+   "Seren Azad",
+   "Florencia Malamud",
+   "Efthymios Polatidis"
+  ],
+  "abstract": "Purpose This study investigates the feasibility of producing load-bearing aluminum lattice structures through additive manufacturing (AM)-assisted investment casting and examines how manufacturing-induced defects and geometric deviations influence their mechanical performance. This work aims to establish the relationship between casting-related imperfections, dimensional accuracy and the compressive response of metallic lattice structures fabricated using fused filament fabrication (FFF) polymer patterns and vacuum-assisted investment casting. Design/methodology/approach Aluminum alloy lattice structures based on a fluorite unit cell were fabricated using FFF polymer printing and vacuum-assisted investment casting. X-ray micro computed tomography (X-ray µCT) was used to characterize internal porosity, dimensional deviations and surface artifacts. Mechanical behavior was evaluated through uniaxial compression testing combined with digital image correlation. Finite element (FE) simulations were performed and compared with experimental results, including models corrected for experimentally measured geometric shrinkage. Findings The cast lattice structures successfully reproduced the overall geometry but exhibited significant manufacturing-induced defects, including porosity, geometric shrinkage and surface artifacts inherited from the FFF process and polymer burnout. Strain localization during compression occurred primarily at nodal intersections and inclined struts, consistent with FE predictions. Incorporating the experimentally measured shrinkage into the FE model improved the agreement between simulations and experiments by approximately 25%–30% at higher displacement levels, demonstrating the importance of accounting for dimensional deviations in predictive mechanical modeling. Originality/value This work demonstrates a cost-effective route for manufacturing metallic lattice structures through AM-assisted investment casting while providing a combined experimental and numerical assessment of defect formation and mechanical behavior. Unlike previous studies primarily focused on fabrication feasibility and dimensional accuracy, the present work directly correlates X-ray µCT defect characterization with compressive mechanical performance and FE modeling. The findings highlight the critical role of manufacturing-induced imperfections in determining the structural response of cast lattice architectures intended for lightweight load-bearing applications.",
+  "doi": "10.1108/rpj-05-2026-0291",
+  "source": "OpenAlex",
+  "topics": [
+   "蠟模與脫蠟",
+   "鈦與輕合金",
+   "缺陷與品質檢測",
+   "模擬與數位製造",
+   "3D 列印與快速鑄造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-592dc67f1315962b",
+  "title": "Core shift limitation in wax pattern die of hollow turbine blade via fixturing layout optimization",
+  "link": "https://doi.org/10.1007/s00170-026-18495-7",
+  "published": "2026-12-03T00:00:00+00:00",
+  "venue": "The International Journal of Advanced Manufacturing Technology",
+  "authors": [
+   "Kang Cui",
+   "Zhengjie Qian",
+   "Lin Jing",
+   "Xiao Gao",
+   "Zichun Wang"
+  ],
+  "abstract": "Core displacement during wax injection significantly undermines the dimensional accuracy of wall thickness in investment-cast turbine blades, presenting an ongoing challenge in high-precision blade manufacturing. To solve this problem, this study proposes an integrated optimization strategy for the fixture layout within the wax pattern die, aiming to enhancing the positional accuracy of the ceramic core in cast patterns. First, three distinct fixture layout models in wax pattern die are developed to mitigate positional errors of ceramic core arising from geometric inaccuracies in locators, locating instability, and insufficient fixture immobility. Subsequently, an analytical model is established to estimate the contact pressures exerted by fixture elements on the core during wax injection. Then, by coupling these models into a dual-objective optimization framework, a comprehensive fixture layout optimization method capable of simultaneously resolving multiple core-securing challenges is formulated. Wax injection simulations, supported by experimental evaluations, demonstrate that the optimized layout not only minimizes core displacement and restrains the wall thickness deviation of the wax pattern to -0.098 mm, but also prevents core cracking induced by excessive fixture compression during wax injection. The proposed framework provides a unified approach to fixture optimization under coupled fluid–structure interaction conditions and offers a generalizable methodology for improving fixture reliability in precision casting processes.",
+  "doi": "10.1007/s00170-026-18495-7",
+  "source": "OpenAlex",
+  "topics": [
+   "蠟模與脫蠟",
+   "陶瓷型芯",
+   "熔煉與澆鑄",
+   "模擬與數位製造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-f4bd136c62b52335",
+  "title": "UTILIZATION OF INVESTMENT CASTING WASTE SANDS AS A PARTIAL ZIRCONIA SUBSTITUTE IN OPAQUE CERAMIC GLAZES",
+  "link": "https://doi.org/10.36306/konjes.1825646",
+  "published": "2026-12-03T00:00:00+00:00",
+  "venue": "Konya Journal of Engineering Sciences",
+  "authors": [
+   "Tuba Bahtlı",
+   "Yusuf Erdem"
+  ],
+  "abstract": "This study investigates the feasibility of recycling investment casting waste sands (ICWS) as a partial substitute for zirconia in opaque glaze formulations for wall and porcelain ceramic tiles. Three types of ICWS (coded A, B, and C) were characterized and incorporated at 5 wt% into glaze formulations. For porcelain tiles, bulk density increased from 2.36 g/cm³ to 2.38 g/cm³, whereas water absorption decreased from 0.03% to 0.01%. In wall-tile bodies, the A-type ICWS formulation exhibited the most pronounced densification and reduced open porosity compared with the reference sample. L* values remained stable across all formulations, whereas brightness varied depending on tile type and ICWS characteristics. XRD analysis confirmed the presence of anorthite, quartz, and zircon as the main crystalline phases, and SEM observations revealed comparable microstructural distributions between reference and ICWS-modified glazes. Surface abrasion resistance (Class 3 at 1500 cycles), linear thermal expansion (~6.3 × 10⁻⁶ °C⁻¹), and thermal shock resistance remained unaffected by ICWS incorporation. The findings demonstrate that ICWS can partially replace zircon without compromising optical or mechanical performance, thereby supporting sustainable and resource-efficient ceramic production.",
+  "doi": "10.36306/konjes.1825646",
+  "source": "OpenAlex",
+  "topics": [
+   "陶瓷殼模",
+   "缺陷與品質檢測",
+   "回收與再利用"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-f513bc727d34b69a",
+  "title": "A point cloud feature-guided approach for rapid defect detection in blade wax patterns",
+  "link": "https://doi.org/10.1063/5.0343477",
+  "published": "2026-12-01T00:00:00+00:00",
+  "venue": "Review of Scientific Instruments",
+  "authors": [
+   "Maoyue Li",
+   "Zelong Liu",
+   "Siqi Huang",
+   "Jiapeng Li",
+   "Yuan Xue"
+  ],
+  "abstract": "Accurate inspection of blade wax-pattern defects is essential for ensuring the quality of aero-engine investment casting. However, efficient defect detection remains challenging because of the large scale of point-cloud data and the complex geometric variations of blade surfaces. This paper proposes a coarse-to-fine three-dimensional point-cloud inspection framework for blade wax-pattern defect detection. An entropy gradient field analysis method is developed to extract candidate defect regions by integrating multi-scale curvature and point-density information, while an enhanced Multi-Information K-means (MIK-means) algorithm is introduced for accurate defect segmentation using entropy-density-guided initialization and improved geometric feature representation. Furthermore, a relative center distance metric is proposed to distinguish flash and flow mark defects. Experiments on nine blade wax-pattern specimens covering flash, flow mark, and mixed defect scenarios demonstrate that the proposed method achieves a mean point-level precision of 93.8% ± 1.2% and a mean recall of 92.2% ± 1.4%. Compared with Density-Based Spatial Clustering of Applications with Noise (DBSCAN) and Region Growing (RG), the proposed method achieves a processing-speed improvement of at least 2.5 times over the evaluated point-cloud size range. In addition, the relative errors of defect area and depth measurements remain below 4%. These results demonstrate the effectiveness of the proposed method for accurate and efficient blade wax-pattern inspection and its capability to provide quantitative geometric information for subsequent repair planning.",
+  "doi": "10.1063/5.0343477",
+  "source": "OpenAlex",
+  "topics": [
+   "蠟模與脫蠟",
+   "缺陷與品質檢測"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-1c32c6d852fe0232",
+  "title": "Development and research of a resource-saving technology for the production of thin-walled steel castings by casting in cold-hardening molds using a composite binder composition",
+  "link": "https://doi.org/10.36547/ams.32.4.2327",
+  "published": "2026-12-01T00:00:00+00:00",
+  "venue": "Acta Metallurgica Slovaca",
+  "authors": [
+   "Vitaly KULIKOV",
+   "Svetlana Sergeevna Kvon",
+   "Aristotel Isagulov",
+   "Arailym Alina"
+  ],
+  "abstract": "Currently, consumers of components are placing increasingly stringent demands on cast products: geometric dimensional accuracy, the absence of casting defects, and structural homogeneity. A number of components have structural components less than 5 mm thick, meaning that such castings can be classified as thin-walled. Their production is complicated by sand-clay mold casting, which can result in cavities, blockages, welds, etc. The use of investment casting, for example, generally ensures the production of castings with high geometric accuracy, but significantly increases the cost of casting, complicates the process, and reduces productivity. The use of cold-hardening mixture (CHM) to produce thin-walled castings improves casting quality while maintaining the relative simplicity of the process [1, 2]. However, a dis-advantage of CHM is the relatively high cost of the binder (resin). Therefore, reducing the resin content in such a mixture, for example, by partially replacing it with clay and while maintaining all the advantages of casting in a cold-melt mixture, is a pressing production and scientific task. It has been established that increasing the clay content in the composition of the cold-mix mortar from 2 to 5% increases the strength of the forms, while a further increase in its content to more than 7–8% does not lead to a sig-nificant increase in strength and is accompanied by a decrease in gas permeability. It has been established that increasing the clay content in the composition of the cold-mix mortar from 2 to 5% increases the strength of the forms, while a further increase in its content to more than 7–8% does not lead to a significant increase in strength and is ac-companied by a decrease in gas permeability. The lowest crumbling was obtained for samples with a clay content of 3.5 and 5.0% from the Karasor deposit, which confirms the feasibility of its use in the composition of the CHM’s for producing thin-walled castings.",
+  "doi": "10.36547/ams.32.4.2327",
+  "source": "OpenAlex",
+  "topics": [
+   "缺陷與品質檢測"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-6445e174b576fdad",
+  "title": "Full-field infrared thermography of drying in multilayer SiC ceramic shell moulds for investment casting",
+  "link": "https://doi.org/10.1016/j.matdes.2026.117870",
+  "published": "2026-12-01T00:00:00+00:00",
+  "venue": "Materials & Design",
+  "authors": [
+   "Marcin Małek",
+   "Paweł Wiśniewski"
+  ],
+  "abstract": "Drying controls the production rate and defect sensitivity of multilayer ceramic shell moulds for investment casting. This study links shell build, wall structure and drying response of Ludox AM-bonded SiC shells to provisional design rules for drying schedules. Full-field infrared thermography, gravimetry, photogrammetry and a surface energy balance were combined at 22 °C and 35% relative humidity in still air. Gravimetric endpoints were 1.66 and 4.75 h for coats 1 and 2; thermographic endpoints were 2.00 and 5.00 h. Peak thermal deficits reached 70–73% (coat 2) and 52–56% (coat 3) of the fully wetted-surface deficit of 6.16 °C. A vertical temperature range of 2.52 °C, found in one of two shells, corresponds to a local flux difference of 31.8 g m −2 h −1 . The thickness–time index between coats 1 and 2 (0.72–0.83) is confounded by the change of slurry and stucco; the liquid-supply ratio fell from 0.70 to 0.73 to 0.52–0.56 between coats 2 and 3, which used the same slurry. A climate-sensitivity map gives model-based release times for other still-air climates, and the third-coat recovery relation gives an extrapolated threshold-crossing time of 12.3 h. At the thermographic endpoint, residual moisture was 0.85% and green strength 94% of that after further drying.",
+  "doi": "10.1016/j.matdes.2026.117870",
+  "source": "OpenAlex",
+  "topics": [
+   "陶瓷殼模",
+   "缺陷與品質檢測"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-19690bef09f1d42f",
+  "title": "Study on the soft creep performance mechanism of silicon-based ceramic cores with different final firing temperatures",
+  "link": "https://doi.org/10.1088/1742-6596/3356/1/012038",
+  "published": "2026-12-01T00:00:00+00:00",
+  "venue": "Journal of Physics: Conference Series",
+  "authors": [
+   "Wang Ke",
+   "Yue Wang",
+   "Shuxin Niu",
+   "元嗣",
+   "Tingting Zhou",
+   "Li Xin",
+   "Shi Zhenmei",
+   "Xiaowei Yang",
+   "Chang Rixin"
+  ],
+  "abstract": "To address the recrystallization issue in the internal cavity of single-crystal turbine hollow blades used in aerospace engines, it is necessary to prepare a ceramic core that not only ensures the dimensional accuracy of the blade cavity but also exhibits sufficient creep resistance under high-temperature stress conditions to mitigate the obstruction caused by the ceramic core on the solidification of alloy shrinkage. Using quartz glass as the matrix, mullite as the mineralizer, and paraffin and beeswax as plasticizers, a silicon-based ceramic core was fabricated using a hot-pressing process. The effect of different sintering temperatures on the creep properties of the ceramic cores was studied. Subsequently, actual single-crystal blade casting was performed using ceramic cores with varying creep properties. The results showed that when the maximum high-temperature deformation rate of the ceramic core was 0.7%, recrystallization occurred in the blade cavity after solution treatment; however, when the maximum high-temperature deformation rates were 1.7% and 2.5%, no recrystallization was observed in the blade cavities after solution treatment.",
+  "doi": "10.1088/1742-6596/3356/1/012038",
+  "source": "OpenAlex",
+  "topics": [
+   "陶瓷型芯",
+   "定向凝固與單晶",
+   "缺陷與品質檢測",
+   "熱處理與熱均壓"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-feaaa497a4cf94e9",
+  "title": "Synergistic Regulation of the Properties of Silica-Based Ceramic Cores via Particle Size Distribution Optimization, Mullite Fiber Reinforcement, and Nano-SiO 2 Sol Impregnation",
+  "link": "https://doi.org/10.1088/1742-6596/3356/1/012039",
+  "published": "2026-12-01T00:00:00+00:00",
+  "venue": "Journal of Physics: Conference Series",
+  "authors": [
+   "SI Yuan",
+   "LI Xin",
+   "Shuxin Niu",
+   "Tingting Zhou",
+   "Yue Wang",
+   "WANG Ke",
+   "Yuanyuan Guo",
+   "Mai Zhang",
+   "Yunsong Zhao"
+  ],
+  "abstract": "As the thrust-to-weight ratio of aero-engines continues to increase, turbine blades must operate at progressively higher temperatures, placing more stringent demands on the high-temperature stability and mechanical performance of ceramic cores. However, conventional silica-based ceramic cores are increasingly unable to satisfy the manufacturing demands of advanced turbine blades with complex internal cooling structures. This study proposed a multiscale synergistic optimization strategy by combining particle size distribution optimization, mullite fiber reinforcement, and nano-SiO2 sol impregnation to enhance the overall performance of silica-based ceramic cores. The proportion of powders with varying particle sizes was optimized to enhance the packing density of quartz powders, reducing high-temperature deflection by 39.90%. Incorporating mullite fibers (5 wt%) considerably inhibited sintering shrinkage and high-temperature deformation via crack-bridging and crack-pinning mechanisms. Furthermore, nano-SiO 2 sol impregnation effectively filled the open pores and enhanced interparticle bonding, significantly improving high-temperature creep resistance and lowering the creep strain to 0.498% under a 0.4 MPa load. The proposed multidimensional synergistic optimization strategy significantly enhanced the comprehensive performance of silica-based ceramic cores and provides a theoretical foundation for designing and preparing high-performance ceramic cores for complex multi-wall turbine blades used in advanced aero-engines.",
+  "doi": "10.1088/1742-6596/3356/1/012039",
+  "source": "OpenAlex",
+  "topics": [
+   "陶瓷型芯",
+   "缺陷與品質檢測"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-602a705ea3a68f04",
+  "title": "Particle-shape-controlled strength window in low-shrinkage silica-based ceramic cores",
+  "link": "https://doi.org/10.1088/1742-6596/3356/1/012029",
+  "published": "2026-12-01T00:00:00+00:00",
+  "venue": "Journal of Physics: Conference Series",
+  "authors": [
+   "Yue Wang",
+   "LI Xin",
+   "Shuxin Niu",
+   "Tingting Zhou",
+   "SI Yuan",
+   "WANG Ke",
+   "Kun Yu",
+   "Zhexiao Shen",
+   "Yunsong Zhao",
+   "Yushi Luo"
+  ],
+  "abstract": "Ceramic cores for directionally solidified and single-crystal superalloy turbine blades must withstand casting loads while retaining dimensional accuracy, yet conventional strength enhancement often increases densification and shrinkage. This study separates the principal controls on dimensional stability and strength by fixing the fine–medium–coarse mass ratio of fused-silica powders at 28:9:47 and varying the angular/spherical particle-shape configuration across the three size fractions. After exposure to 1540 °C, all four formulations retain total linear shrinkages of 0.242–0.451%, while the room-temperature and high-temperature flexural strengths range from 2.70 to 13.17 MPa and from 4.783 to 15.559 MPa, respectively. Dinger-Funk analysis shows that the fixed trimodal grading provides a common continuous-packing framework. The modest, non-monotonic variations in apparent porosity and bulk density point to local contact evolution as the dominant source of the strength differences. Scanning electron microscopy reveals that configurations with greater participation of angular particles across the size hierarchy promote multipoint interlocking, fine-particle bridging and distributed localized sintering necks, producing more continuous load-transfer networks. Particle-size grading therefore establishes the low-shrinkage baseline, and particle-shape configuration controls the accessible strength range through local contact and load-transfer networks.",
+  "doi": "10.1088/1742-6596/3356/1/012029",
+  "source": "OpenAlex",
+  "topics": [
+   "陶瓷型芯",
+   "定向凝固與單晶",
+   "高溫合金",
+   "缺陷與品質檢測"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-315d32742335a848",
+  "title": "Freckle during directional solidification of nickel-based superalloys: Relation between amplification perturbation and mushy permeability",
+  "link": "https://doi.org/10.1063/5.0362324",
+  "published": "2026-12-01T00:00:00+00:00",
+  "venue": "Physics of Fluids",
+  "authors": [
+   "Yu Li",
+   "Zhongqiu Liu",
+   "Yongtao Xiong",
+   "Wenbin Yang",
+   "Dong wang",
+   "Baokuan Li"
+  ],
+  "abstract": "As a typical solidification defect of single-crystal superalloys, freckle is a critical flaw that significantly impairs the mechanical performance of turbine blades. Freckle defects originate from density inversion behavior induced by micro-segregation in the mushy region. Therefore, a volume-average solidification model was used to study the evolution law of chimney flow. The results indicate that the dendrite growth rate and the incubation height of freckles are consistent with experimental phenomena. The evolutionary transition from plumes to mature channels cannot be universally realized in all cases. The merging, migration, and disappearance behavior of chimney flows dictates the morphology and distribution of channels. Segregation channels originate from amplification perturbations in the mushy region. Higher permeability in the high liquid-volume-fraction region (fl > 0.9) and the derivative of permeability with respect to the liquid fraction are beneficial for the evolution of chimney flow into segregation channels. A larger amplification perturbation coefficient enhances the positive effect of melt flow on advancing the solidification front, thereby suppressing further development of the chimney flow. On the contrary, the permeability in the low-fl region regulates the macro-segregation intensity. Finally, a correction coefficient that accounts for the stable growth mechanism of the plume has been proposed to overcome the inherent limitations of traditional Rayleigh (Ra) numbers. Using this model, the geometric effects and mesoscopic segregation intensity of freckle chains are accurately predicted.",
+  "doi": "10.1063/5.0362324",
+  "source": "OpenAlex",
+  "topics": [
+   "定向凝固與單晶",
+   "高溫合金",
+   "缺陷與品質檢測"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-07c615bb0df91c98",
+  "title": "Effects of Re and Hf Elements on Precipitation and Dissolution Characteristics of (γ+γ′) Eutectic Phases in Single-Crystal Superalloy",
+  "link": "https://doi.org/10.1088/1742-6596/3356/1/012084",
+  "published": "2026-12-01T00:00:00+00:00",
+  "venue": "Journal of Physics: Conference Series",
+  "authors": [
+   "Yushuo Li",
+   "Dongfang Liu",
+   "Minjun Zhang",
+   "Huaxia Zhang",
+   "Liang Li",
+   "Fengxiang Zhang",
+   "He Xu",
+   "Xujie Wan"
+  ],
+  "abstract": "To provide a theoretical basis for the composition optimization of nickel-based single-crystal superalloys, different mass fractions of Re (0, 2%) and Hf (0.06%, 0.15%) were added to nickel-based superalloys, and single-crystal rods were fabricated via directional solidification in this study. The effects of Re and Hf on the precipitation characteristics of (γ+γ′) eutectic phases during the solidification process of single-crystal superalloys were systematically investigated through microstructure characterization and thermodynamic calculations. Subsequent solution heat treatment experiments were performed at temperatures of 1240∼1280 °C with holding durations of 1∼4 h, and the Johnson-Mehl-Avrami-Kolmogorov (JMAK) equation was introduced to quantify the dissolution kinetic characteristics of (γ+γ′) eutectic phases in the alloys. The results reveal that Re preferentially segregates in early-solidified dendritic arms, while Hf exhibits an opposite segregation behavior. The increasing of the Re and Hf elements significantly broadens the precipitation temperature range and elevates the precipitation amount of (γ+γ′) eutectic phases. The abundant (γ+γ′) eutectic phases formed during solidification present poor dissolution performance in subsequent heat treatment, requiring higher heating temperatures and longer holding times to achieve sufficient dissolution.",
+  "doi": "10.1088/1742-6596/3356/1/012084",
+  "source": "OpenAlex",
+  "topics": [
+   "定向凝固與單晶",
+   "高溫合金",
+   "熱處理與熱均壓"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-1832288d91e027c1",
+  "title": "Cleanliness Characterization of FGH96 Powder Metallurgy Superalloy Ingots Produced with 30 wt.% Coarse-Powder-Derived Recycled Charge",
+  "link": "https://doi.org/10.1088/1742-6596/3356/1/012056",
+  "published": "2026-12-01T00:00:00+00:00",
+  "venue": "Journal of Physics: Conference Series",
+  "authors": [
+   "Hongru Gao",
+   "LI Ai-lan",
+   "Huaxia Zhang",
+   "Xiaoming Zhou",
+   "Yushuo Li",
+   "Kehan Wu",
+   "Yuankai Liu",
+   "Lin Yang"
+  ],
+  "abstract": "Coarse powder generated during powder production contains valuable alloying elements, but its reuse requires careful control of gaseous impurities and nonmetallic inclusions after remelting. This study characterizes the ingot-level cleanliness of FGH96 superalloy produced with 30 wt.% coarse-powder-derived recycled charge relative to a 100% virgin-charge reference. The coarse powder was pretreated and first remelted in a 3 t vacuum induction melting furnace to form an intermediate ingot, which subsequently supplied 30 wt.% of the final charge. Samples from the upper ingot region were evaluated by oxygen, nitrogen, and sulfur analysis, slag-area measurement, electron-beam button melting, electrolytic extraction, and SEM-EDS. The recycled-charge and virgin-charge groups showed mean oxygen contents of 8.7 and 9.0 ppm, mean slag areas of 0.157% and 0.167%, and mean electron-beam inclusion areas of 0.0015 and 0.0019 cm 2 kg −1, respectively. Nitrogen was approximately 2 ppm in both groups, while the mean sulfur contents were 2.0 and 1.7 ppm. Electrolytic extraction yielded mean inclusion contents of 2.62 and 2.33 mg per 10 kg, giving a 12.4% higher mean value for the recycled-charge group. Electron-beam-melted buttons contained Al-O-rich inclusion regions with locally detectable Si, whereas electrolytically extracted particles were dominated by Ti-O-rich and Al-O-rich features in both material conditions. The combined results show that, in the sampled upper ingot region, the 30 wt.% recycled charge did not produce a simultaneous increase in O, N, slag area, and electron-beam inclusion area; the clearest group difference was the 12.4% higher mean electrolytically extracted inclusion mass. Thus, the cleanliness response to the recycling route was method-dependent: gaseous-impurity and area-based inclusion indices remained low, whereas the mass-based response of acid-insoluble inclusions was more sensitive.",
+  "doi": "10.1088/1742-6596/3356/1/012056",
+  "source": "OpenAlex",
+  "topics": [
+   "熔煉與澆鑄",
+   "高溫合金",
+   "缺陷與品質檢測",
+   "回收與再利用"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "related",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-ccd3cbfe843f09fa",
+  "title": "Investment casting of aluminum alloys using burnout photopolymer patterns",
+  "link": "https://doi.org/10.17073/0021-3438.2026.509c.1758",
+  "published": "2026-11-30T00:00:00+00:00",
+  "venue": "Izvestiya Non-Ferrous Metallurgy",
+  "authors": [
+   "Maxim S. Varfolomeev"
+  ],
+  "abstract": "Curved rectangular waveguides were produced by investment casting using 3D-printed photopolymer patterns, and the surface roughness of the castings was evaluated. The patterns were printed by stereolithography on an Anycubic Photon 3D printer using HARZ Labs photopolymer resin. Thermogravimetric analysis showed that the resin decomposed in two stages, at 230–430 °C and 430–650 °C. The resin burned out almost completely by 650 °C, leaving 0.25 % residual mass. Thermomechanical analysis showed that the resin underwent rapid volumetric expansion of approximately 10% between 280 and 350 °C. As the resin expands, it exerts considerable pressure on the ceramic shell mold and may cause it to crack. The printed patterns were used to produce experimental waveguide castings from AK12 aluminum alloy. The average roughness of the internal surfaces was R ₐ ≈ 8.5 μm.",
+  "doi": "10.17073/0021-3438.2026.509c.1758",
+  "source": "OpenAlex",
+  "topics": [
+   "蠟模與脫蠟",
+   "陶瓷殼模",
+   "鈦與輕合金",
+   "3D 列印與快速鑄造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-358e62b135e82ad8",
+  "title": "A critical review on repair and remanufacturing of superalloy aeroengine turbine blades covering microstructural evolution, defect mechanisms, and advanced joining technologies",
+  "link": "https://doi.org/10.1007/s43939-026-01070-y",
+  "published": "2026-11-29T00:00:00+00:00",
+  "venue": "Discover Materials",
+  "authors": [
+   "Arun S",
+   "Murugan Ramu"
+  ],
+  "abstract": "Aeroengine turbine blades suffer intense thermal, mechanical and environmental strain which causes damage requiring repair or remanufacture. The paper critically evaluates the standard joining and coating techniques, laser based additive repair and developing repair materials for superalloy turbine blades. Evidence on damage mechanisms, processing settings, microstructural evolution, defect generation, post-processing and claimed performance was synthesized using a structured literature search and screening method. The literature reveals that the interactions between the substrate alloy, the repair material, the heat input, the dilution, the solidification behaviour and the post-repair heat treatment influence the repair results. Conventional and additive procedures have their own advantages depending on location of the damage, component geometry, and compatibility of materials; therefore, one process cannot be used for all repair cases. Modified interlayers, composite additions and high-entropy alloys are promising emerging techniques, but their suitability for service-representative turbine-blade repair needs additional evaluation. Particular attention to crystallographic continuity and repair-induced microstructural alterations is required for repair of single crystal and directionally solidified superalloys. The report also proposes a component-based structure integrating damage assessment and repair selection to dimensional verification, inspection and qualification. However, experimental circumstances, specimen configurations and reporting processes vary between studies and prevent a direct comparison. Long-term service data and limited access to industry acceptance standards further limit judgements regarding operational preparedness. Therefore, reported laboratory results and research-stage targets should not be construed as universal acceptability limits or evidence of airworthiness. Future study should focus on the component specific validation of fatigue, creep, oxidation, coating compatibility, dimensional correctness and inspection capability.",
+  "doi": "10.1007/s43939-026-01070-y",
+  "source": "OpenAlex",
+  "topics": [
+   "定向凝固與單晶",
+   "高溫合金",
+   "缺陷與品質檢測",
+   "熱處理與熱均壓"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "related",
+  "collected": "2026-12-27"
+ },
+ {
+  "id": "p-1073c4bc224eaa44",
+  "title": "Efficiency Evaluation Automation of Manufacturing Housing Parts with the Integration of Robotic Complexes",
+  "link": "https://doi.org/10.1134/s1052618826700779",
+  "published": "2026-11-27T00:00:00+00:00",
+  "venue": "Journal of Machinery Manufacture and Reliability",
+  "authors": [
+   "O. A. Masansky",
+   "Vladislav Gerashchenko",
+   "I. V. Kovalev",
+   "И. Н. Кравченко",
+   "M. I. Sidorov"
+  ],
+  "abstract": "The article presents the results of a study on the efficiency of integrated automation of the manufacturing process for housing parts using investment casting with the integration of the KUKA production system. A comparative analysis of the options for organizing the technological process is presented: traditional with complex automation based on KUKA robots. The study was based on the application of a systems approach, including mathematical and virtual modeling, and experimental studies on pilot batches of parts. The results obtained demonstrated a significant improvement in technological indicators with complex automation: manufacturing accuracy increased by 3.5 times, the defect rate decreased from 10.5 to 1.2%, and the duration of the production cycle was reduced by more than three times.",
+  "doi": "10.1134/s1052618826700779",
+  "source": "OpenAlex",
+  "topics": [
+   "缺陷與品質檢測",
+   "模擬與數位製造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-27"
+ }
+]

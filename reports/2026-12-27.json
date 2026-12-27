@@ -2,7 +2,7 @@
   "generated": "2026-12-27T21:47:52.097857+08:00",
   "days": 7,
   "digest": {
-    "overview": "時碩工業泰國春武里廠已試量產,並規劃航太級鋁合金與不鏽鋼精密鑄造產線,台廠的精鑄產能開始往東南亞延伸。引擎與維修需求同步擴大:GE Aerospace 將投資 3.5 億美元在俄亥俄州設新廠,長榮航太 2027 年維修產能已滿,製造二廠預計明年第 3 季投產。材料端偏緊,精剛鈦合金 VAR 產線滿載、訂單看到 2027 年第 3 季,並規劃增設 6 噸 VAR。印度 PTC Industries 取得 HAL 航太級鈦合金訂單,航太鈦材供應鏈在地化持續推進。",
+    "overview": "時碩工業泰國春武里廠已試量產,並規劃航太級鋁合金與不鏽鋼精密鑄造產線,台廠的精鑄產能開始往東南亞延伸。引擎與維修需求同步擴大:GE Aerospace 將投資近 3.5 億美元在俄亥俄州興建軍用引擎新廠,長榮航太 2027 年維修產能已滿,製造二廠預計明年第 3 季投產。材料端偏緊,精剛鈦合金 VAR 產線滿載、訂單看到 2027 年第 3 季,並規劃增設 6 噸 VAR。印度 PTC Industries 取得 HAL 航太級鈦合金訂單,航太鈦材供應鏈在地化持續推進。",
     "key_trends": [
       "台灣精鑄與精密加工廠把新產能放到泰國,鎖定航太與 AI 液冷",
       "航空引擎廠在美國擴建新廠,並擴充金屬 3D 列印",
@@ -12,7 +12,7 @@
     "watch_points": [
       "時碩泰國廠精鑄產線的設備進駐與客戶認證時程",
       "精剛 6 噸 VAR 的投產時間,以及鈦料交期是否拉長",
-      "GE Aerospace 新廠的產品範圍與供應商需求",
+      "GE Aerospace 軍用引擎新廠的供應商需求",
       "鎳價低迷時,鎳基合金報價是否跟著調整"
     ],
     "source": "claude"
@@ -124,9 +124,9 @@
         "客戶與供應鏈"
       ],
       "score": 4.8,
-      "summary": "GE Aerospace 將投資 3.5 億美元在俄亥俄州 Fayette 郡興建 44.2 萬平方英尺新廠,預計創造約 250 個工作;引擎產能擴充有利鑄件與零件拉貨。",
+      "summary": "GE Aerospace 將投資近 3.5 億美元在俄亥俄州 Washington Court House 興建軍用引擎新廠,面積約 44.2 萬平方英尺,負責零組件與總裝,目標 2030 年代初期投產;短期對鑄件拉貨影響有限。",
       "importance": 4,
-      "reason": "鑄件需求:GE 投資 3.5 億美元擴建引擎新廠",
+      "reason": "鑄件需求:GE 建軍用引擎新廠,2030 年代投產",
       "title_zh": "GE Aerospace 將投資 3.5 億美元在俄亥俄州 Fayette 郡設新廠",
       "snippet_zh": ""
     },
@@ -1708,5 +1708,746 @@
       "source": "Yahoo Finance",
       "change_pct": 3.95
     }
-  ]
+  ],
+  "papers": [
+    {
+      "id": "p-0f5e5166212d346f",
+      "title": "Formation of casting defects and methods for their prevention in the production of gas turbine engine blades from directionally solidified and single-crystal nickel-based superalloys",
+      "link": "https://doi.org/10.15407/mom2026.04.019",
+      "published": "2026-12-30T00:00:00+00:00",
+      "venue": "Metaloznavstvo ta obrobka metalìv",
+      "authors": [
+        "V.O. Noha",
+        "Yu. H. Kvasnytska",
+        "В.И. Вейс",
+        "K. H. Kvasnytska",
+        "V. O. Bozhko"
+      ],
+      "abstract": "Increasing the design service life and the turbine inlet gas temperature of next-generation gas turbine engines (GTEs) imposes stringent requirements on the structural stability and high-temperature strength of cast turbine blades. The use of directionally solidified and single-crystal castings makes it possible to significantly reduce thermal stresses and improve resistance to creep and thermal fatigue. However, the complex geometry of these components makes them highly sensitive to deviations from the prescribed technological parameters. This study presents analytical and experimental investigations of the main types of casting defects occurring during the production of complex-shaped GTE blades with directionally solidified and single-crystal structures from nickel-based superalloys, particularly the CM88 alloy. The mechanisms responsible for the formation of such defects as non-metallic inclusions and melt contamination, stray grains, interdendritic microporosity, interdendritic segregation, and distortion of the solidification front have been systematized and analyzed. Particular attention is paid to the influence of gaseous impurities (O, N) and metallic impurities of non-ferrous metals, introduced through charge materials and closed-loop production foundry returns, on the formation of low-melting-point compounds and the reduction of the alloy's long-term strength. The effectiveness of CM88 melt refining using ceramic filters of various thicknesses (20–40 mm), with pore diameters of 2–5 mm, was experimentally investigated in the UVNK-8P vacuum directional solidification furnace. It was established that at filter thicknesses of 20–30 mm, the melt flows freely through the filter, whereas at a thickness of 40 mm, premature channel blockage occurs. The use of filtration reduces the volume fraction of non-metallic inclusions by 25–30% (to 0.80–2.20 wt.%) and decreases their average maximum length from 92 μm to 28 μm. The results of quantitative metallographic analysis of microporosity in CM88 alloy castings from different heats, performed over an area of 1.25 mm2, are presented. Cases of microporosity exceeding the permissible limits were identified, reaching 0.60% in specimen No. 2. The influence of temperature and solidification rate parameters on the shape of the solidification front was demonstrated. It was shown that a concave solidification front leads to a reduction in long-term strength and causes specimen fracture along a crystallographic plane inclined at 45° to the axis, whereas a planar front minimizes segregation. A set of technological recommendations is proposed to eliminate casting defects and increase the yield of acceptable castings. These recommendations include melt filtration, optimization of the temperature gradient, and the application of vacuum homogenization combined with hot isostatic pressing (HIP). Keywords: directional solidification, gas turbine engine blades, nickel-based superalloys, casting defects, microporosity.",
+      "doi": "10.15407/mom2026.04.019",
+      "source": "OpenAlex",
+      "topics": [
+        "定向凝固與單晶",
+        "熔煉與澆鑄",
+        "高溫合金",
+        "缺陷與品質檢測",
+        "熱處理與熱均壓"
+      ],
+      "summary": "整理 CM88 合金定向與單晶葉片的主要鑄造缺陷(夾雜、雜晶、顯微縮孔、偏析),並分析爐料與返回料帶入的雜質影響;也評估 20–40 mm 陶瓷濾片的熔液淨化效果。",
+      "importance": 5,
+      "title_zh": "定向凝固與單晶鎳基高溫合金燃氣渦輪葉片的鑄造缺陷成因與預防方法",
+      "abstract_zh": "新一代燃氣渦輪引擎提高設計壽命與渦輪進氣溫度,對鑄造葉片的組織穩定性與高溫強度要求嚴格。定向凝固與單晶鑄件可大幅降低熱應力並提高抗潛變與熱疲勞能力,但幾何複雜,對製程參數偏差很敏感。本研究以分析與實驗探討鎳基高溫合金(特別是 CM88)複雜葉片的主要鑄造缺陷,系統整理非金屬夾雜與熔液污染、雜晶、枝晶間顯微縮孔與偏析、凝固前沿變形的成因,並特別關注由爐料及廠內循環返回料帶入的氣體雜質(O、N)與金屬雜質,如何形成低熔點化合物並降低長期強度;另評估不同厚度(20–40 mm)陶瓷濾片對 CM88 熔液的淨化效果。",
+      "tier": "core"
+    },
+    {
+      "id": "p-bace528d6bc91ba5",
+      "title": "基于石膏型精密铸造的项目制实验教学设计",
+      "link": "https://cjournal.hep.com.cn/1672-4550/CN/1342089988556612513",
+      "published": "2026-12-27T00:00:00+00:00",
+      "venue": "实验科学与技术",
+      "authors": [
+        "王亚军",
+        "江书宇",
+        "陈泽军",
+        "辜诚",
+        "周燕",
+        "游国强",
+        "陈先华"
+      ],
+      "abstract": "针对传统实验教学中存在的突出问题，该文以培养学生的实践创新能力为实验设计理念，以制作创意奖杯为实验目标，综合运用计算机仿真和石膏型精密铸造技术，开设了基于计算机仿真技术的创意奖杯项目制实验课程，探索了材料成型及控制工程专业创新型实验教学新模式。学生自主设计浇注系统，并对创意奖杯铸造过程进行计算机仿真模拟，预测铸造缺陷，进行工艺优化，获得合理的浇注工艺方案。运用石膏型精密铸造技术，经过制蜡样、组蜡模、种蜡树、灌浆料、制石膏型、合金熔炼、真空吸铸等工序，最终制得创意奖杯。实验教学设计以创意奖杯的制作为目标，不失趣味性又包含石膏型精密铸造等专业技术，实现了理论与实验课程深度交叉融合，提升了学生的工程实践和动手能力，激发了学生的创新热情，为卓越的工程实践创新型人才培养奠定了坚实基础。",
+      "doi": "",
+      "source": "OpenAlex",
+      "topics": [
+        "模擬與數位製造",
+        "蠟模與脫蠟",
+        "熔煉與澆鑄",
+        "缺陷與品質檢測"
+      ],
+      "summary": "以創意獎盃為題的石膏型精密鑄造教學設計,學生用模擬軟體預測缺陷並最佳化澆注系統;重點在教學,製程新知有限。",
+      "importance": 2,
+      "title_zh": "基於石膏型精密鑄造的項目制實驗教學設計",
+      "abstract_zh": "針對傳統實驗教學中存在的突出問題，該文以培養學生的實踐創新能力為實驗設計理念，以製作創意獎盃為實驗目標，綜合運用計算機仿真和石膏型精密鑄造技術，開設了基於計算機仿真技術的創意獎盃項目制實驗課程，探索了材料成型及控制工程專業創新型實驗教學新模式。學生自主設計澆注系統，並對創意獎盃鑄造過程進行計算機仿真模擬，預測鑄造缺陷，進行工藝優化，獲得合理的澆注工藝方案。運用石膏型精密鑄造技術，經過制蠟樣、組蠟模、種蠟樹、灌漿料、制石膏型、合金熔鍊、真空吸鑄等工序，最終制得創意獎盃。實驗教學設計以創意獎盃的製作為目標，不失趣味性又包含石膏型精密鑄造等專業技術，實現了理論與實驗課程深度交叉融合，提升了學生的工程實踐和動手能力，激發了學生的創新熱情，為卓越的工程實踐創新型人才培養奠定了堅實基礎。",
+      "tier": "core"
+    },
+    {
+      "id": "p-53e346c1fbf07bcb",
+      "title": "Comparative Evaluation of Gating Configurations for Investment Casting of a Thin-Walled SUS 304 Stainless Steel Closed Impeller",
+      "link": "https://doi.org/10.4271/05-20-01-0002",
+      "published": "2026-12-22T00:00:00+00:00",
+      "venue": "SAE International Journal of Materials and Manufacturing",
+      "authors": [
+        "Minh Tri Ho",
+        "Thanh Tan Nguyen",
+        "Van-Thuc Nguyen",
+        "Hieu Giang Le"
+      ],
+      "abstract": "Impellers work under high mechanical stress, severe erosion or corrosion, cavitation, and extreme temperatures, which degrade their structural integrity and shorten service life. They demand exceptionally strict standards for manufacturing processes. Defects such as shrinkage porosity and gas porosity that form during the investment casting process could shorten the impeller’s life. Therefore, controlling the parameters of casting design, especially the gating system, is important to minimize these defects and ensure reliability. In this study, four gating configurations, namely top gate (TG), bottom horizontal gate (BHG), bottom vertical gate (BVG), and bottom side gate (BSG), are designed, simulated using ProCAST finite element software, and evaluated against multiple quality criteria such as melt velocity, turbulence kinetic energy, air entrainment, oxide inclusion, shrinkage, and casting yield. Shrinkage tendency is further characterized using the Niyama criterion. Simulation and experimental validation show that all four redesigned gating systems improve on the initial design. Under equal weighting of all criteria, BHG, which uses a tangential gate layout that directs metal flow along the cavity wall, is the preferred configuration: it reduces macroshrinkage from 0.246 cm3 to 0.000138 cm3, microshrinkage by 35% based on the Niyama criterion, and air entrainment by 54% relative to the initial design. However, the preferred configuration changes with industrial priority: TG when yield dominates, BSG when surface finish is critical, and BHG when internal soundness is critical. A sensitivity analysis under different pouring rates showed that the performance of BHG and BSG remained consistent, whereas BVG and TG were highly sensitive to the pouring rate. The results provide a reference for selecting gating systems for similar thin-walled stainless steel impeller castings.",
+      "doi": "10.4271/05-20-01-0002",
+      "source": "OpenAlex",
+      "topics": [
+        "模擬與數位製造",
+        "熔煉與澆鑄",
+        "缺陷與品質檢測"
+      ],
+      "summary": "以 ProCAST 比較薄壁 SUS 304 閉式葉輪的四種澆口,底部水平澆口最佳:巨觀縮孔由 0.246 降到 0.000138 cm³,顯微縮孔減少 35%,捲氣減少 54%。",
+      "importance": 5,
+      "title_zh": "SUS 304 薄壁閉式葉輪脫蠟鑄造的澆口配置比較",
+      "abstract_zh": "葉輪承受高機械應力、沖蝕腐蝕、空蝕與極端溫度,對製造要求嚴格;脫蠟鑄造產生的縮孔與氣孔會縮短壽命,因此澆注系統設計十分重要。本研究設計頂部、底部水平、底部垂直與底部側面四種澆口,以 ProCAST 模擬並依流速、紊流動能、捲氣、氧化夾雜、縮孔與良率評估,縮孔傾向另以 Niyama 準則判定。模擬與實驗顯示四種新設計都優於原設計。各準則等權重時,以沿型腔壁切向導流的底部水平澆口為首選:巨觀縮孔由 0.246 cm³ 降至 0.000138 cm³,依 Niyama 準則顯微縮孔減少 35%,捲氣減少 54%;但首選配置會隨產業優先考量而改變。",
+      "tier": "core"
+    },
+    {
+      "id": "p-4d46a7339cc9bc94",
+      "title": "ProCAST–GA Optimisation of Al6082 Investment Castingfor Grain Refinement under Different Cooling Conditions",
+      "link": "https://doi.org/10.7494/jcme.2026.10.4.137-151",
+      "published": "2026-12-22T00:00:00+00:00",
+      "venue": "Journal of Casting & Materials Engineering",
+      "authors": [
+        "Si Chen",
+        "Yan Wu",
+        "Junpeng Xiao",
+        "Yihang Yuan",
+        "Conghao Yang"
+      ],
+      "abstract": "To optimise the investment casting process for Al6082 alloy, this study optimised casting parameters by integrating ProCAST simulations and a genetic algorithm (GA). With the objective of minimising the mean grain radius, the optimal combinations of pouring temperature and mass flow rate were determined for air-cooling, oil-cooling, and water-cooling conditions. The GA-predicted grain radii were compared with additional ProCAST simulations, showing relative differences of 3.14–4.91%. Utilising these optimised parameters, simulations were conducted to analyse the shrinkage porosity volume fraction, stress distribution, and solidification microstructure of the castings under various cooling rates. The results indicated that water-cooling yielded the fastest solidification rate, the maximum number of grains, and the lowest volume of shrinkage porosity; however, it simultaneously induced the highest equivalent stress. These numerical results demonstrate the potential of the proposed approach, which can be used as a preliminary tool to screen pouring parameters and assess their effects on melt flow, stress distribution, and microstructure evolution before experimental casting trials.",
+      "doi": "10.7494/jcme.2026.10.4.137-151",
+      "source": "OpenAlex",
+      "topics": [
+        "模擬與數位製造",
+        "熔煉與澆鑄",
+        "缺陷與品質檢測"
+      ],
+      "summary": "結合 ProCAST 與基因演算法,找出氣冷、油冷、水冷下 Al6082 的最佳澆注溫度與流量;水冷晶粒最細、縮孔最少,但應力也最高。結果僅為數值模擬。",
+      "importance": 4,
+      "title_zh": "以 ProCAST 與基因演算法最佳化 Al6082 脫蠟鑄造,在不同冷卻條件下細化晶粒",
+      "abstract_zh": "為最佳化 Al6082 合金的脫蠟鑄造,本研究整合 ProCAST 模擬與基因演算法,以平均晶粒半徑最小為目標,求出氣冷、油冷與水冷條件下澆注溫度與質量流率的最佳組合。演算法預測的晶粒半徑與另行模擬的結果相差 3.14–4.91%。以最佳參數進一步分析不同冷卻速率下的縮孔體積分率、應力分布與凝固組織,結果顯示水冷凝固最快、晶粒最多、縮孔最少,但等效應力最高。此方法可在實際試鑄前初步篩選澆注參數,評估其對流動、應力與組織的影響。",
+      "tier": "core"
+    },
+    {
+      "id": "p-2526864aa1b6b8de",
+      "title": "A critical review on service degradation and rejuvenation heat treatment of nickel-based superalloy turbine blades",
+      "link": "https://doi.org/10.1080/00084433.2026.2773907",
+      "published": "2026-12-14T00:00:00+00:00",
+      "venue": "Canadian Metallurgical Quarterly",
+      "authors": [
+        "Farbod Roozban",
+        "Amir Pourlotfi",
+        "Seyed Hossein Razavi",
+        "Yazdan Shajari",
+        "Zahra-sadat Seyedroufi"
+      ],
+      "abstract": "This review critically synthesises service-induced microstructural degradation and subsequent rejuvenation heat treatments in polycrystalline, directionally solidified, and single-crystal nickel-based superalloy turbine blades to ensure structural reliability. Prolonged high-temperature exposure triggers synergistic degradation mechanisms, including γ′ precipitate coarsening, stress-assisted rafting, brittle TCP phase formation, intergranular carbide transformation, and dislocation accumulation, collectively compromising creep and fatigue resistance. Optimally tailored rejuvenation cycles integrating near-solvus solutionising, controlled cooling, and multi-step aging effectively reverse this damage, refining γ/γ′ morphology and restoring mechanical property envelopes. Refurbishment efficacy, however, remains strongly architecture-dependent: single-crystal components exhibit narrow processing windows, in which high stored deformation energy markedly increases the risk of catastrophic recrystallisation and stray-grain nucleation. Critical evaluation of the literature reveals a persistent over-reliance on qualitative microstructural characterisation and a lack of quantitative frameworks directly linking heat-treatment paths to remaining useful service life. Future research should prioritise alloy-specific process maps, extend machine-learning-based predictive models beyond IN738LC to advanced systems such as MAR-M247 and CM88Y, and establish ‘rejuvenation tolerance’ as an intrinsic design paradigm for cost-effective component life extension.",
+      "doi": "10.1080/00084433.2026.2773907",
+      "source": "OpenAlex",
+      "topics": [
+        "熱處理與熱均壓",
+        "定向凝固與單晶",
+        "高溫合金",
+        "缺陷與品質檢測"
+      ],
+      "summary": "回顧等軸、定向與單晶渦輪葉片的服役劣化與回春熱處理,指出近固溶處理搭配多段時效可恢復組織與性能,但單晶葉片的製程窗口很窄,容易再結晶。",
+      "importance": 3,
+      "title_zh": "鎳基高溫合金渦輪葉片服役劣化與回春熱處理評析",
+      "abstract_zh": "本回顧整理多晶、定向凝固與單晶鎳基高溫合金渦輪葉片在服役中的組織劣化,以及其後的回春熱處理。長時間高溫暴露會引發 γ′ 析出物粗化、應力導致的筏化、脆性 TCP 相生成、晶界碳化物轉變與差排累積,共同削弱潛變與疲勞抗力。結合近固溶溫度處理、控制冷卻與多段時效的回春流程,可有效逆轉損傷、細化 γ/γ′ 形貌並恢復機械性能。但成效與晶體結構密切相關:單晶件的製程窗口很窄,高儲存變形能會明顯提高再結晶與雜晶成核風險。文獻過度依賴定性組織觀察,缺乏把熱處理路徑連結到剩餘壽命的量化架構。未來應建立各合金的製程圖,並把機器學習預測模型由 IN738LC 延伸到 MAR-M247 與 CM88Y 等合金。",
+      "tier": "related"
+    },
+    {
+      "id": "p-1860a66cd65811f1",
+      "title": "Effect of Pouring and Mold Shell Temperatures on Porosity in Complex Investment Castings of Stainless Steel 304",
+      "link": "https://doi.org/10.14456/jrame.2026.35",
+      "published": "2026-12-13T00:00:00+00:00",
+      "venue": "Journal of Research and Applications in Mechanical Engineering",
+      "authors": [
+        "Thanh Tan Nguyen"
+      ],
+      "abstract": "Investment casting offers a powerful combination of precision, design freedom, material versatility, and potential cost savings, making it an ideal choice for demanding applications across various industries. However, this technology also faces significant challenges that affect part quality, primarily due to the formation of porosity and air entrainment. These defects originate from inadequate solidification control and turbulent flow behavior during the mold filling process. This study aimed to investigate the effect of pouring and firing temperatures on the appearance of porosity in stainless steel 304 complex casting parts, to minimize casting defects. The casting geometry is characterized by intricate features and thin cross-sections, making it highly sensitive to thermal and flow behaviors. Six pouring temperatures (1580 °C, 1600 °C, 1620 °C, 1640 °C, 1660 °C and 1680 °C) and six firing temperatures (950 °C, 1000 °C, 1020 °C, 1040 °C, 1060 °C and 1080 °C) were evaluated. ProCAST software was used to analyze porosity formation and air entrainment, revealing that a pouring temperature of 1640 °C and shell temperature of 1040 °C achieved a minimal porosity (0.01 cm³) while reducing the air entrainment (0.5 mg/cm³). Additionally, the study also clarified that the relationship between pouring/shell temperature and casting defects is non-linear, with “trade-off” effects always happening in casting. Experimental validation via X-ray and microscopy inspection confirmed the simulation trends. The study recommends minimizing defects in thin-walled investment casting parts through precise thermal control, enhancing product quality and manufacturing efficiency.",
+      "doi": "10.14456/jrame.2026.35",
+      "source": "OpenAlex",
+      "topics": [
+        "熔煉與澆鑄",
+        "缺陷與品質檢測",
+        "模擬與數位製造"
+      ],
+      "summary": "比較六種澆注溫度與六種殼模溫度對 304 複雜薄壁件的影響,以澆注 1640 °C、殼模 1040 °C 孔隙最低(0.01 cm³),並以 X 光與顯微檢查驗證。",
+      "importance": 5,
+      "title_zh": "澆注溫度與殼模溫度對 304 不鏽鋼複雜脫蠟鑄件孔隙的影響",
+      "abstract_zh": "脫蠟鑄造兼具精度、設計自由度與材料彈性,但常因凝固控制不足與充填紊流產生孔隙與捲氣。本研究探討澆注溫度與殼模焙燒溫度對 304 不鏽鋼複雜鑄件孔隙的影響;鑄件細節多、斷面薄,對熱與流動行為非常敏感。評估六種澆注溫度(1580–1680 °C)與六種焙燒溫度(950–1080 °C),ProCAST 分析顯示澆注溫度 1640 °C、殼模溫度 1040 °C 時孔隙最低(0.01 cm³),捲氣也降至 0.5 mg/cm³。溫度與缺陷的關係為非線性,各參數之間必須取捨。X 光與顯微檢查的實驗結果支持模擬結論。",
+      "tier": "core"
+    },
+    {
+      "id": "p-b558e0099cc2f5fd",
+      "title": "Systematic investigation of low angle grain boundary degradation and intermediate layer formation in nickel-based single crystal superalloy turbine blades",
+      "link": "https://doi.org/10.1016/j.jallcom.2026.193099",
+      "published": "2026-12-13T00:00:00+00:00",
+      "venue": "Journal of Alloys and Compounds",
+      "authors": [
+        "Keehyun Park",
+        "Paul A. Withey"
+      ],
+      "abstract": "Grain boundary defects formed during directional solidification of nickel-based single crystal superalloy turbine blades severely compromise high temperature structural integrity. Systematic characterisation of CMSX-10 (6 wt.% Re) and CMSX-4 (3 wt.% Re) across misorientation angles from 1.6° to 23.9° indicates that the microstructural modification of the boundary starts below the conventional industrial defect tolerance limits (approximately 7-8°). In CMSX-10, isolated Re-rich boundary particles were first detected at 3.2°, followed at 4.6° by a localised decoration of particles within γ′ phase, which may introduce structural and compositional heterogeneity. With increasing misorientation, the boundary region progressively evolves into a continuous layer composed of heavily elongated γ′ precipitates extending perpendicularly from the boundary line. In contrast, CMSX-4 showed isolated Re-rich particles of lower number density, with an incipient γ′ elongation appearing only at 11.0°. This comparison suggests that intermediate layer development depends on both the bulk Re content and the misorientation angle, although the two alloys also differ in other alloying elements. High resolution microstructural observations are consistent with boundary evolution by epitaxial extension of γ′ from the parent matrix to encapsulate the pre-existing Re-rich particles. The proposed mechanism, in which the Re-rich particles act as solute sinks and deplete the adjacent matrix, is inferred from the microstructure and was not measured directly. These observations suggest that tolerance criteria for low angle boundaries may need to consider chemistry as well as misorientation.",
+      "doi": "10.1016/j.jallcom.2026.193099",
+      "source": "OpenAlex",
+      "topics": [
+        "定向凝固與單晶",
+        "高溫合金",
+        "缺陷與品質檢測"
+      ],
+      "summary": "比較 CMSX-10 與 CMSX-4 在 1.6° 至 23.9° 錯向角的晶界,發現高 Re 的 CMSX-10 在 3.2° 就出現富 Re 顆粒,低於一般約 7–8° 的缺陷容許值,可供單晶葉片驗收標準參考。",
+      "importance": 4,
+      "title_zh": "鎳基單晶高溫合金渦輪葉片低角度晶界劣化與中間層形成的系統研究",
+      "abstract_zh": "鎳基單晶高溫合金渦輪葉片在定向凝固時形成的晶界缺陷,會嚴重損害高溫結構完整性。本研究在 1.6° 至 23.9° 錯向角範圍內,系統觀察 CMSX-10(6 wt.% Re)與 CMSX-4(3 wt.% Re),發現晶界組織在低於業界慣用容許值(約 7–8°)時就開始改變。CMSX-10 在 3.2° 先出現孤立的富 Re 顆粒,4.6° 時 γ′ 相內出現局部顆粒分布;錯向角再增加,晶界區逐漸發展成由細長 γ′ 析出物組成的連續層。CMSX-4 的富 Re 顆粒密度較低,到 11.0° 才開始出現 γ′ 拉長。結果顯示中間層的形成同時取決於整體 Re 含量與錯向角,但兩種合金的其他元素也不同。富 Re 顆粒作為溶質匯集點並使周圍基地貧化的機制,是由觀察推論而得。",
+      "tier": "core"
+    },
+    {
+      "id": "p-5be0a3c36f3902e1",
+      "title": "Exploring and benchmarking wax & ceramic properties for producing investment castings",
+      "link": "https://doi.org/10.1080/13640461.2026.2775228",
+      "published": "2026-12-12T00:00:00+00:00",
+      "venue": "International Journal of Cast Metals Research",
+      "authors": [
+        "Abhishek Suchak",
+        "Sanket Pandya",
+        "Nikunj Maheta",
+        "Amit V. Sata",
+        "Abhilash Edacherian"
+      ],
+      "abstract": "Investment casting is a relatively complex process as it mainly relies on various sub-processes including wax pattern making, ceramic shell making, dewaxing, preheating, melting as well as pouring. These sub-processes are primarily driven by various process parameters, and quality of raw material that are used in executing each sub-process. Investment casting process mainly deals with raw material related to wax, ceramic as well as metal/alloys. Quality of raw material plays a very critical role in the final quality of investment castings that are used in various industrial sectors. It was observed that most investment casting foundries usually conduct quality checks on raw material related to metal/alloy especially foundries located in India. It is equally important to conduct various quality checks on wax as well as ceramic that are used in making patterns as well as mould. This paper aims to establish benchmarking values related to various quality parameters such as softening point, and penetration for wax as well as value of permeability, and breaking strength for ceramic shell that can be set at shop floor to avoid unnecessary rejection during pattern making as well as ceramic mould making. The standard testing procedures set by the Investment Casting Institute (ICI) – U.S.A. were followed for determining the softening point and penetration of wax, as well as for measuring permeability and breaking strength of the ceramic shell. The recent patent on investment casting shell composition was also studied to determine benchmark values for ceramic shell properties. The results from each testing method were compiled for various types of specimens obtained from investment casting industries, known for manufacturing high valued investment casting. In this work, benchmarking values of these quality parameters have been derived that will help investment casting foundries to set at shop floor to avoid overall rejections occurring at pattern making as well as mould making. These values will surely help foundrymen to set a benchmark of quality for high valued investment casting.",
+      "doi": "10.1080/13640461.2026.2775228",
+      "source": "OpenAlex",
+      "topics": [
+        "蠟模與脫蠟",
+        "陶瓷殼模",
+        "熔煉與澆鑄"
+      ],
+      "summary": "依美國精密鑄造協會(ICI)標準程序,量測蠟的軟化點與針入度、殼模的透氣性與破斷強度,建立現場進料管制的基準值,減少蠟模與殼模報廢。",
+      "importance": 5,
+      "title_zh": "脫蠟鑄造用蠟與陶瓷性質的探討與基準值建立",
+      "abstract_zh": "脫蠟鑄造仰賴蠟模製作、陶瓷殼模製作、脫蠟、預熱、熔煉與澆注等多個子製程,各製程受參數與原料品質影響,原料品質對最終鑄件品質至關重要。多數精鑄廠(特別是印度)只對金屬與合金做進料檢驗,但蠟與陶瓷同樣需要檢驗。本文旨在建立蠟的軟化點與針入度,以及陶瓷殼模透氣性與破斷強度的基準值,供現場設定使用,避免蠟模與殼模製作時不必要的報廢。測試依美國精密鑄造協會(ICI)的標準程序進行。",
+      "tier": "core"
+    },
+    {
+      "id": "p-db115bcb742080a8",
+      "title": "Additive manufacturing-assisted investment casting of 316L stainless steel diamond triply periodic minimal surface cold plates for electronic device cooling",
+      "link": "https://doi.org/10.1016/j.applthermaleng.2026.134187",
+      "published": "2026-12-10T00:00:00+00:00",
+      "venue": "Applied Thermal Engineering",
+      "authors": [
+        "Zero Hung",
+        "Yuhao Pan",
+        "Sukhoiri Khoiruddin",
+        "Chih-Fu Cheng",
+        "Jui-Yu Hsu",
+        "Cheng-Fu Huang",
+        "Sheng‐Chan Lee",
+        "Yiin‐Kuen Fuh"
+      ],
+      "abstract": "",
+      "doi": "10.1016/j.applthermaleng.2026.134187",
+      "source": "OpenAlex",
+      "topics": [
+        "3D 列印與快速鑄造"
+      ],
+      "summary": "以 3D 列印模型輔助脫蠟鑄造,製作 316L 不鏽鋼鑽石型 TPMS 結構冷板,對準電子散熱與液冷應用;摘要未提供細節。",
+      "importance": 4,
+      "title_zh": "以積層製造輔助脫蠟鑄造 316L 不鏽鋼鑽石型 TPMS 冷板,用於電子散熱",
+      "abstract_zh": "",
+      "tier": "core"
+    },
+    {
+      "id": "p-8d556bea3701a316",
+      "title": "Effect of hot isostatic pressing pressure on pore closure, microstructural evolution, and mechanical properties of cast K4169 superalloy",
+      "link": "https://doi.org/10.1016/j.mtcomm.2026.116893",
+      "published": "2026-12-10T00:00:00+00:00",
+      "venue": "Materials Today Communications",
+      "authors": [
+        "Chaorong Tian",
+        "Yuhong Hu",
+        "Wei Li",
+        "Ming Yang",
+        "Yilong Liang",
+        "Xing Ran"
+      ],
+      "abstract": "To clarify how hot isostatic pressing (HIP) pressure affects pore closure, microstructural evolution and mechanical performance of as-cast K4169 superalloy, HIP experiments were carried out at 110, 140 and 170 MPa with fixed temperature and holding duration (1140 °C, 3 h). Characterizations including industrial CT, SEM, TEM and EBSD were conducted, alongside tensile tests at room temperature and 650 °C. The as-cast alloy shows severe dendritic segregation, where Laves phases and island segregations concentrate at interdendritic zones. HIP treatment can effectively reduce internal pores and alleviate microstructural segregation in the material. The average grain size drops from the as-cast 1024.78 μm to 924.43, 393.76 and 299.71 μm after HIP. The γ″ strengthening precipitates are also refined after HIP. At room temperature, the 110 MPa sample reaches the maximum ultimate tensile strength (UTS, 803.6 ± 3.6 MPa), while the 140 MPa one obtains the highest elongation (43.5 ± 4.3%). At 650 °C, the 140 MPa specimen has the peak UTS (543.8 ± 40.0 MPa), and the 110 MPa counterpart owns the best ductility (18.34 ± 0.6%). In summary, higher HIP pressure cannot steadily boost pore closure. Instead, elevated HIP pressure facilitates grain refinement, and grain size reduction enables synchronous improvement in both strength and ductility.",
+      "doi": "10.1016/j.mtcomm.2026.116893",
+      "source": "OpenAlex",
+      "topics": [
+        "熱處理與熱均壓",
+        "定向凝固與單晶",
+        "高溫合金"
+      ],
+      "summary": "K4169 在 1140 °C、3 小時下比較 110、140、170 MPa 熱均壓:提高壓力不會持續改善孔隙閉合,但能細化晶粒(平均由 1024.78 降到 299.71 μm)。",
+      "importance": 5,
+      "title_zh": "熱均壓壓力對鑄造 K4169 高溫合金孔隙閉合、組織演變與機械性能的影響",
+      "abstract_zh": "為釐清熱均壓壓力對鑄態 K4169 高溫合金孔隙閉合、組織演變與機械性能的影響,在固定 1140 °C、3 小時下,以 110、140 與 170 MPa 進行試驗,並以工業 CT、SEM、TEM、EBSD 及室溫與 650 °C 拉伸試驗分析。鑄態合金枝晶偏析嚴重,Laves 相集中於枝晶間。熱均壓可有效減少內部孔隙並減輕偏析,平均晶粒由鑄態 1024.78 μm 依序降至 924.43、393.76 與 299.71 μm,γ″ 強化相也更細。室溫下 110 MPa 試片抗拉強度最高(803.6 ± 3.6 MPa),140 MPa 伸長率最高(43.5 ± 4.3%);650 °C 下 140 MPa 抗拉強度最高(543.8 ± 40.0 MPa),110 MPa 延性最佳(18.34 ± 0.6%)。提高壓力無法持續改善孔隙閉合,但有助晶粒細化,同時提升強度與延性。",
+      "tier": "core"
+    },
+    {
+      "id": "p-b48d57e8fe69746e",
+      "title": "Control of the porosity of compacts obtained by constrained compression of waxy material powders in a centrifugal force field",
+      "link": "https://doi.org/10.17073/0368-0797-2026-6-576-584",
+      "published": "2026-12-07T00:00:00+00:00",
+      "venue": "Izvestiya Ferrous Metallurgy",
+      "authors": [
+        "Нина Анатольевна Богданова",
+        "Сергей Геннадьевич Жилин",
+        "V. V. Predein"
+      ],
+      "abstract": "Investment casting is widely used to produce thin-walled, complex-geometry castings for critical applications from a wide range of metals and alloys. Producing patterns with a porosity of 0 – 10 % via the compression of wax-based powders offers a comprehensive solution to the thermophysical defects that often arise during investment casting operations. The advantages of this method include the elimination of surface defects on the patterns, increased durability of the ceramic shell mold, and improved environmental performance. A drawback is the elastic recovery (springback) of the compacted material, which can reach 1.5 % of the compact’s dimensions. When producing compacts via direct uniaxial constrained compression, elastic recovery is minimized by maintaining the load after the compaction phase is complete. For patterns shaped as bodies of revolution, it is more effective to perform compaction within a centrifugal force field. This study addresses the practical challenge of controlling centrifugal molding parameters to achieve a uniform porosity distribution within the target range (0 – 10 %) throughout the compact. Results from numerical and experimental modeling of the centrifugal compaction process are presented. Curves illustrating the relationship between average compact density and mold rotation speed, as well as the decay of angular velocity over time following compaction, are provided, along with the resulting porosity range. Ultimately, the patterns in the form of bodies of revolution were successfully produced with the required dimensions, geometry, and porosity levels.",
+      "doi": "10.17073/0368-0797-2026-6-576-584",
+      "source": "OpenAlex",
+      "topics": [
+        "蠟模與脫蠟",
+        "陶瓷殼模",
+        "缺陷與品質檢測",
+        "模擬與數位製造"
+      ],
+      "summary": "以離心壓實蠟基粉末製作孔隙率 0–10% 的蠟型,可減少表面缺陷並提高殼模耐用度;研究提供轉速與壓坯密度的關係曲線。",
+      "importance": 3,
+      "title_zh": "以離心力場限制壓縮蠟質粉末,控制壓坯孔隙率",
+      "abstract_zh": "脫蠟鑄造廣泛用於薄壁、複雜的重要鑄件。以壓實蠟基粉末製作孔隙率 0–10% 的模型,可整體解決脫蠟鑄造常見的熱物理缺陷,優點包括消除模型表面缺陷、提高陶瓷殼模耐用度與改善環境表現;缺點是壓實後會彈性回復,最大可達壓坯尺寸的 1.5%。直接單軸壓實可用保壓減少回彈,迴轉體模型則以離心力場壓實較有效。本研究探討如何控制離心成形參數,使孔隙率在 0–10% 目標範圍內均勻分布,並以數值與實驗模擬提出壓坯平均密度與模具轉速、壓實後角速度衰減的關係曲線及對應的孔隙率範圍。",
+      "tier": "core"
+    },
+    {
+      "id": "p-8ad6ae5e0f583e40",
+      "title": "Binder jetting-enabled integrated alumina ceramic molds for high-precision investment casting of hollow columnar Ni-based superalloy turbine blades",
+      "link": "https://doi.org/10.1016/j.jmatprotec.2026.119617",
+      "published": "2026-12-06T00:00:00+00:00",
+      "venue": "Journal of Materials Processing Technology",
+      "authors": [
+        "Ruilong Peng",
+        "Yazhou Li",
+        "Qiang Yang",
+        "Hengyang Wang",
+        "Dichen Li",
+        "Jian Zhang",
+        "Fu Wang"
+      ],
+      "abstract": "",
+      "doi": "10.1016/j.jmatprotec.2026.119617",
+      "source": "OpenAlex",
+      "topics": [
+        "陶瓷型芯",
+        "高溫合金",
+        "3D 列印與快速鑄造"
+      ],
+      "summary": "以黏結劑噴射 3D 列印製作型芯與殼模一體的氧化鋁陶瓷型,用於空心柱晶鎳基渦輪葉片,可望省去蠟模與組芯步驟;摘要未提供細節。",
+      "importance": 5,
+      "title_zh": "黏結劑噴射一體成形氧化鋁陶瓷型,精密鑄造空心柱晶鎳基高溫合金渦輪葉片",
+      "abstract_zh": "",
+      "tier": "core"
+    },
+    {
+      "id": "p-cfb267df343a714a",
+      "title": "Additive manufacturing-assisted investment casting of aluminum alloy lattice structures: defect characterization and mechanical performance",
+      "link": "https://doi.org/10.1108/rpj-05-2026-0291",
+      "published": "2026-12-04T00:00:00+00:00",
+      "venue": "Rapid Prototyping Journal",
+      "authors": [
+        "Νικόλαος Βουνελάκης",
+        "Seren Azad",
+        "Florencia Malamud",
+        "Efthymios Polatidis"
+      ],
+      "abstract": "Purpose This study investigates the feasibility of producing load-bearing aluminum lattice structures through additive manufacturing (AM)-assisted investment casting and examines how manufacturing-induced defects and geometric deviations influence their mechanical performance. This work aims to establish the relationship between casting-related imperfections, dimensional accuracy and the compressive response of metallic lattice structures fabricated using fused filament fabrication (FFF) polymer patterns and vacuum-assisted investment casting. Design/methodology/approach Aluminum alloy lattice structures based on a fluorite unit cell were fabricated using FFF polymer printing and vacuum-assisted investment casting. X-ray micro computed tomography (X-ray µCT) was used to characterize internal porosity, dimensional deviations and surface artifacts. Mechanical behavior was evaluated through uniaxial compression testing combined with digital image correlation. Finite element (FE) simulations were performed and compared with experimental results, including models corrected for experimentally measured geometric shrinkage. Findings The cast lattice structures successfully reproduced the overall geometry but exhibited significant manufacturing-induced defects, including porosity, geometric shrinkage and surface artifacts inherited from the FFF process and polymer burnout. Strain localization during compression occurred primarily at nodal intersections and inclined struts, consistent with FE predictions. Incorporating the experimentally measured shrinkage into the FE model improved the agreement between simulations and experiments by approximately 25%–30% at higher displacement levels, demonstrating the importance of accounting for dimensional deviations in predictive mechanical modeling. Originality/value This work demonstrates a cost-effective route for manufacturing metallic lattice structures through AM-assisted investment casting while providing a combined experimental and numerical assessment of defect formation and mechanical behavior. Unlike previous studies primarily focused on fabrication feasibility and dimensional accuracy, the present work directly correlates X-ray µCT defect characterization with compressive mechanical performance and FE modeling. The findings highlight the critical role of manufacturing-induced imperfections in determining the structural response of cast lattice architectures intended for lightweight load-bearing applications.",
+      "doi": "10.1108/rpj-05-2026-0291",
+      "source": "OpenAlex",
+      "topics": [
+        "3D 列印與快速鑄造",
+        "蠟模與脫蠟",
+        "鈦與輕合金",
+        "缺陷與品質檢測",
+        "模擬與數位製造"
+      ],
+      "summary": "以 FFF 列印高分子模型搭配真空輔助脫蠟鑄造製作鋁合金晶格,整體幾何可重現,但仍有孔隙、尺寸收縮,以及由列印與燒除留下的表面瑕疵。",
+      "importance": 4,
+      "title_zh": "積層製造輔助脫蠟鑄造鋁合金晶格結構:缺陷特性與機械性能",
+      "abstract_zh": "本研究評估以積層製造輔助脫蠟鑄造生產承載用鋁合金晶格結構的可行性,並探討製造缺陷與幾何偏差對機械性能的影響。採螢石型單元晶格,以 FFF 高分子列印模型搭配真空輔助脫蠟鑄造製作;以 X 光顯微斷層掃描分析內部孔隙、尺寸偏差與表面瑕疵,並以單軸壓縮試驗搭配數位影像相關法評估機械行為,再與有限元素模擬(含依實測收縮修正的模型)比較。鑄造晶格成功重現整體幾何,但有明顯的製造缺陷,包括孔隙、幾何收縮,以及來自 FFF 製程與高分子燒除的表面瑕疵。壓縮時應變主要集中在節點與斜向支柱。",
+      "tier": "core"
+    },
+    {
+      "id": "p-592dc67f1315962b",
+      "title": "Core shift limitation in wax pattern die of hollow turbine blade via fixturing layout optimization",
+      "link": "https://doi.org/10.1007/s00170-026-18495-7",
+      "published": "2026-12-03T00:00:00+00:00",
+      "venue": "The International Journal of Advanced Manufacturing Technology",
+      "authors": [
+        "Kang Cui",
+        "Zhengjie Qian",
+        "Lin Jing",
+        "Xiao Gao",
+        "Zichun Wang"
+      ],
+      "abstract": "Core displacement during wax injection significantly undermines the dimensional accuracy of wall thickness in investment-cast turbine blades, presenting an ongoing challenge in high-precision blade manufacturing. To solve this problem, this study proposes an integrated optimization strategy for the fixture layout within the wax pattern die, aiming to enhancing the positional accuracy of the ceramic core in cast patterns. First, three distinct fixture layout models in wax pattern die are developed to mitigate positional errors of ceramic core arising from geometric inaccuracies in locators, locating instability, and insufficient fixture immobility. Subsequently, an analytical model is established to estimate the contact pressures exerted by fixture elements on the core during wax injection. Then, by coupling these models into a dual-objective optimization framework, a comprehensive fixture layout optimization method capable of simultaneously resolving multiple core-securing challenges is formulated. Wax injection simulations, supported by experimental evaluations, demonstrate that the optimized layout not only minimizes core displacement and restrains the wall thickness deviation of the wax pattern to -0.098 mm, but also prevents core cracking induced by excessive fixture compression during wax injection. The proposed framework provides a unified approach to fixture optimization under coupled fluid–structure interaction conditions and offers a generalizable methodology for improving fixture reliability in precision casting processes.",
+      "doi": "10.1007/s00170-026-18495-7",
+      "source": "OpenAlex",
+      "topics": [
+        "蠟模與脫蠟",
+        "陶瓷型芯",
+        "熔煉與澆鑄",
+        "模擬與數位製造"
+      ],
+      "summary": "最佳化射蠟模具內的型芯定位配置,把空心葉片蠟型壁厚偏差控制在 -0.098 mm,並避免射蠟時夾持力過大造成型芯破裂。",
+      "importance": 5,
+      "title_zh": "以夾具配置最佳化限制空心渦輪葉片蠟模中的型芯偏移",
+      "abstract_zh": "射蠟時型芯位移會明顯降低脫蠟鑄造渦輪葉片的壁厚精度,是高精度葉片製造的持續難題。本研究提出蠟模模具內夾具配置的整合最佳化策略,以提高陶瓷型芯在鑄模中的定位精度。先建立三種夾具配置模型,減少定位件幾何誤差、定位不穩與夾持不足造成的誤差;再建立解析模型,估算射蠟時夾具對型芯的接觸壓力;最後整合為雙目標最佳化架構。射蠟模擬與實驗顯示,最佳配置可減少型芯位移、把蠟型壁厚偏差控制在 -0.098 mm,並防止夾具壓迫過大造成型芯破裂。",
+      "tier": "core"
+    },
+    {
+      "id": "p-f4bd136c62b52335",
+      "title": "UTILIZATION OF INVESTMENT CASTING WASTE SANDS AS A PARTIAL ZIRCONIA SUBSTITUTE IN OPAQUE CERAMIC GLAZES",
+      "link": "https://doi.org/10.36306/konjes.1825646",
+      "published": "2026-12-03T00:00:00+00:00",
+      "venue": "Konya Journal of Engineering Sciences",
+      "authors": [
+        "Tuba Bahtlı",
+        "Yusuf Erdem"
+      ],
+      "abstract": "This study investigates the feasibility of recycling investment casting waste sands (ICWS) as a partial substitute for zirconia in opaque glaze formulations for wall and porcelain ceramic tiles. Three types of ICWS (coded A, B, and C) were characterized and incorporated at 5 wt% into glaze formulations. For porcelain tiles, bulk density increased from 2.36 g/cm³ to 2.38 g/cm³, whereas water absorption decreased from 0.03% to 0.01%. In wall-tile bodies, the A-type ICWS formulation exhibited the most pronounced densification and reduced open porosity compared with the reference sample. L* values remained stable across all formulations, whereas brightness varied depending on tile type and ICWS characteristics. XRD analysis confirmed the presence of anorthite, quartz, and zircon as the main crystalline phases, and SEM observations revealed comparable microstructural distributions between reference and ICWS-modified glazes. Surface abrasion resistance (Class 3 at 1500 cycles), linear thermal expansion (~6.3 × 10⁻⁶ °C⁻¹), and thermal shock resistance remained unaffected by ICWS incorporation. The findings demonstrate that ICWS can partially replace zircon without compromising optical or mechanical performance, thereby supporting sustainable and resource-efficient ceramic production.",
+      "doi": "10.36306/konjes.1825646",
+      "source": "OpenAlex",
+      "topics": [
+        "回收與再利用",
+        "陶瓷殼模",
+        "缺陷與品質檢測"
+      ],
+      "summary": "脫蠟鑄造廢砂以 5 wt% 加入瓷磚釉料,可部分取代鋯英石而不影響耐磨與熱膨脹,為精鑄廠的廢殼砂提供去化途徑。",
+      "importance": 3,
+      "title_zh": "以脫蠟鑄造廢砂部分取代不透明陶瓷釉料中的鋯質原料",
+      "abstract_zh": "本研究評估把脫蠟鑄造廢砂作為壁磚與瓷質磚不透明釉料中鋯質原料的部分替代品。三種廢砂(A、B、C)以 5 wt% 加入釉料。瓷質磚的體密度由 2.36 提高到 2.38 g/cm³,吸水率由 0.03% 降到 0.01%;壁磚以 A 型廢砂的緻密化最明顯,開放孔隙低於對照組。所有配方的 L* 值穩定,亮度則隨磚種與廢砂特性變化。XRD 顯示主要結晶相為鈣長石、石英與鋯英石;耐磨性(1500 轉、3 級)、熱膨脹係數(約 6.3 × 10⁻⁶ °C⁻¹)與抗熱震性不受影響。結果顯示廢砂可部分取代鋯英石,且不損及光學與機械性能。",
+      "tier": "core"
+    },
+    {
+      "id": "p-f513bc727d34b69a",
+      "title": "A point cloud feature-guided approach for rapid defect detection in blade wax patterns",
+      "link": "https://doi.org/10.1063/5.0343477",
+      "published": "2026-12-01T00:00:00+00:00",
+      "venue": "Review of Scientific Instruments",
+      "authors": [
+        "Maoyue Li",
+        "Zelong Liu",
+        "Siqi Huang",
+        "Jiapeng Li",
+        "Yuan Xue"
+      ],
+      "abstract": "Accurate inspection of blade wax-pattern defects is essential for ensuring the quality of aero-engine investment casting. However, efficient defect detection remains challenging because of the large scale of point-cloud data and the complex geometric variations of blade surfaces. This paper proposes a coarse-to-fine three-dimensional point-cloud inspection framework for blade wax-pattern defect detection. An entropy gradient field analysis method is developed to extract candidate defect regions by integrating multi-scale curvature and point-density information, while an enhanced Multi-Information K-means (MIK-means) algorithm is introduced for accurate defect segmentation using entropy-density-guided initialization and improved geometric feature representation. Furthermore, a relative center distance metric is proposed to distinguish flash and flow mark defects. Experiments on nine blade wax-pattern specimens covering flash, flow mark, and mixed defect scenarios demonstrate that the proposed method achieves a mean point-level precision of 93.8% ± 1.2% and a mean recall of 92.2% ± 1.4%. Compared with Density-Based Spatial Clustering of Applications with Noise (DBSCAN) and Region Growing (RG), the proposed method achieves a processing-speed improvement of at least 2.5 times over the evaluated point-cloud size range. In addition, the relative errors of defect area and depth measurements remain below 4%. These results demonstrate the effectiveness of the proposed method for accurate and efficient blade wax-pattern inspection and its capability to provide quantitative geometric information for subsequent repair planning.",
+      "doi": "10.1063/5.0343477",
+      "source": "OpenAlex",
+      "topics": [
+        "缺陷與品質檢測",
+        "蠟模與脫蠟"
+      ],
+      "summary": "以 3D 點雲自動檢測葉片蠟型的毛邊與流痕,平均精確率 93.8%、召回率 92.2%,速度至少比 DBSCAN 等方法快 2.5 倍,面積與深度誤差低於 4%。",
+      "importance": 5,
+      "title_zh": "以點雲特徵引導的葉片蠟型缺陷快速檢測方法",
+      "abstract_zh": "準確檢測葉片蠟型缺陷是確保航空引擎脫蠟鑄造品質的關鍵,但點雲資料龐大、葉片曲面複雜,有效檢測並不容易。本文提出由粗到細的 3D 點雲檢測架構:先以熵梯度場結合多尺度曲率與點密度找出候選缺陷區,再以改良的 K-means(MIK-means)精確分割,並用相對中心距離區分毛邊與流痕。九件含毛邊、流痕與混合缺陷的蠟型實驗顯示,平均點級精確率 93.8% ± 1.2%,平均召回率 92.2% ± 1.4%;處理速度至少是 DBSCAN 與區域成長法的 2.5 倍,缺陷面積與深度量測的相對誤差低於 4%。",
+      "tier": "core"
+    },
+    {
+      "id": "p-1c32c6d852fe0232",
+      "title": "Development and research of a resource-saving technology for the production of thin-walled steel castings by casting in cold-hardening molds using a composite binder composition",
+      "link": "https://doi.org/10.36547/ams.32.4.2327",
+      "published": "2026-12-01T00:00:00+00:00",
+      "venue": "Acta Metallurgica Slovaca",
+      "authors": [
+        "Vitaly KULIKOV",
+        "Svetlana Sergeevna Kvon",
+        "Aristotel Isagulov",
+        "Arailym Alina"
+      ],
+      "abstract": "Currently, consumers of components are placing increasingly stringent demands on cast products: geometric dimensional accuracy, the absence of casting defects, and structural homogeneity. A number of components have structural components less than 5 mm thick, meaning that such castings can be classified as thin-walled. Their production is complicated by sand-clay mold casting, which can result in cavities, blockages, welds, etc. The use of investment casting, for example, generally ensures the production of castings with high geometric accuracy, but significantly increases the cost of casting, complicates the process, and reduces productivity. The use of cold-hardening mixture (CHM) to produce thin-walled castings improves casting quality while maintaining the relative simplicity of the process [1, 2]. However, a dis-advantage of CHM is the relatively high cost of the binder (resin). Therefore, reducing the resin content in such a mixture, for example, by partially replacing it with clay and while maintaining all the advantages of casting in a cold-melt mixture, is a pressing production and scientific task. It has been established that increasing the clay content in the composition of the cold-mix mortar from 2 to 5% increases the strength of the forms, while a further increase in its content to more than 7–8% does not lead to a sig-nificant increase in strength and is accompanied by a decrease in gas permeability. It has been established that increasing the clay content in the composition of the cold-mix mortar from 2 to 5% increases the strength of the forms, while a further increase in its content to more than 7–8% does not lead to a significant increase in strength and is ac-companied by a decrease in gas permeability. The lowest crumbling was obtained for samples with a clay content of 3.5 and 5.0% from the Karasor deposit, which confirms the feasibility of its use in the composition of the CHM’s for producing thin-walled castings.",
+      "doi": "10.36547/ams.32.4.2327",
+      "source": "OpenAlex",
+      "topics": [
+        "熔煉與澆鑄",
+        "缺陷與品質檢測"
+      ],
+      "summary": "以黏土部分取代樹脂的冷硬砂模製作薄壁鋼件,黏土由 2% 增至 5% 可提高模強度,超過 7–8% 則透氣性下降;屬於脫蠟鑄造的低成本替代工法。",
+      "importance": 2,
+      "title_zh": "以複合黏結劑冷硬砂模生產薄壁鋼鑄件的省資源技術",
+      "abstract_zh": "客戶對鑄件的尺寸精度、無缺陷與組織均勻要求日益提高,許多零件有小於 5 mm 的薄壁。以黏土砂模鑄造容易出現孔洞、堵塞與冷隔;脫蠟鑄造雖能達到高幾何精度,但成本高、製程複雜且生產率低。使用冷硬砂可在維持製程簡單的同時改善薄壁鑄件品質,缺點是樹脂黏結劑昂貴,因此以黏土部分取代樹脂是重要課題。研究確認黏土含量由 2% 增至 5% 可提高模強度;超過 7–8% 後強度不再明顯增加,透氣性則下降。",
+      "tier": "core"
+    },
+    {
+      "id": "p-6445e174b576fdad",
+      "title": "Full-field infrared thermography of drying in multilayer SiC ceramic shell moulds for investment casting",
+      "link": "https://doi.org/10.1016/j.matdes.2026.117870",
+      "published": "2026-12-01T00:00:00+00:00",
+      "venue": "Materials & Design",
+      "authors": [
+        "Marcin Małek",
+        "Paweł Wiśniewski"
+      ],
+      "abstract": "Drying controls the production rate and defect sensitivity of multilayer ceramic shell moulds for investment casting. This study links shell build, wall structure and drying response of Ludox AM-bonded SiC shells to provisional design rules for drying schedules. Full-field infrared thermography, gravimetry, photogrammetry and a surface energy balance were combined at 22 °C and 35% relative humidity in still air. Gravimetric endpoints were 1.66 and 4.75 h for coats 1 and 2; thermographic endpoints were 2.00 and 5.00 h. Peak thermal deficits reached 70–73% (coat 2) and 52–56% (coat 3) of the fully wetted-surface deficit of 6.16 °C. A vertical temperature range of 2.52 °C, found in one of two shells, corresponds to a local flux difference of 31.8 g m −2 h −1 . The thickness–time index between coats 1 and 2 (0.72–0.83) is confounded by the change of slurry and stucco; the liquid-supply ratio fell from 0.70 to 0.73 to 0.52–0.56 between coats 2 and 3, which used the same slurry. A climate-sensitivity map gives model-based release times for other still-air climates, and the third-coat recovery relation gives an extrapolated threshold-crossing time of 12.3 h. At the thermographic endpoint, residual moisture was 0.85% and green strength 94% of that after further drying.",
+      "doi": "10.1016/j.matdes.2026.117870",
+      "source": "OpenAlex",
+      "topics": [
+        "陶瓷殼模",
+        "缺陷與品質檢測"
+      ],
+      "summary": "以紅外線熱像與重量法量測 SiC 殼模各層乾燥終點:22 °C、相對濕度 35% 的靜止空氣中,第 1、2 層熱像終點約 2 與 5 小時,可用來訂定乾燥排程。",
+      "importance": 5,
+      "title_zh": "以全場紅外線熱像監測脫蠟鑄造用多層 SiC 陶瓷殼模的乾燥",
+      "abstract_zh": "乾燥決定脫蠟鑄造多層陶瓷殼模的生產速率與缺陷敏感度。本研究把 Ludox AM 黏結 SiC 殼模的製作、壁結構與乾燥行為,連結到暫行的乾燥排程設計規則。在 22 °C、相對濕度 35% 的靜止空氣中,結合全場紅外線熱像、重量法、攝影測量與表面能量平衡。第 1、2 層的重量法終點為 1.66 與 4.75 小時,熱像終點為 2.00 與 5.00 小時。兩個殼模之一出現 2.52 °C 的垂直溫差,對應局部通量差 31.8 g m⁻² h⁻¹。研究另提供不同環境條件下的模型推估乾燥時間,第 3 層外推的門檻時間為 12.3 小時。在熱像終點時,殘留水分為 0.85%,濕態強度為進一步乾燥後的 94%。",
+      "tier": "core"
+    },
+    {
+      "id": "p-19690bef09f1d42f",
+      "title": "Study on the soft creep performance mechanism of silicon-based ceramic cores with different final firing temperatures",
+      "link": "https://doi.org/10.1088/1742-6596/3356/1/012038",
+      "published": "2026-12-01T00:00:00+00:00",
+      "venue": "Journal of Physics: Conference Series",
+      "authors": [
+        "Wang Ke",
+        "Yue Wang",
+        "Shuxin Niu",
+        "元嗣",
+        "Tingting Zhou",
+        "Li Xin",
+        "Shi Zhenmei",
+        "Xiaowei Yang",
+        "Chang Rixin"
+      ],
+      "abstract": "To address the recrystallization issue in the internal cavity of single-crystal turbine hollow blades used in aerospace engines, it is necessary to prepare a ceramic core that not only ensures the dimensional accuracy of the blade cavity but also exhibits sufficient creep resistance under high-temperature stress conditions to mitigate the obstruction caused by the ceramic core on the solidification of alloy shrinkage. Using quartz glass as the matrix, mullite as the mineralizer, and paraffin and beeswax as plasticizers, a silicon-based ceramic core was fabricated using a hot-pressing process. The effect of different sintering temperatures on the creep properties of the ceramic cores was studied. Subsequently, actual single-crystal blade casting was performed using ceramic cores with varying creep properties. The results showed that when the maximum high-temperature deformation rate of the ceramic core was 0.7%, recrystallization occurred in the blade cavity after solution treatment; however, when the maximum high-temperature deformation rates were 1.7% and 2.5%, no recrystallization was observed in the blade cavities after solution treatment.",
+      "doi": "10.1088/1742-6596/3356/1/012038",
+      "source": "OpenAlex",
+      "topics": [
+        "陶瓷型芯",
+        "定向凝固與單晶",
+        "缺陷與品質檢測",
+        "熱處理與熱均壓"
+      ],
+      "summary": "實際澆鑄單晶空心葉片發現,型芯高溫最大變形率 0.7% 時內腔固溶後會再結晶,1.7% 與 2.5% 則沒有,顯示型芯需要適度的退讓性。",
+      "importance": 5,
+      "title_zh": "不同終燒溫度矽基陶瓷型芯的軟性潛變機制研究",
+      "abstract_zh": "為解決航空引擎單晶空心葉片內腔再結晶問題,陶瓷型芯除了要確保內腔尺寸精度,也需要合適的高溫潛變性能,以減少型芯對合金凝固收縮的阻礙。本研究以石英玻璃為基材、莫來石為礦化劑、石蠟與蜂蠟為增塑劑,以熱壓製程製作矽基型芯,探討不同燒結溫度對潛變性能的影響,再用不同性能的型芯實際澆鑄單晶葉片。結果顯示,型芯高溫最大變形率為 0.7% 時,葉片內腔在固溶處理後出現再結晶;變形率為 1.7% 與 2.5% 時則沒有。",
+      "tier": "core"
+    },
+    {
+      "id": "p-feaaa497a4cf94e9",
+      "title": "Synergistic Regulation of the Properties of Silica-Based Ceramic Cores via Particle Size Distribution Optimization, Mullite Fiber Reinforcement, and Nano-SiO 2 Sol Impregnation",
+      "link": "https://doi.org/10.1088/1742-6596/3356/1/012039",
+      "published": "2026-12-01T00:00:00+00:00",
+      "venue": "Journal of Physics: Conference Series",
+      "authors": [
+        "SI Yuan",
+        "LI Xin",
+        "Shuxin Niu",
+        "Tingting Zhou",
+        "Yue Wang",
+        "WANG Ke",
+        "Yuanyuan Guo",
+        "Mai Zhang",
+        "Yunsong Zhao"
+      ],
+      "abstract": "As the thrust-to-weight ratio of aero-engines continues to increase, turbine blades must operate at progressively higher temperatures, placing more stringent demands on the high-temperature stability and mechanical performance of ceramic cores. However, conventional silica-based ceramic cores are increasingly unable to satisfy the manufacturing demands of advanced turbine blades with complex internal cooling structures. This study proposed a multiscale synergistic optimization strategy by combining particle size distribution optimization, mullite fiber reinforcement, and nano-SiO2 sol impregnation to enhance the overall performance of silica-based ceramic cores. The proportion of powders with varying particle sizes was optimized to enhance the packing density of quartz powders, reducing high-temperature deflection by 39.90%. Incorporating mullite fibers (5 wt%) considerably inhibited sintering shrinkage and high-temperature deformation via crack-bridging and crack-pinning mechanisms. Furthermore, nano-SiO 2 sol impregnation effectively filled the open pores and enhanced interparticle bonding, significantly improving high-temperature creep resistance and lowering the creep strain to 0.498% under a 0.4 MPa load. The proposed multidimensional synergistic optimization strategy significantly enhanced the comprehensive performance of silica-based ceramic cores and provides a theoretical foundation for designing and preparing high-performance ceramic cores for complex multi-wall turbine blades used in advanced aero-engines.",
+      "doi": "10.1088/1742-6596/3356/1/012039",
+      "source": "OpenAlex",
+      "topics": [
+        "陶瓷型芯",
+        "缺陷與品質檢測"
+      ],
+      "summary": "粒度級配使型芯高溫撓度降低 39.90%,加入 5 wt% 莫來石纖維抑制收縮,再經奈米 SiO2 溶膠浸漬,0.4 MPa 下潛變降到 0.498%。",
+      "importance": 5,
+      "title_zh": "以粒度分布最佳化、莫來石纖維強化與奈米 SiO2 溶膠浸漬協同調控矽基陶瓷型芯性能",
+      "abstract_zh": "航空引擎推重比持續提高,渦輪葉片工作溫度隨之上升,對陶瓷型芯的高溫穩定性與機械性能要求更嚴格,傳統矽基型芯漸難滿足複雜內冷結構葉片的需求。本研究結合粒度分布最佳化、莫來石纖維強化與奈米 SiO2 溶膠浸漬,提升矽基型芯的綜合性能。調整不同粒徑粉末比例可提高石英粉堆積密度,使高溫撓度降低 39.90%;加入 5 wt% 莫來石纖維,藉裂紋橋接與釘扎明顯抑制燒結收縮與高溫變形;奈米 SiO2 溶膠浸漬可填充開放孔隙並強化顆粒鍵結,在 0.4 MPa 負荷下把潛變應變降到 0.498%。此策略可作為複雜多層壁渦輪葉片型芯的設計參考。",
+      "tier": "core"
+    },
+    {
+      "id": "p-602a705ea3a68f04",
+      "title": "Particle-shape-controlled strength window in low-shrinkage silica-based ceramic cores",
+      "link": "https://doi.org/10.1088/1742-6596/3356/1/012029",
+      "published": "2026-12-01T00:00:00+00:00",
+      "venue": "Journal of Physics: Conference Series",
+      "authors": [
+        "Yue Wang",
+        "LI Xin",
+        "Shuxin Niu",
+        "Tingting Zhou",
+        "SI Yuan",
+        "WANG Ke",
+        "Kun Yu",
+        "Zhexiao Shen",
+        "Yunsong Zhao",
+        "Yushi Luo"
+      ],
+      "abstract": "Ceramic cores for directionally solidified and single-crystal superalloy turbine blades must withstand casting loads while retaining dimensional accuracy, yet conventional strength enhancement often increases densification and shrinkage. This study separates the principal controls on dimensional stability and strength by fixing the fine–medium–coarse mass ratio of fused-silica powders at 28:9:47 and varying the angular/spherical particle-shape configuration across the three size fractions. After exposure to 1540 °C, all four formulations retain total linear shrinkages of 0.242–0.451%, while the room-temperature and high-temperature flexural strengths range from 2.70 to 13.17 MPa and from 4.783 to 15.559 MPa, respectively. Dinger-Funk analysis shows that the fixed trimodal grading provides a common continuous-packing framework. The modest, non-monotonic variations in apparent porosity and bulk density point to local contact evolution as the dominant source of the strength differences. Scanning electron microscopy reveals that configurations with greater participation of angular particles across the size hierarchy promote multipoint interlocking, fine-particle bridging and distributed localized sintering necks, producing more continuous load-transfer networks. Particle-size grading therefore establishes the low-shrinkage baseline, and particle-shape configuration controls the accessible strength range through local contact and load-transfer networks.",
+      "doi": "10.1088/1742-6596/3356/1/012029",
+      "source": "OpenAlex",
+      "topics": [
+        "陶瓷型芯",
+        "定向凝固與單晶",
+        "高溫合金",
+        "缺陷與品質檢測"
+      ],
+      "summary": "固定熔融石英粗中細級配、只改變角形與球形顆粒配置,1540 °C 後總收縮維持 0.242–0.451%,高溫抗彎強度則可由 4.783 調到 15.559 MPa。",
+      "importance": 5,
+      "title_zh": "低收縮矽基陶瓷型芯中由顆粒形狀控制的強度範圍",
+      "abstract_zh": "定向凝固與單晶高溫合金葉片用的陶瓷型芯,必須承受鑄造負荷並維持尺寸精度,但傳統強化方式常使緻密化與收縮增加。本研究固定熔融石英粉細、中、粗質量比為 28:9:47,改變三種粒級中角形與球形顆粒的配置,以分開尺寸穩定性與強度的控制因素。經 1540 °C 後,四種配方的總線收縮均維持在 0.242–0.451%,室溫與高溫抗彎強度分別為 2.70–13.17 MPa 與 4.783–15.559 MPa。SEM 顯示角形顆粒參與較多時,可形成多點互鎖、細粒橋接與分散的局部燒結頸,產生更連續的傳力網絡。因此粒度級配決定低收縮的基準,顆粒形狀則控制可達到的強度範圍。",
+      "tier": "core"
+    },
+    {
+      "id": "p-315d32742335a848",
+      "title": "Freckle during directional solidification of nickel-based superalloys: Relation between amplification perturbation and mushy permeability",
+      "link": "https://doi.org/10.1063/5.0362324",
+      "published": "2026-12-01T00:00:00+00:00",
+      "venue": "Physics of Fluids",
+      "authors": [
+        "Yu Li",
+        "Zhongqiu Liu",
+        "Yongtao Xiong",
+        "Wenbin Yang",
+        "Dong wang",
+        "Baokuan Li"
+      ],
+      "abstract": "As a typical solidification defect of single-crystal superalloys, freckle is a critical flaw that significantly impairs the mechanical performance of turbine blades. Freckle defects originate from density inversion behavior induced by micro-segregation in the mushy region. Therefore, a volume-average solidification model was used to study the evolution law of chimney flow. The results indicate that the dendrite growth rate and the incubation height of freckles are consistent with experimental phenomena. The evolutionary transition from plumes to mature channels cannot be universally realized in all cases. The merging, migration, and disappearance behavior of chimney flows dictates the morphology and distribution of channels. Segregation channels originate from amplification perturbations in the mushy region. Higher permeability in the high liquid-volume-fraction region (fl > 0.9) and the derivative of permeability with respect to the liquid fraction are beneficial for the evolution of chimney flow into segregation channels. A larger amplification perturbation coefficient enhances the positive effect of melt flow on advancing the solidification front, thereby suppressing further development of the chimney flow. On the contrary, the permeability in the low-fl region regulates the macro-segregation intensity. Finally, a correction coefficient that accounts for the stable growth mechanism of the plume has been proposed to overcome the inherent limitations of traditional Rayleigh (Ra) numbers. Using this model, the geometric effects and mesoscopic segregation intensity of freckle chains are accurately predicted.",
+      "doi": "10.1063/5.0362324",
+      "source": "OpenAlex",
+      "topics": [
+        "定向凝固與單晶",
+        "高溫合金",
+        "缺陷與品質檢測"
+      ],
+      "summary": "以體積平均凝固模型分析單晶葉片雀斑缺陷的形成,指出高液相區的滲透率有助羽流發展成偏析通道,並提出修正係數改善傳統雷利數判據。",
+      "importance": 4,
+      "title_zh": "鎳基高溫合金定向凝固的雀斑缺陷:擾動放大與糊狀區滲透率的關係",
+      "abstract_zh": "雀斑是單晶高溫合金典型的凝固缺陷,嚴重影響渦輪葉片機械性能,起因於糊狀區微觀偏析造成的密度反轉。本研究以體積平均凝固模型探討煙囪流的演變,模擬的枝晶成長速率與雀斑孕育高度和實驗現象一致。羽流不一定都會發展為成熟通道,煙囪流的合併、遷移與消失決定通道的形態與分布。偏析通道源於糊狀區的擾動放大;高液相率區(fl > 0.9)滲透率較高,以及滲透率對液相率的導數,有利煙囪流發展成偏析通道。較大的擾動放大係數會強化熔液流動推進凝固前沿的作用,抑制煙囪流進一步發展;低液相率區的滲透率則調節巨觀偏析強度。最後提出考量羽流穩定成長機制的修正係數,以克服傳統雷利數判據的限制。",
+      "tier": "core"
+    },
+    {
+      "id": "p-07c615bb0df91c98",
+      "title": "Effects of Re and Hf Elements on Precipitation and Dissolution Characteristics of (γ+γ′) Eutectic Phases in Single-Crystal Superalloy",
+      "link": "https://doi.org/10.1088/1742-6596/3356/1/012084",
+      "published": "2026-12-01T00:00:00+00:00",
+      "venue": "Journal of Physics: Conference Series",
+      "authors": [
+        "Yushuo Li",
+        "Dongfang Liu",
+        "Minjun Zhang",
+        "Huaxia Zhang",
+        "Liang Li",
+        "Fengxiang Zhang",
+        "He Xu",
+        "Xujie Wan"
+      ],
+      "abstract": "To provide a theoretical basis for the composition optimization of nickel-based single-crystal superalloys, different mass fractions of Re (0, 2%) and Hf (0.06%, 0.15%) were added to nickel-based superalloys, and single-crystal rods were fabricated via directional solidification in this study. The effects of Re and Hf on the precipitation characteristics of (γ+γ′) eutectic phases during the solidification process of single-crystal superalloys were systematically investigated through microstructure characterization and thermodynamic calculations. Subsequent solution heat treatment experiments were performed at temperatures of 1240∼1280 °C with holding durations of 1∼4 h, and the Johnson-Mehl-Avrami-Kolmogorov (JMAK) equation was introduced to quantify the dissolution kinetic characteristics of (γ+γ′) eutectic phases in the alloys. The results reveal that Re preferentially segregates in early-solidified dendritic arms, while Hf exhibits an opposite segregation behavior. The increasing of the Re and Hf elements significantly broadens the precipitation temperature range and elevates the precipitation amount of (γ+γ′) eutectic phases. The abundant (γ+γ′) eutectic phases formed during solidification present poor dissolution performance in subsequent heat treatment, requiring higher heating temperatures and longer holding times to achieve sufficient dissolution.",
+      "doi": "10.1088/1742-6596/3356/1/012084",
+      "source": "OpenAlex",
+      "topics": [
+        "定向凝固與單晶",
+        "高溫合金",
+        "熱處理與熱均壓"
+      ],
+      "summary": "提高 Re 與 Hf 會增加單晶合金的 (γ+γ′) 共晶量並擴大析出溫度範圍,固溶處理需要更高溫度與更長時間才能充分溶解。",
+      "importance": 4,
+      "title_zh": "Re 與 Hf 對單晶高溫合金 (γ+γ′) 共晶相析出與溶解特性的影響",
+      "abstract_zh": "為提供鎳基單晶高溫合金成分最佳化的理論依據,本研究加入不同質量分率的 Re(0、2%)與 Hf(0.06%、0.15%),以定向凝固製作單晶棒,並以組織分析與熱力學計算探討兩元素對凝固過程中 (γ+γ′) 共晶相析出的影響;再於 1240–1280 °C 進行 1–4 小時固溶處理,以 JMAK 方程式量化共晶相溶解動力學。結果顯示 Re 偏析於先凝固的枝晶臂,Hf 則相反。增加 Re 與 Hf 會明顯擴大共晶相的析出溫度範圍並提高析出量;凝固時形成的大量共晶相在後續熱處理中不易溶解,需要更高的加熱溫度與更長的持溫時間。",
+      "tier": "core"
+    },
+    {
+      "id": "p-1832288d91e027c1",
+      "title": "Cleanliness Characterization of FGH96 Powder Metallurgy Superalloy Ingots Produced with 30 wt.% Coarse-Powder-Derived Recycled Charge",
+      "link": "https://doi.org/10.1088/1742-6596/3356/1/012056",
+      "published": "2026-12-01T00:00:00+00:00",
+      "venue": "Journal of Physics: Conference Series",
+      "authors": [
+        "Hongru Gao",
+        "LI Ai-lan",
+        "Huaxia Zhang",
+        "Xiaoming Zhou",
+        "Yushuo Li",
+        "Kehan Wu",
+        "Yuankai Liu",
+        "Lin Yang"
+      ],
+      "abstract": "Coarse powder generated during powder production contains valuable alloying elements, but its reuse requires careful control of gaseous impurities and nonmetallic inclusions after remelting. This study characterizes the ingot-level cleanliness of FGH96 superalloy produced with 30 wt.% coarse-powder-derived recycled charge relative to a 100% virgin-charge reference. The coarse powder was pretreated and first remelted in a 3 t vacuum induction melting furnace to form an intermediate ingot, which subsequently supplied 30 wt.% of the final charge. Samples from the upper ingot region were evaluated by oxygen, nitrogen, and sulfur analysis, slag-area measurement, electron-beam button melting, electrolytic extraction, and SEM-EDS. The recycled-charge and virgin-charge groups showed mean oxygen contents of 8.7 and 9.0 ppm, mean slag areas of 0.157% and 0.167%, and mean electron-beam inclusion areas of 0.0015 and 0.0019 cm 2 kg −1, respectively. Nitrogen was approximately 2 ppm in both groups, while the mean sulfur contents were 2.0 and 1.7 ppm. Electrolytic extraction yielded mean inclusion contents of 2.62 and 2.33 mg per 10 kg, giving a 12.4% higher mean value for the recycled-charge group. Electron-beam-melted buttons contained Al-O-rich inclusion regions with locally detectable Si, whereas electrolytically extracted particles were dominated by Ti-O-rich and Al-O-rich features in both material conditions. The combined results show that, in the sampled upper ingot region, the 30 wt.% recycled charge did not produce a simultaneous increase in O, N, slag area, and electron-beam inclusion area; the clearest group difference was the 12.4% higher mean electrolytically extracted inclusion mass. Thus, the cleanliness response to the recycling route was method-dependent: gaseous-impurity and area-based inclusion indices remained low, whereas the mass-based response of acid-insoluble inclusions was more sensitive.",
+      "doi": "10.1088/1742-6596/3356/1/012056",
+      "source": "OpenAlex",
+      "topics": [
+        "回收與再利用",
+        "熔煉與澆鑄",
+        "高溫合金",
+        "缺陷與品質檢測"
+      ],
+      "summary": "FGH96 鑄錠加入 30 wt.% 粗粉回收料後,氧、氮含量與全新料相當(氧 8.7 對 9.0 ppm),但電解萃取的夾雜物平均高出 12.4%,可作為返回料管制參考。",
+      "importance": 4,
+      "title_zh": "以 30 wt.% 粗粉回收料製作 FGH96 粉末冶金高溫合金鑄錠的潔淨度分析",
+      "abstract_zh": "製粉過程產生的粗粉含有高價合金元素,但重熔再利用必須嚴格控制氣體雜質與非金屬夾雜。本研究比較含 30 wt.% 粗粉回收料與 100% 全新料的 FGH96 高溫合金鑄錠潔淨度。粗粉經前處理後先在 3 噸真空感應爐重熔成中間錠,再作為最終爐料的 30 wt.%。取鑄錠上部試樣進行氧、氮、硫分析、熔渣面積量測、電子束鈕扣熔煉、電解萃取與 SEM-EDS。回收料組與全新料組的平均氧含量為 8.7 與 9.0 ppm,熔渣面積 0.157% 與 0.167%,電子束夾雜面積 0.0015 與 0.0019 cm² kg⁻¹;氮約 2 ppm,硫為 2.0 與 1.7 ppm。電解萃取的平均夾雜含量為每 10 kg 2.62 與 2.33 mg,回收料組高 12.4%。",
+      "tier": "related"
+    },
+    {
+      "id": "p-ccd3cbfe843f09fa",
+      "title": "Investment casting of aluminum alloys using burnout photopolymer patterns",
+      "link": "https://doi.org/10.17073/0021-3438.2026.509c.1758",
+      "published": "2026-11-30T00:00:00+00:00",
+      "venue": "Izvestiya Non-Ferrous Metallurgy",
+      "authors": [
+        "Maxim S. Varfolomeev"
+      ],
+      "abstract": "Curved rectangular waveguides were produced by investment casting using 3D-printed photopolymer patterns, and the surface roughness of the castings was evaluated. The patterns were printed by stereolithography on an Anycubic Photon 3D printer using HARZ Labs photopolymer resin. Thermogravimetric analysis showed that the resin decomposed in two stages, at 230–430 °C and 430–650 °C. The resin burned out almost completely by 650 °C, leaving 0.25 % residual mass. Thermomechanical analysis showed that the resin underwent rapid volumetric expansion of approximately 10% between 280 and 350 °C. As the resin expands, it exerts considerable pressure on the ceramic shell mold and may cause it to crack. The printed patterns were used to produce experimental waveguide castings from AK12 aluminum alloy. The average roughness of the internal surfaces was R ₐ ≈ 8.5 μm.",
+      "doi": "10.17073/0021-3438.2026.509c.1758",
+      "source": "OpenAlex",
+      "topics": [
+        "3D 列印與快速鑄造",
+        "蠟模與脫蠟",
+        "陶瓷殼模",
+        "鈦與輕合金"
+      ],
+      "summary": "以光固化 3D 列印模型鑄造 AK12 鋁合金彎曲波導管,樹脂在 280–350 °C 會膨脹約 10%,可能撐裂殼模;650 °C 前幾乎燒盡,殘留 0.25%。",
+      "importance": 5,
+      "title_zh": "使用可燒除光固化樹脂模型的鋁合金脫蠟鑄造",
+      "abstract_zh": "本研究以 3D 列印光固化樹脂模型,用脫蠟鑄造生產彎曲矩形波導管,並評估鑄件表面粗糙度。模型以 Anycubic Photon 光固化印表機與 HARZ Labs 樹脂製作。熱重分析顯示樹脂在 230–430 °C 與 430–650 °C 分兩階段分解,650 °C 時幾乎完全燒盡,殘留質量 0.25%。熱機械分析顯示樹脂在 280–350 °C 會快速膨脹約 10%,對陶瓷殼模產生可觀壓力,可能造成開裂。以此模型用 AK12 鋁合金試鑄波導管,內表面平均粗糙度 Ra 約 8.5 μm。",
+      "tier": "core"
+    },
+    {
+      "id": "p-358e62b135e82ad8",
+      "title": "A critical review on repair and remanufacturing of superalloy aeroengine turbine blades covering microstructural evolution, defect mechanisms, and advanced joining technologies",
+      "link": "https://doi.org/10.1007/s43939-026-01070-y",
+      "published": "2026-11-29T00:00:00+00:00",
+      "venue": "Discover Materials",
+      "authors": [
+        "Arun S",
+        "Murugan Ramu"
+      ],
+      "abstract": "Aeroengine turbine blades suffer intense thermal, mechanical and environmental strain which causes damage requiring repair or remanufacture. The paper critically evaluates the standard joining and coating techniques, laser based additive repair and developing repair materials for superalloy turbine blades. Evidence on damage mechanisms, processing settings, microstructural evolution, defect generation, post-processing and claimed performance was synthesized using a structured literature search and screening method. The literature reveals that the interactions between the substrate alloy, the repair material, the heat input, the dilution, the solidification behaviour and the post-repair heat treatment influence the repair results. Conventional and additive procedures have their own advantages depending on location of the damage, component geometry, and compatibility of materials; therefore, one process cannot be used for all repair cases. Modified interlayers, composite additions and high-entropy alloys are promising emerging techniques, but their suitability for service-representative turbine-blade repair needs additional evaluation. Particular attention to crystallographic continuity and repair-induced microstructural alterations is required for repair of single crystal and directionally solidified superalloys. The report also proposes a component-based structure integrating damage assessment and repair selection to dimensional verification, inspection and qualification. However, experimental circumstances, specimen configurations and reporting processes vary between studies and prevent a direct comparison. Long-term service data and limited access to industry acceptance standards further limit judgements regarding operational preparedness. Therefore, reported laboratory results and research-stage targets should not be construed as universal acceptability limits or evidence of airworthiness. Future study should focus on the component specific validation of fatigue, creep, oxidation, coating compatibility, dimensional correctness and inspection capability.",
+      "doi": "10.1007/s43939-026-01070-y",
+      "source": "OpenAlex",
+      "topics": [
+        "高溫合金",
+        "定向凝固與單晶",
+        "缺陷與品質檢測",
+        "熱處理與熱均壓"
+      ],
+      "summary": "回顧渦輪葉片的接合、塗層與雷射積層修復,認為沒有單一工法適用所有損傷;單晶與定向葉片修復要特別注意晶體方向的連續性。",
+      "importance": 3,
+      "title_zh": "航空引擎高溫合金渦輪葉片修復與再製造評析:組織演變、缺陷機制與先進接合技術",
+      "abstract_zh": "航空引擎渦輪葉片承受強烈的熱、機械與環境應力,損傷後需要修復或再製造。本文評析高溫合金渦輪葉片的標準接合與塗層技術、雷射積層修復及新興修復材料,並以系統化文獻檢索彙整損傷機制、製程參數、組織演變、缺陷生成、後處理與性能資料。文獻顯示,基材、修復材料、熱輸入、稀釋率、凝固行為與修後熱處理的交互作用決定修復結果。傳統與積層工法各有優勢,取決於損傷位置、零件幾何與材料相容性,沒有單一製程適用所有情況。改質中間層、複合添加物與高熵合金是有前景的新技術,但仍需更多接近實際服役條件的評估。單晶與定向凝固合金修復時須特別注意晶體方向連續性與修復造成的組織變化。",
+      "tier": "related"
+    },
+    {
+      "id": "p-1073c4bc224eaa44",
+      "title": "Efficiency Evaluation Automation of Manufacturing Housing Parts with the Integration of Robotic Complexes",
+      "link": "https://doi.org/10.1134/s1052618826700779",
+      "published": "2026-11-27T00:00:00+00:00",
+      "venue": "Journal of Machinery Manufacture and Reliability",
+      "authors": [
+        "O. A. Masansky",
+        "Vladislav Gerashchenko",
+        "I. V. Kovalev",
+        "И. Н. Кравченко",
+        "M. I. Sidorov"
+      ],
+      "abstract": "The article presents the results of a study on the efficiency of integrated automation of the manufacturing process for housing parts using investment casting with the integration of the KUKA production system. A comparative analysis of the options for organizing the technological process is presented: traditional with complex automation based on KUKA robots. The study was based on the application of a systems approach, including mathematical and virtual modeling, and experimental studies on pilot batches of parts. The results obtained demonstrated a significant improvement in technological indicators with complex automation: manufacturing accuracy increased by 3.5 times, the defect rate decreased from 10.5 to 1.2%, and the duration of the production cycle was reduced by more than three times.",
+      "doi": "10.1134/s1052618826700779",
+      "source": "OpenAlex",
+      "topics": [
+        "模擬與數位製造",
+        "缺陷與品質檢測"
+      ],
+      "summary": "脫蠟鑄造殼體零件導入 KUKA 機器人後,製造精度提高 3.5 倍,不良率由 10.5% 降到 1.2%,生產週期縮短到三分之一以下。",
+      "importance": 4,
+      "title_zh": "整合機器人的殼體零件製造自動化效益評估",
+      "abstract_zh": "本文提出以脫蠟鑄造生產殼體零件、整合 KUKA 生產系統的製程自動化效益研究,比較傳統流程與以 KUKA 機器人全面自動化的方案。研究採系統方法,包含數學與虛擬模擬,以及小批量試產的實驗。結果顯示全面自動化可明顯改善技術指標:製造精度提高 3.5 倍,不良率由 10.5% 降至 1.2%,生產週期縮短超過三倍。",
+      "tier": "core"
+    }
+  ],
+  "research_days": 30
 }

@@ -1806,3 +1806,13 @@ def test_widget_feed_keeps_the_last_rated_report(tmp_path):
     report("2026-12-26", 0, 0)          # collected this morning, not rated yet
     feed = json.loads(write_widget_feed(tmp_path).read_text(encoding="utf-8"))
     assert feed["date"] == "2026-12-25" and [(n["head"], n["side"]) for n in feed["news"]] == [("新廠裝機", "鑄件需求"), ("T1", "")]
+
+
+@pytest.mark.parametrize("title", ["Global Investment Casting Market 2026 – 2035",
+                                   "XILINK Sourcing Guide: Investment (Lost-Wax) Stainless Castings QC in China (2026)",
+                                   "Investment casting of platinum alloys for jewellery applications"])
+def test_adverts_and_jewellery_are_not_papers(title):
+    from casting_news_agent.research import Paper, relevance
+
+    assert relevance(Paper(title, "https://x", None)) == ""
+    assert relevance(Paper("Investment casting of turbine blades", "https://x", None)) == "core"
