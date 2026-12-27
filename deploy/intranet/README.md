@@ -1,6 +1,6 @@
 # 精密鑄造產業網站 — 企業內網版
 
-這個資料夾是可以直接放進公司內網的版本:新聞摘要、技術文獻庫、商情預測、精鑄小遊戲、財務指標儀表板、金屬行情預警、商機雷達與政府標案。
+這個資料夾是可以直接放進公司內網的版本:新聞摘要、技術文獻庫、商情預測、精鑄小遊戲、財務指標儀表板、金屬行情預警與商機雷達。
 
 與公開的 GitHub Pages 版相比:
 
@@ -22,7 +22,6 @@ site/                         網站根目錄(放到網頁主機,例如 /srv/cas
   financials/                 財務指標儀表板
   metals/                     金屬行情預警(打包當下的價格,由 metals-update.sh 每小時更新)
   leads/                      商機雷達(主要客群在根目錄,其他客群各一個子資料夾)
-  tenders/                    政府標案
   robots.txt
 nginx/casting-news.conf        網頁主機的 Nginx 設定範例(HTTPS、SSO、安全標頭)
 collector/daily-update.sh     蒐集主機的每日排程腳本
@@ -56,7 +55,7 @@ source/                       (打包時附上)產生這個網站的程式碼與
 3. 設定推送用 SSH 金鑰,限定只能寫入網頁主機的網站目錄。
 4. 先手動執行一次 `collector/daily-update.sh`,確認網站更新,再加入 crontab(範例在腳本開頭)。從 GitHub 下載的安裝包不會保留執行權限,需先執行 `chmod +x collector/*.sh`(`source/deploy/intranet/collector/` 底下的也要)。
 5. 手動執行一次 `collector/metals-update.sh`,確認 `/metals/` 的更新時間改變,再加入每小時的 crontab。沒有設定時,金屬行情頁只會每天更新一次。
-6. 商機雷達與政府標案的資料由 GitHub Actions 產生並存進 repo,蒐集主機每天 `git pull` 時一併取得。使用公司內部 Git 時請定期同步;或在蒐集主機每週執行 `python3 -m lead_radar run` 與 `python3 -m tender_watch fetch`(需另外放行其資料來源)。
+6. 商機雷達的資料由 GitHub Actions 產生並存進 repo,蒐集主機每天 `git pull` 時一併取得。使用公司內部 Git 時請定期同步;或在蒐集主機每週執行 `python3 -m lead_radar run` 與 `python3 -m tender_watch fetch`(需另外放行其資料來源)。
 
 ### 對外白名單(蒐集主機,經公司 Proxy)
 

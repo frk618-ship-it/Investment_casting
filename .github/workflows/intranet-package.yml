@@ -22,7 +22,7 @@ jobs:
           deploy/intranet/collector/build-site.sh build --with-source
           mv build/intranet build/casting-news-intranet
       - name: Check that every page of the site is included
-        run: for d in news financials metals leads tenders; do test -f "build/casting-news-intranet/site/$d/index.html" || { echo "::error::missing $d"; exit 1; }; done
+        run: for d in news financials metals leads; do test -f "build/casting-news-intranet/site/$d/index.html" || { echo "::error::missing $d"; exit 1; }; done
       - uses: actions/upload-artifact@v4
         with:
           name: casting-news-intranet-${{ github.sha }}

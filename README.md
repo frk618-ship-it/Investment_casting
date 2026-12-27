@@ -1,6 +1,6 @@
 # 精密鑄造產業情報系統
 
-每日彙整全球精密鑄造(脫蠟鑄造)產業新聞,並附財務儀表板、原料金屬行情預警、商機雷達、政府標案與知識小遊戲。
+每日彙整全球精密鑄造(脫蠟鑄造)產業新聞,並附財務儀表板、原料金屬行情預警、商機雷達與知識小遊戲。
 架構比照「靶材產業情報系統」,全部以 GitHub Actions 產生資料、發布成靜態網站(秘密路徑 + 密碼保護)。
 
 ## 網站頁面
@@ -12,7 +12,6 @@
 | `/financials/` | 台、日、美、中、港、韓精鑄與合金廠的獲利、成長、財務結構、評價比較 | `fin_analyzer/` |
 | `/metals/` | 鎳(ETC)、鋁、銅、熱軋鋼的技術指標預警與一週價格區間 | `metal_alert/` |
 | `/leads/` | 商機雷達:七個台灣客群的需求熱點與開發名單 | `lead_radar/` |
-| `/tenders/` | 精密鑄造、熱段零件、高溫合金、鈦合金、泵閥的政府標案 | `tender_watch/` |
 
 ## 快速開始
 
@@ -28,7 +27,6 @@ python -m casting_news_agent site -i reports -o site/news --root-redirect site
 python -m fin_analyzer fetch && python -m fin_analyzer dashboard
 python -m metal_alert site --fetch -o site/metals
 python -m lead_radar run && python -m lead_radar site -o site/leads
-python -m tender_watch fetch && python -m tender_watch site -o site/tenders
 ```
 
 建好 `site/` 後可用 `python -m http.server -d site` 在本機看。
@@ -41,7 +39,6 @@ python -m tender_watch fetch && python -m tender_watch site -o site/tenders
 | `casting_makers.yaml` | 財務比較的公司;`focus` 是預設強調的公司(目前是 Howmet) |
 | `metal_alert.yaml` | 金屬行情代號、指標門檻、預測天數 |
 | `lead_radar.yaml` | 精鑄件產品線、應用產業、客群、目標客戶與產品適配度 |
-| `tenders.yaml` | 標案關鍵字 |
 | `forecasts.yaml` | 商情預測頁的市場研究摘要(要附出處) |
 | `quiz.yaml`、`updates.yaml` | 小遊戲固定題庫、首頁新功能提示 |
 
@@ -68,13 +65,13 @@ python -m tender_watch fetch && python -m tender_watch site -o site/tenders
 | `SMTP_*`、`ALERT_EMAIL_TO`、`ALERT_EMAIL_FROM` | 行情預警與週報 email | 選填 |
 | `NOTION_*` | 同步到 Notion | 選填 |
 
-3. 依序手動觸發:精密鑄造產業新聞 → 精密鑄造廠財務儀表板 → 商機雷達 → 政府標案。
+3. 依序手動觸發:精密鑄造產業新聞 → 精密鑄造廠財務儀表板 → 商機雷達。
 
 | Workflow | 排程(台北時間) |
 |---|---|
 | `casting-news.yml` | 每天 05:41 |
 | `metal-alert.yml` | 平日每 3 小時 |
-| `lead-radar.yml` / `tenders.yml` | 每週一 06:23 / 05:41 |
+| `lead-radar.yml` | 每週一 06:23 |
 | `weekly-report.yml` | 每週一 09:47(需 SMTP) |
 | 其他 | 手動 |
 
@@ -85,6 +82,5 @@ python -m tender_watch fetch && python -m tender_watch site -o site/tenders
 - **鎳價**:Yahoo 沒有 LME 鎳期貨,行情頁用倫敦上市的鎳 ETC(`NICK.L`)代替,只適合看漲跌方向,不是每噸鎳價。
 - **適配度與精鑄專注度**:`lead_radar.yaml` 的 `fit`、估算比例,以及 `casting_makers.yaml` 的 `casting_focus`,是依公開業務內容推估的初步假設,請依實際接觸修正。
 - **Google News** 會限流;連續失敗時 workflow 會換主機重跑,最多 3 次。
-- **標案 API** 依 IP 限流,雲端開發環境常被擋(429),請在 Actions 上抓。
 - 行情預警與預測只是技術指標,不構成投資或採購建議。
 - 不要提交金鑰或個人資料;自行匯入的詢價、名片資料放在 `data/lead_radar/private/`(已被忽略)。

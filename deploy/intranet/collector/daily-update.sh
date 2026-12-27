@@ -26,6 +26,6 @@ deploy/intranet/collector/build-site.sh "$BUILD"
 
 # 4) 單向推送到網頁主機(只同步網站目錄)
 KEEP=()   # 這次沒產生的頁面不要從主機刪掉,保留上一版
-for d in financials metals leads tenders; do [ -d "$BUILD/intranet/site/$d" ] || KEEP+=(--exclude="/$d/"); done
+for d in financials metals leads; do [ -d "$BUILD/intranet/site/$d" ] || KEEP+=(--exclude="/$d/"); done
 rsync -a --delete ${KEEP[@]+"${KEEP[@]}"} "$BUILD/intranet/site/" "${WEB_HOST:?WEB_HOST not set}:${WEB_ROOT:-/srv/casting-news/site}/"
 echo "== $(date '+%F %T') done"

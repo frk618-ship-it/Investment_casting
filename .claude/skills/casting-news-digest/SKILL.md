@@ -130,7 +130,7 @@ python -m casting_news_agent market-apply <scratchpad>/market.json
 
 ## 排程任務(精鑄新聞每日觸發與摘要,台北 07:27)
 
-目前沒有建立這個排程任務;需要時再由使用者設定。GitHub cron 會延遲很久,只當備援,所以每天由排程任務手動觸發:
+2026-12-27 建立。GitHub cron 會延遲很久,只當備援,所以每天由排程任務手動觸發:
 
 ```bash
 gh api -X POST repos/frk618-ship-it/investment_casting/actions/workflows/casting-news.yml/dispatches -f ref=main

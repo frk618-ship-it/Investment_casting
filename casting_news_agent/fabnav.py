@@ -23,7 +23,6 @@ PAGES = [
     ("financials", "財務儀表板", "financials/", "bars"),
     ("metals", "金屬行情預警", "metals/", "bell"),
     ("leads", "商機雷達", "leads/", "radar"),
-    ("tenders", "政府標案", "tenders/", "gavel"),
     ("companies", "公司追蹤", "news/companies.html", "building"),
     ("search", "全站搜尋", "news/search.html", "search"),
 ]

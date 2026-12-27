@@ -15,5 +15,4 @@ fi
 # 某一頁產生失敗時不中斷:打包時會從選單拿掉缺少的頁面並顯示警告
 python3 -m metal_alert site --fetch -o "$BUILD/site/metals" || python3 -m metal_alert site -o "$BUILD/site/metals" || echo "metals page failed"
 python3 -m lead_radar site -o "$BUILD/site/leads" || echo "lead radar page failed"
-python3 -m tender_watch site -o "$BUILD/site/tenders" || echo "tender page failed"
 python3 -m casting_news_agent intranet --src "$BUILD/site" --out "$BUILD/intranet" "$@"

@@ -1518,7 +1518,7 @@ def test_intranet_package_has_every_section_or_no_link_to_it(tmp_path):
     package(src, tmp_path / "part", partial=True)
     assert "../leads/" in (tmp_path / "part" / "site" / "metals" / "index.html").read_text(encoding="utf-8")
     script = (ROOT / "deploy" / "intranet" / "collector" / "build-site.sh").read_text(encoding="utf-8")
-    assert all(f"/site/{d}" in script for d in ("news", "financials", "metals", "leads", "tenders"))
+    assert all(f"/site/{d}" in script for d in ("news", "financials", "metals", "leads"))
 
 
 def test_every_page_carries_the_corner_logo():
@@ -1790,7 +1790,7 @@ def test_every_deploying_workflow_builds_all_site_sections():
     assert len(deploying) >= 3
     for p in deploying:
         text = p.read_text(encoding="utf-8")
-        for out in ("site/news", "site/financials", "site/metals", "site/leads", "site/tenders"):
+        for out in ("site/news", "site/financials", "site/metals", "site/leads"):
             assert out in text, f"{p.name} does not build {out}"
 
 
