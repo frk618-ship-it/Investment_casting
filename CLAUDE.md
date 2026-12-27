@@ -32,4 +32,3 @@ set -o pipefail; python -m pytest -q
 - **發布網站**:`pages.yml`、`casting-news.yml`、`metal-alert.yml` 都會整站覆蓋,`deploy/intranet/collector/build-site.sh` 也要同步;新增頁面時四處都要加(有測試檢查)。
 - **小遊戲**:`assets/casting/game.js` 的模型是程式產生的,沒有外部模型檔;three.js 在 `assets/vendor/`。
 - **桌面小工具資料** `reports/widget/latest.json` 的欄位不要改名。
-- 首頁左上角的公司標誌沿用靶材版。

@@ -1521,14 +1521,12 @@ def test_intranet_package_has_every_section_or_no_link_to_it(tmp_path):
     assert all(f"/site/{d}" in script for d in ("news", "financials", "metals", "leads"))
 
 
-def test_every_page_carries_the_corner_logo():
+def test_pages_carry_no_company_logo():
     from casting_news_agent.fabnav import fab_nav
     from casting_news_agent.protect import encrypt_page
 
-    nav = fab_nav("news", "../")
-    assert nav.count('class="corner-logo"') == 1 and nav.count("data:image/png;base64,") == 1  # inlined: works encrypted / offline
-    assert '<span class="cl-name">鑫科材料科技股份有限公司</span>' in nav  # text in the page's ink, readable in dark mode
-    assert 'class="corner-logo"' in encrypt_page("<p>x</p>", b"k" * 32, b"s" * 16)  # the password page too
+    for page in (fab_nav("news", "../"), encrypt_page("<p>x</p>", b"k" * 32, b"s" * 16)):
+        assert "corner-logo" not in page and "鑫科" not in page and "__LOGO__" not in page
 
 
 def test_prune_reports_keeps_the_last_year(tmp_path):

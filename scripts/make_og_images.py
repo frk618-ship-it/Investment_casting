@@ -17,7 +17,7 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 
 # Flat: solid fills only, no gradients, shadows or transparency. Colours from the site's data-viz
-# palette from the 鑫科材料 (TTMC) logo, as on the site: cool-grey page, charcoal ink, navy accent,
+# palette from the brand palette, as on the site: cool-grey page, charcoal ink, navy accent,
 # an orange brand rule, turbine-disc rings in steps of a navy ramp.
 CARD = """<!doctype html><html><head><meta charset=utf-8><style>
 *{box-sizing:border-box;margin:0}

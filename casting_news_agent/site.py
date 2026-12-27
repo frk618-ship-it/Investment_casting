@@ -143,9 +143,9 @@ def esc(v) -> str:
 
 
 STYLE = """
-/* Hallmark · restyle · brand: 鑫科材料 (TTMC) navy, teal and orange, kept · genre: editorial · posture: restrained (navy is the signal) · layout: kept */
+/* Hallmark · restyle · palette: navy, teal and orange · genre: editorial · posture: restrained (navy is the signal) · layout: kept */
 /* critique: labels in the body face and sentence case, no eyebrows or dot-joined meta, every colour and length a token, instant focus rings, motion off under reduced motion */
-/* Colour roles follow the 鑫科材料 (TTMC) logo, run through the data-viz method: cool-grey surfaces,
+/* Colour roles follow the brand palette, run through the data-viz method: cool-grey surfaces,
    charcoal ink, navy accent with the logo's teal as the second accent and its orange as a brand rule;
    eight validated series slots (navy-blue, orange, teal first; item types take fixed slots),
    reserved status colours (price moves), and a de-emphasis grey for context marks. */

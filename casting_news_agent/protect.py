@@ -30,7 +30,6 @@ from pathlib import Path
 
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
-from .fabnav import corner_logo
 
 ITERATIONS = 210_000
 PATH_RE = re.compile(r"^[A-Za-z0-9_-]{16,64}$")
@@ -45,7 +44,7 @@ PLACEHOLDER = """<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"
 SHELL = """<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>需要密碼</title>
 <style>
-/* Hallmark · restyle · brand: 鑫科材料 (TTMC) navy and orange, kept · posture: restrained */
+/* Hallmark · restyle · palette: navy and orange · posture: restrained */
 :root{--bg:#f3f4f6;--surface:#fbfcfd;--fg:#131415;--muted:#4d4e4f;--line:#c3c6cc;--accent:#173c66;--accent-2:#005a7f;--on-accent:#fbfcfd;--orange:#f39043;--up:#c62f2f;--focus:#1f5fa8;
 --font:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;--space-xs:8px;--space-sm:12px;--space-md:16px;--space-lg:24px;--radius:6px;--control:48px}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1319;--surface:#161c24;--fg:#eef0f3;--muted:#b4b6ba;--line:#3a4350;--accent:#2b5a94;--focus:#9cbde6}}
@@ -60,7 +59,7 @@ button:hover{background:var(--accent-2)}button:active{transform:translateY(1px)}
 .err{color:var(--up);font-size:.875rem;min-height:1.3em}
 @media (prefers-reduced-motion:reduce){button{transition:none}}
 </style></head><body>
-__LOGO__<form id="f" hidden><h1>這個網站需要密碼</h1><p>請輸入密碼,或使用含有金鑰的分享連結開啟。</p>
+<form id="f" hidden><h1>這個網站需要密碼</h1><p>請輸入密碼,或使用含有金鑰的分享連結開啟。</p>
 <input type="password" id="pw" autocomplete="current-password" aria-label="密碼" required>
 <label><input type="checkbox" id="rm"> 在這個裝置上記住</label><button>開啟</button><div class="err" id="err" role="alert"></div></form>
 <noscript>需要啟用 JavaScript 才能開啟這個頁面。</noscript>
@@ -128,7 +127,7 @@ def encrypt_page(page: str, key: bytes, salt: bytes) -> str:
     ct = AESGCM(key).encrypt(iv, page.encode("utf-8"), None)  # ciphertext || tag, as WebCrypto expects
     payload = {"s": base64.b64encode(salt).decode(), "i": base64.b64encode(iv).decode(),
                "c": base64.b64encode(ct).decode(), "n": ITERATIONS}
-    return SHELL.replace("__PAYLOAD__", json.dumps(payload)).replace("__LOGO__", corner_logo(), 1)
+    return SHELL.replace("__PAYLOAD__", json.dumps(payload))
 
 
 def encrypt_data(data: bytes, key: bytes) -> bytes:

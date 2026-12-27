@@ -88,7 +88,7 @@ PAGE = """<!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>{title}</title>
 <style>
-/* Hallmark · restyle · long document · brand: 鑫科材料 (TTMC) navy and orange, kept · posture: restrained */
+/* Hallmark · restyle · long document · palette: navy and orange · posture: restrained */
 :root{{--font:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;--mono:ui-monospace,Menlo,monospace;--focus:#1f5fa8;--bg:#f3f4f6;--surface:#fbfcfd;--fg:#131415;--muted:#4d4e4f;--line:#dfe1e5;--accent:#173c66;--accent-2:#005a7f;--accent-soft:#e4eaf2;--brand-orange:#f39043;color-scheme:light}}
 @media (prefers-color-scheme:dark){{:root{{--bg:#0f1319;--surface:#161c24;--fg:#eef0f3;--muted:#b4b6ba;--line:#29313c;--accent:#7fa6d6;--accent-2:#4fb3cf;--accent-soft:#1a2a40;color-scheme:dark}}}}
 *{{box-sizing:border-box}}html,body{{overflow-x:clip}}body{{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);font-size:16px;line-height:1.65;font-synthesis:none}}

@@ -9,10 +9,7 @@ they exist.
 
 from __future__ import annotations
 
-import base64
 import html
-from functools import cache
-from pathlib import Path
 
 # key, label, path relative to the site root (the folder that holds news/ and financials/), icon
 PAGES = [
@@ -105,38 +102,6 @@ def _svg(name: str, cls: str = "") -> str:
     return f'<svg viewBox="0 0 24 24" aria-hidden="true"{f" class={cls!r}" if cls else ""}>{ICONS[name]}</svg>'
 
 
-BRAND_STYLE = """
-:root{--logo-wash:rgba(255,255,255,.2);--logo-ink:var(--fg,var(--ink-1,var(--ink,#131415)));--logo-font:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
-.corner-logo{position:absolute;top:10px;right:max(14px,env(safe-area-inset-right));z-index:30;display:flex;align-items:center;gap:10px;
-  padding:4px 12px 4px 4px;background:var(--logo-wash);border-radius:6px}  /* 80% transparent, no border or shadow */
-.corner-logo img{display:block;height:auto}.corner-logo .cl-mark{width:46px}
-.corner-logo .cl-name{font:700 15px/1.2 var(--logo-font);letter-spacing:.04em;white-space:nowrap;color:var(--logo-ink)}  /* the wordmark: tracking allowed */
-@media (max-width:720px){.corner-logo{padding:4px;top:8px}.corner-logo .cl-name{display:none}.corner-logo .cl-mark{width:38px}}
-/* keep page headers clear of the logo: the dashboard's title row, the alert page's header, the news pages' brand row */
-@media (min-width:721px){header.top,header>.topbar,header>.sub,header.mast{padding-right:280px}}
-@media (max-width:720px){header.top,header>.topbar,header>.sub,header>.brand,header.mast{padding-right:52px}}
-@media print{.corner-logo{position:static;width:max-content;margin:0 0 0 auto}}
-"""
-
-
-@cache
-def _png(name: str) -> str:
-    data = (Path(__file__).with_name("assets") / name).read_bytes()
-    return "data:image/png;base64," + base64.b64encode(data).decode("ascii")
-
-
-def corner_logo() -> str:
-    """The company logo (TTMC mark + 鑫科材料科技股份有限公司) pinned to the page's top-right corner.
-    The mark is inlined so encrypted pages and the intranet copy need no extra files; the name is text
-    in the page's ink, so it stays readable in dark mode."""
-    return (
-        f"<style>{BRAND_STYLE}</style>"
-        '<div class="corner-logo">'
-        f'<img class="cl-mark" src="{_png("ttmc-mark.png")}" alt="TTMC">'
-        '<span class="cl-name">鑫科材料科技股份有限公司</span></div>'
-    )
-
-
 def fab_nav(current: str, root: str, skip: set[str] | frozenset[str] = frozenset()) -> str:
     """HTML for the floating switcher. `root` is the site root as seen from this page
     (e.g. "../" from news/, or an absolute URL); `skip` drops pages the site doesn't build."""
@@ -150,8 +115,7 @@ def fab_nav(current: str, root: str, skip: set[str] | frozenset[str] = frozenset
     from .taste import layer
 
     return (
-        corner_logo()
-        + layer()
+        layer()
         + f"<style>{STYLE}</style>"
         '<div class="fab-scrim" id="fab-scrim"></div>'
         f'<nav class="fabnav" id="fabnav" aria-label="切換頁面"><ul class="fab-list">{items}</ul>'
