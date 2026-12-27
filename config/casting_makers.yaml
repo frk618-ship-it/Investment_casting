@@ -1,0 +1,102 @@
+# 精密鑄造相關廠商財務指標儀表板 — 比較公司與分析參數
+#
+#   python -m fin_analyzer fetch        # 下載所有公司財報:台股走 FinMind,其他走 Yahoo Finance
+#   python -m fin_analyzer dashboard    # 產生 reports/dashboard/index.html(互動儀表板)+ JSON + CSV
+#   python -m fin_analyzer analyze      # 針對 focus 公司產生單一公司深度報告(Markdown)
+#
+# companies 欄位:
+#   ticker         台股填代號(6670);其他市場用 Yahoo Finance 代號(5471.T、HWM、603308.SS、1286.HK、034020.KS)
+#   market         TW / JP / US / CN / HK / KR(省略時依代號判斷)
+#   short          圖表上的簡稱(選填)
+#   currency       財報幣別(省略時依市場:TWD / JPY / USD / CNY / HKD / KRW)
+#   website        公司網域或首頁網址,用來下載儀表板圖表上的 logo(python -m fin_analyzer logos)
+#   casting_focus  pure = 精密鑄造專業廠、major = 精鑄為主要事業之一、diversified = 多角化(精鑄占比較低)
+#                  這是依公開業務說明做的定性分類,不是公司揭露的營收比重;多角化公司的指標反映整家公司。
+
+title: 精密鑄造廠財務指標儀表板
+focus: "HWM"      # 儀表板預設強調、analyze 預設分析的公司(以全球龍頭 Howmet 為標竿,可改成自己的公司)
+
+companies:
+  # ---- 台灣 ----
+  - {ticker: "6670", name: 復盛應用, market: TW, casting_focus: major, segment: 高爾夫球頭(精密鑄造、鍛造)與運動器材, website: fusheng-precision.com}
+  - {ticker: "8924", name: 大田, market: TW, casting_focus: major, segment: 高爾夫球頭與鈦合金鑄件, website: dynamic.com.tw}
+  - {ticker: "8938", name: 明安, market: TW, casting_focus: major, segment: 高爾夫球頭、碳纖維與運動器材, website: adgroup.com.tw}
+  - {ticker: "8928", name: 鉅明, market: TW, casting_focus: major, segment: 高爾夫球頭鑄造, website: o-ta.com.tw}
+  - {ticker: "4566", name: 時碩工業, market: TW, casting_focus: diversified, segment: 精密金屬零組件;子公司天陽航太從事航太件, website: globaltek.com.tw}
+  - {ticker: "3178", name: 公準, market: TW, casting_focus: diversified, segment: 半導體設備零組件、航太與醫療精密加工, website: gongin.com.tw}
+  - {ticker: "1584", name: 精剛, market: TW, casting_focus: diversified, segment: 特殊合金與高溫合金材料, website: s-tech.com.tw}
+  - {ticker: "5009", name: 榮剛, market: TW, casting_focus: diversified, segment: 特殊鋼、高溫合金與鈦合金材料, website: gmtc.com.tw}
+  # ---- 日本 ----
+  - {ticker: "5609.T", name: 日本鑄造, market: JP, casting_focus: major, segment: 鑄鋼、特殊合金鑄件(含低膨脹合金), website: nipponchuzo.co.jp}
+  - {ticker: "5471.T", name: 大同特殊鋼, market: JP, casting_focus: diversified, segment: 特殊鋼、高合金;含精密鑄造品, website: daido.co.jp}
+  - {ticker: "7013.T", name: IHI, market: JP, casting_focus: diversified, segment: 航空引擎、能源與產業機械;集團內有精密鑄造事業, website: ihi.co.jp}
+  # ---- 美國 ----
+  - {ticker: "HWM", name: Howmet Aerospace, short: Howmet, market: US, casting_focus: major, segment: 航空引擎與燃氣渦輪葉片、結構鑄件、扣件, website: howmet.com}
+  - {ticker: "CRS", name: Carpenter Technology, short: Carpenter, market: US, casting_focus: diversified, segment: 特殊合金、高溫合金與粉末, website: carpentertechnology.com}
+  - {ticker: "ATI", name: ATI, market: US, casting_focus: diversified, segment: 鎳基合金、鈦合金材料與鍛件, website: atimaterials.com}
+  # ---- 中國大陸 ----
+  - {ticker: "603308.SS", name: 應流股份, market: CN, casting_focus: major, segment: 高溫合金葉片與機匣、泵閥鑄件, website: yingliugroup.com}
+  - {ticker: "300034.SZ", name: 鋼研高納, market: CN, casting_focus: major, segment: 高溫合金材料與精密鑄件, website: cisri-gaona.com.cn}
+  - {ticker: "300855.SZ", name: 圖南股份, market: CN, casting_focus: major, segment: 高溫合金母合金與精密鑄件, website: toland-alloy.com}
+  - {ticker: "000534.SZ", name: 萬澤股份, market: CN, casting_focus: diversified, segment: 醫藥與高溫合金葉片雙主業, website: wedge.com.cn}
+  - {ticker: "688231.SS", name: 隆達股份, market: CN, casting_focus: diversified, segment: 鑄造與變形高溫合金、合金管材, website: wxlongda.com}
+  # ---- 香港、韓國 ----
+  - {ticker: "1286.HK", name: 鷹普精密, market: HK, casting_focus: major, segment: 熔模鑄件、砂型鑄件、精密加工件, website: impro-precision.com}
+  - {ticker: "034020.KS", name: 斗山能源, market: KR, casting_focus: diversified, segment: 發電設備與燃氣渦輪;含鑄鍛件, website: doosanenerbility.com}
+
+settings:
+  data_dir: data/financials
+  report_dir: reports/financials
+  dashboard_dir: reports/dashboard
+  # 儀表板標題列的新聞網站連結(用絕對網址;留空則不顯示)
+  news_url: https://frk618-ship-it.github.io/investment_casting/news/
+  # 儀表板公開網址:分享到 LINE / Slack / Teams 時預覽卡片(og:image)需要絕對網址
+  site_url: https://frk618-ship-it.github.io/investment_casting/financials/
+  display_currency: TWD         # 儀表板金額換算幣別
+  # 參考匯率(1 單位外幣 = ? 台幣)。fetch 會從 Yahoo Finance 取得最新匯率存到 data/financials/fx.json 並優先使用;
+  # 取不到時才用這裡的數字,請定期更新。
+  fx_rates: {USD: 32.0, JPY: 0.21, CNY: 4.45, HKD: 4.1, KRW: 0.022}
+  start_date: "2019-01-01"      # FinMind 下載起始日(需至少多 5 季才能算年增與近四季比率)
+  par_value: 10                 # 台股每股面額,用來由股本推算股數
+  amount_unit: 100000000        # 報告金額單位(元 -> 億元)
+  amount_unit_label: 億元
+  quarters_in_table: 8          # 報告列出最近幾季
+  months_in_table: 12           # 報告列出最近幾個月營收
+
+  # 警示規則門檻(未列出的使用程式預設值,見 fin_analyzer/config.py)
+  thresholds:
+    gross_margin_drop_pp: 0.03
+    gross_margin_decline_quarters: 3
+    revenue_yoy_strong: 0.20
+    monthly_momentum_up: 1.10
+    monthly_momentum_down: 0.90
+    dio_increase: 0.20
+    dso_increase: 0.20
+    ocf_to_ni_min: 0.80
+    debt_ratio_max: 0.60
+    current_ratio_min: 1.20
+    interest_coverage_min: 3.0
+    non_operating_share_max: 0.30
+    roe_good: 0.15
+    fscore_good: 7
+    fscore_bad: 3
+
+  finmind:
+    # 台灣現金流量表為年初至今累計數,程式會自動轉為單季;若資料源已是單季可改 false
+    ytd: {income: false, balance: false, cashflow: true}
+    # 若某公司財報科目名稱不同,可在此補充對應(會覆蓋程式預設 FIELD_MAP 的同名欄位)
+    # field_map:
+    #   receivables: {statement: balance, candidates: [AccountsReceivableNet, NotesAndAccountsReceivableNet, 應收帳款淨額]}
+    #   capex: {statement: cashflow, candidates: [PropertyAndPlantAndEquipment, 取得不動產、廠房及設備], sign: -1}
+
+# 產業分析重點:會列在報告中,啟用 Claude 評論時也會作為背景提供給模型
+industry:
+  name: 精密鑄造 / 高溫合金
+  notes:
+    - 鎳、鈷、鈦等原料占成本比重高,長約多附原料附加費機制;原料大漲時營收會被墊高、毛利率可能反而下降,應搭配毛利額判讀。
+    - 航太與燃氣渦輪件需要長時間認證(AS9100、Nadcap、客戶首件),換供應商不易;良率與認證進度比單季營收更能說明競爭力。
+    - 高爾夫球頭廠有明顯季節性與新品週期,品牌客戶集中,跨公司比較時要對齊季節。
+    - 擴產期資本支出/折舊比偏高、自由現金流可能轉負,需評估新產能稼動與客戶認證進度。
+    - 應收帳款與存貨天數偏長是航太供應鏈的常態,重點在與自己過去相比是否惡化。
+    - 業外收支(匯兌、金融資產評價、處分利益)占稅前比重過高時,本業獲利能力需另行評估。
+    - 跨國比較時注意會計準則與財年差異:日本公司多為 3 月制財年、美國公司採 US GAAP;本工具一律依季末日期對齊到日曆季度。

@@ -1,0 +1,151 @@
+# 精密鑄造知識小遊戲(網站 quiz.html)的固定題庫。
+# 另有程式自動出的題目:公司上市市場與精鑄比重(casting_makers.yaml)、元素符號、最近 3 天的重點新聞。
+#
+# 每題:topic(materials = 材料與製程、market = 市場與廠商)、island 所在島嶼(materials 合金島、process 製程島、market 市場島、makers 廠商島;見 casting_news_agent/quiz.py 的 ISLANDS)、
+#       q 題目、answer 正解、wrong 三個錯誤選項、explain 解說
+
+questions:
+  - topic: materials
+    island: materials
+    q: 航空引擎高壓渦輪葉片,最常用哪一類合金精密鑄造?
+    answer: 鎳基高溫合金
+    wrong: [鋁合金, 鎂合金, 黃銅]
+    explain: 鎳基高溫合金在接近熔點的高溫下仍有良好的強度與抗氧化能力,是渦輪葉片的主流材料。
+  - topic: materials
+    island: materials
+    q: 鎳基高溫合金的主要強化相 γ′(gamma prime),成分大致是?
+    answer: Ni₃(Al,Ti)
+    wrong: [Fe₃C, SiO₂, TiN]
+    explain: Al 與 Ti 和鎳形成 γ′ 析出相,在高溫下阻擋差排移動,是高溫合金耐熱的關鍵。
+  - topic: materials
+    island: materials
+    q: Ti-6Al-4V 除了鈦,還含有哪兩種主要合金元素?
+    answer: 6% 鋁與 4% 釩
+    wrong: [6% 鎳與 4% 鉻, 6% 鋁與 4% 鎳, 6% 銅與 4% 釩]
+    explain: 牌號直接寫出成分;Ti-6Al-4V 是用量最大的鈦合金,常見於機體、引擎靜件與醫療植入物。
+  - topic: materials
+    island: materials
+    q: 人工膝關節的股骨組件,常以哪一種合金精密鑄造?
+    answer: 鈷鉻鉬合金
+    wrong: [灰鑄鐵, 鎂合金, 錫青銅]
+    explain: 鈷鉻鉬合金耐磨、耐蝕且生物相容性良好,適合做關節的摩擦面。
+  - topic: materials
+    island: materials
+    q: 第二、三代單晶高溫合金加入哪一種昂貴元素,來提高抗潛變能力?
+    answer: 錸(Re)
+    wrong: [鋅(Zn), 鉛(Pb), 錫(Sn)]
+    explain: 第二代約含 3% 錸、第三代約 6%。錸稀少又昂貴,所以回收與低錸合金一直是研究重點。
+  - topic: materials
+    island: materials
+    q: A356 是哪一系的鑄造合金?
+    answer: 鋁矽鎂合金
+    wrong: [鎳鉻合金, 鈦鋁合金, 鈷鉻合金]
+    explain: A356 約含 7% 矽、0.35% 鎂,流動性好且可熱處理,常用於輕量化殼體。
+  - topic: materials
+    island: materials
+    q: 鈦合金為什麼必須在真空或惰性氣氛中熔煉澆鑄?
+    answer: 熔融鈦非常活潑,會與氧、氮和模殼反應
+    wrong: [熔點太低容易蒸發, 會產生磁性, 會讓蠟模變形]
+    explain: 反應會在表面形成硬脆的 α 層(alpha case),鑄後多需要化學銑削去除。
+  - topic: materials
+    island: process
+    q: 精密鑄造(脫蠟鑄造)的正確順序是?
+    answer: 射蠟 → 組樹 → 製殼 → 脫蠟 → 燒結 → 澆鑄
+    wrong: [製殼 → 射蠟 → 澆鑄 → 脫蠟 → 組樹 → 燒結, 射蠟 → 澆鑄 → 製殼 → 脫蠟 → 組樹 → 燒結, 脫蠟 → 射蠟 → 製殼 → 組樹 → 澆鑄 → 燒結]
+    explain: 蠟模焊成蠟樹後反覆沾漿淋砂形成陶瓷殼,熔掉蠟、燒結殼模,再澆入金屬。
+  - topic: materials
+    island: process
+    q: 製殼時的「沾漿」與「淋砂」,目的是?
+    answer: 一層層堆疊出陶瓷殼模
+    wrong: [讓蠟模更光亮, 冷卻熔融金屬, 去除鑄件毛邊]
+    explain: 漿料通常由膠態矽溶膠和耐火粉組成;面層決定表面品質,背層提供強度。
+  - topic: materials
+    island: process
+    q: 脫蠟時最常用的設備是?
+    answer: 高壓蒸汽脫蠟釜
+    wrong: [雷射切割機, 電鍍槽, 冷凍乾燥機]
+    explain: 高壓蒸汽讓蠟表面迅速熔化流出,避免蠟受熱膨脹把殼模撐裂。
+  - topic: materials
+    island: process
+    q: 渦輪葉片內部的冷卻通道,是靠什麼做出來的?
+    answer: 陶瓷型芯
+    wrong: [鑽石鋸片, 橡膠模, 塑膠射出]
+    explain: 陶瓷型芯預先包在蠟模裡,澆鑄後再用鹼液溶除,留下內部流道。
+  - topic: materials
+    island: process
+    q: 單晶渦輪葉片用哪一種凝固方式製造?
+    answer: 定向凝固,並用選晶器只讓一個晶粒長大
+    wrong: [快速水淬, 離心噴霧, 多次鍛打]
+    explain: 葉片在溫度梯度中緩慢抽拉,消除橫向與縱向晶界,大幅提高抗潛變壽命。
+  - topic: materials
+    island: process
+    q: 熱均壓(HIP)對鑄件的主要作用是?
+    answer: 閉合內部縮孔與微孔隙
+    wrong: [去除表面氧化皮, 讓鑄件變輕, 印上序號]
+    explain: 高溫加上惰性氣體高壓,使內部孔隙壓合,提高疲勞壽命;與表面相通的孔隙無法靠 HIP 消除。
+  - topic: materials
+    island: process
+    q: 檢查精鑄件「內部」縮孔與夾渣,最常用的非破壞檢測是?
+    answer: X 光(射線)檢測
+    wrong: [目視檢查, 鹽霧試驗, 硬度測試]
+    explain: 射線檢測看內部缺陷,螢光滲透檢測(FPI)則用來找表面裂紋。
+  - topic: materials
+    island: process
+    q: 高溫合金鑄造廠常說的「返回料」是指?
+    answer: 澆口、冒口與不良品回爐再熔的料
+    wrong: [客戶退貨的包裝材, 過期的蠟, 用過的砂紙]
+    explain: 返回料可降低鎳、鈷、錸等原料成本,但要控制氧、氮、硫等雜質。
+  - topic: materials
+    island: process
+    q: 高溫合金的母合金,通常先用哪一種方式熔煉?
+    answer: 真空感應熔煉(VIM)
+    wrong: [開放式木炭爐, 微波爐, 氧氣切割]
+    explain: 真空環境可減少鋁、鈦等活性元素燒損,也能降低氣體雜質。
+  - topic: market
+    island: market
+    q: 精密鑄造件最大的高價應用市場是?
+    answer: 航空引擎與工業燃氣渦輪
+    wrong: [木製家具, 紙箱包裝, 成衣]
+    explain: 葉片、導向葉片與結構鑄件的材料與認證門檻高,單價遠高於一般工業件。
+  - topic: market
+    island: market
+    q: 高溫合金精鑄件的價格,最容易隨什麼變動?
+    answer: 鎳、鈷等合金原料價格
+    wrong: [鑄造廠的外牆顏色, 蠟的香味, 報價單的字體]
+    explain: 長約常附原料附加費(surcharge)機制,把鎳、鈷等價格變動反映到售價。
+  - topic: market
+    island: market
+    q: 航太特殊製程(如熱處理、非破壞檢測)常要求供應商取得哪一項認證?
+    answer: Nadcap
+    wrong: [HACCP, FSC, Energy Star]
+    explain: Nadcap 由航太業者共同推動,針對特殊製程稽核;品質管理系統則常要求 AS9100。
+  - topic: market
+    island: market
+    q: 2025 年以來,燃氣渦輪需求上升常被提到的原因是?
+    answer: 資料中心與電網用電需求增加
+    wrong: [紙本書銷量成長, 腳踏車熱潮, 咖啡豆減產]
+    explain: 用電需求帶動燃氣發電機組訂單,熱段葉片與導向葉片的精鑄產能也跟著吃緊。
+  - topic: market
+    island: market
+    q: 精密鑄造相對於鍛造加切削,主要的優勢是?
+    answer: 可一次做出接近成品的複雜形狀
+    wrong: [強度一定比較高, 不需要模具, 不需要檢測]
+    explain: 近淨形可減少切削量與材料浪費,對難加工又昂貴的高溫合金、鈦合金特別有利。
+  - topic: market
+    island: makers
+    q: 高爾夫球頭的鈦合金打擊面與本體,台灣哪一類廠商長期是全球主要供應者?
+    answer: 高爾夫球頭代工廠(如復盛應用、大田、明安、鉅明)
+    wrong: [面板廠, 晶圓代工廠, 造紙廠]
+    explain: 台灣球頭廠累積了精密鑄造與鈦合金加工能力,部分公司也跨入航太與醫療零件。
+  - topic: market
+    island: makers
+    q: Precision Castparts(PCC)目前屬於哪一個集團?
+    answer: 波克夏海瑟威(Berkshire Hathaway)
+    wrong: [豐田汽車, 雀巢, 三星電子]
+    explain: 波克夏在 2016 年完成收購 PCC,PCC 是大型航太結構鑄件與葉片的主要供應商。
+  - topic: market
+    island: makers
+    q: Howmet Aerospace 是由哪一家公司更名並分拆而來?
+    answer: Arconic(前身為美國鋁業 Alcoa)
+    wrong: [Honeywell, 杜邦, 通用汽車]
+    explain: 2020 年 Arconic 分拆出鋁軋製業務,留下的引擎零件、扣件等業務更名為 Howmet Aerospace。

@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>__TITLE__</title>
+<meta name="description" content="__DESCRIPTION__">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="精密鑄造產業新聞摘要">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="__TITLE__">
+<meta property="og:description" content="__DESCRIPTION__">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="__TITLE__">
+<meta name="twitter:description" content="__DESCRIPTION__">
+<!--__SHARE_META__-->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&amp;family=Geist+Mono:wght@400;500&amp;family=Noto+Sans+TC:wght@400;500;700&amp;display=swap">
+<style>
+/* Hallmark · restyle · app screen · brand: 鑫科材料 (TTMC) navy, teal and orange, kept · posture: restrained · layout: kept */
+/* critique: one body face, labels in sentence case and untracked, no emoji status icons, no dot-joined meta, solid tokens instead of alpha colours, instant focus rings */
+:root {
+  color-scheme: light;
+  /* palette from the 鑫科材料 (TTMC) logo via the data-viz method: cool-grey chrome, navy accent,
+     the first four validated categorical slots for compared companies, a de-emphasis grey for context marks */
+  --page: #f3f4f6;
+  --surface: #fbfcfd;
+  --ink-1: #131415;
+  --ink-2: #4d4e4f;
+  --ink-3: #7c7d80;
+  --grid: #e4e6ea;
+  --axis: #c3c6cc;
+  --border: #dfe1e5;
+  --wash: #eef2f7;
+  --focus-wash: #e4eaf2;
+  --on-accent: #fbfcfd; --focus: #1f5fa8;
+  --font: "Geist", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --space-3xs:2px; --space-2xs:4px; --space-xs:8px; --space-sm:12px; --space-md:16px; --space-lg:24px; --space-xl:40px; --space-2xl:64px; --space-3xl:96px; --space-4xl:144px;
+  --radius-s: 4px; --radius: 6px; --ease-out: cubic-bezier(.16,1,.3,1); --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --other-mark: #b4b6ba;
+  --accent: #173c66; --accent-2: #005a7f; --hero: #e4eaf2; --brand-orange: #f39043;
+  --s1: #1f5fa8; --s2: #ee8a2e; --s3: #0f8fa6; --s4: #eda100;
+  --good: #006300; --critical: #c62f2f;
+  --ord-1: #173c66; --ord-2: #1f5fa8; --ord-3: #8fb3dd;  /* ordinal blue steps: target share high -> low */
+}
+* { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+body { margin: 0; background: var(--page); color: var(--ink-1); font: 15px/1.55 var(--font); font-synthesis: none; -webkit-font-smoothing: antialiased; }
+:where(a, button, summary, select, input, [tabindex]):focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: var(--radius-s); }
+h1, h2, h3 { text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: var(--space-lg) var(--space-md) var(--space-xl); }
+header h1 { font-size: 26px; line-height: 1.15; letter-spacing: -.02em; margin: 0 0 var(--space-2xs); font-weight: 700; }
+header { position: relative; padding: 0 0 var(--space-md); border-bottom: 3px solid var(--accent); }
+header::after { content: ""; position: absolute; left: 0; bottom: -3px; width: 96px; height: 3px; background: var(--brand-orange); }
+header .sub { color: var(--ink-2); font-size: 13px; display: flex; flex-wrap: wrap; gap: var(--space-3xs) var(--space-md); font-variant-numeric: tabular-nums; }
+.topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-xs) var(--space-md); }
+.fold > summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: var(--space-xs); color: var(--ink-2); font-size: 13px; }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary::before { content: "▸"; color: var(--ink-3); transition: transform var(--dur-micro) var(--ease-out); }
+.fold[open] > summary::before { transform: rotate(90deg); }
+.fold > summary h2 { margin: 0; }
+#banners-fold { margin-top: var(--space-sm); }
+.card.notes { align-self: start; }
+.banner { margin-top: var(--space-sm); padding: var(--space-xs) var(--space-sm); border-radius: 4px; background: var(--wash); border: 0; color: var(--ink-2); font-size: 13px; }
+.filters { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-lg); align-items: center; margin: var(--space-lg) 0 var(--space-md); }
+.fgroup { display: flex; gap: var(--space-xs); align-items: center; flex-wrap: wrap; }
+.fgroup > span { color: var(--ink-3); font-size: 12px; margin-right: var(--space-3xs); }
+.chip { min-height: 32px; border: 1px solid transparent; background: var(--surface); color: var(--ink-2); border-radius: 4px; padding: var(--space-2xs) var(--space-sm); font: inherit; font-size: 13px; cursor: pointer; transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out); }
+.chip:hover { background: var(--wash); }
+.chip:active { transform: translateY(1px); }
+.chip[aria-pressed="true"] { color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, var(--surface)); border-color: var(--accent); font-weight: 600; }
+select { min-height: 32px; font: inherit; font-size: 13px; color: var(--ink-1); background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: var(--space-2xs) var(--space-xs); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--space-sm); margin-bottom: var(--space-md); }
+.tile { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: var(--space-sm) var(--space-md); }
+header h1::before { content: ""; display: inline-block; width: 12px; height: 22px; margin-right: var(--space-sm); vertical-align: -3px; border-radius: 2px; background: var(--accent); }
+.tile .k { color: var(--ink-2); font-size: 12px; }
+.tile .v { font-size: 26px; font-weight: 700; letter-spacing: -.01em; margin: var(--space-3xs) 0; font-variant-numeric: tabular-nums; }
+.tile .r { display: flex; flex-wrap: wrap; gap: 0 var(--space-sm); }
+.tile .r { color: var(--ink-3); font-size: 12px; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr)); gap: var(--space-md); margin-bottom: var(--space-md); }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: var(--space-md); min-width: 0; }
+.card h2 { font-size: 17px; line-height: 1.3; margin: 0 0 var(--space-3xs); font-weight: 700; }
+.card .hint { color: var(--ink-3); font-size: 12px; margin: 0 0 var(--space-sm); }
+.card .ctl { display: flex; gap: var(--space-xs); flex-wrap: wrap; align-items: center; margin-bottom: var(--space-xs); }
+.legend { display: flex; flex-wrap: wrap; gap: var(--space-2xs) var(--space-md); font-size: 12px; color: var(--ink-2); margin: var(--space-2xs) 0 var(--space-xs); }
+.legend i { display: inline-block; width: 14px; height: 2px; vertical-align: middle; margin-right: var(--space-2xs); border-radius: 1px; }
+.legend i.dot { width: 9px; height: 9px; border-radius: 50%; }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart { overflow-x: auto; }
+.chart svg { min-width: 480px; }
+svg text { fill: var(--ink-2); font-size: 11px; }
+svg .muted { fill: var(--ink-3); }
+svg .strong { fill: var(--ink-1); font-weight: 600; }
+svg text.lbl { paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; }
+.gridline { stroke: var(--grid); stroke-width: 1; }
+.baseline { stroke: var(--axis); stroke-width: 1; }
+.tablewrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+th, td { padding: var(--space-xs) var(--space-sm); text-align: right; white-space: nowrap; border-bottom: 1px solid var(--grid); }
+th { position: sticky; top: 0; background: var(--surface); color: var(--ink-2); font-weight: 600; font-size: 12px; cursor: pointer; user-select: none; }
+th.grp { cursor: default; color: var(--ink-3); font-weight: 500; text-align: center; border-bottom: none; }
+th:first-child, td:first-child { text-align: left; position: sticky; left: 0; background: var(--surface); z-index: 1; }
+td.best { font-weight: 700; }
+tr.focus td { background: var(--focus-wash); }
+tr.focus td:first-child { background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
+td .t { color: var(--ink-3); font-size: 11px; }
+.neg { color: var(--critical); }
+.signals { display: grid; gap: var(--space-xs); padding: 0; margin: 0; list-style: none; }
+.signals li { padding: var(--space-xs) var(--space-sm); border-radius: 4px; background: var(--wash); font-size: 13px; }
+.signals li b { font-weight: 700; margin-right: var(--space-xs); }
+.signals li.lv-risk b, .sc .r { color: var(--critical); } .signals li.lv-good b, .sc .g { color: var(--good); } .signals li.lv-warn b, .sc .y { color: var(--ink-1); }
+.sc span + span { margin-left: var(--space-xs); }
+.notes { color: var(--ink-2); font-size: 12.5px; }
+.notes li { margin: var(--space-2xs) 0; }
+#tip { position: fixed; pointer-events: none; z-index: 10; background: var(--surface); color: var(--ink-1); border: 1px solid var(--border);
+  border-radius: 4px; padding: var(--space-xs) var(--space-sm); font-size: 12px; display: none; min-width: 140px; max-width: 280px; }
+#tip .h { color: var(--ink-2); margin-bottom: var(--space-2xs); }
+#tip .row { display: flex; align-items: center; gap: var(--space-xs); justify-content: space-between; }
+#tip .row b { font-variant-numeric: tabular-nums; }
+#tip .key { display: inline-block; width: 12px; height: 2px; margin-right: var(--space-xs); vertical-align: middle; }
+.empty { color: var(--ink-3); padding: var(--space-lg) 0; text-align: center; }
+h3.section { font-size: 17px; margin: var(--space-lg) 0 var(--space-sm); font-weight: 700; }
+/* Loading skeleton: chart boxes hold their final height while empty, so nothing jumps when data arrives. */
+.sk:empty { border-radius: 4px; background: var(--grid); animation: sk 1.2s ease-in-out infinite alternate; }
+#tiles.sk:empty { min-height: 86px; }
+#rank.sk:empty { min-height: 330px; }
+#scatter.sk:empty { min-height: 380px; }
+/* quadrant: 1px ink cross, plain corner tags and axis words (diagram-design quadrant, Hallmark: no tracked caps) */
+svg .qaxis { stroke: var(--ink-1); stroke-width: 1; }
+svg .qword { fill: var(--ink-1); font-size: 12px; font-weight: 600; }
+svg .qtag { fill: var(--ink-3); font-size: 12px; }
+#trend.sk:empty, #monthly.sk:empty { min-height: 280px; }
+.tablewrap .sk:empty { display: block; min-height: 420px; }
+@keyframes sk { from { opacity: .45; } to { opacity: .9; } }
+@media (prefers-reduced-motion: reduce) { .sk:empty { animation: none; } }
+/* chart motion: axes and labels fade in; bars and bubbles are tweened in script (see tween()) */
+.fade-in { animation: fadein var(--dur-long) var(--ease-out) both; animation-delay: var(--d, 0s); }
+@keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+.bub-in { transition: transform var(--dur-short) var(--ease-out); }
+.bar { transition: opacity var(--dur-micro) var(--ease-out); }
+@media (prefers-reduced-motion: reduce) { .fade-in { animation: none; } .bub-in, .bar, .chip, .fold > summary::before { transition: none; } }
+/* target-revenue share: badge in the table, bubble size in the scatter */
+.tf { display: inline-flex; align-items: center; gap: var(--space-2xs); margin-left: var(--space-xs); padding: 0 var(--space-xs); border-radius: 3px; font-size: 10.5px; font-weight: 600; line-height: 17px; vertical-align: 1px;
+  color: var(--ink-2); background: var(--page); border: 1px solid var(--border); }
+.tf::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--tf); }
+.tf.pure { --tf: var(--ord-1); } .tf.major { --tf: var(--ord-2); } .tf.diversified { --tf: var(--ord-3); }
+.legend .bub { display: inline-flex; align-items: center; gap: var(--space-2xs); }
+.legend .bub svg { width: auto; min-width: 0; display: inline-block; overflow: visible; }
+
+/* Hallmark redesign: wider screen and a larger focus company; tiles and panels stay cards (by request) */
+.wrap { max-width: 1320px; }
+.tiles { grid-template-columns: minmax(200px, 1.6fr) repeat(auto-fit, minmax(130px, 1fr)); }
+.tile:first-child .v { font-size: 34px; letter-spacing: -.02em; line-height: 1.1; }
+.tile .v { font-size: 28px; }
+.card h2 { font-size: 19px; letter-spacing: -.01em; }
+@media (max-width: 720px) { .tiles { grid-template-columns: 1fr 1fr; } .tile:first-child { grid-column: 1 / -1; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header data-enter>
+    <div class="topbar"><h1 id="title">__TITLE__</h1></div>
+    <div class="sub" id="sub"></div>
+    <details class="fold" id="banners-fold" hidden>
+      <summary>資料提醒 <span id="banner-count"></span>(點擊展開)</summary>
+      <div id="banners"></div>
+    </details>
+  </header>
+
+  <div class="filters" role="toolbar" aria-label="篩選">
+    <div class="fgroup" id="f-market"><span>市場</span></div>
+    <div class="fgroup" id="f-type"><span>精鑄比重</span></div>
+    <div class="fgroup"><span>焦點公司</span><select id="f-focus" aria-label="焦點公司"></select></div>
+  </div>
+
+  <div class="tiles sk" id="tiles"></div>
+
+  <div class="grid2">
+    <section class="card">
+      <h2>指標排名</h2>
+      <p class="hint" id="rank-hint"></p>
+      <div class="ctl"><select id="rank-metric" aria-label="排名指標"></select></div>
+      <div id="rank" class="chart sk"></div>
+    </section>
+    <section class="card">
+      <h2>獲利能力 × 成長四象限</h2>
+      <p class="hint">橫軸:近四季營收年增(成長);縱軸:近四季營業利益率(獲利)。右上象限為成長快且獲利高。圖示為各公司 logo,藍框為焦點公司;滑鼠移上可看數值與精鑄比重。<span id="scatter-mid"></span></p>
+      <div id="scatter" class="chart sk"></div>
+    </section>
+  </div>
+
+  <div class="grid2">
+    <section class="card">
+      <h2>季度趨勢</h2>
+      <p class="hint">最多選 4 家公司比較;金額以目前匯率換算(固定匯率)。</p>
+      <div class="ctl"><select id="trend-metric" aria-label="趨勢指標"></select></div>
+      <div class="ctl" id="trend-pick"></div>
+      <div id="trend" class="chart sk"></div>
+    </section>
+    <section class="card" id="monthly-card">
+      <h2>台股月營收年增率</h2>
+      <p class="hint">台灣上市櫃公司每月 10 日前公布前月營收,是最即時的營運指標。</p>
+      <div id="monthly" class="chart sk"></div>
+    </section>
+  </div>
+
+  <section class="card" id="ccc-card" style="margin-bottom:var(--space-lg)">
+    <h2>現金轉換循環(CCC)比較</h2>
+    <p class="hint">CCC = 應收帳款天數 + 存貨天數 − 應付帳款天數:從付錢買料到收回貨款要多少天,越短代表資金越快回籠、營運資金壓力越小。依最新一季、短到長排序;各段以單季金額與期初期末平均餘額計算。台股的應收、應付帳款含票據與關係人科目(取自公開資訊觀測站完整資產負債表),其他市場依 Yahoo Finance 的應收、應付帳款。</p>
+    <div class="legend" aria-hidden="true"><span><i class="dot" style="background:var(--s1)"></i>應收帳款天數(DSO)</span><span><i class="dot" style="background:var(--s2)"></i>存貨天數(DIO)</span><span><i class="dot" style="background:var(--s3)"></i>應付帳款天數(DPO,往左扣除)</span><span><i class="dot" style="background:var(--ink-1)"></i>CCC</span></div>
+    <div id="ccc" class="chart sk"></div>
+  </section>
+
+  <h3 class="section">完整比較表</h3>
+  <p class="hint" style="color:var(--ink-3);font-size:12px;margin:-6px 0 8px">點欄位標題排序;粗體為目前篩選範圍內的最佳值;金額單位 <span id="unit2"></span>;† = 季度資料不足 4 季,營收年增為最近 2–3 季合計比較去年同期(滑鼠移上可看說明)。</p>
+  <div class="tablewrap"><table id="table" class="sk"></table></div>
+
+  <div class="grid2" style="margin-top:16px">
+    <section class="card">
+      <h2 id="sig-title">重點訊號</h2>
+      <p class="hint">依規則門檻自動判斷,分為風險、注意、優勢三級。</p>
+      <ul class="signals" id="signals"></ul>
+    </section>
+    <section class="card notes">
+      <details class="fold">
+        <summary><h2>資料與計算說明</h2>(點擊展開)</summary>
+        <ul id="notes"></ul>
+      </details>
+    </section>
+  </div>
+</div>
+<div id="tip" role="status" aria-live="polite"></div>
+
+<script>
+const D = /*__DATA__*/null;
+const SLOTS = ["--s1", "--s2", "--s3", "--s4"];
+const SVGNS = "http://www.w3.org/2000/svg";
+const metricsByKey = Object.fromEntries(D.metrics.map(m => [m.key, m]));
+const trendByKey = Object.fromEntries(D.trend_metrics.map(m => [m.key, m]));
+const focusDefault = (D.companies.find(c => c.is_focus) || D.companies[0] || {}).ticker;
+const state = {
+  market: "all", type: "all", focus: focusDefault,
+  rank: "gross_margin_ttm", trendMetric: "gross_margin",
+  trendSel: {}, sortKey: null, sortDir: -1,
+};
+
+// ---------- helpers ----------
+const $ = id => document.getElementById(id);
+function rowOf(cls, parts) { const d = el("div", {class: cls}); d.append(...parts.map(t => el("span", {}, t))); return d; }
+function el(tag, attrs = {}, text) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+  if (text !== undefined) n.textContent = text;
+  return n;
+}
+function sv(tag, attrs = {}, text) {
+  const n = document.createElementNS(SVGNS, tag);
+  for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+  if (text !== undefined) n.textContent = text;
+  return n;
+}
+function fmt(v, kind) {
+  if (v === null || v === undefined || Number.isNaN(v)) return "—";
+  switch (kind) {
+    case "pct": return (v * 100).toFixed(1) + "%";
+    case "days": return Math.round(v).toLocaleString() + " 天";
+    case "amt": return v.toLocaleString(undefined, {maximumFractionDigits: Math.abs(v) >= 100 ? 0 : 1});
+    case "score": return v.toFixed(0) + "/9";
+    case "x": return v.toFixed(2);
+    default: return v.toLocaleString(undefined, {maximumFractionDigits: 2});
+  }
+}
+function fmtAxis(v, kind) {
+  if (kind === "pct") return (v * 100).toFixed(Math.abs(v) < 0.1 && v !== 0 ? 1 : 0) + "%";
+  if (kind === "amt") return Math.abs(v) >= 1000 ? (v / 1000).toFixed(1) + "k" : v.toFixed(Math.abs(v) < 10 && v !== 0 ? 1 : 0);
+  if (kind === "days") return Math.round(v).toString();
+  return v.toFixed(Math.abs(v) < 10 ? 1 : 0);
+}
+function niceTicks(min, max, count = 5) {
+  if (min === max) { min -= 1; max += 1; }
+  const step0 = (max - min) / count;
+  const mag = Math.pow(10, Math.floor(Math.log10(step0)));
+  const step = [1, 2, 2.5, 5, 10].map(m => m * mag).find(s => s >= step0) || 10 * mag;
+  const lo = Math.floor(min / step) * step, hi = Math.ceil(max / step) * step;
+  const ticks = [];
+  for (let t = lo; t <= hi + step / 2; t += step) ticks.push(+t.toPrecision(12));
+  return ticks;
+}
+function cssVar(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+function visible() {
+  return D.companies.filter(c => (state.market === "all" || c.market === state.market)
+    && (state.type === "all" || c.casting_focus === state.type));
+}
+function val(c, key) { const v = c.latest[key]; return v === undefined ? null : v; }
+function shortName(c) { return c.short || (c.name.length > 12 ? c.name.slice(0, 11) + "…" : c.name); }
+function rankOf(list, c, key) {
+  const m = metricsByKey[key];
+  const vals = list.filter(x => val(x, key) !== null);
+  if (val(c, key) === null || !m.better) return null;
+  vals.sort((a, b) => m.better === "high" ? val(b, key) - val(a, key) : val(a, key) - val(b, key));
+  return [vals.indexOf(c) + 1, vals.length];
+}
+
+// ---------- tooltip ----------
+const tip = $("tip");
+function showTip(evt, header, rows) {
+  tip.replaceChildren();
+  tip.appendChild(el("div", {class: "h"}, header));
+  for (const r of rows) {
+    const row = el("div", {class: "row"});
+    const left = el("span");
+    if (r.color) { const k = el("span", {class: "key"}); k.style.background = r.color; left.appendChild(k); }
+    left.appendChild(document.createTextNode(r.label));
+    row.append(left, el("b", {}, r.value));
+    tip.appendChild(row);
+  }
+  tip.style.display = "block";
+  const x = evt.clientX + 14, y = evt.clientY + 14;
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.min(x, window.innerWidth - w - 8) + "px";
+  tip.style.top = (y + h > window.innerHeight ? evt.clientY - h - 10 : y) + "px";
+}
+function hideTip() { tip.style.display = "none"; }
+
+// ---------- filters ----------
+function buildFilters() {
+  const markets = [["all", "全部"], ...[...new Map(D.companies.map(c => [c.market, c.region])).entries()]];
+  for (const [k, label] of markets) {
+    const b = el("button", {class: "chip", type: "button", "aria-pressed": String(state.market === k)}, label);
+    b.onclick = () => { state.market = k; syncChips("f-market", k); renderAll(); };
+    b.dataset.k = k; $("f-market").appendChild(b);
+  }
+  const types = [["all", "全部"], ["pure", "精鑄專業"], ["major", "主要事業"], ["diversified", "多角化"]]
+    .filter(([k]) => k === "all" || D.companies.some(c => c.casting_focus === k));
+  for (const [k, label] of types) {
+    const b = el("button", {class: "chip", type: "button", "aria-pressed": String(state.type === k)}, label);
+    b.onclick = () => { state.type = k; syncChips("f-type", k); renderAll(); };
+    b.dataset.k = k; $("f-type").appendChild(b);
+  }
+  for (const c of D.companies) $("f-focus").appendChild(el("option", {value: c.ticker}, `${c.name}(${c.ticker})`));
+  $("f-focus").value = state.focus;
+  $("f-focus").onchange = e => { state.focus = e.target.value; addTrend(state.focus, true); renderAll(); };
+
+  let group = null, og;
+  for (const m of D.metrics) {
+    if (m.group !== group) { group = m.group; og = el("optgroup", {label: group}); $("rank-metric").appendChild(og); }
+    og.appendChild(el("option", {value: m.key}, m.kind === "amt" ? `${m.label}(${D.unit_label})` : m.label));
+  }
+  $("rank-metric").value = state.rank;
+  $("rank-metric").onchange = e => { state.rank = e.target.value; renderRank(); };
+  for (const m of D.trend_metrics) $("trend-metric").appendChild(el("option", {value: m.key}, m.kind === "amt" ? `${m.label}(${D.unit_label})` : m.label));
+  $("trend-metric").value = state.trendMetric;
+  $("trend-metric").onchange = e => { state.trendMetric = e.target.value; renderTrend(); };
+}
+function syncChips(id, k) { for (const b of $(id).querySelectorAll(".chip")) b.setAttribute("aria-pressed", String(b.dataset.k === k)); }
+
+// Trend selection: colour follows the company while it stays selected (never repainted by rank).
+function addTrend(ticker, front) {
+  if (state.trendSel[ticker]) return;
+  const used = new Set(Object.values(state.trendSel));
+  let slot = SLOTS.find(s => !used.has(s));
+  if (!slot) {
+    if (!front) return;
+    const drop = Object.keys(state.trendSel).find(t => t !== state.focus) || Object.keys(state.trendSel)[0];
+    slot = state.trendSel[drop]; delete state.trendSel[drop];
+  }
+  state.trendSel[ticker] = slot;
+}
+
+// ---------- header, tiles ----------
+function renderHeader() {
+  $("title").textContent = D.title;
+  document.title = D.title;
+  const fx = D.fx;
+  const rates = Object.entries(fx.rates).filter(([k]) => k !== fx.base).map(([k, v]) => `1 ${k} = ${v.toFixed(k === "JPY" ? 4 : 3)} ${fx.base}`).join("、");
+  $("sub").replaceChildren(...[`${D.companies.length} 家公司`, `金額換算 ${D.unit_label}`, `匯率:${rates || "無"}(${fx.source}${fx.asof ? " " + fx.asof : ""})`, `產生時間 ${D.generated}`].map(t => el("span", {}, t)));
+  const notes = [...new Set(D.companies.map(c => c.note).filter(Boolean))];
+  for (const n of notes) $("banners").appendChild(el("div", {class: "banner"}, n));
+  if (D.missing.length) $("banners").appendChild(el("div", {class: "banner"}, "尚無資料(請先執行 fetch):" + D.missing.join("、")));
+  const nBanners = $("banners").children.length;
+  $("banners-fold").hidden = nBanners === 0;
+  $("banner-count").textContent = `${nBanners} 則`;
+  $("unit2").textContent = D.unit_label;
+}
+
+const TILE_KEYS = ["revenue_ttm", "revenue_ttm_yoy", "gross_margin_ttm", "operating_margin_ttm", "roe_ttm", "debt_ratio"];
+function renderTiles() {
+  const list = visible();
+  const c = D.companies.find(x => x.ticker === state.focus);
+  $("tiles").replaceChildren();
+  if (!c) return;
+  const head = el("div", {class: "tile"});
+  head.append(el("div", {class: "k"}, c.focus_label ? `${c.region}${c.focus_label}` : c.region), el("div", {class: "v"}, c.name),
+    rowOf("r", [c.ticker, `最新季 ${c.latest_quarter}`, c.currency]));
+  $("tiles").appendChild(head);
+  for (const key of TILE_KEYS) {
+    const m = metricsByKey[key];
+    const t = el("div", {class: "tile"});
+    const r = list.includes(c) ? rankOf(list, c, key) : null;
+    t.append(el("div", {class: "k"}, key === "revenue_ttm_yoy" ? yoyLabel(c).replace("(季度資料不足 4 季)", "") : m.kind === "amt" ? `${m.label}(${D.unit_label})` : m.label),
+      el("div", {class: "v"}, fmt(val(c, key), m.kind)),
+      el("div", {class: "r"}, r ? `篩選範圍內第 ${r[0]} / ${r[1]} 名` : "—"));
+    $("tiles").appendChild(t);
+  }
+}
+
+// ---------- motion ----------
+// Charts are redrawn on every filter / metric change; each one remembers where its marks were
+// and tweens them to the new spot, so bars re-sort and bubbles glide instead of jumping.
+const REDUCE = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const easeOut = t => 1 - Math.pow(1 - t, 3);
+const easeBack = t => { const c = 1.5; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
+const lerp = (a, b, t) => a + (b - a) * t;
+function tween(dur, delay, step) {
+  if (REDUCE) { step(1); return; }
+  step(0);
+  const t0 = performance.now() + delay;
+  const frame = now => { const t = Math.min(1, Math.max(0, (now - t0) / dur)); step(t); if (t < 1) requestAnimationFrame(frame); };
+  requestAnimationFrame(frame);
+}
+let rankPrev = {}, rankPrevKey = null, scatterPrev = {}, linePrev = {};
+
+// ---------- ranking bars ----------
+// A bar with a 4px rounded data end and a square end on the baseline (y from 6 to 6 + h).
+function barPath(x, w, h, neg) {
+  const r = Math.min(4, w, h / 2), t = 6, b = 6 + h;
+  return neg
+    ? `M${x + w},${t} H${x + r} Q${x},${t} ${x},${t + r} V${b - r} Q${x},${b} ${x + r},${b} H${x + w} Z`
+    : `M${x},${t} H${x + w - r} Q${x + w},${t} ${x + w},${t + r} V${b - r} Q${x + w},${b} ${x + w - r},${b} H${x} Z`;
+}
+function renderRank() {
+  const m = metricsByKey[state.rank];
+  const box = $("rank"); box.replaceChildren();
+  const prev = rankPrev, sameMetric = rankPrevKey === m.key;
+  rankPrev = {}; rankPrevKey = m.key;
+  const rows = visible().filter(c => val(c, m.key) !== null);
+  const missing = visible().filter(c => val(c, m.key) === null);
+  $("rank-hint").textContent = (m.better === "high" ? "數值越高越好" : m.better === "low" ? "數值越低越好" : "高低需搭配情境判讀")
+    + ";焦點公司以藍色標示,＊ = 多角化公司(指標反映全公司)。";
+  if (!rows.length) { box.appendChild(el("div", {class: "empty"}, "篩選範圍內沒有此指標的資料")); return; }
+  rows.sort((a, b) => m.better === "low" ? val(a, m.key) - val(b, m.key) : val(b, m.key) - val(a, m.key));
+  const W = 560, L = 150, R = 64, rowH = 28, top = 8;
+  const H = top + rows.length * rowH + 22;
+  const vals = rows.map(c => val(c, m.key));
+  const ticks = niceTicks(Math.min(0, ...vals), Math.max(0, ...vals), 4);
+  const lo = ticks[0], hi = ticks[ticks.length - 1];
+  const x = v => L + (v - lo) / (hi - lo) * (W - L - R);
+  const svg = sv("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `${m.label} 排名`});
+  const axes = sv("g", {class: sameMetric ? "" : "fade-in"}); svg.appendChild(axes);
+  for (const t of ticks) {
+    axes.appendChild(sv("line", {x1: x(t), x2: x(t), y1: top - 4, y2: H - 20, class: t === 0 ? "baseline" : "gridline"}));
+    axes.appendChild(sv("text", {x: x(t), y: H - 6, "text-anchor": "middle", class: "muted"}, fmtAxis(t, m.kind)));
+  }
+  const x0 = x(0);
+  rows.forEach((c, i) => {
+    const y = top + i * rowH, v = val(c, m.key);
+    const x1 = x(v), bx = Math.min(x0, x1), bw = Math.max(Math.abs(x1 - x0), 1.5);
+    const isF = c.ticker === state.focus;
+    const label = shortName(c) + (c.casting_focus === "diversified" ? "＊" : "");
+    // one group per company, moved as a whole when the order changes
+    const g = sv("g", {transform: `translate(0 ${y})`}); svg.appendChild(g);
+    g.appendChild(sv("text", {x: L - 8, y: rowH / 2 + 4, "text-anchor": "end", class: isF ? "strong" : ""}, label));
+    const neg = v < 0;
+    const bar = sv("path", {class: "bar", d: barPath(bx, bw, rowH - 12, neg), fill: isF ? cssVar("--s1") : cssVar("--other-mark")});
+    g.appendChild(bar);
+    const vt = sv("text", {y: rowH / 2 + 4, "text-anchor": neg ? "end" : "start", class: isF ? "strong" : ""}, fmt(v, m.kind));
+    g.appendChild(vt);
+    // tween from the previous render's bar (re-sort / new metric) or grow from the zero line
+    const p = prev[c.ticker];
+    const from = p ? {y: p.y, bx: p.bx, bw: p.bw, v: sameMetric ? p.v : 0} : {y, bx: x0, bw: 0, v: 0};
+    rankPrev[c.ticker] = {y, bx, bw, v};
+    tween(p ? 550 : 700, p ? 0 : i * 45, t => {
+      const e = easeOut(t), cbx = lerp(from.bx, bx, e), cbw = Math.max(lerp(from.bw, bw, e), 0.5);
+      g.setAttribute("transform", `translate(0 ${lerp(from.y, y, e)})`);
+      bar.setAttribute("d", barPath(cbx, cbw, rowH - 12, neg));
+      vt.setAttribute("x", neg ? cbx - 5 : cbx + cbw + 5);
+      vt.textContent = fmt(lerp(from.v, v, e), m.kind);
+      vt.setAttribute("opacity", p ? 1 : Math.min(1, t * 2));
+    });
+    const hit = sv("rect", {x: 0, y, width: W, height: rowH, fill: "transparent", tabindex: 0});
+    const rows2 = [{label: m.kind === "amt" ? `${m.label}(${D.unit_label})` : m.label, value: fmt(v, m.kind)},
+      {label: "市場 / 幣別", value: `${c.region} / ${c.currency}`}, {label: "最新季", value: c.latest_quarter}];
+    hit.addEventListener("pointermove", e => { bar.setAttribute("opacity", "0.8"); showTip(e, `${c.name}(${c.ticker})`, rows2); });
+    hit.addEventListener("pointerleave", () => { bar.removeAttribute("opacity"); hideTip(); });
+    hit.addEventListener("focus", () => { const b = hit.getBoundingClientRect(); showTip({clientX: b.left + L, clientY: b.top}, `${c.name}(${c.ticker})`, rows2); });
+    hit.addEventListener("blur", hideTip);
+    svg.appendChild(hit);
+  });
+  box.appendChild(svg);
+  if (missing.length) box.appendChild(el("div", {class: "hint", style: "margin-top:6px"}, "無資料:" + missing.map(c => c.name).join("、")));
+}
+
+// ---------- cash conversion cycle: DSO + DIO to the right of zero, DPO to the left, CCC marked ----------
+function renderCCC() {
+  const box = $("ccc"); box.replaceChildren(); box.classList.remove("sk");
+  const rows = visible().filter(c => val(c, "ccc") !== null);
+  const missing = visible().filter(c => val(c, "ccc") === null);
+  if (!rows.length) { box.appendChild(el("div", {class: "empty"}, "篩選範圍內沒有現金轉換循環的資料")); return; }
+  rows.sort((a, b) => val(a, "ccc") - val(b, "ccc"));
+  const parts = c => ({dso: val(c, "dso") || 0, dio: val(c, "dio") || 0, dpo: val(c, "dpo") || 0, ccc: val(c, "ccc")});
+  const W = 980, L = 150, R = 96, rowH = 30, top = 8, H = top + rows.length * rowH + 22;
+  const hiV = Math.max(0, ...rows.map(c => { const p = parts(c); return Math.max(p.dso + p.dio, p.ccc); }));
+  const loV = Math.min(0, ...rows.map(c => { const p = parts(c); return Math.min(-p.dpo, p.ccc); }));
+  const ticks = niceTicks(loV, hiV, 6), lo = ticks[0], hi = ticks[ticks.length - 1];
+  const x = v => L + (v - lo) / (hi - lo) * (W - L - R);
+  const svg = sv("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "各公司現金轉換循環比較"});
+  for (const t of ticks) {
+    svg.appendChild(sv("line", {x1: x(t), x2: x(t), y1: top - 4, y2: H - 20, class: t === 0 ? "baseline" : "gridline"}));
+    svg.appendChild(sv("text", {x: x(t), y: H - 6, "text-anchor": "middle", class: "muted"}, fmtAxis(t, "days")));
+  }
+  const bh = rowH - 12;
+  rows.forEach((c, i) => {
+    const y = top + i * rowH, p = parts(c), isF = c.ticker === state.focus;
+    const g = sv("g", {transform: `translate(0 ${y})`}); svg.appendChild(g);
+    g.appendChild(sv("text", {x: L - 8, y: rowH / 2 + 4, "text-anchor": "end", class: isF ? "strong" : ""}, shortName(c) + (c.casting_focus === "diversified" ? "＊" : "")));
+    const seg = (a, b, color) => { if (Math.abs(b - a) < 0.01) return;
+      g.appendChild(sv("rect", {x: Math.min(x(a), x(b)), y: 6, width: Math.max(Math.abs(x(b) - x(a)), 1), height: bh, fill: cssVar(color), opacity: isF ? 1 : .72})); };
+    seg(0, p.dso, "--s1"); seg(p.dso, p.dso + p.dio, "--s2"); seg(-p.dpo, 0, "--s3");
+    const cx = x(p.ccc);
+    g.appendChild(sv("path", {d: `M${cx},${3} L${cx + 5},${rowH / 2} L${cx},${rowH - 3} L${cx - 5},${rowH / 2} Z`, fill: cssVar("--ink-1"), stroke: cssVar("--surface") || "#fff", "stroke-width": 1.5}));
+    const end = x(Math.max(p.dso + p.dio, p.ccc));
+    g.appendChild(sv("text", {x: end + 8, y: rowH / 2 + 4, class: isF ? "strong" : ""}, "CCC " + fmt(p.ccc, "days")));
+    const tipRows = [{label: "應收帳款天數(DSO)", value: fmt(val(c, "dso"), "days")}, {label: "存貨天數(DIO)", value: fmt(val(c, "dio"), "days")},
+      {label: "應付帳款天數(DPO)", value: val(c, "dpo") === null ? "無資料(以 DSO+DIO 計)" : fmt(val(c, "dpo"), "days")},
+      {label: "現金轉換循環", value: fmt(p.ccc, "days")}, {label: "最新季", value: c.latest_quarter}];
+    const hit = sv("rect", {x: 0, y, width: W, height: rowH, fill: "transparent", tabindex: 0});
+    hit.addEventListener("pointermove", e => showTip(e, `${c.name}(${c.ticker})`, tipRows));
+    hit.addEventListener("pointerleave", hideTip);
+    hit.addEventListener("focus", () => { const b = hit.getBoundingClientRect(); showTip({clientX: b.left + L, clientY: b.top}, `${c.name}(${c.ticker})`, tipRows); });
+    hit.addEventListener("blur", hideTip);
+    svg.appendChild(hit);
+  });
+  box.appendChild(svg);
+  if (missing.length) box.appendChild(el("div", {class: "hint", style: "margin-top:6px"}, "無資料:" + missing.map(c => c.name).join("、")));
+}
+
+// ---------- target-revenue share (pure / major / diversified) ----------
+const FOCUS_TEXT = {pure: "專業廠", major: "主要事業之一", diversified: "多角化(指標含非精鑄部門)"};
+const TF = {pure: {short: "專業廠", r: 17}, major: {short: "主要事業", r: 13.5}, diversified: {short: "多角化", r: 10}};
+// revenue YoY over fewer than 4 quarters (short Yahoo history): "近 N 季" instead of "近四季"
+const yoyShort = c => c.yoy_quarters && c.yoy_quarters < 4;
+const yoyLabel = c => yoyShort(c) ? `近 ${c.yoy_quarters} 季營收年增(季度資料不足 4 季)` : "近四季營收年增";
+const tfBadge = c => TF[c.casting_focus] ? el("span", {class: "tf " + c.casting_focus, title: "精鑄營收比重:" + c.focus_label}, TF[c.casting_focus].short) : null;
+
+// ---------- profit x growth quadrant ----------
+// Drawn to diagram-design's standard quadrant: a thin ink cross through the centre, single-ended
+// arrows with one word at each tip (never on the lines, never at the midpoint), r=4 dots with
+// labels 8px away that stay off the axes, a corner tag per quadrant, no coloured quadrant fills,
+// and one accent item (the focus company, in the dashboard's accent so it matches the ranking).
+// The cross splits the companies in view into two equal halves on each axis (the median; with an
+// odd count, halfway between the middle company and its upper neighbour, so no company sits on a
+// line) and the range is symmetric around it, so the cross is the centre. Exact values are in the
+// tooltip and the table.
+const split = a => { const s = [...a].sort((p, q) => p - q), m = s.length >> 1;
+  return s.length === 1 ? s[0] : s.length % 2 ? (s[m] + s[m + 1]) / 2 : (s[m - 1] + s[m]) / 2; };
+function renderScatter() {
+  const box = $("scatter"); box.replaceChildren();
+  const pts = visible().filter(c => val(c, "revenue_ttm_yoy") !== null && val(c, "operating_margin_ttm") !== null);
+  if (!pts.length) { box.appendChild(el("div", {class: "empty"}, "資料不足(需至少 8 季資料才能計算近四季年增)")); return; }
+  const xs = pts.map(c => val(c, "revenue_ttm_yoy")), ys = pts.map(c => val(c, "operating_margin_ttm"));
+  const mx = split(xs), my = split(ys);
+  const dx = Math.max(...xs.map(v => Math.abs(v - mx)), 0.01) * 1.3, dy = Math.max(...ys.map(v => Math.abs(v - my)), 0.01) * 1.3;
+  const W = 560, H = 380, PL = 24, PR = 76, PT = 44, PB = 24;      // room for the arrow-tip words
+  const cx0 = PL + (W - PL - PR) / 2, cy0 = PT + (H - PT - PB) / 2;
+  const X = v => cx0 + (v - mx) / dx * (W - PL - PR) / 2;
+  const Y = v => cy0 - (v - my) / dy * (H - PT - PB) / 2;
+  $("scatter-mid").textContent = `十字把篩選範圍內的公司在兩個軸上各分成數量相同的兩半(約為中位數):營收年增 ${fmt(mx, "pct")}、營業利益率 ${fmt(my, "pct")}。`;
+  const legend = el("div", {class: "legend"});
+  const key = (stroke, w, text) => { const i = el("span", {class: "bub"}), d = sv("svg", {width: 16, height: 16, viewBox: "0 0 16 16", "aria-hidden": "true"});
+    d.appendChild(sv("circle", {cx: 8, cy: 8, r: 6.5, fill: cssVar("--surface"), stroke, "stroke-width": w})); i.append(d, document.createTextNode(text)); return i; };
+  legend.append(key(cssVar("--accent"), 2.5, "焦點公司(藍框)"), key(cssVar("--axis"), 1, "其他公司"), el("span", {}, "圖示為公司 logo"), el("span", {}, "＊ 多角化(利益率含非精鑄部門)"), el("span", {}, "† 季度資料不足 4 季"));
+  box.appendChild(legend);
+  const svg = sv("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "獲利能力與成長四象限:橫軸營收成長,縱軸營業利益率,十字為中位數"});
+  const defs = sv("defs"); svg.appendChild(defs);
+  const mk = sv("marker", {id: "qa", viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 7, markerHeight: 7, orient: "auto-start-reverse"});
+  mk.appendChild(sv("path", {d: "M0,0 L10,5 L0,10 z", fill: cssVar("--ink-1")})); defs.appendChild(mk);
+  // quadrant corner tags (eyebrow style), numbered from the top-right; the words match the axis words
+  const tags = [[W - PR - 8, PT + 14, "end", "成長快、獲利高"], [PL + 8, PT + 14, "start", "成長慢、獲利高"],
+                [W - PR - 8, H - PB - 8, "end", "成長快、獲利低"], [PL + 8, H - PB - 8, "start", "成長慢、獲利低"]];
+  const tagBoxes = [];
+  for (const [x, y, anchor, t] of tags) {
+    svg.appendChild(sv("text", {x, y, "text-anchor": anchor, class: "qtag"}, t));
+    const w = [...t].reduce((n, ch) => n + (ch.charCodeAt(0) > 0x2e80 ? 12 : 7.5), 0);
+    tagBoxes.push({x1: anchor === "end" ? x - w : x, x2: anchor === "end" ? x : x + w, y1: y - 11, y2: y + 3});
+  }
+  // the cross: 1px ink, single-ended arrows
+  svg.appendChild(sv("line", {x1: PL, y1: cy0, x2: W - PR, y2: cy0, class: "qaxis", "marker-end": "url(#qa)"}));
+  svg.appendChild(sv("line", {x1: cx0, y1: H - PB, x2: cx0, y2: PT, class: "qaxis", "marker-end": "url(#qa)"}));
+  svg.appendChild(sv("text", {x: W - PR + 12, y: cy0, "text-anchor": "start", "dominant-baseline": "middle", class: "qword"}, "成長"));
+  svg.appendChild(sv("text", {x: cx0, y: PT - 12, "text-anchor": "middle", class: "qword"}, "獲利"));
+  const labels = [];
+  const order = [...pts].sort((a, b) => (a.ticker === state.focus) - (b.ticker === state.focus));
+  const prev = scatterPrev; scatterPrev = {};
+  let longest = 0;
+  order.forEach((c, i) => {
+    const cx = X(val(c, "revenue_ttm_yoy")), cy = Y(val(c, "operating_margin_ttm"));
+    // each company is its logo in a small round badge (one size for all; monogram without a logo);
+    // the focus company gets an accent ring
+    const isF = c.ticker === state.focus, r = 11;
+    const g = sv("g", {transform: `translate(${cx} ${cy})`}); svg.appendChild(g);
+    const body = sv("g", {class: "bub-in"}); g.appendChild(body);
+    body.appendChild(sv("circle", {cx: 0, cy: 0, r, fill: cssVar("--surface"), stroke: isF ? cssVar("--accent") : cssVar("--axis"), "stroke-width": isF ? 2.5 : 1}));
+    const inner = r - (isF ? 2.5 : 1.5);
+    if (c.logo) {
+      const id = "lg-" + c.ticker.replace(/[^A-Za-z0-9]/g, "_");
+      const clip = sv("clipPath", {id}); clip.appendChild(sv("circle", {cx: 0, cy: 0, r: inner})); defs.appendChild(clip);
+      body.appendChild(sv("image", {href: c.logo, x: -inner * 0.9, y: -inner * 0.9, width: inner * 1.8, height: inner * 1.8,
+        preserveAspectRatio: "xMidYMid meet", "clip-path": `url(#${id})`}));
+    } else {
+      body.appendChild(sv("text", {x: 0, y: 4, "text-anchor": "middle", class: "strong", "font-size": 11}, [...shortName(c)][0] || ""));
+    }
+    labels.push({c, cx, cy, r, isF, text: shortName(c) + (c.casting_focus === "diversified" ? "＊" : "") + (yoyShort(c) ? "†" : "")});
+    const hit = sv("circle", {cx: 0, cy: 0, r: r + 3, fill: "transparent", tabindex: 0});
+    const rows = [{label: "精鑄比重", value: c.focus_label || "—"},
+      {label: yoyLabel(c), value: fmt(val(c, "revenue_ttm_yoy"), "pct")},
+      {label: "營業利益率", value: fmt(val(c, "operating_margin_ttm"), "pct")},
+      {label: `近四季營收(${D.unit_label})`, value: fmt(val(c, "revenue_ttm"), "amt")}];
+    const grow = on => { body.style.transform = on ? "scale(1.25)" : ""; };
+    hit.addEventListener("pointermove", e => { grow(true); showTip(e, `${c.name}(${c.ticker})`, rows); });
+    hit.addEventListener("pointerleave", () => { grow(false); hideTip(); });
+    hit.addEventListener("focus", () => { grow(true); const b = hit.getBoundingClientRect(); showTip({clientX: b.right, clientY: b.top}, `${c.name}(${c.ticker})`, rows); });
+    hit.addEventListener("blur", () => { grow(false); hideTip(); });
+    g.appendChild(hit);
+    // known dot: glide from where it was; new dot: pop in at its spot, one after another
+    const p = prev[c.ticker];
+    scatterPrev[c.ticker] = {cx, cy};
+    const delay = p ? 0 : i * 50, dur = p ? 600 : 500;
+    longest = Math.max(longest, delay + dur);
+    tween(dur, delay, t => {
+      if (p) { const e = easeOut(t); g.setAttribute("transform", `translate(${lerp(p.cx, cx, e)} ${lerp(p.cy, cy, e)})`); }
+      else g.setAttribute("transform", `translate(${cx} ${cy}) scale(${Math.max(0, easeBack(t))})`);
+    });
+  });
+  // labels are placed for the final positions, so they appear once the dots have settled
+  const lbls = sv("g", {class: "fade-in", style: `--d:${REDUCE ? 0 : longest / 1000}s`}); svg.appendChild(lbls);
+  placeLabels(lbls, labels, W, {x: cx0, y: cy0}, tagBoxes);
+  box.appendChild(svg);
+}
+
+// Labels go on top of the dots; each takes the first spot (right, left, above, below) that
+// overlaps no dot, no label or reserved box (quadrant tags) and neither axis line. Focus company first.
+function placeLabels(svg, labels, W, cross, reserved = []) {
+  const textW = t => [...t].reduce((w, ch) => w + (ch.charCodeAt(0) > 0x2e80 ? 11 : 6.5), 0);
+  const hit = (a, b) => a.x1 < b.x2 && b.x1 < a.x2 && a.y1 < b.y2 && b.y1 < a.y2;
+  const discs = labels.map(l => ({x1: l.cx - l.r, x2: l.cx + l.r, y1: l.cy - l.r, y2: l.cy + l.r, own: l}));
+  const onAxis = b => cross && ((b.x1 < cross.x && b.x2 > cross.x) || (b.y1 < cross.y && b.y2 > cross.y));
+  const placed = [...reserved];   // e.g. the quadrant tags
+  for (const l of [...labels].sort((a, b) => b.isF - a.isF)) {
+    const w = textW(l.text), h = 13, gap = l.r + 5;   // just clear of the badge
+    const spots = [
+      {x: l.cx + gap, y: l.cy + 4, anchor: "start"}, {x: l.cx - gap, y: l.cy + 4, anchor: "end"},
+      {x: l.cx, y: l.cy - gap, anchor: "middle"}, {x: l.cx, y: l.cy + gap + 10, anchor: "middle"},
+      {x: l.cx + gap - 2, y: l.cy - gap + 2, anchor: "start"}, {x: l.cx + gap - 2, y: l.cy + gap + 6, anchor: "start"},
+    ];
+    const boxOf = sp => { const x1 = sp.anchor === "start" ? sp.x : sp.anchor === "end" ? sp.x - w : sp.x - w / 2;
+      return {x1, x2: x1 + w, y1: sp.y - 10, y2: sp.y - 10 + h}; };
+    const free = sp => { const b = boxOf(sp);
+      return b.x1 >= 0 && b.x2 <= W && !placed.some(p => hit(b, p)) && !discs.some(d => d.own !== l && hit(b, d)); };
+    const sp = spots.find(s => free(s) && !onAxis(boxOf(s))) || spots.find(free) || spots[l.cx < W - 110 ? 0 : 1];
+    placed.push(boxOf(sp));
+    svg.appendChild(sv("text", {x: sp.x, y: sp.y, "text-anchor": sp.anchor, class: "lbl" + (l.isF ? " strong" : "")}, l.text));
+  }
+}
+
+// ---------- line chart (trend & monthly) ----------
+function lineChart(box, series, xLabels, kind, ariaLabel) {
+  box.replaceChildren();
+  const all = series.flatMap(s => xLabels.map(x => s.values[x]).filter(v => v !== null && v !== undefined));
+  if (!all.length) { box.appendChild(el("div", {class: "empty"}, "沒有可顯示的資料")); return; }
+  const legend = el("div", {class: "legend"});
+  for (const s of series) { const item = el("span"); const k = el("i"); k.style.background = s.color; item.append(k, document.createTextNode(s.name)); legend.appendChild(item); }
+  box.appendChild(legend);
+  const W = 560, H = 280, L = 48, R = 76, T = 10, B = 28;
+  const yt = niceTicks(Math.min(kind === "amt" ? 0 : Math.min(0, ...all), ...all), Math.max(...all), 5);
+  const X = i => L + (xLabels.length === 1 ? (W - L - R) / 2 : i / (xLabels.length - 1) * (W - L - R));
+  const Y = v => H - B - (v - yt[0]) / (yt[yt.length - 1] - yt[0]) * (H - T - B);
+  const svg = sv("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": ariaLabel});
+  for (const t of yt) { svg.appendChild(sv("line", {x1: L, x2: W - R, y1: Y(t), y2: Y(t), class: t === 0 && yt[0] < 0 ? "baseline" : "gridline"}));
+    svg.appendChild(sv("text", {x: L - 6, y: Y(t) + 4, "text-anchor": "end", class: "muted"}, fmtAxis(t, kind))); }
+  svg.appendChild(sv("line", {x1: L, x2: W - R, y1: H - B, y2: H - B, class: "baseline"}));
+  const every = Math.ceil(xLabels.length / 6);
+  const last = xLabels.length - 1;
+  xLabels.forEach((xl, i) => { if ((i % every === 0 && last - i >= every * 0.75) || i === last)
+    svg.appendChild(sv("text", {x: X(i), y: H - B + 16, "text-anchor": "middle", class: "muted"}, xl)); });
+  // previous render of this chart: lines whose company stays and whose periods match morph to the new values
+  const prev = linePrev[box.id] || {}, now = {}, anims = [];
+  const sameX = prev.xKey === xLabels.join();
+  const ends = [];
+  series.forEach((s, si) => {
+    const ys = xLabels.map(xl => { const v = s.values[xl]; return v === null || v === undefined ? null : Y(v); });
+    const pathOf = yy => { let d = "", pen = false;
+      yy.forEach((y, i) => { if (y === null) { pen = false; return; } d += (pen ? "L" : "M") + X(i).toFixed(1) + " " + y.toFixed(1); pen = true; });
+      return d; };
+    const path = sv("path", {d: pathOf(ys), fill: "none", stroke: s.color, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round"});
+    svg.appendChild(path);
+    now[s.name] = ys;
+    const old = sameX && prev.lines && prev.lines[s.name];
+    const morph = old && old.every((y, i) => (y === null) === (ys[i] === null));
+    const lastI = ys.map((y, i) => y === null ? -1 : i).filter(i => i >= 0).pop();
+    let dot = null, end = null;
+    if (lastI !== undefined) {
+      dot = sv("circle", {cx: X(lastI), cy: ys[lastI], r: 4, fill: s.color, stroke: cssVar("--surface"), "stroke-width": 2});
+      svg.appendChild(dot);
+      end = {y: ys[lastI], x: X(lastI), name: s.short, morph}; ends.push(end);
+    }
+    anims.push(() => {
+      if (morph) {
+        tween(550, 0, t => { const e = easeOut(t), yy = ys.map((y, i) => y === null ? null : lerp(old[i], y, e));
+          path.setAttribute("d", pathOf(yy)); if (dot) dot.setAttribute("cy", yy[lastI]); });
+        return;
+      }
+      // draw the line left to right, then pop its end dot and fade in its name
+      const len = path.getTotalLength(), delay = si * 180, dur = 900;
+      path.style.strokeDasharray = `${len} ${len}`;
+      tween(dur, delay, t => { path.style.strokeDashoffset = len * (1 - easeOut(t)); if (t === 1) path.style.strokeDasharray = ""; });
+      if (dot) tween(350, delay + dur * 0.85, t => dot.setAttribute("r", 4 * Math.max(0, easeBack(t))));
+      if (end) end.fade = (delay + dur) / 1000;
+    });
+  });
+  linePrev[box.id] = {xKey: xLabels.join(), lines: now};
+  ends.sort((a, b) => a.y - b.y);
+  for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 13) ends[i].y = ends[i - 1].y + 13;
+  const endTexts = ends.map(e => { const t = sv("text", {x: W - R + 8, y: e.y + 4, class: e.morph ? "" : "fade-in"}, e.name); svg.appendChild(t); return [t, e]; });
+  const cross = sv("line", {y1: T, y2: H - B, stroke: cssVar("--axis"), "stroke-width": 1, visibility: "hidden"});
+  svg.appendChild(cross);
+  const hov = series.map(s => { const c = sv("circle", {r: 4, fill: s.color, stroke: cssVar("--surface"), "stroke-width": 2, visibility: "hidden"}); svg.appendChild(c); return c; });
+  const hit = sv("rect", {x: L - 10, y: T, width: W - L - R + 20, height: H - T - B, fill: "transparent"});
+  hit.addEventListener("pointermove", e => {
+    const pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY;
+    const p = pt.matrixTransform(svg.getScreenCTM().inverse());
+    const i = Math.max(0, Math.min(xLabels.length - 1, Math.round((p.x - L) / ((W - L - R) / Math.max(1, xLabels.length - 1)))));
+    cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("visibility", "visible");
+    series.forEach((s, k) => { const v = s.values[xLabels[i]], none = v === null || v === undefined;
+      hov[k].setAttribute("visibility", none ? "hidden" : "visible"); if (!none) { hov[k].setAttribute("cx", X(i)); hov[k].setAttribute("cy", Y(v)); } });
+    showTip(e, xLabels[i], series.map(s => ({label: s.name, value: fmt(s.values[xLabels[i]], kind), color: s.color})));
+  });
+  hit.addEventListener("pointerleave", () => { cross.setAttribute("visibility", "hidden"); hov.forEach(c => c.setAttribute("visibility", "hidden")); hideTip(); });
+  svg.appendChild(hit);
+  box.appendChild(svg);
+  anims.forEach(a => a());  // after insertion: path lengths need a rendered path
+  for (const [t, e] of endTexts) t.style.setProperty("--d", (REDUCE ? 0 : e.fade || 0) + "s");
+}
+
+function renderTrend() {
+  const pick = $("trend-pick"); pick.replaceChildren();
+  const list = visible();
+  for (const c of list) {
+    const on = !!state.trendSel[c.ticker];
+    const b = el("button", {class: "chip", type: "button", "aria-pressed": String(on)});
+    if (on) { const k = el("i"); k.style.cssText = `display:inline-block;width:10px;height:2px;margin-right:5px;vertical-align:middle;background:${cssVar(state.trendSel[c.ticker])}`; b.appendChild(k); }
+    b.appendChild(document.createTextNode(shortName(c)));
+    b.onclick = () => { if (on) delete state.trendSel[c.ticker]; else addTrend(c.ticker, true); renderTrend(); };
+    pick.appendChild(b);
+  }
+  const m = trendByKey[state.trendMetric];
+  const sel = list.filter(c => state.trendSel[c.ticker]);
+  const periods = [...new Set(sel.flatMap(c => Object.keys(c.trend)))].sort();
+  const series = sel.map(c => ({name: `${c.name}(${c.ticker})`, short: shortName(c), color: cssVar(state.trendSel[c.ticker]),
+    values: Object.fromEntries(periods.map(p => [p, c.trend[p] ? c.trend[p][m.key] : null]))}));
+  if (!series.length) { $("trend").replaceChildren(el("div", {class: "empty"}, "請在上方選擇公司")); return; }
+  lineChart($("trend"), series, periods, m.kind, m.label + " 季度趨勢");
+}
+
+function renderMonthly() {
+  const tw = D.companies.filter(c => Object.keys(c.monthly).length).slice(0, 4);
+  $("monthly-card").style.display = tw.length ? "" : "none";
+  if (!tw.length) return;
+  const months = [...new Set(tw.flatMap(c => Object.keys(c.monthly)))].sort().slice(-24);
+  const series = tw.map((c, i) => ({name: `${c.name}(${c.ticker})`, short: shortName(c), color: cssVar(SLOTS[i]),
+    values: Object.fromEntries(months.map(mo => [mo, c.monthly[mo] ? c.monthly[mo].yoy : null]))}));
+  lineChart($("monthly"), series, months, "pct", "台股月營收年增率");
+}
+
+// ---------- table ----------
+function renderTable() {
+  const tbl = $("table"); tbl.replaceChildren();
+  const list = visible();
+  const thead = el("thead"), g = el("tr"), h = el("tr");
+  g.appendChild(el("th", {class: "grp"}, ""));
+  h.appendChild(el("th", {}, "公司"));
+  g.appendChild(el("th", {class: "grp"}, "")); h.appendChild(el("th", {}, "最新季"));
+  g.appendChild(el("th", {class: "grp"}, "")); h.appendChild(el("th", {}, "訊號"));
+  let group = null, span = null;
+  for (const m of D.metrics) {
+    if (m.group !== group) { group = m.group; span = el("th", {class: "grp", colspan: 0}, group); g.appendChild(span); }
+    span.setAttribute("colspan", String(+span.getAttribute("colspan") + 1));
+    const th = el("th", {scope: "col", tabindex: 0, title: m.better === "low" ? "越低越好" : m.better === "high" ? "越高越好" : ""},
+      (m.kind === "amt" ? m.label + "(" + D.unit_label + ")" : m.label) + (state.sortKey === m.key ? (state.sortDir < 0 ? " ▼" : " ▲") : ""));
+    const sort = () => { if (state.sortKey === m.key) state.sortDir *= -1; else { state.sortKey = m.key; state.sortDir = m.better === "low" ? 1 : -1; } renderTable(); };
+    th.onclick = sort; th.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); sort(); } };
+    h.appendChild(th);
+  }
+  thead.append(g, h); tbl.appendChild(thead);
+  const rows = [...list];
+  if (state.sortKey) rows.sort((a, b) => { const va = val(a, state.sortKey), vb = val(b, state.sortKey);
+    if (va === null) return 1; if (vb === null) return -1; return (va - vb) * state.sortDir; });
+  const best = {};
+  for (const m of D.metrics) { if (!m.better) continue; const vs = list.map(c => val(c, m.key)).filter(v => v !== null);
+    if (vs.length > 1) best[m.key] = m.better === "high" ? Math.max(...vs) : Math.min(...vs); }
+  const tbody = el("tbody");
+  for (const c of rows) {
+    const tr = el("tr", {class: c.ticker === state.focus ? "focus" : ""});
+    const name = el("td");
+    name.append(document.createTextNode(c.name + (c.casting_focus === "diversified" ? "＊" : "")));
+    const badge = tfBadge(c); if (badge) name.appendChild(badge);
+    name.append(el("br"), el("span", {class: "t"}, `${c.ticker}(${c.region})`));
+    tr.appendChild(name);
+    tr.appendChild(el("td", {}, c.latest_quarter));
+    const sc = c.signal_counts;
+    const scTd = el("td", {class: "sc", title: "風險、注意、優勢的訊號數"});
+    scTd.append(el("span", {class: "r"}, `風險 ${sc["風險"] || 0}`), el("span", {class: "y"}, `注意 ${sc["注意"] || 0}`), el("span", {class: "g"}, `優勢 ${sc["優勢"] || 0}`));
+    tr.appendChild(scTd);
+    for (const m of D.metrics) {
+      const v = val(c, m.key);
+      const short = m.key === "revenue_ttm_yoy" && v !== null && yoyShort(c);
+      const td = el("td", short ? {title: yoyLabel(c)} : {}, fmt(v, m.kind) + (short ? "†" : ""));
+      if (v !== null && best[m.key] === v) td.classList.add("best");
+      if (v !== null && v < 0 && ["pct", "amt"].includes(m.kind)) td.classList.add("neg");
+      tr.appendChild(td);
+    }
+    tbody.appendChild(tr);
+  }
+  tbl.appendChild(tbody);
+}
+
+// ---------- signals & notes ----------
+function renderSignals() {
+  const c = D.companies.find(x => x.ticker === state.focus);
+  $("sig-title").textContent = c ? `重點訊號(${c.name})` : "重點訊號";
+  const ul = $("signals"); ul.replaceChildren();
+  if (!c || !c.signals.length) { ul.appendChild(el("li", {}, "未觸發任何規則門檻。")); return; }
+  const lv = {"風險": "lv-risk", "注意": "lv-warn", "優勢": "lv-good"};
+  for (const s of c.signals) { const li = el("li", {class: lv[s.level] || ""}); li.append(el("b", {}, s.level), `${s.topic}:${s.message}`); ul.appendChild(li); }
+}
+function renderNotes() {
+  const ul = $("notes");
+  const items = [
+    "資料來源:台股為 FinMind(公開資訊觀測站財報),日本/美國/中國大陸為 Yahoo Finance;各公司最新季度可能不同,請對照「最新季」欄位。",
+    "近四季(TTM)= 最近四季加總;ROE/ROA 以期初(去年同季)與期末平均權益/資產計算;天數指標以單季營收或營業成本 × 91.25 計算。",
+    "金額依標示匯率換算為 " + D.unit_label + ",趨勢圖使用同一匯率(固定匯率),因此反映營運變化而非匯率變動。",
+    "＊ 多角化公司(如重工、特殊鋼集團)的指標反映整家公司,不等於其精鑄事業的表現。",
+    "各國會計準則、財年(日本多為 3 月制)不同,季度一律依季末日期對齊日曆季度。",
+    ...D.industry_notes,
+    "本儀表板僅為財務資料的量化整理,不構成投資建議。",
+  ];
+  for (const t of items) ul.appendChild(el("li", {}, t));
+}
+
+function renderAll() {
+  renderTiles(); renderRank(); renderScatter(); renderTrend(); renderCCC(); renderTable(); renderSignals();
+}
+
+renderHeader();
+buildFilters();
+addTrend(state.focus, true);
+for (const c of D.companies) if (Object.keys(state.trendSel).length < 3) addTrend(c.ticker, false);
+renderAll();
+renderMonthly();
+renderNotes();
+</script>
+<!--__FAB__-->
+</body>
+</html>

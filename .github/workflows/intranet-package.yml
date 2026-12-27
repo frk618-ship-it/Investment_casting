@@ -1,0 +1,30 @@
+# 手動打包企業內網版:網站(不連外部 CDN、無頁面加密)+ 部署設定 + 程式碼與報告,完成後從 Artifacts 下載 zip。
+name: 打包內網版
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Build site and package for the intranet
+        run: |
+          deploy/intranet/collector/build-site.sh build --with-source
+          mv build/intranet build/casting-news-intranet
+      - name: Check that every page of the site is included
+        run: for d in news financials metals leads tenders; do test -f "build/casting-news-intranet/site/$d/index.html" || { echo "::error::missing $d"; exit 1; }; done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: casting-news-intranet-${{ github.sha }}
+          path: build/casting-news-intranet
+          retention-days: 30

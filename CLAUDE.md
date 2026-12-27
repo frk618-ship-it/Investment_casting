@@ -1,0 +1,35 @@
+# CLAUDE.md
+
+精密鑄造(脫蠟鑄造)產業情報系統:每日新聞、財務儀表板、金屬行情預警、商機雷達、政府標案與小遊戲,以 GitHub Actions 產生資料並發布成靜態網站。使用者以繁體中文(台灣用語)溝通,回覆與網頁文字都用繁中;程式碼註解與 commit 訊息用英文。模組、設定檔與上線步驟見 `README.md`。
+
+## 開發與測試
+
+```bash
+pip install -r requirements-dev.txt
+set -o pipefail; python -m pytest -q
+```
+
+- 串接 pytest 與 commit 時一定要 `set -o pipefail`。
+- `tests/fixtures/lead_radar_engine/` 是商機雷達引擎測試用的凍結設定(靶材業),不是本站設定;本站設定的測試在 `tests/test_lead_radar_casting.py`。
+- 改網頁(`*/template.html`、`casting_news_agent/site.py`、`assets/casting/`)後,用 Playwright 在 1200px 與 390px 寬截圖檢查,確認無橫向捲動、無 JS 錯誤。
+
+## Git
+
+- 不要 force push;沒有要求就不開 PR。`casting-news.yml` 執行中不要推 `main`,等它的 `news: 精密鑄造產業新聞 YYYY-MM-DD` 落地。
+- GitHub 操作用 `gh api`(REST)。觸發:`gh api -X POST repos/frk618-ship-it/investment_casting/actions/workflows/<file>.yml/dispatches -f ref=main`。
+- 不要在 commit、程式碼或文件中寫入金鑰、個資。
+
+## 每日摘要
+
+規則在 `.claude/skills/casting-news-digest/SKILL.md`。只根據標題與片段寫,不補沒有的數字;`market.json` 的數字要在打開的原文裡看到才寫。
+
+## 已知陷阱
+
+- **來源角色**:`watchlist.yaml` 的 role 沿用靶材版代號,意思不同:producer=精鑄廠、distributor=母合金與材料商、equipment=設備與耗材、process=航太與能源客戶、packaging=其他應用客戶。
+- **「casting」是常見字**:`research.py` 的 `relevance()` 排除 tape / slip / solution casting 等;改規則後跑 `test_relevance_tiers`。
+- **鎳價**:行情頁是 `NICK.L`(ETC)代理值;首頁的精煉鎳是 SMM 人民幣/噸,兩者不能直接比較。
+- **FinMind** 在雲端常回 402(限流);**MOPS** 金額單位是千元,`mops.py` 已換算。
+- **發布網站**:`pages.yml`、`casting-news.yml`、`metal-alert.yml` 都會整站覆蓋,`deploy/intranet/collector/build-site.sh` 也要同步;新增頁面時四處都要加(有測試檢查)。
+- **小遊戲**:`assets/casting/game.js` 的模型是程式產生的,沒有外部模型檔;three.js 在 `assets/vendor/`。
+- **桌面小工具資料** `reports/widget/latest.json` 的欄位不要改名。
+- 首頁左上角的公司標誌沿用靶材版。

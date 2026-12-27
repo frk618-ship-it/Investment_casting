@@ -1,0 +1,797 @@
+# 精密鑄造(脫蠟鑄造,Investment Casting)產業新聞蒐集 — 追蹤清單與設定
+#
+# entities:
+#   name            顯示名稱
+#   role            producer(精密鑄造廠) / distributor(母合金與特殊合金材料商) / equipment(精鑄設備與耗材:
+#                   真空熔煉爐、蠟、陶瓷殼模與陶芯、自動化製殼) / process(航太與能源客戶:航空引擎、燃氣渦輪)
+#                   / packaging(其他應用客戶:高爾夫、醫療、泵閥、液冷等) / topic(產業主題) / metals(原料行情)
+#                   / recycling(合金回收循環:返回料、高溫合金與鈦廢料再生)
+#   region          地區,僅供報告顯示
+#   ticker          股票代號(選填)
+#   aliases         用來搜尋與比對新聞的名稱(中英日韓皆可)
+#   require_context true = 公司業務範圍廣(例如 GE Aerospace、三菱重工),新聞必須同時出現 context_terms 的字詞才收錄
+#   query_context   (選填,預設 true)false = 搜尋時只用公司名稱,相關字詞只在本地過濾;
+#                   新聞量大的公司用這個,避免過長的查詢讓 Google 忽略日期限制
+#   context_terms   (選填)這個項目專用的相關字詞,取代下方全域 context_terms
+#   also_terms      (選填,主題搜尋用)新聞除了 context_terms,還必須提到其中一個字詞
+#   editions        要搜尋的新聞版本(對應下方 editions),未填則用 default_editions
+
+settings:
+  # 網站公開網址:分享到 LINE / Slack / Teams 時預覽卡片的圖片與連結需要絕對網址
+  site_url: https://frk618-ship-it.github.io/investment_casting/news/
+  days: 7                     # 每次只蒐集最近 N 天內發布的新聞
+  keep_days: 365              # 每日報告保存天數;0 = 永久保存
+  request_delay: 0.6          # 每次抓取之間的間隔秒數,避免被來源限流
+  default_editions: [zh-TW, en]
+  sources:
+    google_news: true
+    bing_news: false          # 第二個新聞搜尋來源,與 Google 重複率高,預設關閉
+    gdelt: false              # GDELT DOC 2.0 API(免金鑰),在 GitHub Actions 的共用 IP 上常被限流,預設關閉
+    announcements: true       # 公司公告:公開資訊觀測站重大訊息(有台股代號的公司)與巨潮資訊(A 股)
+    excerpts: true            # 為每則新聞補上原文開頭(最多 500 字),供摘要使用
+    rerun_check: true         # 用標題回查 Google 新聞,標出一個月以前就登過、換日期重新上架的舊聞(自動降為 1 分)
+    feeds: []                 # 自訂 RSS,例如:- {name: "Howmet News", url: "https://..."}
+
+  editions:
+    zh-TW: {hl: zh-TW, gl: TW, ceid: "TW:zh-Hant"}
+    zh-CN: {hl: zh-CN, gl: CN, ceid: "CN:zh-Hans"}
+    en:    {hl: en-US, gl: US, ceid: "US:en"}
+    ja:    {hl: ja,    gl: JP, ceid: "JP:ja"}
+    ko:    {hl: ko,    gl: KR, ceid: "KR:ko"}
+
+  # 寬業務公司(require_context)搜尋時附加的字詞,保持精簡以免查詢過長
+  query_context_terms: [精密鑄造, 精铸, 鑄件, 高温合金, investment casting, castings, turbine blade, 精密鋳造, 정밀주조]
+
+  # 本地過濾用:判斷「與精密鑄造相關」的字詞(require_context 的公司必須命中其一)
+  context_terms: &cast_ctx
+    [精密鑄造, 精密铸造, 精鑄, 精铸, 脫蠟, 脱蜡, 熔模, 失蠟, 失蜡, 包模, 鑄件, 铸件, 鑄造, 铸造, 高溫合金, 高温合金, 超合金, 鈦合金, 钛合金, 鎳基, 镍基,
+     單晶, 单晶, 渦輪葉片, 涡轮叶片, 葉片, 叶片, 陶瓷型芯, 陶芯, investment casting, investment castings, investment cast, lost wax, lost-wax, precision casting,
+     castings, casting, foundry, foundries, superalloy, superalloys, turbine blade, turbine blades, airfoil, airfoils, single crystal, single-crystal,
+     titanium alloy, structural casting, 精密鋳造, ロストワックス, 鋳造, 鋳物, 鋳鋼, 超合金, 耐熱合金, タービンブレード, チタン合金, 정밀주조, 주조, 초내열합금, 터빈 블레이드]
+
+  # 新聞分類(依關鍵字比對,可多選);LLM 摘要啟用時會再校正分類
+  categories:
+    擴產與投資: [擴產, 扩产, 新廠, 新厂, 產能, 产能, 投資, 投资, 建廠, 建厂, 增資, 定增, expansion, expand, new plant, new facility, capacity, invest, 増産, 新工場, 設備投資, 증설, 신공장, 생산능력, 설비투자, 투자]
+    營收與財報: [營收, 营收, 財報, 财报, 獲利, 盈利, 淨利, 净利, 毛利, EPS, 業績, 业绩, revenue, earnings, profit, quarter, guidance, 決算, 売上, 営業利益, 매출, 실적, 영업이익, 순이익, 분기]
+    併購與合作: [併購, 并购, 收購, 收购, 合併, 合资, 合資, 策略聯盟, 戰略合作, 战略合作, 簽約, 签约, acquisition, acquire, merger, joint venture, partnership, agreement, 買収, 提携, 合弁, 인수, 합병, 합작, 제휴, 업무협약, MOU]
+    原物料與價格: [價格, 价格, 漲價, 涨价, 報價, 报价, 原料, 原材料, 鎳價, 镍价, 鈷, 钴, 海綿鈦, 海绵钛, 錸, 铼, 鉿, 铪, 鉭, 钽, 鉬, 钼, 鎢, 钨, 鋯砂, 锆砂, price, prices, nickel, cobalt, rhenium, hafnium, tantalum, molybdenum, titanium sponge, raw material, 原料高, 値上げ, ニッケル, コバルト, 원자재, 니켈]
+    技術與新產品: [新產品, 新产品, 研發, 研发, 專利, 专利, 技術, 技术, 突破, 量產, 量产, 國產化, 国产化, 單晶, 单晶, 3D列印, 3D打印, 積層製造, 增材制造, launch, develop, patent, technology, breakthrough, single crystal, single-crystal, additive manufacturing, 3D printing, 3D-printed, 開発, 新製品, 単結晶, 개발, 단결정]
+    客戶與供應鏈: [GE Aerospace, Rolls-Royce, 勞斯萊斯, 罗罗, Pratt & Whitney, 普惠, 賽峰, 赛峰, Safran, 波音, Boeing, 空巴, 空中巴士, Airbus, 商飛, 商发, GE Vernova, 西門子能源, Siemens Energy, 三菱重工, 交付, 訂單, 订单, 供應鏈, 供应链, 認證, 认证, Nadcap, AS9100, supply chain, supplier, contract, order, orders, backlog, qualification, 受注, 供給, 수주, 공급망]
+    回收與循環: [金屬回收, 金属回收, 廢料回收, 废料回收, 回收再生, 回收利用, 再生料, 再生金屬, 再生金属, 返回料, 返料, 廢料, 废料, 高溫合金回收, 高温合金回收, 鈦屑, 钛屑, revert, scrap, recycling, recycled, reclaim, circular economy, リサイクル, スクラップ, 재활용, 스크랩]
+    政策與貿易: [關稅, 关税, 出口管制, 管制, 制裁, 補貼, 补贴, 政策, tariff, export control, sanction, subsidy, CHIPS Act, 輸出規制, 関税, 관세, 수출 규제, 수출통제, 제재, 보조금]
+
+  # 熱門關鍵字統計的候選詞(合金、零件、應用)
+  hot_terms: [鎳, 镍, 鈷, 钴, 鈦, 钛, 錸, 铼, 鉬, 钼, nickel, cobalt, titanium, rhenium, 高溫合金, 高温合金, superalloy, 鈦合金, 钛合金, 單晶, 单晶, single crystal, 渦輪葉片, 涡轮叶片, turbine blade, 航空引擎, 航空发动机, aero engine, 燃氣渦輪, 燃气轮机, gas turbine, 資料中心, data center, 低軌衛星, 無人機, 国产大飞机, C919, 高爾夫, 骨科, 液冷, 3D列印, 3D打印, 3D printing, 熱均壓, 國防, defense, castings, tariff, 關稅]
+
+entities:
+  # ---------- 精密鑄造廠:台灣 ----------
+  - name: 大田精密 (Dynamic Precision)
+    role: producer
+    region: 台灣
+    ticker: "8924"
+    aliases: [大田精密, 大田 高爾夫, 大田 鈦合金]
+    require_context: true
+    editions: [zh-TW]
+  - name: 復盛應用 (Fusheng Precision)
+    role: producer
+    region: 台灣
+    ticker: "6670"
+    aliases: [復盛應用, 復盛應用科技]
+    require_context: false
+    editions: [zh-TW]
+  - name: 明安國際 (Advanced International)
+    role: producer
+    region: 台灣
+    ticker: "8938"
+    aliases: [明安國際, 明安 高爾夫]
+    require_context: false
+    editions: [zh-TW]
+  - name: 鉅明 (O-TA Precision)
+    role: producer
+    region: 台灣
+    ticker: "8928"
+    aliases: [鉅明 高爾夫, 鉅明 球頭, 鉅明股份]
+    require_context: false
+    editions: [zh-TW]
+  - name: 時碩工業/天陽航太 (Global Tek)
+    role: producer
+    region: 台灣
+    ticker: "4566"
+    aliases: [時碩工業, 天陽航太, 時碩 航太]
+    require_context: false
+    editions: [zh-TW]
+  - name: 公準精密 (Gongin)
+    role: producer
+    region: 台灣
+    ticker: "3178"
+    aliases: [公準精密, 公準 航太, 公準 半導體]
+    require_context: false
+    editions: [zh-TW]
+
+  # ---------- 精密鑄造廠:日本、韓國、印度、香港 ----------
+  - name: 日本鑄造 (Nippon Chuzo)
+    role: producer
+    region: 日本
+    ticker: "5609.T"
+    aliases: [日本鋳造, Nippon Chuzo]
+    require_context: false
+    editions: [ja]
+  - name: 博邁立鋮 (Proterial)
+    role: producer
+    region: 日本
+    aliases: [Proterial, 博邁立鋮, プロテリアル]
+    require_context: true
+    editions: [en, ja]
+  - name: King Parts (キングパーツ)
+    role: producer
+    region: 日本
+    aliases: [キングパーツ, King Parts Co]
+    require_context: false
+    editions: [ja]
+  - name: 斗山能源 (Doosan Enerbility)
+    role: producer
+    region: 韓國
+    ticker: "034020.KS"
+    aliases: [斗山能源, Doosan Enerbility, 두산에너빌리티]
+    require_context: true
+    editions: [en, ko]
+  - name: PTC Industries
+    role: producer
+    region: 印度
+    ticker: "PTCIL.NS"
+    aliases: [PTC Industries, Aerolloy]
+    require_context: false
+    editions: [en]
+  - name: 鷹普精密 (Impro Precision)
+    role: producer
+    region: 香港
+    ticker: "1286.HK"
+    aliases: [鷹普精密, 鹰普精密, Impro Precision]
+    require_context: false
+    editions: [zh-TW, zh-CN, en]
+
+  # ---------- 精密鑄造廠:中國大陸 ----------
+  - name: 應流股份 (Yingliu)
+    role: producer
+    region: 中國大陸
+    ticker: "603308.SS"
+    aliases: [應流股份, 应流股份, 应流集团]
+    require_context: false
+    editions: [zh-CN]
+  - name: 鋼研高納 (Gaona)
+    role: producer
+    region: 中國大陸
+    ticker: "300034.SZ"
+    aliases: [鋼研高納, 钢研高纳]
+    require_context: false
+    editions: [zh-CN]
+  - name: 圖南股份 (Tunan)
+    role: producer
+    region: 中國大陸
+    ticker: "300855.SZ"
+    aliases: [圖南股份, 图南股份]
+    require_context: false
+    editions: [zh-CN]
+  - name: 萬澤股份 (Wedge)
+    role: producer
+    region: 中國大陸
+    ticker: "000534.SZ"
+    aliases: [萬澤股份, 万泽股份]
+    require_context: false
+    editions: [zh-CN]
+  - name: 江蘇永瀚
+    role: producer
+    region: 中國大陸
+    aliases: [江蘇永瀚, 江苏永瀚, 永瀚特种合金]
+    require_context: false
+    editions: [zh-CN]
+
+  # ---------- 精密鑄造廠:美國、歐洲 ----------
+  - name: Howmet Aerospace
+    role: producer
+    region: 美國
+    ticker: "HWM"
+    aliases: [Howmet Aerospace, Howmet]
+    require_context: false
+    editions: [en, zh-CN]
+  - name: PCC (Precision Castparts)
+    role: producer
+    region: 美國
+    aliases: [Precision Castparts, PCC Structurals, PCC Airfoils]
+    require_context: false
+    editions: [en]
+  - name: CPP (Consolidated Precision Products)
+    role: producer
+    region: 美國
+    aliases: [Consolidated Precision Products, CPP castings]
+    require_context: false
+    editions: [en]
+  - name: Doncasters
+    role: producer
+    region: 英國
+    aliases: [Doncasters, Doncasters Group, DPC Holdings]
+    require_context: false
+    editions: [en]
+  - name: Signicast
+    role: producer
+    region: 美國
+    aliases: [Signicast, Form Technologies]
+    require_context: false
+    editions: [en]
+  - name: Zollern
+    role: producer
+    region: 德國
+    aliases: [Zollern investment casting, Zollern Feinguss]
+    require_context: false
+    editions: [en]
+  - name: Castings Technology International
+    role: producer
+    region: 英國
+    aliases: [Castings Technology International, AMRC Castings]
+    require_context: false
+    editions: [en]
+
+  # ---------- 母合金與特殊合金材料商 ----------
+  - name: 榮剛材料 (Gloria Material)
+    role: distributor
+    region: 台灣
+    ticker: "5009"
+    aliases: [榮剛, 榮剛材料, Gloria Material Technology]
+    require_context: false
+    editions: [zh-TW]
+  - name: 精剛精密 (S-Tech)
+    role: distributor
+    region: 台灣
+    ticker: "1584"
+    aliases: [精剛, 精剛精密, S-Tech Corp]
+    require_context: false
+    editions: [zh-TW]
+  - name: ATI (Allegheny Technologies)
+    role: distributor
+    region: 美國
+    ticker: "ATI"
+    aliases: [ATI Inc, Allegheny Technologies, ATI specialty materials]
+    require_context: false
+    editions: [en]
+  - name: Carpenter Technology
+    role: distributor
+    region: 美國
+    ticker: "CRS"
+    aliases: [Carpenter Technology]
+    require_context: false
+    editions: [en]
+  - name: Cannon-Muskegon
+    role: distributor
+    region: 美國
+    aliases: [Cannon-Muskegon]
+    require_context: false
+    editions: [en]
+  - name: 隆達股份 (Longda Superalloy)
+    role: distributor
+    region: 中國大陸
+    ticker: "688231.SS"
+    aliases: [隆達股份, 隆达股份, 江苏隆达]
+    require_context: false
+    editions: [zh-CN]
+  - name: 撫順特鋼 (Fushun Special Steel)
+    role: distributor
+    region: 中國大陸
+    ticker: "600399.SS"
+    aliases: [撫順特鋼, 抚顺特钢]
+    require_context: true
+    editions: [zh-CN]
+  - name: 大同特殊鋼 (Daido Steel)
+    role: distributor
+    region: 日本
+    ticker: "5471.T"
+    aliases: [大同特殊鋼, Daido Steel]
+    require_context: true
+    editions: [en, ja]
+  - name: 日本製鋼所 (Japan Steel Works)
+    role: distributor
+    region: 日本
+    ticker: "5631.T"
+    aliases: [日本製鋼所, Japan Steel Works]
+    require_context: true
+    editions: [en, ja]
+
+  # ---------- 精鑄設備與耗材(真空爐、蠟、陶瓷、製殼、熱均壓、3D 列印) ----------
+  - name: ALD Vacuum Technologies
+    role: equipment
+    region: 德國
+    aliases: [ALD Vacuum Technologies, ALD Vacuum]
+    require_context: false
+    editions: [en]
+  - name: Consarc / Inductotherm
+    role: equipment
+    region: 美國
+    aliases: [Consarc, Inductotherm, Retech Systems]
+    require_context: false
+    editions: [en]
+  - name: 愛發科 (ULVAC)
+    role: equipment
+    region: 日本
+    ticker: "6728.T"
+    aliases: [ULVAC, アルバック, 愛發科]
+    require_context: true
+    context_terms: &equip_ctx [精密鑄造, 精密铸造, 精铸, 鑄造, 铸造, 真空熔煉, 真空熔炼, 真空爐, 真空炉, 高溫合金, 高温合金, 陶芯, 型芯, investment casting, casting, castings, foundry, vacuum furnace, vacuum induction, VIM, VAR, furnace, superalloy, titanium, ceramic core, hot isostatic, HIP, wax pattern, 鋳造, 真空炉, 熱処理]
+    editions: [en, ja]
+  - name: Morgan Advanced Materials
+    role: equipment
+    region: 英國
+    ticker: "MGAM.L"
+    aliases: [Morgan Advanced Materials]
+    require_context: true
+    context_terms: *equip_ctx
+    editions: [en]
+  - name: CoorsTek
+    role: equipment
+    region: 美國
+    aliases: [CoorsTek, Avignon Ceramics]
+    require_context: true
+    context_terms: *equip_ctx
+    editions: [en]
+  - name: Ransom & Randolph / Remet
+    role: equipment
+    region: 美國
+    aliases: [Ransom & Randolph, REMET UK, Remet Corporation, Paramelt]
+    require_context: false
+    editions: [en]
+  - name: Bodycote
+    role: equipment
+    region: 英國
+    ticker: "BOY.L"
+    aliases: [Bodycote]
+    require_context: true
+    context_terms: *equip_ctx
+    editions: [en]
+  - name: Quintus Technologies
+    role: equipment
+    region: 瑞典
+    aliases: [Quintus Technologies]
+    require_context: true
+    context_terms: *equip_ctx
+    editions: [en]
+  - name: 3D Systems
+    role: equipment
+    region: 美國
+    ticker: "DDD"
+    aliases: [3D Systems]
+    require_context: true
+    context_terms: *equip_ctx
+    editions: [en]
+
+  # ---------- 航太與能源客戶(航空引擎、燃氣渦輪、機體結構) ----------
+  - name: GE Aerospace
+    role: process
+    region: 美國
+    ticker: "GE"
+    aliases: [GE Aerospace, 奇異航太, GE航空航天]
+    require_context: true
+    query_context: false
+    context_terms: &engine_ctx [鑄件, 铸件, 鑄造, 铸造, 葉片, 叶片, 高溫合金, 高温合金, 單晶, 单晶, 產能, 产能, 擴產, 扩产, 供應鏈, 供应链, casting, castings, foundry, turbine blade, turbine blades, airfoil, airfoils, superalloy, forging, forgings, supply chain, capacity, new plant, new facility, invest, 鋳造, 鋳物, タービンブレード, ブレード, 増産, 設備投資, 新工場, 주조, 블레이드, 증설]
+    max_items: 8
+    editions: [en, zh-TW]
+  - name: Rolls-Royce
+    role: process
+    region: 英國
+    ticker: "RR.L"
+    aliases: [Rolls-Royce, 勞斯萊斯 引擎, 羅羅]
+    require_context: true
+    query_context: false
+    context_terms: *engine_ctx
+    max_items: 8
+    editions: [en]
+  - name: RTX / Pratt & Whitney
+    role: process
+    region: 美國
+    ticker: "RTX"
+    aliases: [Pratt & Whitney, Pratt and Whitney, 普惠]
+    require_context: true
+    query_context: false
+    context_terms: *engine_ctx
+    max_items: 8
+    editions: [en, zh-TW]
+  - name: 賽峰 (Safran)
+    role: process
+    region: 法國
+    ticker: "SAF.PA"
+    aliases: [Safran, 賽峰, 赛峰]
+    require_context: true
+    query_context: false
+    context_terms: *engine_ctx
+    max_items: 8
+    editions: [en]
+  - name: GE Vernova
+    role: process
+    region: 美國
+    ticker: "GEV"
+    aliases: [GE Vernova, 奇異維諾瓦]
+    require_context: true
+    query_context: false
+    context_terms: *engine_ctx
+    max_items: 8
+    editions: [en, zh-TW]
+  - name: 西門子能源 (Siemens Energy)
+    role: process
+    region: 德國
+    ticker: "ENR.DE"
+    aliases: [Siemens Energy, 西門子能源, 西门子能源]
+    require_context: true
+    query_context: false
+    context_terms: *engine_ctx
+    max_items: 8
+    editions: [en]
+  - name: 三菱重工 (Mitsubishi Heavy Industries)
+    role: process
+    region: 日本
+    ticker: "7011.T"
+    aliases: [三菱重工, Mitsubishi Heavy Industries, Mitsubishi Power]
+    require_context: true
+    query_context: false
+    context_terms: *engine_ctx
+    max_items: 8
+    editions: [ja, en]
+  - name: IHI
+    role: process
+    region: 日本
+    ticker: "7013.T"
+    aliases: [IHI, 株式会社IHI]
+    require_context: true
+    query_context: false
+    context_terms: *engine_ctx
+    max_items: 8
+    editions: [ja]
+  - name: 川崎重工 (Kawasaki Heavy Industries)
+    role: process
+    region: 日本
+    ticker: "7012.T"
+    aliases: [川崎重工, Kawasaki Heavy Industries]
+    require_context: true
+    query_context: false
+    context_terms: *engine_ctx
+    max_items: 8
+    editions: [ja]
+  - name: 漢翔 (AIDC)
+    role: process
+    region: 台灣
+    ticker: "2634"
+    aliases: [漢翔, 漢翔航空]
+    require_context: true
+    query_context: false
+    context_terms: *engine_ctx
+    max_items: 8
+    editions: [zh-TW]
+  - name: 長榮航太 (EGAT)
+    role: process
+    region: 台灣
+    ticker: "2645"
+    aliases: [長榮航太]
+    require_context: false
+    editions: [zh-TW]
+  - name: 駐龍精密 (Drewloong)
+    role: process
+    region: 台灣
+    ticker: "4572"
+    aliases: [駐龍, 駐龍精密]
+    require_context: false
+    editions: [zh-TW]
+  - name: 寶一科技 (Pao Yi)
+    role: process
+    region: 台灣
+    ticker: "8222"
+    aliases: [寶一科技, 寶一 航太]
+    require_context: false
+    editions: [zh-TW]
+  - name: 中國航發 (AECC)
+    role: process
+    region: 中國大陸
+    ticker: "600893.SS"
+    aliases: [中国航发, 中國航發, 航发动力, 航发控制]
+    require_context: true
+    query_context: false
+    context_terms: *engine_ctx
+    max_items: 8
+    editions: [zh-CN]
+
+  # ---------- 其他應用客戶(醫療、泵閥流體、液冷、汽車) ----------
+  - name: 聯合骨科 (UOC)
+    role: packaging
+    region: 台灣
+    ticker: "4129"
+    aliases: [聯合骨科, 聯合骨科器材]
+    require_context: false
+    context_terms: &user_ctx [鑄件, 铸件, 鑄造, 铸造, 精鑄, 精铸, 鈦合金, 钛合金, 鈷鉻, 不鏽鋼, 不锈钢, 擴產, 扩产, 產能, 产能, 新廠, 新厂, 訂單, 接單, 供應鏈, casting, castings, titanium, cobalt chrome, implant, capacity, new plant, supply chain]
+    editions: [zh-TW]
+  - name: 鐿鈦科技 (Intai)
+    role: packaging
+    region: 台灣
+    ticker: "4163"
+    aliases: [鐿鈦, 鐿鈦科技]
+    require_context: true
+    query_context: false
+    context_terms: *user_ctx
+    max_items: 5
+    editions: [zh-TW]
+  - name: 大井泵浦 (Walrus Pump)
+    role: packaging
+    region: 台灣
+    ticker: "6982"
+    aliases: [大井泵浦]
+    require_context: true
+    query_context: false
+    context_terms: *user_ctx
+    max_items: 5
+    editions: [zh-TW]
+  - name: 高力熱處理 (Kaori)
+    role: packaging
+    region: 台灣
+    ticker: "8996"
+    aliases: [高力熱處理, 高力 液冷, 高力 燃料電池]
+    require_context: true
+    query_context: false
+    context_terms: *user_ctx
+    max_items: 5
+    editions: [zh-TW]
+  - name: 奇鋐 (AVC)
+    role: packaging
+    region: 台灣
+    ticker: "3017"
+    aliases: [奇鋐, 奇鋐科技]
+    require_context: true
+    query_context: false
+    context_terms: *user_ctx
+    max_items: 5
+    editions: [zh-TW]
+  - name: 京鼎精密 (Foxsemicon)
+    role: packaging
+    region: 台灣
+    ticker: "3413"
+    aliases: [京鼎, 京鼎精密]
+    require_context: true
+    query_context: false
+    context_terms: *user_ctx
+    max_items: 5
+    editions: [zh-TW]
+  - name: 智伸科 (Global PMX)
+    role: packaging
+    region: 台灣
+    ticker: "4551"
+    aliases: [智伸科]
+    require_context: true
+    query_context: false
+    context_terms: *user_ctx
+    max_items: 5
+    editions: [zh-TW]
+  - name: 雷虎科技 (Thunder Tiger)
+    role: packaging
+    region: 台灣
+    ticker: "8033"
+    aliases: [雷虎, 雷虎科技]
+    require_context: true
+    query_context: false
+    context_terms: *user_ctx
+    max_items: 5
+    editions: [zh-TW]
+  - name: Emerson / Flowserve (閥泵)
+    role: packaging
+    region: 美國
+    ticker: "FLS"
+    aliases: [Flowserve, Emerson Fisher valves]
+    require_context: true
+    query_context: false
+    context_terms: *cast_ctx
+    max_items: 5
+    editions: [en]
+  - name: Stryker / Zimmer Biomet (骨科)
+    role: packaging
+    region: 美國
+    ticker: "SYK"
+    aliases: [Stryker, Zimmer Biomet]
+    require_context: true
+    query_context: false
+    context_terms: [casting, castings, foundry, cobalt chrome, cobalt-chrome, titanium, 3D printing, 3D-printed, additive manufacturing]
+    max_items: 4
+    editions: [en]
+
+  # ---------- 產業主題(不限公司) ----------
+  - name: 產業綜合:精密鑄造
+    role: topic
+    region: 全球
+    aliases: [精密鑄造, 脫蠟鑄造, 脫蠟精鑄, 精密鑄件]
+    editions: [zh-TW]
+  - name: 產業綜合:熔模铸造
+    role: topic
+    region: 全球
+    aliases: [熔模铸造, 精密铸造, 失蜡铸造, 熔模精铸]
+    editions: [zh-CN]
+  - name: 產業綜合:Investment Casting
+    role: topic
+    region: 全球
+    aliases: [investment casting, investment castings market, lost wax casting aerospace, investment casting foundry]
+    editions: [en]
+  - name: 產業綜合:ロストワックス精密鋳造
+    role: topic
+    region: 全球
+    aliases: [ロストワックス精密鋳造, 精密鋳造, ロストワックス鋳造]
+    editions: [ja]
+  - name: 產業綜合:정밀주조
+    role: topic
+    region: 全球
+    aliases: [정밀주조, 인베스트먼트 주조]
+    editions: [ko]
+  - name: 熱段綜合:渦輪葉片與高溫合金
+    role: topic
+    region: 全球
+    aliases: [渦輪葉片, 高溫合金 鑄造, 單晶葉片, 燃氣渦輪 葉片]
+    context_terms: &blade_ctx [渦輪葉片, 涡轮叶片, 葉片, 叶片, 高溫合金, 高温合金, 單晶, 单晶, 陶瓷型芯, turbine blade, turbine blades, superalloy, superalloys, single crystal, single-crystal, airfoil, airfoils, タービンブレード, 超合金, 耐熱合金, 터빈 블레이드, 초내열합금]
+    max_items: 10
+    editions: [zh-TW]
+  - name: 熱段綜合:涡轮叶片与高温合金
+    role: topic
+    region: 全球
+    aliases: [涡轮叶片 铸造, 高温合金 铸件, 单晶叶片, 陶瓷型芯]
+    context_terms: *blade_ctx
+    max_items: 10
+    editions: [zh-CN]
+  - name: 熱段綜合:Turbine Blades & Superalloys
+    role: topic
+    region: 全球
+    aliases: [turbine blade casting, superalloy castings, single crystal turbine blade, ceramic core turbine blade]
+    context_terms: *blade_ctx
+    max_items: 10
+    editions: [en]
+  - name: 熱段綜合:タービンブレード
+    role: topic
+    region: 全球
+    aliases: [タービンブレード 鋳造, 単結晶 タービン翼, ニッケル基超合金 鋳造]
+    context_terms: *blade_ctx
+    max_items: 10
+    editions: [ja]
+  - name: 熱段綜合:터빈 블레이드
+    role: topic
+    region: 全球
+    aliases: [터빈 블레이드 주조, 초내열합금 주조, 가스터빈 블레이드]
+    context_terms: *blade_ctx
+    max_items: 10
+    editions: [ko]
+
+  # ---------- 原料行情:鎳、鈷、鈦、鉬、錸(精鑄合金的原料成本);新聞量大,每次各保留最新的 max_items 則 ----------
+  - name: 行情綜合:鎳鈷鈦行情
+    role: metals
+    region: 全球
+    aliases: [鎳價, 倫鎳, 鈷價, 海綿鈦 價格, 鉬價]
+    context_terms: &metal_ctx [鎳價, 镍价, 倫鎳, 伦镍, 滬鎳, 沪镍, 鎳礦, 镍矿, 鈷價, 钴价, 海綿鈦, 海绵钛, 錸, 铼, 鉿, 铪, 鉬價, 钼价, nickel, cobalt, titanium sponge, rhenium, hafnium, molybdenum]
+    max_items: 4
+    editions: [zh-TW]
+  - name: 行情綜合:镍钴钛行情
+    role: metals
+    region: 全球
+    aliases: [镍价, 钴价, 海绵钛 价格, 铼 价格, 高温合金 价格]
+    context_terms: *metal_ctx
+    max_items: 4
+    editions: [zh-CN]
+  - name: 行情綜合:Nickel & Alloy Metals
+    role: metals
+    region: 全球
+    aliases: [nickel price, cobalt price, titanium sponge price, rhenium price, hafnium price]
+    context_terms: *metal_ctx
+    max_items: 4
+    editions: [en]
+
+  # ---------- 合金回收循環:返回料、高溫合金與鈦廢料再生。必須同時提到回收再生與相關合金,否則一般回收新聞也會混進來 ----------
+  - name: 回收綜合:高溫合金與鈦回收
+    role: recycling
+    region: 全球
+    aliases: [高溫合金 回收, 鈦合金 回收, 鈦 廢料 回收, 鎳合金 回收, 精密鑄造 廢殼 再生]
+    context_terms: &recycle_ctx [回收, 再生, 再利用, 循環經濟, 循环经济, 返回料, 返料, 廢料, 废料, recycling, recycled, recycle, reclaim, reclaimed, revert, scrap, circular economy, リサイクル, スクラップ]
+    also_terms: &recycle_alloy [高溫合金, 高温合金, 超合金, 鈦合金, 钛合金, 鈦屑, 钛屑, 鎳基, 镍基, 錸, 铼, 鈷, 钴, 精密鑄造, 精密铸造, 殼模, 壳模, 陶瓷殼, superalloy, superalloys, titanium, nickel alloy, nickel-based, rhenium, cobalt, investment casting, ceramic shell, 超合金, チタン]
+    editions: [zh-TW]
+  - name: 回收綜合:高温合金与钛回收(简)
+    role: recycling
+    region: 全球
+    aliases: [高温合金 回收, 高温合金 返回料, 钛合金 回收, 残钛 回收, 铼 回收]
+    context_terms: *recycle_ctx
+    also_terms: *recycle_alloy
+    editions: [zh-CN]
+  - name: 回收綜合:Superalloy Recycling
+    role: recycling
+    region: 全球
+    aliases: [superalloy recycling, superalloy scrap, titanium scrap recycling aerospace, rhenium recycling, nickel alloy scrap]
+    context_terms: *recycle_ctx
+    also_terms: *recycle_alloy
+    editions: [en]
+  - name: 回收綜合:超合金リサイクル
+    role: recycling
+    region: 全球
+    aliases: [超合金 リサイクル, チタン スクラップ リサイクル, ニッケル合金 リサイクル]
+    context_terms: *recycle_ctx
+    also_terms: *recycle_alloy
+    editions: [ja]
+
+# ---------- 原料金屬報價:每日收盤價與漲跌(Yahoo Finance;免金鑰) ----------
+# Yahoo 沒有 LME 鎳期貨,用倫敦上市、追蹤鎳期貨的 WisdomTree Nickel ETC(NICK.L)代替:看漲跌方向,不是每公噸鎳價。
+# LME 鎳現貨價在首頁「原料、產能與廠商動向」區塊。
+metals:
+  enabled: true
+  symbols:
+    - {name: 鎳 ETC, code: Ni, yahoo: NICK.L, unit: USD/單位}
+    - {name: 鋁, code: Al, yahoo: "ALI=F", unit: USD/t}
+    - {name: 銅, code: Cu, yahoo: "HG=F", unit: USD/lb}
+    - {name: 熱軋鋼捲, code: HRC, yahoo: "HRC=F", unit: USD/st}
+
+# ---------- 技術文獻:精密鑄造製程相關期刊與研究 ----------
+# 來源:OpenAlex(學術文獻索引,免費)、arXiv 預印本、期刊 RSS。
+# 論文必須在標題或摘要明確談到精密鑄造、定向凝固/單晶、陶瓷殼模/型芯,或高溫合金 / 鈦合金的鑄造才收錄。
+research:
+  enabled: true
+  days: 30                    # 論文發表較慢,預設看最近 30 天;已報告過的不會重複出現
+  per_query: 50
+  request_delay: 1.0
+  mailto: ""                  # 選填(也可設環境變數 OPENALEX_MAILTO)
+  sources:
+    openalex: true
+    arxiv: true
+    feeds:                    # 期刊最新文章 RSS;只保留相關文章(檢查各來源:python -m casting_news_agent check-papers)
+      # 鑄造與製程
+      - {name: Journal of Materials Processing Technology, url: "https://rss.sciencedirect.com/publication/science/09240136"}
+      - {name: Journal of Manufacturing Processes, url: "https://rss.sciencedirect.com/publication/science/15266125"}
+      - {name: Additive Manufacturing, url: "https://rss.sciencedirect.com/publication/science/22148604"}
+      # 高溫合金、鈦合金、組織與缺陷
+      - {name: Journal of Alloys and Compounds, url: "https://rss.sciencedirect.com/publication/science/09258388"}
+      - {name: Materials Science and Engineering A, url: "https://rss.sciencedirect.com/publication/science/09215093"}
+      - {name: Materials Characterization, url: "https://rss.sciencedirect.com/publication/science/10445803"}
+      - {name: Materials & Design, url: "https://rss.sciencedirect.com/publication/science/02641275"}
+      - {name: Acta Materialia, url: "https://rss.sciencedirect.com/publication/science/13596454"}
+      - {name: Intermetallics, url: "https://rss.sciencedirect.com/publication/science/09669795"}
+      - {name: International Journal of Fatigue, url: "https://rss.sciencedirect.com/publication/science/01421123"}
+      - {name: Journal of Materials Science & Technology, url: "https://rss.sciencedirect.com/publication/science/10050302"}
+      - {name: Journal of Materials Research and Technology, url: "https://rss.sciencedirect.com/publication/science/22387854"}
+      - {name: Trans. Nonferrous Metals Society of China, url: "https://rss.sciencedirect.com/publication/science/10036326"}
+      # 陶瓷殼模與型芯
+      - {name: Ceramics International, url: "https://rss.sciencedirect.com/publication/science/02728842"}
+      - {name: Journal of the European Ceramic Society, url: "https://rss.sciencedirect.com/publication/science/09552219"}
+
+  # OpenAlex 搜尋字
+  queries:
+    - investment casting
+    - investment casting ceramic shell mould
+    - investment casting wax pattern
+    - ceramic core turbine blade
+    - silica-based ceramic core
+    - alumina-based ceramic core additive manufacturing
+    - single crystal superalloy directional solidification
+    - nickel-based superalloy casting defects
+    - directionally solidified superalloy stray grain freckle
+    - superalloy vacuum induction melting
+    - cast nickel-based superalloy microporosity
+    - titanium alloy investment casting
+    - cast titanium aluminide
+    - face coat mould titanium interaction
+    - aluminium alloy investment casting
+    - cobalt chromium alloy investment casting
+    - casting simulation shrinkage porosity turbine blade
+    - hot isostatic pressing cast superalloy
+    - superalloy scrap recycling
+    - 3D printed pattern investment casting
+    - 熔模铸造
+    - 精密鋳造
+  arxiv_queries:              # 合併成一次 arXiv 查詢(OR),避免連續請求被限流
+    - investment casting
+    - directional solidification superalloy
+    - single crystal superalloy casting
+
+  # 依製程 / 技術分類(關鍵字比對標題與摘要,可多選)
+  topics:
+    蠟模與脫蠟: [wax, wax pattern, pattern wax, dewaxing, burnout, burn-out, 蠟, 蜡, 脫蠟, 脱蜡, 消失模]
+    陶瓷殼模: [ceramic shell, shell mould, shell mold, investment shell, slurry, face coat, facecoat, stucco, colloidal silica, zircon, 殼模, 型壳, 型殼, 面層]
+    陶瓷型芯: [ceramic core, ceramic cores, silica-based core, alumina-based core, core leaching, 型芯, 陶芯]
+    熔煉與澆鑄: [vacuum induction, vacuum arc, induction melting, melting, pouring, mould filling, mold filling, gating, casting process, superheat, 熔煉, 熔炼, 澆鑄, 浇注]
+    定向凝固與單晶: [directional solidification, directionally solidified, single crystal, single-crystal, Bridgman, dendrite, dendritic, stray grain, freckle, grain selector, 定向凝固, 單晶, 单晶]
+    高溫合金: [superalloy, superalloys, nickel-based, Ni-based, cobalt-based, Inconel, CMSX, Rene, 高溫合金, 高温合金, 超合金]
+    鈦與輕合金: [titanium, Ti-6Al-4V, TiAl, titanium aluminide, aluminium alloy, aluminum alloy, magnesium alloy, A356, 鈦, 钛, 鋁合金, 铝合金]
+    缺陷與品質檢測: [porosity, microporosity, shrinkage, inclusion, inclusions, hot tearing, defect, defects, X-ray, computed tomography, non-destructive, fatigue, 缺陷, 疏鬆, 疏松, 夾雜]
+    模擬與數位製造: [simulation, finite element, numerical, machine learning, deep learning, digital twin, phase field, phase-field, modelling, modeling, 模擬, 模拟, 數值]
+    3D 列印與快速鑄造: [additive manufacturing, additively manufactured, 3D printing, 3D-printed, 3D printed, stereolithography, digital light processing, binder jetting, rapid casting, 增材, 積層製造, 3D打印]
+    熱處理與熱均壓: [hot isostatic, HIP, heat treatment, solution treatment, ageing, aging, homogenization, 熱均壓, 热等静压, 熱處理, 热处理]
+    回收與再利用: [recycling, recycle, recycled, revert, reverts, scrap, reclaim, reuse, 回收, 返回料, 再生]

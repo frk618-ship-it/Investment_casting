@@ -1,0 +1,201 @@
+name: 精密鑄造產業新聞
+# 手動執行:Actions 頁面選「精密鑄造產業新聞」→ Run workflow,可指定天數
+
+on:
+  schedule:
+    # 備援用。每天的主要觸發改由 Claude 排程任務在台北 07:27 手動執行(workflow_dispatch 會立即開始);
+    # GitHub 排程實際延遲 3～6 小時,晚到時若今天的報告已存在,只補抓晚到的新聞(不重抓技術文獻)。
+    # 避開整點與半點:GitHub 在整點前後負載高,排程更容易被延遲或略過。
+    - cron: "41 21 * * *"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "蒐集最近幾天的新聞"
+        required: false
+        default: "7"
+      papers_only:
+        description: "只蒐集技術文獻,併入今天的報告(不重抓新聞)"
+        type: boolean
+        required: false
+        default: false
+      papers_days:
+        description: "技術文獻回溯天數(空白 = 預設 30 天;例如 365 可一次補齊一年)"
+        required: false
+        default: ""
+      resummarize:
+        description: "為之前沒有 AI 摘要的報告補上摘要與翻譯(需 ANTHROPIC_API_KEY)"
+        type: boolean
+        required: false
+        default: false
+      late_only:
+        description: "只補抓晚到的新聞,併入今天的報告(自動重跑備援排程時使用)"
+        type: boolean
+        required: false
+        default: false
+      retry:
+        description: "自動重跑次數(由系統填寫,手動執行請留 0)"
+        required: false
+        default: "0"
+
+permissions:
+  actions: write      # 被 Google 新聞擋下時,自動觸發下一次執行
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: casting-news
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    env:
+      # 選填:設定 NOTION_TOKEN 與資料庫 ID 後,每次執行會把新聞 / 技術文獻同步到 Notion
+      # 最簡單:只設 NOTION_TOKEN 與 NOTION_PARENT_PAGE_ID,第一次同步會在該頁面下自動建立三個資料庫
+      NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+      NOTION_PARENT_PAGE_ID: ${{ secrets.NOTION_PARENT_PAGE_ID }}
+      NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
+      NOTION_PAPERS_DATABASE_ID: ${{ secrets.NOTION_PAPERS_DATABASE_ID }}
+      NOTION_COMPANIES_DATABASE_ID: ${{ secrets.NOTION_COMPANIES_DATABASE_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Collect news and build report
+        id: collect
+        env:
+          # 選填:設定後會用 Claude 產生中文摘要、重要度與本期總覽
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # 選填:技術文獻搜尋(OpenAlex)用的聯絡 email / API key
+          OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          # 手動執行的輸入值一律經環境變數傳入並先驗證,不直接嵌進指令(避免指令注入)
+          PAPERS_DAYS_INPUT: ${{ github.event.inputs.papers_days }}
+          DAYS_INPUT: ${{ github.event.inputs.days }}
+          PAPERS_ONLY: ${{ github.event.inputs.papers_only }}
+          RESUMMARIZE: ${{ github.event.inputs.resummarize }}
+          LATE_ONLY: ${{ github.event.inputs.late_only }}
+        run: |
+          DAYS=7
+          if [[ "$DAYS_INPUT" =~ ^[0-9]+$ ]]; then DAYS="$DAYS_INPUT"; fi
+          PAPERS_DAYS=""
+          if [[ "$PAPERS_DAYS_INPUT" =~ ^[0-9]+$ ]]; then PAPERS_DAYS="--papers-days $PAPERS_DAYS_INPUT"; fi
+          TODAY_REPORT="reports/$(TZ=Asia/Taipei date +%F).json"
+          RC=0
+          if { [ "$GITHUB_EVENT_NAME" = "schedule" ] || [ "$LATE_ONLY" = "true" ]; } && [ -f "$TODAY_REPORT" ]; then
+            # 今天已手動執行過:只把晚到的新聞併入既有報告,已寫好的摘要保留
+            echo "::notice::$TODAY_REPORT 已存在(今天已執行過),這次排程只補抓晚到的新聞"
+            python -m casting_news_agent -v run --days "$DAYS" --no-papers || RC=$?
+          elif [ "$PAPERS_ONLY" = "true" ]; then
+            python -m casting_news_agent -v run --papers-only $PAPERS_DAYS || RC=$?
+          else
+            python -m casting_news_agent -v run --days "$DAYS" $PAPERS_DAYS || RC=$?
+          fi
+          if [ "$RC" = 75 ]; then echo "blocked=true" >> "$GITHUB_OUTPUT"; fi   # 75 = Google 新聞擋下這台主機
+          if [ "$RC" != 0 ]; then exit "$RC"; fi
+          if [ "$RESUMMARIZE" = "true" ]; then
+            python -m casting_news_agent -v resummarize
+          fi
+
+      # 每次執行都會分到新的主機(通常也換 IP),所以被擋時重新觸發一次執行,而不是在同一台重試。
+      # 這次執行維持失敗狀態,不會寫入報告或發布;新的執行排在 concurrency 佇列,等這次結束才開始。
+      - name: Start over on another machine when Google News blocks this one
+        if: failure() && steps.collect.outputs.blocked == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MAX_RETRIES: "3"
+          RETRY_INPUT: ${{ github.event.inputs.retry }}
+          DAYS_INPUT: ${{ github.event.inputs.days }}
+          PAPERS_DAYS_INPUT: ${{ github.event.inputs.papers_days }}
+          RESUMMARIZE: ${{ github.event.inputs.resummarize }}
+          LATE_ONLY: ${{ github.event.inputs.late_only }}
+        run: |
+          RETRY=0
+          if [[ "$RETRY_INPUT" =~ ^[0-9]$ ]]; then RETRY="$RETRY_INPUT"; fi
+          if [ "$RETRY" -ge "$MAX_RETRIES" ]; then
+            echo "::error::Google 新聞連續擋下 $((RETRY + 1)) 台主機,已停止自動重跑,請稍後再手動執行"
+            exit 1
+          fi
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then LATE_ONLY=true; fi
+          sleep $((RETRY * 60))
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/workflows/casting-news.yml/dispatches" -f ref="${GITHUB_REF_NAME}" \
+            -f "inputs[days]=${DAYS_INPUT:-7}" -f "inputs[papers_days]=${PAPERS_DAYS_INPUT}" \
+            -f "inputs[resummarize]=${RESUMMARIZE:-false}" -f "inputs[late_only]=${LATE_ONLY:-false}" -f "inputs[retry]=$((RETRY + 1))"
+          echo "::warning::Google 新聞擋下這台主機,已自動觸發第 $((RETRY + 1)) 次重跑"
+
+      # 首頁「原料、產能與廠商動向」的銅鋁價;其他金屬與產能動態由每日摘要任務用 market-apply 更新
+      - name: Update LME nickel, copper and aluminium prices
+        continue-on-error: true   # Westmetall 暫時無法連線時保留舊報價,不影響新聞
+        run: python -m casting_news_agent -v market-fetch
+
+      - name: Commit report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports data
+          git diff --cached --quiet || git commit -m "news: 精密鑄造產業新聞 $(TZ=Asia/Taipei date +%F)"
+          # 執行期間 main 可能已有新提交(例如 Claude 摘要):先併入再推送,最多重試 3 次
+          for i in 1 2 3; do
+            git pull --rebase --quiet origin main && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 10
+          done
+          exit 1
+
+      - name: Build site
+        run: python -m casting_news_agent site -i reports -o site/news --root-redirect site
+
+      - name: Add financial dashboard
+        run: |
+          if [ -f reports/dashboard/index.html ]; then
+            mkdir -p site/financials
+            cp reports/dashboard/index.html reports/dashboard/dashboard.json reports/dashboard/comparison.csv fin_analyzer/assets/og.png site/financials/
+            python -m fin_analyzer switcher site/financials/index.html  # current page list, even if the dashboard was built earlier
+          fi
+
+      - name: Add metal price alert page
+        continue-on-error: true   # Yahoo 暫時無法連線時略過,下一次每小時排程會補上
+        run: python -m metal_alert site --fetch -o site/metals
+
+      - name: Add lead radar page
+        continue-on-error: true   # 還沒有商機雷達報告時略過
+        run: python -m lead_radar site -o site/leads   # 主要客群在 /leads/,其他客群在 /leads/<key>/
+
+      - name: Add government tender page
+        continue-on-error: true   # 還沒有標案資料時略過
+        run: python -m tender_watch site -o site/tenders
+
+      - uses: actions/configure-pages@v5
+
+      - name: Protect site (secret path + password)
+        env:
+          # 在 repo 的 Settings → Secrets and variables → Actions 設定;沒設時只發布一個佔位頁,內容不會公開
+          SITE_PATH: ${{ secrets.SITE_PATH }}
+          SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
+        run: python -m casting_news_agent protect --src site --out public
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - name: Sync to Notion
+        if: env.NOTION_TOKEN != '' && (env.NOTION_PARENT_PAGE_ID != '' || env.NOTION_DATABASE_ID != '' || env.NOTION_PAPERS_DATABASE_ID != '' || env.NOTION_COMPANIES_DATABASE_ID != '')
+        continue-on-error: true   # Notion 失敗只顯示警告,不擋網站發布;可之後手動重跑 notion-sync
+        run: python -m casting_news_agent -v notion-sync
+
+  deploy:
+    needs: collect
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

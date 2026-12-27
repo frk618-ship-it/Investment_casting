@@ -1,0 +1,797 @@
+# 商機雷達(lead_radar):製造業首次業務開發 — 找出「正在尋找」靶材、純鈦 / 鈦合金、鎳基合金的潛在客戶
+#
+# 概念:以「客群」(segments)為單位,把每一則公開資訊(新聞、標案、展會、詢價紀錄)當成一個「需求訊號」,
+# 落到客群的「次產業 × 產品線」熱度網格上,用熱點分析(Getis-Ord Gi*)找出需求集中的區塊,
+# 再把訊號歸到客群內的公司,依「產品適配 × 近期訊號」排出開發順序。
+# 主要客群(primary_segment)是網站 /leads/ 的首頁;其他客群在 /leads/<key>/。
+#
+# 本檔可自由增刪:產品關鍵字、應用產業、需求訊號類型與權重、地區、目標客戶清單。
+# 關鍵字比對不分大小寫,英文字詞以單字邊界比對("Ti" 不會比對到 "Time")。
+
+settings:
+  primary_segment: tw_semi_equipment   # 商機雷達的主要客群(網站首頁)
+  title: 台灣設備廠                     # 頁面標題「商機雷達:<title>」;留空則顯示各客群名稱
+  # 每個商機雷達頁面頁首的連結按鈕:url = 外部 http(s) 網址;page = 網站內頁(<網站>/leads/<page>/,只需網站密碼)
+  # 業務報告:來源為 reports/leads/business_report.md(由 claude.ai 業務報告文件匯出),site 指令會產生 /leads/report/
+  links:
+    - {name: 業務報告, page: report}
+  days: 30                 # 蒐集最近 N 天的新聞,也是熱度計算的時間窗
+  half_life_days: 14       # 時間衰減半衰期:14 天前的訊號權重剩一半
+  history_weeks: 8         # 回看幾週的熱度,判斷新興 / 持續 / 升溫 / 降溫
+  request_delay: 0.6       # 每次抓取間隔秒數
+  default_editions: [zh-TW, en]
+  google_news: true
+  bing_news: false
+  feeds: []                # 自訂 RSS(例如標案、展會、產業公會新聞稿):- {name: "...", url: "https://...", edition: zh-TW}
+  hotspot:
+    z_hot: 1.96            # Gi* z ≥ 1.96(95% 信心)為熱點
+    z_warm: 1.0            # Gi* z ≥ 1.0 為溫點(值得留意)
+    min_signals: 2         # 熱點至少要有幾則訊號,避免單一新聞撐出熱點
+    neighbor_weight: 0.3   # 鄰格權重(自己 = 1):同產業其他地區、同地區其他產業;1 = 標準二元 Gi*
+  grades: {A: 70, B: 45, C: 25}   # 潛在客戶分數門檻(0–100)
+  # 標題命中這些字詞多半是股市行情或股價新聞,權重 × noise_factor
+  noise_terms: [股價, 漲停, 跌停, 目標價, 外資, 收盤, 盤中, 股東會, 熱門股, 小漲, 小跌, 即時新聞, 利好, 龍頭, 龙头, 淨利, 净利, 預增, 预增, 三季報, 三季报, 年報, 年报, 研報, 研报, 點評, 点评, 概念股,
+                股市, 個股, 早盤, 盤前, 尾盤, 走揚, 上漲, 大漲, 漲勢, 漲幅, 亮燈, 千金股, 看盤, 估值, EPS, 存股, 爆料, 投顧, 選股, 成分股, 剔除, 波段, 操盤, 股倉, 誰更有戲, 誰先吃,
+                台股, 大盤, 殺盤, 血崩, 權值股, 加權指數, 勁揚, 外銷訂單,
+                stock price, shares rose, shares fell, price target, earnings, 株価]
+  noise_factor: 0.3
+  # ── 決策樹:擴廠規模 → 預估材料需求 → 規模分數 ──────────────────────────────
+  # 報導標題中的金額(新台幣)× 意圖係數 × 次產業的材料占比 × 公司適配度 / 3 = 預估每年材料需求金額;
+  # 取該公司最大的一筆,以對數刻度換成 0–100(100 萬元 = 0、10 億元 = 100),占綜合分數 weight。
+  # 綜合分數 = 0.4 × 產品適配 + 0.6 × 訊號強度 + weight × 規模分數(上限 100;沒有金額新聞的公司分數不變)
+  # !! 下列占比都是「粗估的規劃假設」,不是實際耗用量;請依實際接單與拜訪結果修正。
+  estimate:
+    weight: 0.15
+    fx: {元: 1, 美元: 32, 日圓: 0.21, 歐元: 35, 人民幣: 4.5}      # 換算新台幣的概略匯率
+    intents: {expansion: 1.0, tender: 1.0, contract: 0.5, maintenance: 0.3}   # 訂單金額是營收不是資本支出,打 5 折;歲修 3 折
+    tree:                         # 客群 → 次產業 → 產品線:每 1 元投資 / 訂單金額對應的年材料需求
+      tw_semi_production:         # 晶圓廠資本支出大、材料占比低;封裝的濺鍍與電鍍占比較高
+        foundry:   {target: 0.003, copper: 0.001, nickel: 0.0005, titanium: 0.0002}
+        memory:    {target: 0.003, copper: 0.001, nickel: 0.0005}
+        packaging: {target: 0.004, copper: 0.003, titanium: 0.0005, evaporation: 0.0005}
+        thinning:  {target: 0.002, copper: 0.001, evaporation: 0.002}
+        testing:   {copper: 0.001}
+      tw_semi_equipment:          # 設備與零組件廠:機台組件的材料占比
+        front_end: {nickel: 0.010, titanium: 0.008, copper: 0.006, target: 0.004}
+        packaging: {nickel: 0.006, titanium: 0.004, copper: 0.004}
+        parts:     {titanium: 0.030, nickel: 0.030, copper: 0.010}
+        facility:  {nickel: 0.010, titanium: 0.003, copper: 0.002}
+        carrier:   {titanium: 0.005}
+      tw_pcb_equipment:
+        wet:        {copper: 0.030, titanium: 0.020, nickel: 0.010}
+        imaging:    {titanium: 0.002, nickel: 0.002}
+        drilling:   {titanium: 0.001}
+        inspection: {titanium: 0.001}
+        automation: {titanium: 0.001}
+      tw_display_equipment:
+        deposition: {target: 0.020, titanium: 0.010, copper: 0.010}
+        wet:        {copper: 0.030, titanium: 0.020, nickel: 0.010}
+        laser:      {titanium: 0.001}
+        inspection: {titanium: 0.001}
+        automation: {titanium: 0.001}
+      tw_ai_server:
+        cooling:      {copper: 0.080, nickel: 0.002}
+        interconnect: {copper: 0.050}
+        power:        {copper: 0.030}
+        odm:          {copper: 0.002}
+        chassis:      {copper: 0.001}
+      tw_heavy_industry:
+        steel:     {nickel: 0.004, copper: 0.002, titanium: 0.001}
+        stainless: {nickel: 0.006, titanium: 0.003}
+        refinery:  {nickel: 0.008, titanium: 0.005}
+        chemical:  {titanium: 0.008, nickel: 0.006}
+        epc:       {nickel: 0.010, titanium: 0.008}
+      tw_cpo:
+        laser_epi:   {target: 0.004, copper: 0.002, evaporation: 0.004}
+        engine:      {copper: 0.010, target: 0.002}
+        transceiver: {copper: 0.010}
+        passive:     {copper: 0.002}
+        coating:     {target: 0.030, titanium: 0.005, evaporation: 0.015}
+        test:        {copper: 0.020}
+        system:      {copper: 0.001}
+  # 標題命中這些字詞直接捨棄:市場調查報告廣告、遊戲、產品評測與購物優惠(不是採購需求)
+  drop_terms: [市場預測, 市场预测, 市場規模, 市场规模, 市場報告, 市场报告, 研究報告, 研究报告, 年預測, 年预测, CAGR, "Market to Reach", "Market Size", "Market Share",
+               "Market Report", "Market Expansion", "Market Outlook", "Market Forecast", "Market Analysis", "market research",
+               game, games, trailer, gameplay, PS5, Pokémon, hands-on, unboxing, "best gravel", discount, 評測, 开箱, 開箱, 遊戲, 游戏, 優惠, 折扣]
+  # 自家公司與同業:不列為潛在客戶(新聞仍計入市場熱度)
+  exclude_orgs: [鑫科, 鑫科材料, TTMC, 光洋科, Solar Applied, JX金屬, JX Advanced Metals, Materion, Plansee, 東曹, Tosoh, Honeywell, Solstice,
+                 寶鈦, 宝钛, 西部超導, 西部超导, TIMET, VSMPO, ATI, Haynes, Special Metals, 撫順特鋼, 抚顺特钢, 鋼研高納, 钢研高纳, 大同特殊鋼]   # 中鋼已移入重工業客群(是設備零件的買方)
+
+  editions:
+    zh-TW: {hl: zh-TW, gl: TW, ceid: "TW:zh-Hant", region: TW}
+    zh-CN: {hl: zh-CN, gl: CN, ceid: "CN:zh-Hans", region: CN}
+    en:    {hl: en-US, gl: US, ceid: "US:en"}
+    ja:    {hl: ja,    gl: JP, ceid: "JP:ja", region: JP}
+    ko:    {hl: ko,    gl: KR, ceid: "KR:ko", region: KR}
+
+# ── 產品線 ───────────────────────────────────────────────────────────────
+# keywords   本地比對:新聞必須提到其中之一才算這條產品線的訊號
+# search     搜尋用的精簡字詞(會與各應用產業的 search 字詞組成查詢)
+# industries 這條產品線的目標應用產業(對應下方 industries 的 key);落在這些產業的公司「產業適配」最高
+# pitch      業務切入話術重點(報告與名單的建議行動會帶出)
+# pitch_source 切入重點的規格依據(例如「公司型錄 2026 版」);網頁、CSV 與報告會在切入重點旁顯示
+products:
+  - key: target
+    name: 濺鍍靶材
+    editions: [zh-TW, zh-CN, en, ja, ko]
+    keywords: [靶材, 濺鍍, 濺射, 溅射, 磁控濺鍍, sputtering, sputter target, PVD, 物理氣相沉積, 物理气相沉积, 鍍膜, 镀膜, 薄膜沉積, thin film deposition,
+               スパッタ, スパッタリングターゲット, 스퍼터링, ITO, IGZO, 旋轉靶, 旋转靶, rotary target]
+    search: [靶材, 濺鍍, 溅射靶材, sputtering target, PVD]
+    industries: [semiconductor, semi_equipment, display, display_equipment, solar, optical_coating, data_storage, hard_coating, cpo]
+    pitch: 高純度(4N5–6N)金屬 / 合金靶、綁定與背板一站式、在地交期與殘靶回收
+    pitch_source: "一般產業常見規格,尚未對照公司型錄與實際製造能力"   # 切入重點的規格依據;換成公司型錄後請改寫
+
+  - key: titanium
+    name: 純鈦 / 鈦合金
+    editions: [zh-TW, zh-CN, en]
+    keywords: [鈦, 钛, titanium, Ti-6Al-4V, Ti6Al4V, TC4, TA2, "Grade 2", "Grade 5", "Gr.2", "Gr.5", 鈦合金, 钛合金, 純鈦, 纯钛, チタン, 티타늄]
+    search: [鈦合金, 純鈦, 钛合金, titanium alloy, titanium]
+    exclude: [鈦媒體, 钛媒体, 鈦白粉, 钛白粉, 二氧化鈦, 二氧化钛, titanium dioxide, TiO2, 鈦白, 钛白, 鈦昇, 钛昇]   # 媒體名稱與顏料不是鈦金屬
+    industries: [aerospace, medical, chemical, marine, consumer, sports, additive, hydrogen, semi_equipment, pcb_equipment, display_equipment, ai_server, steel, cpo]
+    pitch: Gr.1–Gr.5 板 / 棒 / 線 / 粉,AS9100 / ISO 13485 文件、小量多樣與快速打樣
+    pitch_source: "一般產業常見規格,尚未對照公司型錄與實際製造能力"
+
+  - key: nickel
+    name: 鎳基合金
+    editions: [zh-TW, zh-CN, en]
+    keywords: [鎳基合金, 镍基合金, 鎳合金, 镍合金, 高溫合金, 高温合金, 超合金, superalloy, nickel alloy, nickel-based alloy, Inconel, Hastelloy, Incoloy, Monel,
+               "Inconel 718", "alloy 718", "alloy 625", C-276, GH4169, GH3625, ニッケル基合金, 超耐熱合金, 니켈합금]
+    search: [鎳基合金, 高溫合金, 高温合金, Inconel, superalloy, nickel alloy]
+    industries: [aerospace, power, oil_gas, chemical, hydrogen, additive, semiconductor, semi_equipment, pcb_equipment, display_equipment, ai_server, steel, cpo]
+    exclude: [銅鎳合金, 铜镍合金, 銅鎳, 白銅]           # 銅基合金,歸銅材產品線
+    pitch: 718 / 625 / C-276 等耐熱耐蝕牌號,鍛件 / 棒材 / 粉末,材料證明與航太 / 能源規範對應
+    pitch_source: "一般產業常見規格,尚未對照公司型錄與實際製造能力"
+
+  - key: copper
+    name: 銅材 / 銅合金
+    editions: [zh-TW, zh-CN, en]
+    # 不用單字「銅」:銅牌、銅價、銅板價、銅鑼灣等都會誤判
+    keywords: [銅材, 铜材, 銅合金, 铜合金, 無氧銅, 无氧铜, 高純銅, 高纯铜, 磷銅, 磷铜, 銅陽極, 铜阳极, 銅球, 铜球, 鈹銅, 铍铜, 鉻銅, 铬铜, 鉻鋯銅, 铬锆铜,
+               銅鎳合金, 铜镍合金, 黃銅, 黄铜, 青銅, 銅板材, 銅棒, 铜棒, 銅管, 铜管, 銅排, 銅箔, 铜箔, 銅導線, 銅柱, 銅凸塊, 電鍍銅, 电镀铜, 銅製程,
+               copper alloy, oxygen-free copper, OFHC, "OFC copper", beryllium copper, phosphorized copper, copper anode, copper foil, copper pillar, C10100, C10200, C18150]
+    search: [銅合金, 無氧銅, 磷銅陽極, 電鍍銅, copper alloy]
+    exclude: [銅牌, 銅鑼, 銅像, 青銅器, 銅板價, 銅價]
+    industries: [semiconductor, semi_equipment, pcb_equipment, display_equipment, ai_server, display, power, consumer, steel, cpo]
+    pitch: 無氧銅(C10100 / C10200)板棒管、磷銅陽極(球 / 板,電鍍銅用)、鈹銅與鉻鋯銅等高導電高強度合金,材質證明與潔淨包裝
+    pitch_source: "一般產業常見規格,尚未對照公司型錄與實際製造能力"
+
+  - key: evaporation
+    name: 蒸鍍材料
+    editions: [zh-TW, zh-CN, en, ja]
+    # 電子束 / 熱蒸鍍用的金屬顆粒、錠與氧化物;「蒸鍍機」新聞多為面板 OLED 有機材料,只在客群公司新聞中才有意義
+    keywords: [蒸鍍材料, 蒸镀材料, 蒸鍍源, 蒸鍍顆粒, 蒸鍍錠, 蒸發源, 蒸发源, 電子束蒸鍍, 电子束蒸镀, 熱蒸鍍, 蒸鍍, 蒸镀, 蒸著材料,
+               evaporation material, evaporation materials, evaporation pellets, evaporation source, e-beam evaporation, electron beam evaporation,
+               thermal evaporation, 蒸着材料, 증착재료]
+    search: [蒸鍍材料, 電子束蒸鍍, evaporation material]
+    industries: [semiconductor, semi_equipment, display, display_equipment, solar, optical_coating, cpo]
+    pitch: 蒸鍍顆粒 / 錠(Ti、Ni、Cu、Al、Cr、Au、Ag 等金屬,及 SiO2、TiO2、Ta2O5 等氧化物),高純度 4N–6N,依坩堝尺寸客製、批次一致性與材質證明
+    pitch_source: "一般產業常見規格,尚未對照公司型錄與實際製造能力"
+
+# ── 應用產業 ─────────────────────────────────────────────────────────────
+# keywords  本地比對(判斷訊號屬於哪個產業);search 搜尋用(取 2–4 個最具代表性的字)
+industries:
+  semiconductor:   {name: 半導體,       search: [半導體, 晶圓廠, semiconductor, fab],
+                    keywords: [半導體, 半导体, 晶圓, 晶圆, 晶圓廠, 封裝, 先進封裝, 封测, semiconductor, wafer, foundry, fab, chipmaker, packaging, 半導体, 반도체, 웨이퍼]}
+  semi_equipment:  {name: 半導體設備與零組件, search: [半導體設備, 設備零組件, semiconductor equipment],
+                    keywords: [半導體設備, 半导体设备, 設備廠, 設備商, 设备厂, 设备商, 設備零組件, 零組件, 零部件, 腔體, 腔体, 製程套件, 特化管路, 氣體管路, 氣化系統, 供氣系統, 濕製程, 湿制程,
+                               先進封裝設備, 設備國產化, 设备国产化, 機台, semiconductor equipment, equipment maker, chamber, process kit, gas line, wafer fab equipment, 半導体製造装置, 반도체 장비]}
+  pcb_equipment:   {name: PCB 與載板設備, search: [PCB設備, 電路板設備, 載板設備, PCB equipment],
+                    keywords: [PCB設備, PCB 設備, 電路板設備, 载板设备, 載板設備, 印刷電路板, 印刷电路板, 電路板, 电路板, PCB, IC載板, ABF載板, 載板, 濕製程設備, 電鍍設備, 电镀设备,
+                               電鍍線, 垂直連續電鍍, 水平電鍍, 蝕刻線, 曝光機, 鑽孔機, 钻孔机, 壓合機, 成型機, PCB equipment, printed circuit board, plating line, 基板]}
+  ai_server:       {name: AI 伺服器與散熱, search: [AI伺服器, 液冷, 水冷板, AI server],
+                    keywords: [AI伺服器, AI 伺服器, 伺服器, 液冷, 水冷, 水冷板, 冷板, 均熱片, 均溫板, 熱管, 散熱模組, CDU, 機櫃, 快接頭, 匯流排, 電源供應器,
+                               GB200, GB300, NVL72, Rubin, AI server, server rack, liquid cooling, cold plate, vapor chamber, heat pipe, busbar]}
+  cpo:             {name: CPO 與光通訊, search: [CPO, 矽光子, 光通訊, co-packaged optics],
+                    keywords: [CPO, 共同封裝光學, 共封裝光學, 矽光子, 光通訊, 光收發模組, 光模組, 光引擎, 800G, 1.6T, 3.2T, 雷射晶片, 光纖陣列, FAU, 磷化銦, InP,
+                               silicon photonics, co-packaged optics, optical transceiver, optical engine]}
+  display_equipment: {name: 面板與顯示設備, search: [面板設備, 顯示器設備, 蒸鍍機, display equipment],
+                    keywords: [面板設備, 面板设备, 顯示器設備, 顯示設備, 显示设备, 面板廠設備, 蒸鍍機, 蒸鍍設備, 蒸镀, Micro LED設備, 巨量轉移, 雷射修補, 觸控面板設備,
+                               display equipment, panel equipment, OLED equipment, 패널 장비]}
+  display:         {name: 顯示面板,     search: [面板, 顯示器, OLED, display panel],
+                    keywords: [面板, 顯示器, 显示, 顯示, OLED, LCD, AMOLED, Micro LED, display, panel maker, ディスプレイ, 디스플레이, 패널]}
+  solar:           {name: 太陽能,       search: [太陽能, 光伏, solar, photovoltaic],
+                    keywords: [太陽能, 太阳能, 光伏, 光電, 太陽電池, solar, photovoltaic, PV module, HJT, TOPCon, perovskite, 鈣鈦礦, 钙钛矿, 太陽光, 태양광]}
+  optical_coating: {name: 光學與玻璃鍍膜, search: [光學鍍膜, 低輻射玻璃, optical coating, low-e glass],
+                    keywords: [光學鍍膜, 光学镀膜, 光學, 光学薄膜, 鍍膜玻璃, 镀膜玻璃, low-e, 建築玻璃, 汽車玻璃, optical coating, optical filter, 濾光片, 滤光片, 光学]}
+  data_storage:    {name: 儲存媒體,     search: [硬碟, HDD, hard disk drive],
+                    keywords: [硬碟, 硬盘, HDD, hard disk, 磁記錄, magnetic recording, 光碟, ハードディスク]}
+  hard_coating:    {name: 工具與裝飾鍍膜, search: [刀具鍍膜, 裝飾鍍膜, hard coating, decorative coating],
+                    keywords: [刀具, 工具鍍膜, 硬質塗層, 硬质涂层, 裝飾鍍膜, 装饰镀膜, 五金鍍膜, cutting tool, hard coating, decorative coating, DLC, 工具]}
+  aerospace:       {name: 航太,         search: [航太, 航空發動機, aerospace, jet engine],
+                    keywords: [航太, 航空, 航天, 飛機, 飞机, 發動機, 发动机, 引擎, 無人機, 无人机, 衛星, 卫星, aerospace, aircraft, jet engine, airframe, satellite, drone, defense, 국방, 航空機, 항공]}
+  medical:         {name: 醫療器材,     search: [醫療器材, 植入物, medical implant, orthopedic],
+                    keywords: [醫療, 医疗, 植入物, 植入, 人工關節, 骨科, 牙科, 齒科, 手術器械, implant, orthopedic, dental, medical device, surgical, 医療機器, 의료기기]}
+  chemical:        {name: 化工石化,     search: [化工, 熱交換器, chemical plant, heat exchanger],
+                    keywords: [化工, 石化, 熱交換器, 换热器, 熱交換, 反應器, 反应器, 耐腐蝕, 耐腐蚀, 氯鹼, 氯碱, 電鍍, 电镀, chemical, petrochemical, heat exchanger, reactor vessel, corrosion, 化学プラント]}
+  steel:           {name: 鋼鐵冶金,     search: [鋼鐵, 鋼廠, 不銹鋼, steel mill],
+                    keywords: [鋼鐵, 钢铁, 煉鋼, 炼钢, 鋼廠, 钢厂, 高爐, 高炉, 電爐, 轉爐, 軋鋼, 熱軋, 冷軋, 不銹鋼, 不鏽鋼, 不锈钢, 酸洗, 鍍鋅, 退火爐, 加熱爐, 爐輥,
+                               steel mill, steelmaker, stainless steel, blast furnace, electric arc furnace, rolling mill]}
+  oil_gas:         {name: 油氣能源,     search: [油氣, 天然氣, oil and gas, LNG],
+                    keywords: [石油, 天然氣, 天然气, 油氣, 油气, LNG, 海上鑽井, 钻井, 煉油, 炼油, oil and gas, offshore, subsea, pipeline, refinery, downhole]}
+  power:           {name: 發電與燃氣輪機, search: [燃氣輪機, 核電, gas turbine, power plant],
+                    keywords: [燃氣輪機, 燃气轮机, 燃機, 渦輪, 涡轮, 電廠, 电厂, 發電, 核電, 核电, 汽輪機, gas turbine, turbine, power plant, nuclear, 発電, ガスタービン, 발전]}
+  hydrogen:        {name: 氫能與燃料電池, search: [氫能, 電解槽, electrolyzer, fuel cell],
+                    keywords: [氫能, 氢能, 氫氣, 氢气, 電解槽, 电解槽, 燃料電池, 燃料电池, 雙極板, 双极板, PEM, electrolyzer, electrolyser, fuel cell, bipolar plate, hydrogen, 水素, 수소]}
+  marine:          {name: 船舶與海水淡化, search: [造船, 海水淡化, shipbuilding, desalination],
+                    keywords: [船舶, 造船, 海洋工程, 海工, 海水淡化, 潛艦, 潜艇, shipbuilding, shipyard, desalination, marine, submarine, 造船所, 조선]}
+  consumer:        {name: 消費電子,     search: [手機, 筆電, smartphone, wearable],
+                    keywords: [手機, 手机, 筆電, 笔电, 平板, 穿戴, 手錶, 手表, 中框, 消費電子, 消费电子, smartphone, iPhone, laptop, wearable, smartwatch, スマホ, 스마트폰]}
+  sports:          {name: 運動器材,     search: [高爾夫球頭, 自行車, golf club, bicycle],
+                    keywords: [高爾夫, 高尔夫, 球頭, 球头, 球桿, 自行車, 自行车, 單車, 運動器材, golf, bicycle, e-bike, sporting goods, ゴルフ, 골프]}
+  additive:        {name: 積層製造(3D 列印), search: [3D列印, 積層製造, additive manufacturing, 3D printing],
+                    keywords: [3D列印, 3D打印, 積層製造, 增材制造, 增材, 金屬粉末, 金属粉末, additive manufacturing, 3D printing, metal powder, LPBF, 積層造形, 적층제조]}
+
+# ── 需求訊號(意圖)──────────────────────────────────────────────────────
+# weight  意圖強度:招標採購最強(明確在找供應商),政策補助最弱(只是可能)
+# action  對應的業務下一步(名單上的「建議行動」)
+intents:
+  tender:        {name: 招標採購,   weight: 5.0, action: "立即索取標案 / RFQ 規格,確認投標資格、交期與截止日",
+                  weak: [採購, 采购, 询价, 詢價, 比價],     # 也常出現在賣方或無關新聞:有 void 字詞時不算
+                  void: [鋼價, 盤價, 開盤, 開出, 客戶, 買氣, 廉政, 庇護工場, 採購策略, 教育訓練, 執行率, 比價行情, 買油, 運費],
+                  keywords: [招標, 招标, 標案, 公開招標, 徵求供應商, 征集供应商, tender, RFQ, RFP, request for quotation, request for proposal, procurement, sourcing, bid,
+                             purchase order, seeks supplier, seeking suppliers, 入札, 調達, 입찰, 구매]}
+  shortage:      {name: 缺料與交期, weight: 4.0, action: "主動提出可交貨量、交期與替代牌號 / 規格方案",
+                  keywords: [缺貨, 缺料, 短缺, 供不應求, 供不应求, 交期, 斷鏈, 断供, 去中化, 吃緊, 吃紧, shortage, supply crunch, lead time, supply constraint, tight supply,
+                             supply stays tight, supply remains tight, supply chain disruption, 品薄, 부족]}
+  expansion:     {name: 擴產與新廠, weight: 4.0, action: "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+                  weak: [投資, 投资, invest, commits],      # 「投資」要搭配廠 / 產線 / 設備等字詞,且不是財務投資
+                  context: [廠, 厂, 產線, 产线, 設備, 设备, 擴, 扩, 興建, 動土, 產能, 产能, 規模, 園區, 基地, plant, fab, facility, capacity, line],
+                  void: [基金, 創投, 现增, 現增, 增資, 私募, 投資收益, 投資人, 轉投資, 投資達人, 合資, 入股, 股權, 持股, 多角化, 投資上限],
+                  keywords: [擴產, 扩产, 擴建, 扩建, 新廠, 新厂, 建廠, 建厂, 動土, 动工, 投產, 投产, 量產, 量产, 產能, 产能, 資本支出, 设厂,
+                             expansion, expand, new plant, new fab, new facility, groundbreaking, capacity, capex, mass production, 増産, 新工場, 증설, 신공장]}
+  maintenance:   {name: 歲修與汰換, weight: 3.5, action: "在歲修 / 停爐排程前提案備品材料、替代牌號與交期,爭取列入備品清單",
+                  keywords: [歲修, 大修, 停爐, 停機檢修, 定修, 汰舊換新, 汰換, 設備更新, 腐蝕洩漏, turnaround, shutdown maintenance, revamp, 定期修理]}
+  contract:      {name: 訂單與專案, weight: 3.0, action: "鎖定得標方與其一階供應商,提案配套材料與備料",
+                  keywords: [訂單, 订单, 合約, 合同, 得標, 中標, 中标, 簽約, 签约, 專案, 項目, 交機, 取得機器設備, 取得設備, order, contract, awarded, deal, backlog, program, programme, 受注, 수주]}
+  qualification: {name: 認證與在地化, weight: 3.0, action: "準備材料認證文件(AS9100、NADCAP、ISO 13485、材質證明),爭取第二供應商資格",
+                  keywords: [認證, 认证, 驗證, 验证, 合格供應商, 供應鏈, 供应链, 在地化, 國產化, 国产化, 第二供應商, 選定, 入選, qualification, qualified supplier, approved supplier, supply chain,
+                             localization, second source, dual source, selected by, approved by, evaluates, evaluate, new supplier, AS9100, NADCAP, ISO 13485, 国産化, 국산화]}
+  new_product:   {name: 新產品研發, weight: 2.5, action: "安排研發端技術拜訪,提供試樣與材料數據",
+                  keywords: [研發, 研发, 新產品, 新产品, 新品, 開發, 开发, 推出, 發表, 量試, 試產, R&D, launch, unveil, prototype, develop, next-generation, 開発, 개발]}
+  hiring:        {name: 徵才擴編,   weight: 1.5, action: "從新設部門或新任主管切入,建立聯繫窗口",
+                  keywords: [徵才, 招募, 招聘, 擴編, 人才, hiring, recruit, job opening, 採用, 채용]}
+  policy:        {name: 政策與補助, weight: 1.0, action: "追蹤補助計畫名單與執行單位,提早布局",
+                  keywords: [補助, 补贴, 政策, 計畫, 计划, 獎勵, 法案, subsidy, grant, incentive, policy, CHIPS Act, 補助金, 보조금]}
+
+# ── 地區(本地比對,命中最多者為訊號地區;都沒命中時用新聞版本的預設地區)───────────
+regions:
+  TW:    {name: 台灣,     keywords: [台灣, 臺灣, 台湾, 新竹, 竹科, 台中, 中科, 台南, 南科, 高雄, 桃園, 屏東, Taiwan, Hsinchu, Taichung, Tainan, Kaohsiung, 대만]}
+  CN:    {name: 中國大陸, keywords: [中國, 中国, 大陸, 大陆, 上海, 江蘇, 江苏, 浙江, 廣東, 广东, 深圳, 四川, 陝西, 陕西, 寶雞, 宝鸡, 西安, 北京, China, Chinese, Shanghai, Shenzhen, 中国]}
+  JP:    {name: 日本,     keywords: [日本, 東京, 东京, 大阪, 九州, 熊本, 北海道, Japan, Japanese, Tokyo, Kumamoto, 일본]}
+  KR:    {name: 韓國,     keywords: [韓國, 韩国, 南韓, 首爾, 平澤, Korea, Korean, Seoul, Pyeongtaek, 韓国, 한국]}
+  SEA:   {name: 東南亞與印度, keywords: [越南, 泰國, 泰国, 馬來西亞, 马来西亚, 新加坡, 印尼, 菲律賓, 印度, Vietnam, Thailand, Malaysia, Singapore, Indonesia, Philippines, India, Penang, 檳城]}
+  US:    {name: 北美,     keywords: [美國, 美国, 加拿大, 墨西哥, 亞利桑那, 德州, 俄亥俄, United States, U.S., USA, America, American, Arizona, Texas, Ohio, Pennsylvania, California, Michigan,
+                                   Carolina, Washington, Utah, Oregon, Connecticut, Canada, Mexico, 米国, 미국]}
+  EU:    {name: 歐洲,     keywords: [歐洲, 欧洲, 德國, 德国, 法國, 法国, 英國, 英国, 義大利, 西班牙, 荷蘭, 瑞典, 波蘭, 挪威, Europe, European, Germany, German, France, French, UK, Britain, British, Italy, Spain,
+                                   Netherlands, Dutch, Sweden, Norway, Norwegian, Poland, 欧州, 유럽]}
+  OTHER: {name: 其他 / 未標示, keywords: [中東, 沙烏地, 阿聯, 以色列, 土耳其, 巴西, 澳洲, 俄羅斯, 俄罗斯, Middle East, Saudi, UAE, Israel, Turkey, Brazil, Australia, Russia, Ukraine, Africa]}
+
+# ── 客群分析(segment)────────────────────────────────────────────────────
+# 針對單一客群的深入分析:python -m lead_radar run --segment <key>
+#   - 名單:客群內每家目標客戶都會列出(沒有新聞也會依產品適配度排名),再疊加近期需求訊號
+#   - 熱點:在「次產業 × 產品線」網格上做 Gi* 熱點分析(例如「零組件與模組 × 鎳基合金」)
+#   query_terms 搜尋公司新聞時附加的字詞;設備廠新聞很少直接提到材料,所以用擴產、訂單等字詞找動態
+segments:
+  tw_semi_equipment:        # 主要客群
+    name: 台灣半導體設備廠
+    description: 台灣半導體前段設備、先進封裝設備、關鍵零組件 / 模組、廠務與氣化系統、載具廠商;在 AI 與先進封裝擴產、設備國產化政策下持續擴廠
+    industries: [semi_equipment]
+    regions: [TW]
+    editions: [zh-TW]
+    days: 120              # 設備廠的擴產與認證週期長,用較長的時間窗
+    half_life_days: 45
+    query_terms: [擴產, 新廠, 訂單, 零組件, 國產化, 法說, 應材, ASML]   # 應材、ASML:找「設備大廠擴產帶旺台鏈」這類一階供應商新聞
+    subsegments:
+      front_end: 前段製程設備
+      packaging: 先進封裝設備
+      parts: 關鍵零組件與模組
+      facility: 廠務與氣化系統
+      carrier: 載具與自動化
+
+  tw_semi_production:
+    name: 半導體生產供應鏈
+    description: 台灣晶圓製造(晶圓代工、記憶體)、晶圓減薄與再生、封裝與測試廠商;先進製程、先進封裝(CoWoS、面板級封裝)與記憶體擴產帶動 PVD 濺鍍與廠務需求
+    industries: [semiconductor]
+    regions: [TW]
+    editions: [zh-TW]
+    days: 120
+    half_life_days: 45
+    query_terms: [擴產, 新廠, 擴廠, 資本支出, 先進封裝, 訂單, 量產, 建廠]
+    subsegments:
+      foundry: 晶圓代工
+      memory: 記憶體
+      thinning: 晶圓減薄與再生
+      packaging: 封裝
+      testing: 測試
+
+  tw_pcb_equipment:
+    name: 台灣 PCB 設備廠
+    description: 台灣印刷電路板與 IC 載板設備廠:濕製程與電鍍線、曝光 / 塗佈 / 壓合、鑽孔與成型、檢測、自動化;AI 伺服器板與 ABF 載板擴產帶動設備需求。電鍍與蝕刻線的掛具、陽極籃、加熱器與槽體用純鈦與耐蝕合金
+    industries: [pcb_equipment]
+    regions: [TW]
+    editions: [zh-TW]
+    days: 120
+    half_life_days: 45
+    query_terms: [擴產, 新廠, 擴廠, 訂單, 設備, 載板, 法說, 出貨]
+    subsegments:
+      wet: 濕製程與電鍍設備
+      imaging: 曝光、塗佈與壓合
+      drilling: 鑽孔與成型
+      inspection: 檢測設備
+      automation: 自動化與搬運
+
+  tw_display_equipment:
+    name: 台灣面板設備廠
+    description: 台灣顯示面板與 Micro LED 設備廠:濺鍍 / 電漿鍍膜、濕製程、雷射與 Micro LED、檢測、自動化搬運;面板廠轉型車用、Micro LED 與面板級封裝帶動設備更新。鍍膜設備與面板廠是 ITO、Mo、Al、Cu 等靶材的使用端
+    industries: [display_equipment]
+    regions: [TW]
+    editions: [zh-TW]
+    days: 120
+    half_life_days: 45
+    query_terms: [擴產, 新廠, 訂單, 設備, 面板, Micro LED, 法說, 出貨]
+    subsegments:
+      deposition: 鍍膜與電漿設備
+      wet: 濕製程設備
+      laser: 雷射與 Micro LED 設備
+      inspection: 檢測設備
+      automation: 自動化與搬運
+
+  tw_ai_server:
+    name: 台灣 AI 伺服器設備廠
+    description: 台灣 AI 伺服器供應鏈:伺服器代工組裝、散熱與液冷(水冷板、均熱片、熱管、CDU)、電源與配電、機殼與滑軌、連接器與線材;GB200 / GB300 機櫃放量帶動液冷與高功率電源擴產。水冷板、均熱片、熱管與匯流排是銅材的大宗用量
+    industries: [ai_server]
+    regions: [TW]
+    editions: [zh-TW]
+    days: 120
+    half_life_days: 45
+    query_terms: [擴產, 新廠, 訂單, 液冷, 水冷板, GB300, 出貨, 法說]
+    subsegments:
+      odm: 伺服器代工組裝
+      cooling: 散熱與液冷
+      power: 電源與配電
+      chassis: 機殼與滑軌
+      interconnect: 連接器與線材
+
+  tw_heavy_industry:
+    name: 台灣重工業製造廠
+    description: 台灣鋼鐵、不銹鋼、煉油與石化、化學品與塑化製造廠,以及承攬其工廠的工程統包商;高溫爐體、酸洗與電解、海水冷卻與腐蝕性製程的設備零組件,是鎳基合金與鈦材的長期耗用市場。需求多在歲修、汰換與擴建時出現
+    industries: [steel, chemical, oil_gas]
+    regions: [TW]
+    editions: [zh-TW]
+    days: 120
+    half_life_days: 45
+    query_terms: [擴產, 新廠, 歲修, 大修, 汰換, 投資, 採購, 招標]
+    subsegments:
+      steel: 鋼鐵冶煉
+      stainless: 不銹鋼與特殊鋼
+      refinery: 煉油與石化上游
+      chemical: 化學品與塑化
+      epc: 工程統包與設備製造
+
+  tw_cpo:
+    name: 台灣 CPO 與光通訊供應鏈
+    description: 共同封裝光學(CPO)與矽光子供應鏈:雷射與磊晶、光引擎與封裝、光收發模組、光纖與被動元件、光學鍍膜、測試介面與設備、交換器系統;AI 資料中心 800G / 1.6T 與 CPO 交換器帶動擴產。光學鍍膜與晶片金屬化用靶材,散熱與測試座用銅合金
+    industries: [cpo]
+    regions: [TW]
+    editions: [zh-TW]
+    days: 120
+    half_life_days: 45
+    query_terms: [擴產, 新廠, 訂單, CPO, 矽光子, 1.6T, 出貨, 法說]
+    subsegments:
+      laser_epi: 雷射與磊晶
+      engine: 光引擎與封裝
+      transceiver: 光收發模組
+      passive: 光纖與被動元件
+      coating: 光學鍍膜
+      test: 測試介面與設備
+      system: 交換器系統
+
+# ── 目標客戶清單 ──────────────────────────────────────────────────────
+# 有 segment 的公司屬於該客群,每週以「公司名稱 + 客群搜尋字詞」搜尋並排入開發名單。
+# 沒有 segment 的公司(航太、醫材、面板等)目前不在任何客群中,不會被搜尋;保留作為日後新增客群的起點,
+# 新聞中提到它們時仍會歸戶。
+accounts:
+  # 鈦 / 鎳:航太、醫材、運動器材、氫能
+  - {name: 漢翔航空,   aliases: [漢翔, 汉翔, AIDC],                      industry: aerospace, region: TW, products: [titanium, nickel]}
+  - {name: 長榮航太,   aliases: [長榮航太, EGAT],                        industry: aerospace, region: TW, products: [titanium, nickel]}
+  - {name: 寶一科技,   aliases: [寶一, 宝一],                            industry: aerospace, region: TW, products: [titanium, nickel]}
+  - {name: 中國商飛,   aliases: [中國商飛, 中国商飞, COMAC],             industry: aerospace, region: CN, products: [titanium]}
+  - {name: Safran,     aliases: [Safran, 賽峰, 赛峰],                    industry: aerospace, region: EU, products: [titanium, nickel]}
+  - {name: GE Aerospace, aliases: [GE Aerospace, 奇異航太, GE航空],       industry: aerospace, region: US, products: [nickel, titanium]}
+  - {name: Rolls-Royce, aliases: [Rolls-Royce, 勞斯萊斯],                industry: aerospace, region: EU, products: [nickel, titanium]}
+  - {name: Pratt & Whitney, aliases: [Pratt & Whitney, 普惠],            industry: aerospace, region: US, products: [nickel, titanium]}
+  - {name: Boeing,     aliases: [Boeing, 波音],                          industry: aerospace, region: US, products: [titanium]}
+  - {name: Airbus,     aliases: [Airbus, 空中巴士, 空客],                industry: aerospace, region: EU, products: [titanium]}
+  - {name: Apple,      aliases: [Apple, 蘋果, 苹果],                     industry: consumer,  region: US, products: [titanium]}
+  - {name: 大田精密,   aliases: [大田精密, OTO],                         industry: sports,    region: TW, products: [titanium]}
+  - {name: 復盛應用,   aliases: [復盛應用, 复盛应用, Fusheng Precision], industry: sports,    region: TW, products: [titanium]}
+  - {name: 明安國際,   aliases: [明安, Advanced International Multitech], industry: sports,  region: TW, products: [titanium]}
+  - {name: 鉅明,       aliases: [鉅明, Sinomax],                         industry: sports,    region: TW, products: [titanium]}
+  - {name: 巨大機械,   aliases: [巨大機械, Giant Manufacturing],         industry: sports,    region: TW, products: [titanium]}
+  - {name: 聯合骨科,   aliases: [聯合骨科, United Orthopedic],           industry: medical,   region: TW, products: [titanium]}
+  - {name: 寶楠生技,   aliases: [寶楠],                                 industry: medical,   region: TW, products: [titanium]}
+  - {name: Stryker,    aliases: [Stryker, 史賽克],                        industry: medical,   region: US, products: [titanium]}
+  - {name: Zimmer Biomet, aliases: [Zimmer Biomet, 捷邁],                 industry: medical,   region: US, products: [titanium]}
+  - {name: 台電,       aliases: [台電, 台灣電力, Taipower],              industry: power,     region: TW, products: [nickel]}
+  - {name: Siemens Energy, aliases: [Siemens Energy, 西門子能源],         industry: power,     region: EU, products: [nickel]}
+  - {name: 三菱重工,   aliases: [三菱重工, Mitsubishi Heavy],            industry: power,     region: JP, products: [nickel, titanium]}
+  - {name: 台灣國際造船, aliases: [台船, 台灣國際造船, CSBC],            industry: marine,    region: TW, products: [titanium, nickel]}
+  - {name: 東元,       aliases: [東元電機, TECO],                         industry: hydrogen,  region: TW, products: [titanium]}
+  # 靶材:面板、太陽能、光學、硬碟、記憶體與晶圓代工(新聞量大,只收錄同時提到產品字詞的新聞)
+  - {name: 友達光電,   aliases: [友達, 友达, AUO],                       industry: display,   region: TW, products: [target]}
+  - {name: 群創光電,   aliases: [群創, 群创, Innolux],                   industry: display,   region: TW, products: [target]}
+  - {name: 京東方,     aliases: [京東方, 京东方, BOE],                   industry: display,   region: CN, products: [target]}
+  - {name: 華星光電,   aliases: [華星光電, 华星光电, CSOT],              industry: display,   region: CN, products: [target]}
+  - {name: 聯合再生,   aliases: [聯合再生, 联合再生, URE],               industry: solar,     region: TW, products: [target]}
+  - {name: 隆基綠能,   aliases: [隆基, LONGi],                           industry: solar,     region: CN, products: [target]}
+  - {name: 大立光,     aliases: [大立光, Largan],                        industry: optical_coating, region: TW, products: [target]}
+  - {name: 玉晶光,     aliases: [玉晶光, GSEO],                          industry: optical_coating, region: TW, products: [target]}
+  # 銅箔與銅箔基板(CCL)廠:不屬於任何客群,列入名單是為了讓「金居擴產…與廣達合作」這類新聞的主詞歸給它們,
+  # 不會把銅箔需求算到伺服器代工廠
+  - {name: 金居,       aliases: [金居, Co-Tech],                         region: TW, products: [copper]}
+  - {name: 台光電,     aliases: [台光電, EMC Elite Material],            region: TW, products: [copper]}
+  - {name: 聯茂,       aliases: [聯茂, ITEQ],                            region: TW, products: [copper]}
+  - {name: 台燿,       aliases: [台燿, TUC],                             region: TW, products: [copper]}
+  - {name: Seagate,    aliases: [Seagate, 希捷],                          industry: data_storage, region: US, products: [target]}
+
+  # ── 台灣半導體設備廠(segment: tw_semi_equipment)──
+  # fit:產品適配度 0–3(3 = 核心用料、2 = 可能用料、1 = 少量 / 間接、0 = 無),依公開業務內容推估的初步假設,
+  #      請依實際拜訪結果修正;note 說明推估理由與切入點。
+  - {name: 天虹科技, aliases: [天虹科技, 天虹(6937), Skytech], ticker: "6937", segment: tw_semi_equipment, subsegment: front_end,
+     industry: semi_equipment, region: TW, products: [target, titanium, copper], fit: {target: 3, titanium: 1, nickel: 1, copper: 2, evaporation: 1},
+     note: "國產 PVD / ALD 與面板級封裝 PVD 設備商:製程開發、客戶 demo 與驗收都要用靶材,可談設備搭配靶材的配套供應;銅:PVD / ALD 腔體冷卻與導電零件用無氧銅"}
+  - {name: 漢民科技, aliases: [漢民科技, 漢民集團, Hermes-Epitek], segment: tw_semi_equipment, subsegment: front_end,
+     industry: semi_equipment, region: TW, products: [nickel, target], fit: {target: 1, titanium: 1, nickel: 3, copper: 1, evaporation: 0},
+     note: "磊晶 / CVD 設備與代理;腐蝕性製程氣體的管路、閥件與腔體零件適合耐蝕鎳基合金(C-22 / C-276),且正推動零組件國產化"}
+  - {name: 弘塑科技, aliases: [弘塑, GPTC], ticker: "3131", segment: tw_semi_equipment, subsegment: front_end,
+     industry: semi_equipment, region: TW, products: [nickel, titanium, copper], fit: {target: 0, titanium: 2, nickel: 2, copper: 3, evaporation: 0},
+     note: "濕製程與先進封裝電鍍設備;加熱化學品管路、槽體零件需要耐蝕材料,鈦可用於電鍍治具與陽極籃;銅:先進封裝電鍍銅(ECD)設備,磷銅陽極與導電零件是耗材"}
+  - {name: 辛耘企業, aliases: [辛耘, Scientech], ticker: "3583", segment: tw_semi_equipment, subsegment: front_end,
+     industry: semi_equipment, region: TW, products: [nickel, titanium, copper], fit: {target: 0, titanium: 2, nickel: 2, copper: 2, evaporation: 0},
+     note: "濕製程設備與再生晶圓;台南安定新製造中心建置期,可提早切入耐蝕材料與零件供應;銅:濕製程與電鍍相關設備用銅陽極與導電件"}
+  - {name: 京鼎精密, aliases: [京鼎, Foxsemicon], ticker: "3413", segment: tw_semi_equipment, subsegment: parts, tier: 1, customers: [應用材料],
+     chain_source: "DA Labs https://dalabs.org/guide/tw-stock-guide/what-is-3413-doing/; 經濟日報(2026-08-14) https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0ZEtwM3BCZGVZMWtmTlU3WG5hdEluQjVIT0NuTmxnMnItV24xVG5GRERWUDRuVlVOUURrd1kyRnFMMk1fdnFxWlRZdzBTeXVxNzNUcl9GWTdjUdIBX0FVX3lxTE16a3lHVjNlS1p1QW5weXp5SlkycG52eXoyUUJxU2w3WUdEOVdVNk90THdSOWVYQ0NVeW14SVh6aDU5R0hxRHhUekpUT0NLdUFpTHJWODZxeDFYQlhqcG93?oc=5; 工商時報(2026-10-15) https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yYzVUWTVEaXE3N1JEUWJ5cjR4cjdxMlpDUFNRR3lWLTBqN1BacDJMSEZDSVRfSHlDcEtEemFSdTlrTncxV2dRa3B5SnNZWXJ4ank3YWM2QWZhMURMMHJv?oc=5",
+     industry: semi_equipment, region: TW, products: [nickel, titanium, copper], fit: {target: 1, titanium: 2, nickel: 3, copper: 2, evaporation: 0},
+     note: "國際設備大廠的模組與腔體零件代工,台灣與泰國同步擴產;高溫 / 耐蝕零件適合鎳基合金,真空與製程零件可用鈦材;銅:模組與腔體零件含無氧銅冷卻板與導電件"}
+  - {name: 千附精密, aliases: [千附精密, 千附(6829)], ticker: "6829", segment: tw_semi_equipment, subsegment: parts, tier: 1, customers: [應用材料, 科林研發, 艾司摩爾],
+     chain_source: "今周刊 https://www.businesstoday.com.tw/article/category/183015/post/202203160042/",
+     industry: semi_equipment, region: TW, products: [titanium, nickel, copper], fit: {target: 0, titanium: 3, nickel: 3, copper: 2, evaporation: 0},
+     note: "精密加工、銲接與模組組裝(客戶含 ASML、應材、Lam),嘉義新廠擴產;板材 / 棒材原料需求直接;銅:精密腔體零件加工可延伸無氧銅零件"}
+  - {name: 翔名科技, aliases: [翔名], ticker: "8091", segment: tw_semi_equipment, subsegment: parts, tier: 1, customers: [應用材料, 艾司摩爾],
+     chain_source: "優分析 https://uanalyze.com.tw/articles/704435890; 經濟日報(2026-07-16) https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoNDVEY3d4aGQ2X1VUaFQ2OTk1SFE5RlR6U3QzRHF1WV9NT0RrWENqYTg4NnNMSHYzd0JZNXRhdkZKLUIxb3Z5T3V6dkxoZFk0UHo4TXJBQVdad9IBX0FVX3lxTE5KdlFqVk1hUGdVTUtQRzdWZWRLZXg1M05jV2MtcmVoTkloZFpGVnpHNUtxTlpVLTQtbFlFWll0cGhRcmZ1eEh2dWEwajJ2bWJzR0YzVC1weDh2TG1hVGVj?oc=5",
+     industry: semi_equipment, region: TW, products: [nickel, titanium, target, copper], fit: {target: 1, titanium: 3, nickel: 3, copper: 2, evaporation: 0},
+     note: "製程零組件與先進製程特化管路;耐蝕管路與零件適合鎳基合金,真空零件可用鈦;銅:離子植入與製程零件含銅合金導電件"}
+  - {name: 公準精密, aliases: [公準], ticker: "3178", segment: tw_semi_equipment, subsegment: parts, tier: 1, customers: [國際設備大廠(在地供應鏈)],
+     chain_source: "今周刊 https://www.businesstoday.com.tw/article/category/183015/post/202203160042/",
+     industry: semi_equipment, region: TW, products: [titanium, nickel, copper], fit: {target: 0, titanium: 3, nickel: 2, copper: 2, evaporation: 0},
+     note: "薄膜、微影、量測與封裝設備的精密零組件;精密加工用鈦材與耐熱合金;銅:精密零件加工可延伸無氧銅零件"}
+  - {name: 巧新科技, aliases: [巧新], ticker: "1563", segment: tw_semi_equipment, subsegment: parts, tier: 1,
+     chain_source: "中央社(2026-10-21) https://www.cna.com.tw/news/afe/202610210147.aspx",
+     industry: semi_equipment, region: TW, products: [titanium, nickel], fit: {target: 0, titanium: 2, nickel: 1, copper: 1, evaporation: 0},
+     note: "以鍛造切入 CVD / PVD、蝕刻腔體零件(主材為鋁);可提案鈦與耐熱合金零件的材料方案"}
+  - {name: 倉佑實業, aliases: [倉佑], ticker: "1568", segment: tw_semi_equipment, subsegment: parts, tier: 1,
+     chain_source: "中央社(2026-10-21) https://www.cna.com.tw/news/afe/202610210147.aspx",
+     industry: semi_equipment, region: TW, products: [titanium, nickel], fit: {target: 0, titanium: 2, nickel: 2, copper: 1, evaporation: 0},
+     note: "高精密金屬加工轉進前段設備零組件,馬來西亞新廠量產爬坡;需要穩定的特殊合金原料來源"}
+  - {name: 晟田科技, aliases: [晟田], ticker: "4541", segment: tw_semi_equipment, subsegment: parts, tier: 1,
+     chain_source: "TechNews 公司資料 https://info.technews.tw/company/86263092-%E6%99%9F%E7%94%B0%E7%A7%91%E6%8A%80%E5%B7%A5%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+     industry: aerospace, region: TW, products: [titanium, nickel], fit: {target: 0, titanium: 3, nickel: 3, copper: 1, evaporation: 0},
+     note: "航太發動機機匣與起落架零件(漢翔主要協力廠),營業項目含半導體與面板製程設備、管路設備零組件;已具航太級鈦與鎳基合金加工與材證經驗,可同時談航太與半導體零件用料"}
+  - {name: 帆宣系統, aliases: [帆宣, Marketech], ticker: "6196", segment: tw_semi_equipment, subsegment: facility, tier: 1, customers: [艾司摩爾],
+     chain_source: "工商時報(2026-10-15) https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yYzVUWTVEaXE3N1JEUWJ5cjR4cjdxMlpDUFNRR3lWLTBqN1BacDJMSEZDSVRfSHlDcEtEemFSdTlrTncxV2dRa3B5SnNZWXJ4ank3YWM2QWZhMURMMHJv?oc=5; 經濟日報(2026-07-16) https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoNDVEY3d4aGQ2X1VUaFQ2OTk1SFE5RlR6U3QzRHF1WV9NT0RrWENqYTg4NnNMSHYzd0JZNXRhdkZKLUIxb3Z5T3V6dkxoZFk0UHo4TXJBQVdad9IBX0FVX3lxTE5KdlFqVk1hUGdVTUtQRzdWZWRLZXg1M05jV2MtcmVoTkloZFpGVnpHNUtxTlpVLTQtbFlFWll0cGhRcmZ1eEh2dWEwajJ2bWJzR0YzVC1weDh2TG1hVGVj?oc=5",
+     industry: semi_equipment, region: TW, products: [nickel, titanium], fit: {target: 0, titanium: 1, nickel: 3, copper: 1, evaporation: 0},
+     note: "廠務、氣化 / 供氣系統與設備代工;腐蝕性特殊氣體的管路與閥件適合鎳基合金"}
+  - {name: 漢唐集成, aliases: [漢唐集成, 漢唐(2404), United Integrated Services], ticker: "2404", segment: tw_semi_equipment, subsegment: facility,
+     industry: semi_equipment, region: TW, products: [nickel], fit: {target: 0, titanium: 1, nickel: 2, copper: 1, evaporation: 0},
+     note: "無塵室與廠務統包工程;化學品 / 特氣供應系統的耐蝕材料"}
+  - {name: 亞翔工程, aliases: [亞翔, L&K Engineering], ticker: "6139", segment: tw_semi_equipment, subsegment: facility,
+     industry: semi_equipment, region: TW, products: [nickel], fit: {target: 0, titanium: 1, nickel: 2, copper: 1, evaporation: 0},
+     note: "無塵室與機電統包;海外廠務專案的耐蝕管材"}
+  - {name: 志聖工業, aliases: [志聖], ticker: "2467", segment: tw_semi_equipment, subsegment: packaging,
+     industry: semi_equipment, region: TW, products: [titanium, nickel], fit: {target: 1, titanium: 1, nickel: 1, copper: 1, evaporation: 0},
+     note: "先進封裝壓合、貼膜與電鍍前處理設備(G2C+ 聯盟);電鍍前處理可用鈦治具"}
+  - {name: 均豪精密, aliases: [均豪], ticker: "5443", segment: tw_semi_equipment, subsegment: packaging,
+     industry: semi_equipment, region: TW, products: [titanium], fit: {target: 0, titanium: 1, nickel: 1, copper: 1, evaporation: 0},
+     note: "先進封裝研磨拋光與量測檢測設備"}
+  - {name: 均華精密, aliases: [均華], ticker: "6640", segment: tw_semi_equipment, subsegment: packaging,
+     industry: semi_equipment, region: TW, products: [titanium], fit: {target: 0, titanium: 1, nickel: 0, copper: 1, evaporation: 0},
+     note: "先進封裝黏晶 / 撿晶設備"}
+  - {name: 東捷科技, aliases: [東捷], ticker: "8064", segment: tw_semi_equipment, subsegment: packaging,
+     industry: semi_equipment, region: TW, products: [target, titanium], fit: {target: 1, titanium: 1, nickel: 0, copper: 1, evaporation: 0},
+     note: "封裝與面板級封裝設備,半導體營收比重提升"}
+  - {name: 萬潤科技, aliases: [萬潤], ticker: "6187", segment: tw_semi_equipment, subsegment: packaging,
+     industry: semi_equipment, region: TW, products: [titanium], fit: {target: 0, titanium: 1, nickel: 0, copper: 1, evaporation: 0},
+     note: "先進封裝點膠、貼合等設備"}
+  - {name: 印能科技, aliases: [印能], ticker: "7734", segment: tw_semi_equipment, subsegment: packaging,
+     industry: semi_equipment, region: TW, products: [nickel, titanium], fit: {target: 0, titanium: 1, nickel: 2, copper: 1, evaporation: 0},
+     note: "高壓真空除泡 / 回焊等先進封裝熱製程設備;高溫壓力腔體零件適合耐熱合金"}
+  - {name: 鈦昇科技, aliases: [鈦昇], ticker: "8027", segment: tw_semi_equipment, subsegment: packaging,
+     industry: semi_equipment, region: TW, products: [titanium], fit: {target: 1, titanium: 1, nickel: 0, copper: 1, evaporation: 0},
+     note: "雷射與玻璃基板設備(公司名含「鈦」,已排除在鈦材字詞比對之外)"}
+  - {name: 家登精密, aliases: [家登, Gudeng], ticker: "3680", segment: tw_semi_equipment, subsegment: carrier, tier: 1, customers: [艾司摩爾],
+     chain_source: "工商時報(2026-10-15) https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yYzVUWTVEaXE3N1JEUWJ5cjR4cjdxMlpDUFNRR3lWLTBqN1BacDJMSEZDSVRfSHlDcEtEemFSdTlrTncxV2dRa3B5SnNZWXJ4ank3YWM2QWZhMURMMHJv?oc=5; 經濟日報(2026-07-16) https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoNDVEY3d4aGQ2X1VUaFQ2OTk1SFE5RlR6U3QzRHF1WV9NT0RrWENqYTg4NnNMSHYzd0JZNXRhdkZKLUIxb3Z5T3V6dkxoZFk0UHo4TXJBQVdad9IBX0FVX3lxTE5KdlFqVk1hUGdVTUtQRzdWZWRLZXg1M05jV2MtcmVoTkloZFpGVnpHNUtxTlpVLTQtbFlFWll0cGhRcmZ1eEh2dWEwajJ2bWJzR0YzVC1weDh2TG1hVGVj?oc=5",
+     industry: semi_equipment, region: TW, products: [titanium], fit: {target: 0, titanium: 2, nickel: 0, copper: 0, evaporation: 0},
+     note: "EUV 光罩盒與晶圓載具,美國亞利桑那據點兼做航太精密加工;精密零件與航太鈦材"}
+  - {name: 家碩科技, aliases: [家碩], ticker: "6953", segment: tw_semi_equipment, subsegment: carrier,
+     industry: semi_equipment, region: TW, products: [titanium], fit: {target: 0, titanium: 1, nickel: 0, copper: 0, evaporation: 0},
+     note: "光罩 / 載具清洗與自動化設備,南科新廠 2027 年投產"}
+
+  # ── 半導體生產供應鏈(segment: tw_semi_production)──
+  # 晶圓製造:前段金屬化(Ti / TiN、Ta、Cu、Al、Co、W 等 PVD 靶材)是靶材的核心用量;廠務特氣與化學品系統用耐蝕合金。
+  - {name: 台積電, aliases: [台積電, 台积电, TSMC], ticker: "2330", segment: tw_semi_production, subsegment: foundry,
+     industry: semiconductor, region: TW, products: [target, nickel, copper], fit: {target: 3, titanium: 1, nickel: 2, copper: 3, evaporation: 1},
+     note: "先進製程與 CoWoS / SoIC 先進封裝都大量使用 PVD 靶材;新廠的特氣與化學品供應系統用耐蝕合金。在地化與第二供應商計畫是切入點;銅:銅導線與先進封裝電鍍銅大量使用磷銅陽極 / 高純銅"}
+  - {name: 聯電, aliases: [聯電, 联电, UMC], ticker: "2303", segment: tw_semi_production, subsegment: foundry,
+     industry: semiconductor, region: TW, products: [target, copper], fit: {target: 3, titanium: 0, nickel: 1, copper: 2, evaporation: 0},
+     note: "成熟製程晶圓代工,台南新廠與新加坡擴建;Al、Ti / TiN 等金屬化靶材;銅:銅製程導線電鍍用磷銅陽極"}
+  - {name: 世界先進, aliases: [世界先進, VIS], ticker: "5347", segment: tw_semi_production, subsegment: foundry,
+     industry: semiconductor, region: TW, products: [target, copper], fit: {target: 3, titanium: 0, nickel: 1, copper: 2, evaporation: 0},
+     note: "特殊製程與電源管理晶圓代工,新加坡 12 吋廠 2027 年投產;金屬化與背面金屬靶材;銅:銅製程與背面金屬"}
+  - {name: 力積電, aliases: [力積電, PSMC], ticker: "6770", segment: tw_semi_production, subsegment: foundry,
+     industry: semiconductor, region: TW, products: [target, copper], fit: {target: 3, titanium: 0, nickel: 1, copper: 2, evaporation: 0},
+     note: "記憶體與邏輯代工,轉型 3D AI Foundry(晶圓堆疊);金屬化靶材;銅:銅製程導線與晶圓堆疊"}
+  - {name: 南亞科, aliases: [南亞科, Nanya Technology], ticker: "2408", segment: tw_semi_production, subsegment: memory,
+     industry: semiconductor, region: TW, products: [target, copper], fit: {target: 3, titanium: 0, nickel: 1, copper: 2, evaporation: 0},
+     note: "DRAM;2026–2029 年資本支出上限 3,466 億元,5A 新廠導入 EUV。新廠建置期是靶材認證的時間窗;銅:DRAM 銅導線電鍍"}
+  - {name: 華邦電, aliases: [華邦電, 华邦电, Winbond], ticker: "2344", segment: tw_semi_production, subsegment: memory,
+     industry: semiconductor, region: TW, products: [target, copper], fit: {target: 3, titanium: 0, nickel: 1, copper: 2, evaporation: 0},
+     note: "利基型 DRAM 與 Flash;金屬化靶材;銅:銅導線電鍍"}
+  - {name: 美光台灣, aliases: [美光, Micron], segment: tw_semi_production, subsegment: memory,
+     industry: semiconductor, region: TW, products: [target, copper], fit: {target: 3, titanium: 0, nickel: 1, copper: 2, evaporation: 0},
+     note: "台中、桃園 DRAM / HBM 廠;靶材多由總部統籌採購,需經台灣廠製程端引薦;銅:DRAM / HBM 銅導線與 TSV 電鍍"}
+  # 晶圓減薄與再生:薄化後的背面金屬化(Ti / NiV / Ag 等濺鍍)用靶材;再生晶圓與研磨用耐蝕材料
+  - {name: 昇陽半導體, aliases: [昇陽半導體, 昇陽半, Phoenix Silicon], ticker: "8028", segment: tw_semi_production, subsegment: thinning,
+     industry: semiconductor, region: TW, products: [target, evaporation], fit: {target: 2, titanium: 1, nickel: 1, copper: 1, evaporation: 2},
+     note: "再生晶圓與晶圓薄化(功率元件、12 吋與 SiC),台中港新廠;薄化後若接背面金屬化即用 Ti / NiV / Ag 靶,請確認其背金產能;蒸鍍:功率元件晶圓薄化後的背面金屬(Ti / Ni / Ag)常以蒸鍍完成"}
+  - {name: 精材科技, aliases: [精材, Xintec], ticker: "3374", segment: tw_semi_production, subsegment: thinning,
+     industry: semiconductor, region: TW, products: [target, copper], fit: {target: 2, titanium: 0, nickel: 1, copper: 2, evaporation: 1},
+     note: "晶圓級封裝、TSV 與晶圓薄化;12 吋 CSP 產線擴產,製程含金屬化濺鍍;銅:TSV 與重布線層電鍍銅"}
+  - {name: 中砂, aliases: [中砂, Kinik], ticker: "1560", segment: tw_semi_production, subsegment: thinning,
+     industry: semiconductor, region: TW, products: [titanium], fit: {target: 0, titanium: 1, nickel: 1, copper: 0, evaporation: 0},
+     note: "再生晶圓與鑽石碟;材料需求以研磨耗材為主,與三條產品線關聯較低"}
+  # 封裝:凸塊、重布線層(RDL)、扇出與面板級封裝的 UBM / 種子層濺鍍(Ti、TiW、Cu 靶),電鍍治具與陽極用鈦
+  - {name: 日月光投控, aliases: [日月光, ASE], ticker: "3711", segment: tw_semi_production, subsegment: packaging,
+     industry: semiconductor, region: TW, products: [target, titanium, copper], fit: {target: 3, titanium: 2, nickel: 1, copper: 3, evaporation: 1},
+     note: "全球最大封測廠,2026 年資本支出提高至 105 億美元,310x310mm 面板級封裝產線;UBM / RDL 濺鍍靶材與電鍍用鈦;銅:凸塊、銅柱、RDL 電鍍銅與導線架用銅合金"}
+  - {name: 力成科技, aliases: [力成, Powertech], ticker: "6239", segment: tw_semi_production, subsegment: packaging,
+     industry: semiconductor, region: TW, products: [target, copper], fit: {target: 3, titanium: 1, nickel: 1, copper: 3, evaporation: 0},
+     note: "記憶體封測與 510x515mm 面板級扇出封裝,取得竹科廠房擴產;大面積 RDL 濺鍍用靶材;銅:面板級扇出 RDL 電鍍銅"}
+  - {name: 頎邦科技, aliases: [頎邦, Chipbond], ticker: "6147", segment: tw_semi_production, subsegment: packaging,
+     industry: semiconductor, region: TW, products: [target, titanium, copper], fit: {target: 3, titanium: 2, nickel: 0, copper: 2, evaporation: 1},
+     note: "金凸塊(驅動 IC、光通訊),TiW / Au 種子層濺鍍用靶材,電鍍治具用鈦;銅:銅柱凸塊電鍍"}
+  - {name: 南茂科技, aliases: [南茂, ChipMOS], ticker: "8150", segment: tw_semi_production, subsegment: packaging,
+     industry: semiconductor, region: TW, products: [target, copper], fit: {target: 2, titanium: 1, nickel: 0, copper: 2, evaporation: 1},
+     note: "記憶體與驅動 IC 封測,含凸塊製程;銅:凸塊與 COF 銅製程"}
+  # 測試:材料需求以測試介面與治具為主,與三條產品線關聯較低
+  - {name: 京元電子, aliases: [京元電, KYEC], ticker: "2449", segment: tw_semi_production, subsegment: testing,
+     industry: semiconductor, region: TW, products: [titanium, copper], fit: {target: 0, titanium: 1, nickel: 1, copper: 2, evaporation: 0},
+     note: "最大專業測試廠,2026 年資本支出上修至約 500 億元;新廠廠務與治具,材料關聯較低;銅:測試座與探針用鈹銅"}
+  - {name: 欣銓科技, aliases: [欣銓, Ardentec], ticker: "3264", segment: tw_semi_production, subsegment: testing,
+     industry: semiconductor, region: TW, products: [titanium, copper], fit: {target: 0, titanium: 1, nickel: 0, copper: 2, evaporation: 0},
+     note: "晶圓測試;材料關聯較低;銅:探針卡與測試介面用鈹銅"}
+
+  # ── 台灣 PCB 設備廠(segment: tw_pcb_equipment)──
+  # 濕製程與電鍍線是三條產品線中鈦與耐蝕合金的主要用量(掛具、陽極籃、加熱器、槽體與泵浦);其他設備的材料關聯較低。
+  # fit 為依公開業務內容推估的初步假設,請依拜訪結果修正。
+  - {name: 揚博科技, aliases: [揚博, 扬博], ticker: "2493", segment: tw_pcb_equipment, subsegment: wet,
+     industry: pcb_equipment, region: TW, products: [titanium, nickel, copper], fit: {target: 0, titanium: 3, nickel: 2, copper: 3, evaporation: 0},
+     note: "PCB 與載板濕製程設備(顯影、蝕刻、去膜、電鍍前處理);鈦掛具、鈦加熱器與耐蝕槽體配件是切入點;銅:PCB 電鍍線用磷銅球 / 銅陽極"}
+  - {name: 台灣上村, aliases: [台灣上村, Uyemura], segment: tw_pcb_equipment, subsegment: wet,
+     industry: pcb_equipment, region: TW, products: [titanium, nickel, copper], fit: {target: 0, titanium: 3, nickel: 2, copper: 3, evaporation: 0},
+     note: "PCB 與載板表面處理藥水與電鍍設備;電鍍線的鈦陽極籃、掛具與耐蝕管路配件;銅:電鍍銅藥水與電鍍設備,搭配磷銅陽極"}
+  - {name: 群翊工業, aliases: [群翊], ticker: "6664", segment: tw_pcb_equipment, subsegment: imaging,
+     industry: pcb_equipment, region: TW, products: [titanium, nickel], fit: {target: 0, titanium: 1, nickel: 1, copper: 1, evaporation: 0},
+     note: "PCB / 載板塗佈、烘烤與壓膜設備;高溫爐體零件或有耐熱合金需求,關聯較低"}
+  - {name: 科嶠工業, aliases: [科嶠], ticker: "4542", segment: tw_pcb_equipment, subsegment: imaging,
+     industry: pcb_equipment, region: TW, products: [titanium, nickel], fit: {target: 0, titanium: 1, nickel: 1, copper: 1, evaporation: 0},
+     note: "PCB 壓合與真空壓膜設備;熱壓板與耐熱零件,關聯較低"}
+  - {name: 大量科技, aliases: [大量科技, 大量(3167)], ticker: "3167", segment: tw_pcb_equipment, subsegment: drilling,
+     industry: pcb_equipment, region: TW, products: [titanium], fit: {target: 0, titanium: 1, nickel: 0, copper: 0, evaporation: 0},
+     note: "PCB 鑽孔與成型機;材料關聯較低,可從設備結構件與治具了解需求"}
+  - {name: 由田新技, aliases: [由田], ticker: "3455", segment: tw_pcb_equipment, subsegment: inspection,
+     industry: pcb_equipment, region: TW, products: [titanium], fit: {target: 0, titanium: 1, nickel: 0, copper: 0, evaporation: 0},
+     note: "PCB、載板與面板 AOI 檢測設備;材料關聯較低"}
+  - {name: 牧德科技, aliases: [牧德], ticker: "3563", segment: tw_pcb_equipment, subsegment: inspection,
+     industry: pcb_equipment, region: TW, products: [titanium], fit: {target: 0, titanium: 1, nickel: 0, copper: 0, evaporation: 0},
+     note: "PCB 與載板 AOI 檢測設備;材料關聯較低"}
+  - {name: 迅得機械, aliases: [迅得], ticker: "6438", segment: tw_pcb_equipment, subsegment: automation,
+     industry: pcb_equipment, region: TW, products: [titanium], fit: {target: 0, titanium: 1, nickel: 0, copper: 0, evaporation: 0},
+     note: "PCB 與半導體自動化搬運設備;材料關聯較低"}
+
+  # ── 台灣面板設備廠(segment: tw_display_equipment)──
+  # 鍍膜設備是靶材的核心(ITO、Mo、Al、Cu、IGZO 等),腔體防著板與載具用鈦;濕製程設備用耐蝕合金與鈦。
+  - {name: 友威科技, aliases: [友威科], ticker: "3580", segment: tw_display_equipment, subsegment: deposition,
+     industry: display_equipment, region: TW, products: [target, titanium, copper], fit: {target: 3, titanium: 2, nickel: 1, copper: 2, evaporation: 1},
+     note: "真空濺鍍與電漿設備(面板、觸控、載板);整機驗證與客戶端製程都需要靶材,腔體防著板與載具用鈦;銅:銅導線製程的濺鍍設備,銅靶與無氧銅背板"}
+  - {name: 馗鼎奈米, aliases: [馗鼎], segment: tw_display_equipment, subsegment: deposition,
+     industry: display_equipment, region: TW, products: [target, titanium], fit: {target: 1, titanium: 1, nickel: 1, copper: 1, evaporation: 1},
+     note: "大氣電漿表面處理與鍍膜設備;電極與腔體零件,關聯中等偏低"}
+  - {name: 亞智科技, aliases: [亞智科技, 亞智, Manz Taiwan], segment: tw_display_equipment, subsegment: wet,
+     industry: display_equipment, region: TW, products: [titanium, nickel, copper], fit: {target: 0, titanium: 2, nickel: 2, copper: 3, evaporation: 0},
+     note: "面板與載板濕製程、面板級封裝 RDL 設備(德商 Manz 在台子公司);濕製程槽體、加熱器與電鍍配件用鈦與耐蝕合金;銅:面板級封裝電鍍銅(ECD)設備,磷銅陽極與導電件"}
+  - {name: 惠特科技, aliases: [惠特], ticker: "6706", segment: tw_display_equipment, subsegment: laser,
+     industry: display_equipment, region: TW, products: [titanium], fit: {target: 0, titanium: 1, nickel: 0, copper: 0, evaporation: 0},
+     note: "LED / Micro LED 檢測與雷射設備;材料關聯較低"}
+  - {name: 晶彩科技, aliases: [晶彩], ticker: "3535", segment: tw_display_equipment, subsegment: inspection,
+     industry: display_equipment, region: TW, products: [titanium], fit: {target: 0, titanium: 1, nickel: 0, copper: 0, evaporation: 0},
+     note: "面板 AOI 檢測設備;材料關聯較低"}
+  - {name: 盟立自動化, aliases: [盟立], ticker: "2464", segment: tw_display_equipment, subsegment: automation,
+     industry: display_equipment, region: TW, products: [titanium], fit: {target: 0, titanium: 1, nickel: 0, copper: 0, evaporation: 0},
+     note: "面板與半導體廠自動化搬運;材料關聯較低"}
+  - {name: 廣運機械, aliases: [廣運], ticker: "6125", segment: tw_display_equipment, subsegment: automation,
+     industry: display_equipment, region: TW, products: [titanium], fit: {target: 0, titanium: 1, nickel: 0, copper: 0, evaporation: 0},
+     note: "面板與半導體自動化搬運、倉儲;材料關聯較低"}
+
+  # ── 台灣 AI 伺服器設備廠(segment: tw_ai_server)──
+  # 散熱與液冷(水冷板、均熱片、熱管)、匯流排與連接器是銅材的大宗用量;代工廠多採購模組,材料關聯較間接。
+  - {name: 鴻海, aliases: [鴻海, 鴻海精密, Foxconn], ticker: "2317", segment: tw_ai_server, subsegment: odm,
+     industry: ai_server, region: TW, products: [copper], fit: {target: 0, titanium: 1, nickel: 0, copper: 1, evaporation: 0},
+     note: "AI 伺服器機櫃代工龍頭;散熱與電源多向模組廠採購,材料關聯間接,可了解自製機構件需求"}
+  - {name: 廣達, aliases: [廣達, 廣達電腦, Quanta], ticker: "2382", segment: tw_ai_server, subsegment: odm,
+     industry: ai_server, region: TW, products: [copper], fit: {target: 0, titanium: 0, nickel: 0, copper: 1, evaporation: 0},
+     note: "AI 伺服器代工;材料多經散熱、電源模組廠間接採購"}
+  - {name: 緯創, aliases: [緯創, 緯創資通, Wistron], ticker: "3231", segment: tw_ai_server, subsegment: odm,
+     industry: ai_server, region: TW, products: [copper], fit: {target: 0, titanium: 0, nickel: 0, copper: 1, evaporation: 0},
+     note: "AI 伺服器主機板與機櫃代工;材料關聯間接"}
+  - {name: 緯穎, aliases: [緯穎, Wiwynn], ticker: "6669", segment: tw_ai_server, subsegment: odm,
+     industry: ai_server, region: TW, products: [copper], fit: {target: 0, titanium: 0, nickel: 0, copper: 1, evaporation: 0},
+     note: "雲端資料中心伺服器與液冷機櫃;材料關聯間接"}
+  - {name: 英業達, aliases: [英業達, Inventec], ticker: "2356", segment: tw_ai_server, subsegment: odm,
+     industry: ai_server, region: TW, products: [copper], fit: {target: 0, titanium: 0, nickel: 0, copper: 1, evaporation: 0},
+     note: "AI 伺服器代工;材料關聯間接"}
+  - {name: 奇鋐, aliases: [奇鋐, AVC], ticker: "3017", segment: tw_ai_server, subsegment: cooling,
+     industry: ai_server, region: TW, products: [copper], fit: {target: 0, titanium: 0, nickel: 1, copper: 3, evaporation: 0},
+     note: "水冷板、均熱片、熱管與液冷機櫃;無氧銅板材與銅管是主要用料"}
+  - {name: 雙鴻, aliases: [雙鴻, Auras], ticker: "3324", segment: tw_ai_server, subsegment: cooling,
+     industry: ai_server, region: TW, products: [copper], fit: {target: 0, titanium: 0, nickel: 1, copper: 3, evaporation: 0},
+     note: "水冷板與液冷模組;無氧銅板材、銅管是主要用料"}
+  - {name: 健策, aliases: [健策, Jentech], ticker: "3653", segment: tw_ai_server, subsegment: cooling,
+     industry: ai_server, region: TW, products: [copper], fit: {target: 0, titanium: 0, nickel: 1, copper: 3, evaporation: 0},
+     note: "AI 晶片均熱片(IHS)與水冷板;高純度無氧銅板材是核心用料"}
+  - {name: 力致科技, aliases: [力致科技, 力致(3483)], ticker: "3483", segment: tw_ai_server, subsegment: cooling,
+     industry: ai_server, region: TW, products: [copper], fit: {target: 0, titanium: 0, nickel: 0, copper: 3, evaporation: 0},
+     note: "熱管與散熱模組;銅管與銅粉是主要用料"}
+  - {name: 高力熱處理, aliases: [高力熱處理, 高力(8996)], ticker: "8996", segment: tw_ai_server, subsegment: cooling,
+     industry: ai_server, region: TW, products: [copper, titanium, nickel], fit: {target: 0, titanium: 1, nickel: 1, copper: 2, evaporation: 0},
+     note: "液冷 CDU 與板式熱交換器;銅焊材、銅管,特殊冷卻液環境可能用到耐蝕合金"}
+  - {name: 建準, aliases: [建準, Sunon], ticker: "2421", segment: tw_ai_server, subsegment: cooling,
+     industry: ai_server, region: TW, products: [copper], fit: {target: 0, titanium: 0, nickel: 0, copper: 1, evaporation: 0},
+     note: "伺服器風扇與液冷泵浦;馬達線圈用銅,關聯中等偏低"}
+  - {name: 台達電, aliases: [台達電, 台達電子, Delta Electronics], ticker: "2308", segment: tw_ai_server, subsegment: power,
+     industry: ai_server, region: TW, products: [copper], fit: {target: 0, titanium: 0, nickel: 0, copper: 2, evaporation: 0},
+     note: "AI 伺服器電源、機櫃配電與液冷;匯流排、磁性元件用銅"}
+  - {name: 光寶科, aliases: [光寶科, 光寶, Lite-On], ticker: "2301", segment: tw_ai_server, subsegment: power,
+     industry: ai_server, region: TW, products: [copper], fit: {target: 0, titanium: 0, nickel: 0, copper: 2, evaporation: 0},
+     note: "伺服器電源與機櫃電源架;匯流排、磁性元件用銅"}
+  - {name: 勤誠, aliases: [勤誠, Chenbro], ticker: "8210", segment: tw_ai_server, subsegment: chassis,
+     industry: ai_server, region: TW, products: [copper], fit: {target: 0, titanium: 0, nickel: 0, copper: 1, evaporation: 0},
+     note: "伺服器機殼與機櫃;材料以鋼板為主,關聯較低"}
+  - {name: 川湖, aliases: [川湖, King Slide], ticker: "2059", segment: tw_ai_server, subsegment: chassis,
+     industry: ai_server, region: TW, products: [copper], fit: {target: 0, titanium: 0, nickel: 0, copper: 0, evaporation: 0},
+     note: "伺服器滑軌;材料以鋼材為主,關聯低"}
+  - {name: 貿聯-KY, aliases: [貿聯, BizLink], ticker: "3665", segment: tw_ai_server, subsegment: interconnect,
+     industry: ai_server, region: TW, products: [copper], fit: {target: 0, titanium: 0, nickel: 0, copper: 2, evaporation: 0},
+     note: "高速銅纜與機櫃線束;銅導線為主要用料"}
+  - {name: 嘉澤, aliases: [嘉澤, Lotes], ticker: "3533", segment: tw_ai_server, subsegment: interconnect,
+     industry: ai_server, region: TW, products: [copper], fit: {target: 0, titanium: 0, nickel: 0, copper: 3, evaporation: 0},
+     note: "CPU / GPU 插座與連接器;端子用鈹銅、磷青銅等銅合金"}
+
+  # ── 台灣重工業製造廠(segment: tw_heavy_industry)──
+  # 鎳基合金:高溫爐體、硫 / 氯腐蝕與強酸環境;鈦:海水冷卻、氯鹼、PTA 與酸洗;fit 為依公開業務內容推估的初步假設。
+  - {name: 中鋼, aliases: [中鋼, 中國鋼鐵, China Steel], ticker: "2002", segment: tw_heavy_industry, subsegment: steel,
+     industry: steel, region: TW, products: [titanium, nickel, copper], fit: {target: 0, titanium: 2, nickel: 3, copper: 2, evaporation: 0},
+     note: "一貫作業鋼廠;加熱爐 / 退火爐的爐輥、輻射管與爐內構件用鎳基耐熱合金,酸洗線熱交換器與海水冷卻用鈦,高爐風口與冷卻壁用銅;歲修備品是主要切入點"}
+  - {name: 中鴻鋼鐵, aliases: [中鴻], ticker: "2014", segment: tw_heavy_industry, subsegment: steel,
+     industry: steel, region: TW, products: [titanium, nickel], fit: {target: 0, titanium: 2, nickel: 2, copper: 0, evaporation: 0},
+     note: "熱軋 / 冷軋鋼捲;酸洗與退火線的耐熱、耐酸零件"}
+  - {name: 東和鋼鐵, aliases: [東和鋼鐵, 東鋼], ticker: "2006", segment: tw_heavy_industry, subsegment: steel,
+     industry: steel, region: TW, products: [nickel], fit: {target: 0, titanium: 1, nickel: 2, copper: 1, evaporation: 0},
+     note: "電爐鋼(型鋼、鋼筋);加熱爐耐熱零件,電爐水冷件用銅"}
+  - {name: 豐興鋼鐵, aliases: [豐興], ticker: "2015", segment: tw_heavy_industry, subsegment: steel,
+     industry: steel, region: TW, products: [nickel], fit: {target: 0, titanium: 1, nickel: 2, copper: 1, evaporation: 0},
+     note: "電爐鋼筋;加熱爐耐熱零件"}
+  - {name: 唐榮, aliases: [唐榮, 唐榮鐵工], ticker: "2035", segment: tw_heavy_industry, subsegment: stainless,
+     industry: steel, region: TW, products: [titanium, nickel], fit: {target: 0, titanium: 2, nickel: 3, copper: 0, evaporation: 0},
+     note: "不銹鋼冷熱軋;硝酸 / 氫氟酸酸洗與光輝退火線用鎳基合金與鈦"}
+  - {name: 華新麗華, aliases: [華新麗華, Walsin], ticker: "1605", segment: tw_heavy_industry, subsegment: stainless,
+     industry: steel, region: TW, products: [titanium, nickel], fit: {target: 0, titanium: 2, nickel: 3, copper: 1, evaporation: 0},
+     note: "不銹鋼與電線電纜;不銹鋼酸洗、退火設備用鎳基合金與鈦"}
+  - {name: 燁聯鋼鐵, aliases: [燁聯, Yieh United], segment: tw_heavy_industry, subsegment: stainless,
+     industry: steel, region: TW, products: [titanium, nickel], fit: {target: 0, titanium: 2, nickel: 3, copper: 0, evaporation: 0},
+     note: "不銹鋼一貫廠(高雄);酸洗與退火設備用鎳基合金與鈦"}
+  - {name: 台塑化, aliases: [台塑化, 台塑石化, Formosa Petrochemical], ticker: "6505", segment: tw_heavy_industry, subsegment: refinery,
+     industry: oil_gas, region: TW, products: [titanium, nickel], fit: {target: 0, titanium: 3, nickel: 3, copper: 1, evaporation: 0},
+     note: "麥寮煉油與輕油裂解;高溫爐管與硫腐蝕環境用鎳基合金(625 / 825),海水冷卻器與冷凝器用鈦"}
+  - {name: 中油, aliases: [台灣中油, 中油公司, CPC Corporation], segment: tw_heavy_industry, subsegment: refinery,
+     industry: oil_gas, region: TW, products: [titanium, nickel], fit: {target: 0, titanium: 2, nickel: 3, copper: 1, evaporation: 0},
+     note: "國營煉油與石化;煉製設備高溫耐蝕合金、熱交換器用鈦,常有公開標案"}
+  - {name: 台塑, aliases: [台塑, 台灣塑膠], ticker: "1301", segment: tw_heavy_industry, subsegment: chemical,
+     industry: chemical, region: TW, products: [titanium, nickel], fit: {target: 0, titanium: 3, nickel: 3, copper: 0, evaporation: 0},
+     note: "PVC 與氯鹼;電解槽陽極與氯氣系統用鈦,燒鹼蒸發器用純鎳 / 鎳合金"}
+  - {name: 南亞塑膠, aliases: [南亞塑膠, 南亞(1303)], ticker: "1303", segment: tw_heavy_industry, subsegment: chemical,
+     industry: chemical, region: TW, products: [titanium, nickel], fit: {target: 0, titanium: 2, nickel: 2, copper: 1, evaporation: 0},
+     note: "塑膠、聚酯與電子材料;化工反應與熱交換設備用耐蝕合金"}
+  - {name: 台化, aliases: [台化, 台灣化學纖維], ticker: "1326", segment: tw_heavy_industry, subsegment: chemical,
+     industry: chemical, region: TW, products: [titanium, nickel], fit: {target: 0, titanium: 3, nickel: 2, copper: 0, evaporation: 0},
+     note: "PTA、芳香烴與纖維;PTA 氧化反應器與熱交換器是鈦的大宗用途"}
+  - {name: 台聚, aliases: [台聚, 台灣聚合], ticker: "1304", segment: tw_heavy_industry, subsegment: chemical,
+     industry: chemical, region: TW, products: [nickel], fit: {target: 0, titanium: 1, nickel: 2, copper: 0, evaporation: 0},
+     note: "LDPE / EVA 高壓聚合;高壓反應管與耐熱零件"}
+  - {name: 國喬石化, aliases: [國喬], ticker: "1312", segment: tw_heavy_industry, subsegment: chemical,
+     industry: chemical, region: TW, products: [nickel], fit: {target: 0, titanium: 1, nickel: 2, copper: 0, evaporation: 0},
+     note: "苯乙烯與 ABS;高溫與腐蝕環境零件"}
+  - {name: 和益化工, aliases: [和益], ticker: "1709", segment: tw_heavy_industry, subsegment: chemical,
+     industry: chemical, region: TW, products: [nickel], fit: {target: 0, titanium: 1, nickel: 2, copper: 0, evaporation: 0},
+     note: "烷基苯(LAB)與界面活性劑原料;酸性製程設備用耐蝕合金"}
+  - {name: 東聯化學, aliases: [東聯], ticker: "1710", segment: tw_heavy_industry, subsegment: chemical,
+     industry: chemical, region: TW, products: [nickel], fit: {target: 0, titanium: 1, nickel: 2, copper: 0, evaporation: 0},
+     note: "乙二醇、環氧乙烷與工業氣體;高溫與腐蝕環境零件"}
+  - {name: 台肥, aliases: [台肥, 台灣肥料], ticker: "1722", segment: tw_heavy_industry, subsegment: chemical,
+     industry: chemical, region: TW, products: [titanium, nickel], fit: {target: 0, titanium: 2, nickel: 2, copper: 0, evaporation: 0},
+     note: "肥料、三聚氰胺與化學品;尿素與酸類製程設備用耐蝕材料"}
+  - {name: 李長榮化工, aliases: [李長榮化工, LCY], segment: tw_heavy_industry, subsegment: chemical,
+     industry: chemical, region: TW, products: [nickel], fit: {target: 0, titanium: 1, nickel: 2, copper: 0, evaporation: 0},
+     note: "溶劑與熱可塑性彈性體;化工製程設備零件"}
+  - {name: 中鼎工程, aliases: [中鼎工程, CTCI], ticker: "9933", segment: tw_heavy_industry, subsegment: epc,
+     industry: chemical, region: TW, products: [titanium, nickel], fit: {target: 0, titanium: 2, nickel: 3, copper: 0, evaporation: 0},
+     note: "煉油、石化與電廠工程統包;為業主採購製程設備與管材,是鎳基合金與鈦材進入專案規格的關鍵窗口"}
+  - {name: 台朔重工, aliases: [台朔重工, Formosa Heavy Industries], segment: tw_heavy_industry, subsegment: epc,
+     industry: chemical, region: TW, products: [titanium, nickel], fit: {target: 0, titanium: 3, nickel: 3, copper: 1, evaporation: 0},
+     note: "台塑集團的設備製造廠(壓力容器、熱交換器、反應器與鍋爐),承製台塑化等集團工廠的製程設備;鈦與鎳基合金板材、管材的直接買家"}
+
+  # ── 台灣 CPO 與光通訊供應鏈(segment: tw_cpo)──
+  # 靶材:光學鍍膜與晶片金屬化;銅:散熱件與測試座;fit 為依公開業務內容推估的初步假設。
+  - {name: 聯亞光電, aliases: [聯亞], ticker: "3081", segment: tw_cpo, subsegment: laser_epi,
+     industry: cpo, region: TW, products: [target, evaporation], fit: {target: 2, titanium: 1, nickel: 1, copper: 1, evaporation: 3},
+     note: "磷化銦(InP)雷射磊晶片;晶片電極金屬化(Ti / Pt / Au)用濺鍍靶材;蒸鍍:雷射晶片電極以電子束蒸鍍金屬(Ti / Pt / Au)"}
+  - {name: 全新光電, aliases: [全新光電, 全新(2455)], ticker: "2455", segment: tw_cpo, subsegment: laser_epi,
+     industry: cpo, region: TW, products: [target, evaporation], fit: {target: 2, titanium: 1, nickel: 1, copper: 1, evaporation: 3},
+     note: "砷化鎵 / 磷化銦磊晶片(雷射、VCSEL);晶片金屬化用濺鍍靶材;蒸鍍:磊晶片下游晶片電極蒸鍍"}
+  - {name: 穩懋, aliases: [穩懋], ticker: "3105", segment: tw_cpo, subsegment: laser_epi,
+     industry: cpo, region: TW, products: [target, copper, evaporation], fit: {target: 3, titanium: 1, nickel: 1, copper: 2, evaporation: 3},
+     note: "化合物半導體晶圓代工(含光通訊雷射、光偵測器);前段金屬化大量使用濺鍍靶材,背面金屬與散熱用銅;蒸鍍:化合物半導體正面金屬化與背面金屬多以電子束蒸鍍(Ti / Pt / Au、AuGe / Ni)"}
+  - {name: 訊芯-KY, aliases: [訊芯], ticker: "6451", segment: tw_cpo, subsegment: engine,
+     industry: cpo, region: TW, products: [copper], fit: {target: 1, titanium: 1, nickel: 1, copper: 2, evaporation: 1},
+     note: "系統級封裝與光收發模組 / CPO 光引擎封裝;散熱底座與導電件用銅"}
+  - {name: 聯鈞光電, aliases: [聯鈞], ticker: "3450", segment: tw_cpo, subsegment: engine,
+     industry: cpo, region: TW, products: [copper], fit: {target: 1, titanium: 1, nickel: 1, copper: 2, evaporation: 1},
+     note: "光通訊元件封裝代工(光引擎、光收發次模組);封裝殼體與散熱件用銅、可伐合金(Fe-Ni-Co)"}
+  - {name: 華星光通, aliases: [華星光], ticker: "4979", segment: tw_cpo, subsegment: transceiver,
+     industry: cpo, region: TW, products: [copper], fit: {target: 1, titanium: 1, nickel: 1, copper: 2, evaporation: 1},
+     note: "光收發模組與雷射元件;散熱片與殼體用銅"}
+  - {name: 光環科技, aliases: [光環], ticker: "3234", segment: tw_cpo, subsegment: transceiver,
+     industry: cpo, region: TW, products: [copper, evaporation], fit: {target: 1, titanium: 1, nickel: 1, copper: 2, evaporation: 2},
+     note: "光通訊雷射 / 光偵測晶片與模組;晶片金屬化與散熱件;蒸鍍:雷射 / 光偵測晶片電極蒸鍍"}
+  - {name: 眾達-KY, aliases: [眾達], ticker: "4977", segment: tw_cpo, subsegment: transceiver,
+     industry: cpo, region: TW, products: [copper], fit: {target: 0, titanium: 1, nickel: 1, copper: 2, evaporation: 0},
+     note: "光收發模組;散熱件與殼體用銅"}
+  - {name: 前鼎光電, aliases: [前鼎], ticker: "4908", segment: tw_cpo, subsegment: transceiver,
+     industry: cpo, region: TW, products: [copper], fit: {target: 0, titanium: 1, nickel: 1, copper: 2, evaporation: 0},
+     note: "光收發模組;散熱件與殼體用銅"}
+  - {name: 上詮光纖, aliases: [上詮], ticker: "3363", segment: tw_cpo, subsegment: passive,
+     industry: cpo, region: TW, products: [], fit: {target: 0, titanium: 1, nickel: 1, copper: 1, evaporation: 0},
+     note: "光纖陣列(FAU)與 CPO 光纖連接方案;材料以玻璃、不銹鋼與精密零件為主,關聯較低"}
+  - {name: 波若威, aliases: [波若威], ticker: "3163", segment: tw_cpo, subsegment: passive,
+     industry: cpo, region: TW, products: [], fit: {target: 0, titanium: 1, nickel: 1, copper: 1, evaporation: 0},
+     note: "光纖被動元件與模組;關聯較低"}
+  - {name: 光聖, aliases: [光聖, 光紅建聖], ticker: "6442", segment: tw_cpo, subsegment: passive,
+     industry: cpo, region: TW, products: [], fit: {target: 0, titanium: 1, nickel: 1, copper: 1, evaporation: 0},
+     note: "光纖跳線與連接器;關聯較低"}
+  - {name: 統新光訊, aliases: [統新光訊, "統新(6426)", "統新:", "統新："], ticker: "6426", segment: tw_cpo, subsegment: coating,
+     industry: cpo, region: TW, products: [target, titanium, evaporation], fit: {target: 3, titanium: 2, nickel: 0, copper: 0, evaporation: 3},
+     note: "光學濾光片(薄膜濾光片)鍍膜;多層光學鍍膜大量使用鈦、鉭、鈮、矽等靶材,是靶材在光通訊最直接的用戶;蒸鍍:光學濾光片除濺鍍外也用電子束蒸鍍 SiO2 / Ta2O5 / TiO2 等氧化物"}
+  - {name: 旺矽, aliases: [旺矽], ticker: "6223", segment: tw_cpo, subsegment: test,
+     industry: cpo, region: TW, products: [copper], fit: {target: 0, titanium: 1, nickel: 1, copper: 2, evaporation: 0},
+     note: "探針卡與光電測試(含 CPO / 矽光子晶圓測試);探針與測試介面用鈹銅等銅合金"}
+  - {name: 穎崴, aliases: [穎崴], ticker: "6515", segment: tw_cpo, subsegment: test,
+     industry: cpo, region: TW, products: [copper], fit: {target: 0, titanium: 1, nickel: 1, copper: 3, evaporation: 0},
+     note: "測試座與探針(AI / CPO 晶片);測試座彈簧探針與端子用鈹銅、磷青銅"}
+  - {name: 致茂, aliases: [致茂, Chroma], ticker: "2360", segment: tw_cpo, subsegment: test,
+     industry: cpo, region: TW, products: [], fit: {target: 0, titanium: 1, nickel: 1, copper: 1, evaporation: 0},
+     note: "半導體與光電測試設備(含矽光子測試);設備結構件,關聯較低"}
+  - {name: 竑騰, aliases: [竑騰], ticker: "7751", segment: tw_cpo, subsegment: test,
+     industry: cpo, region: TW, products: [], fit: {target: 0, titanium: 1, nickel: 1, copper: 1, evaporation: 0},
+     note: "先進封裝與光通訊貼合 / 封裝設備;設備零件,關聯較低"}
+  - {name: 智邦, aliases: [智邦, Accton], ticker: "2345", segment: tw_cpo, subsegment: system,
+     industry: cpo, region: TW, products: [], fit: {target: 0, titanium: 0, nickel: 0, copper: 1, evaporation: 0},
+     note: "資料中心交換器(含 CPO 交換器);材料多經模組廠間接採購,關聯低"}

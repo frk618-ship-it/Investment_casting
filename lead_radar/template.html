@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>商機雷達</title>
+<meta name="description" content="高溫合金、鈦合金、鋁合金與不鏽鋼精鑄件的需求熱點與潛在客戶名單">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&amp;family=Geist+Mono:wght@400;500&amp;family=Noto+Sans+TC:wght@400;500;700&amp;display=swap">
+<style>
+/* Hallmark · restyle · app screen · brand: 鑫科材料 (TTMC) navy and orange, kept · posture: restrained · layout: kept */
+/* critique: no eyebrow or dot-joined meta, labels untracked, colours and lengths as tokens, instant focus rings, motion off under reduced motion */
+:root{--bg:#f3f4f6;--surface:#fbfcfd;--fg:#131415;--muted:#4d4e4f;--faint:#7c7d80;--line:#dfe1e5;--grid:#e4e6ea;
+--accent:#173c66;--accent-2:#005a7f;--accent-soft:#e4eaf2;--brand-orange:#f39043;--brand-orange-ink:#b35a10;
+--h0:#eef1f5;--h1:#d3dff0;--h2:#a9c1e2;--h3:#6f98cd;--h4:#2f68ad;--h5:#173c66;--cold:#e9e5dc;
+--hot:#c62f2f;--hot-soft:#fbe7e5;--warm:#b35a10;--warm-soft:#fdeedf;--ok:#006300;--ok-soft:#e3f1e3;
+--gA:#c62f2f;--gB:#b35a10;--gC:#1f5fa8;--gD:#7c7d80;
+--on-accent:#fbfcfd;--focus:#1f5fa8;--space-3xs:2px;--space-2xs:4px;--space-xs:8px;--space-sm:12px;--space-md:16px;--space-lg:24px;--space-xl:40px;--space-2xl:64px;--space-3xl:96px;--space-4xl:144px;--ease-out:cubic-bezier(.16,1,.3,1);--dur-micro:120ms;--dur-short:220ms;--font:"Geist","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;--mono:"Geist Mono","IBM Plex Mono",ui-monospace,Menlo,monospace;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1319;--surface:#161c24;--fg:#eef0f3;--muted:#b4b6ba;--faint:#888889;--line:#29313c;--grid:#29313c;
+--accent:#7fa6d6;--accent-2:#4fb3cf;--accent-soft:#1a2a40;--brand-orange-ink:#f39043;
+--h0:#1a212b;--h1:#1d3047;--h2:#25456b;--h3:#2f5f95;--h4:#4a8ad6;--h5:#9cc2ee;--cold:#2a2722;
+--hot:#ef6b6b;--hot-soft:#3a1d1d;--warm:#f39043;--warm-soft:#3a2614;--ok:#0ca30c;--ok-soft:#14261a;
+--gA:#ef6b6b;--gB:#f39043;--gC:#4a8ad6;--gD:#888889;--on-accent:#0f1319;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1319;--surface:#161c24;--fg:#eef0f3;--muted:#b4b6ba;--faint:#888889;--line:#29313c;--grid:#29313c;
+--accent:#7fa6d6;--accent-2:#4fb3cf;--accent-soft:#1a2a40;--brand-orange-ink:#f39043;
+--h0:#1a212b;--h1:#1d3047;--h2:#25456b;--h3:#2f5f95;--h4:#4a8ad6;--h5:#9cc2ee;--cold:#2a2722;
+--hot:#ef6b6b;--hot-soft:#3a1d1d;--warm:#f39043;--warm-soft:#3a2614;--ok:#0ca30c;--ok-soft:#14261a;
+--gA:#ef6b6b;--gB:#f39043;--gC:#4a8ad6;--gD:#888889;--on-accent:#0f1319;color-scheme:dark}
+*{box-sizing:border-box}html,body{overflow-x:clip}
+[hidden]{display:none!important}
+.seg-acc .parts{display:block;white-space:nowrap}
+.acc-dl{display:grid;grid-template-columns:auto 1fr;gap:var(--space-2xs) var(--space-sm);margin:0}
+.acc-dl dt{color:var(--muted);font-size:.8rem;white-space:nowrap}.acc-dl dd{margin:0;color:var(--fg)}
+#acc-filters .filters{margin-bottom:var(--space-sm)}
+.others{border:1px dashed var(--line);border-radius:8px;padding:var(--space-sm) var(--space-md);background:var(--surface)}
+.others>summary{cursor:pointer;font-weight:600;font-size:.92rem}
+.others-note{font-size:.82rem;color:var(--muted);margin:var(--space-xs) 0}
+.others ol{margin:0;padding-left:1.4em;display:grid;gap:var(--space-2xs);font-size:.86rem}
+.others .src{color:var(--muted);font-size:.78rem}
+.score .parts{display:block;font-size:.68rem;font-weight:400;color:var(--muted);font-family:var(--font);white-space:nowrap}
+.grade.tier{font-size:.86rem;font-weight:800}
+.src-note{display:block;margin-top:var(--space-3xs);font-size:.78rem;color:var(--warm)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);font-size:15px;line-height:1.6;font-synthesis:none;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:var(--space-lg) var(--space-md) var(--space-3xl);display:grid;gap:var(--space-xl)}
+a{color:var(--accent);text-underline-offset:3px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+h1,h2,h3{margin:0;text-wrap:balance;overflow-wrap:break-word;min-width:0}
+h1{font-size:clamp(1.7rem,4.5vw,2.4rem);line-height:1.15;letter-spacing:-.02em}p,li{text-wrap:pretty}
+h2{font-size:1.2rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--space-2xs) var(--space-sm)}
+h2 small{font-size:.8rem;color:var(--muted);font-weight:400}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+header.top{display:grid;gap:var(--space-sm);padding-bottom:var(--space-lg);border-bottom:3px solid var(--accent);position:relative}
+header.top::after{content:"";position:absolute;left:0;bottom:-3px;width:96px;height:3px;background:var(--brand-orange)}
+.meta{display:flex;flex-wrap:wrap;gap:var(--space-xs) var(--space-md);color:var(--muted);font-size:.86rem}
+.lede{max-width:72ch;color:var(--muted)}
+section{display:grid;gap:var(--space-md);min-width:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:var(--space-sm)}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:var(--space-sm) var(--space-md)}
+.stat b{display:block;font-size:1.55rem;line-height:1.2;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.stat span{font-size:.8rem;color:var(--muted)}
+.tabs{display:flex;flex-wrap:wrap;gap:var(--space-xs)}
+.tab{border:1px solid var(--line);background:var(--surface);padding:var(--space-xs) var(--space-md);border-radius:999px;cursor:pointer;font-size:.9rem}
+a.tab{text-decoration:none;color:var(--fg)}a.tab:hover{border-color:var(--accent)}
+.extlinks{display:flex;flex-wrap:wrap;gap:var(--space-xs)}
+.extlinks a{display:inline-flex;align-items:center;gap:var(--space-xs);text-decoration:none;background:var(--accent);color:var(--on-accent);border-radius:6px;padding:var(--space-xs) var(--space-md);font-size:.88rem;font-weight:600}
+.extlinks a:hover{background:var(--accent-2)}
+.extlinks svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+a.tab[aria-current="page"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.tab[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg button{border:0;background:var(--surface);padding:var(--space-2xs) var(--space-sm);font-size:.82rem;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.bar{display:flex;flex-wrap:wrap;gap:var(--space-sm);align-items:center;justify-content:space-between}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:var(--space-md) var(--space-md);min-width:0}
+/* heat matrix */
+.matrix-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+table.matrix{border-collapse:separate;border-spacing:3px;width:100%;min-width:720px;padding:var(--space-xs)}
+.matrix th{font-size:.78rem;font-weight:600;color:var(--muted);padding:var(--space-2xs) var(--space-xs);white-space:nowrap}
+.matrix thead th{text-align:center}
+.matrix tbody th{text-align:left;position:sticky;left:0;background:var(--surface);z-index:1}
+.matrix td{padding:0}
+.hc{width:100%;min-height:46px;border:2px solid transparent;border-radius:5px;cursor:pointer;display:grid;place-items:center;gap:0;padding:var(--space-2xs) var(--space-3xs);
+  font-family:var(--mono);font-size:.8rem;line-height:1.2;font-variant-numeric:tabular-nums;transition:transform var(--dur-micro) var(--ease-out)}
+.hc:hover{transform:scale(1.04)}
+.hc small{font-size:.66rem;opacity:.85}
+.hc.empty{cursor:default;color:var(--faint)}
+.hc.empty:hover{transform:none}
+.hc.is-hot{border-color:var(--hot)}
+.hc.is-warm{border-color:var(--warm);border-style:dashed}
+.hc[aria-pressed="true"]{outline:3px solid var(--fg);outline-offset:1px}
+.legend{display:flex;flex-wrap:wrap;gap:var(--space-xs) var(--space-md);align-items:center;font-size:.78rem;color:var(--muted)}
+.ramp{display:inline-flex;border-radius:3px;overflow:hidden}.ramp i{width:22px;height:10px;display:block}
+.sw{display:inline-block;width:14px;height:14px;border-radius:3px;border:2px solid var(--hot);vertical-align:-2px;margin-right:var(--space-2xs)}
+.sw.w{border-color:var(--warm);border-style:dashed}
+/* hotspot cards */
+.hs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:var(--space-sm)}
+.hs{display:grid;gap:var(--space-xs);cursor:pointer;text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:var(--space-sm) var(--space-md)}
+.hs:hover{border-color:var(--accent)}
+.hs .t{font-weight:700}
+.hs .row{display:flex;gap:var(--space-xs);align-items:center;flex-wrap:wrap;font-size:.8rem;color:var(--muted)}
+.hs ul{margin:0;padding-left:1.1em;font-size:.82rem;color:var(--muted);display:grid;gap:var(--space-3xs)}
+.hs ul li{overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical}
+.badge{display:inline-flex;align-items:center;gap:var(--space-2xs);font-size:.72rem;font-weight:600;padding:1px var(--space-xs);border-radius:999px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+.badge.hot{background:var(--hot-soft);color:var(--hot)}.badge.warm{background:var(--warm-soft);color:var(--warm)}
+.badge.new{background:var(--ok-soft);color:var(--ok)}.badge.mat-x{background:var(--ok-soft);color:var(--ok)}.badge.mat-m{background:var(--accent-soft);color:var(--accent)}.badge.mat-i{background:transparent;border:1px solid var(--line);color:var(--muted);font-weight:500}.badge.acc{background:transparent;border:1px solid var(--brand-orange-ink);color:var(--brand-orange-ink)}
+.spark{width:96px;height:26px;flex:none}
+.spark path{fill:none;stroke:var(--accent);stroke-width:1.6;stroke-linejoin:round}
+.spark circle{fill:var(--accent)}
+/* leads */
+.filters{display:flex;flex-wrap:wrap;gap:var(--space-xs);align-items:center}
+.filters input[type=search]{flex:1 1 220px;min-width:0;padding:var(--space-xs) var(--space-sm);border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--fg);font:inherit;font-size:16px}
+.filters select{padding:var(--space-xs) var(--space-xs);border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--fg);font:inherit;font-size:.88rem}
+.filters label{font-size:.86rem;display:inline-flex;gap:var(--space-2xs);align-items:center}
+.btn{border:0;background:var(--accent);color:var(--on-accent);border-radius:6px;padding:var(--space-xs) var(--space-md);cursor:pointer;font-size:.86rem}
+.btn.ghost{background:var(--accent-soft);color:var(--accent)}
+.chip-filter{display:inline-flex;align-items:center;gap:var(--space-xs);background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:var(--space-2xs) var(--space-xs) var(--space-2xs) var(--space-sm);font-size:.84rem}
+.chip-filter button{border:0;background:transparent;cursor:pointer;color:inherit;font-size:1rem;line-height:1;padding:0 var(--space-2xs)}
+.leads{display:grid;gap:var(--space-xs)}
+details.lead{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--g,var(--gD));border-radius:8px}
+details.lead>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;gap:var(--space-xs) var(--space-md);align-items:center;padding:var(--space-sm) var(--space-md)}
+details.lead>summary::-webkit-details-marker{display:none}
+.grade{width:38px;height:38px;border-radius:6px;display:grid;place-items:center;font-weight:800;font-size:1.1rem;color:var(--on-accent);background:var(--g)}
+.lead .name{font-weight:700;font-size:1rem;display:flex;flex-wrap:wrap;gap:var(--space-2xs) var(--space-xs);align-items:center}
+.lead .sub{font-size:.8rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:var(--space-3xs) var(--space-sm)}
+.score{text-align:right;font-family:var(--mono);font-size:1.25rem;font-weight:700;font-variant-numeric:tabular-nums}
+.score small{display:block;font-size:.68rem;font-weight:400;color:var(--muted);font-family:var(--font)}
+.lead .body{padding:0 var(--space-md) var(--space-md) var(--space-2xl);display:grid;gap:var(--space-xs);font-size:.9rem}
+.lead dl{display:grid;grid-template-columns:auto 1fr;gap:var(--space-2xs) var(--space-sm);margin:0}
+.lead dt{color:var(--muted);font-size:.82rem;white-space:nowrap}.lead dd{margin:0}
+.ev{margin:0;padding-left:1.1em;display:grid;gap:var(--space-2xs);font-size:.86rem}
+.ev .src{color:var(--muted);font-size:.78rem}
+.more{justify-self:center}
+/* signals */
+.sig-list{display:grid;gap:var(--space-xs)}
+.sig{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:var(--space-xs) var(--space-sm);display:grid;gap:var(--space-2xs)}
+.sig .t{font-size:.92rem}
+.sig .row{display:flex;flex-wrap:wrap;gap:var(--space-2xs) var(--space-xs);font-size:.76rem;color:var(--muted);align-items:center}
+.empty-note{color:var(--muted);font-size:.9rem;padding:var(--space-md);border:1px dashed var(--line);border-radius:8px;text-align:center}
+.method{font-size:.86rem;color:var(--muted);display:grid;gap:var(--space-xs);max-width:80ch}
+.method ol{margin:0;padding-left:1.3em;display:grid;gap:var(--space-2xs)}
+/* segment view */
+.seg-acc{width:100%;border-collapse:collapse;font-size:.88rem;min-width:760px}
+.seg-acc th{text-align:left;font-size:.76rem;color:var(--muted);font-weight:600;padding:var(--space-xs) var(--space-xs);border-bottom:1px solid var(--line);white-space:nowrap}
+.seg-acc td{padding:var(--space-xs);border-bottom:1px solid var(--line);vertical-align:top}
+.seg-acc tr.row{cursor:pointer}.seg-acc tr.row:hover td{background:var(--accent-soft)}
+.seg-acc .num{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.seg-acc tr.detail td{background:var(--bg);font-size:.84rem;color:var(--muted)}
+.oppbar{display:flex;align-items:center;gap:var(--space-xs)}.oppbar i{display:block;height:8px;border-radius:4px;background:var(--accent);min-width:2px}
+.dots{display:inline-flex;gap:var(--space-2xs);vertical-align:middle}.dots i{width:8px;height:8px;border-radius:50%;background:var(--line);display:block}.dots i.on{background:var(--accent)}
+.fitcell{display:grid;gap:var(--space-3xs);font-size:.74rem;color:var(--muted);white-space:nowrap}
+.tier{font-size:.74rem;font-weight:700;padding:1px var(--space-xs);border-radius:999px;white-space:nowrap}
+.tier.t1{background:var(--hot-soft);color:var(--hot)}.tier.t2{background:var(--warm-soft);color:var(--warm)}.tier.t3{background:var(--accent-soft);color:var(--accent)}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+@media (max-width:640px){
+  .lead .body{padding-left:var(--space-md)}
+  details.lead>summary{grid-template-columns:auto 1fr;}
+  .score{grid-column:2;text-align:left;font-size:1rem}.score small{display:inline;margin-left:var(--space-xs)}
+}
+@media print{.filters,.tabs,.seg,.more{display:none}details.lead{break-inside:avoid}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.hc:hover{transform:none}}
+
+/* Hallmark redesign: a larger title and figures; stats and hotspots stay cards (by request) */
+.wrap{gap:var(--space-2xl)}
+h1{font-size:clamp(2rem,4.8vw,3.25rem);line-height:1.06;letter-spacing:-.03em;max-width:20ch}
+.lede{font-size:1.0625rem;color:var(--fg)}
+.stat b{font-size:2rem;letter-spacing:-.02em}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top" data-enter>
+    <h1>商機雷達:誰正在找精密鑄件</h1>
+    <p class="lede">把每一則公開資訊當成需求訊號,落在「產品線 × 應用產業 × 地區」的熱度網格上;以熱點分析找出需求集中的區塊,再把訊號歸到具體公司排出開發名單。</p>
+    <div class="meta" id="meta"></div>
+    <nav class="tabs" id="seglinks" aria-label="客群分析" hidden></nav>
+    <div class="extlinks" id="extlinks" hidden></div>
+  </header>
+
+  <section aria-labelledby="h-kpi">
+    <h2 id="h-kpi" hidden>本期概況</h2>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <section aria-labelledby="h-seg" id="seg-sec" hidden>
+    <h2 id="h-seg"><span id="seg-name"></span> <small id="seg-note"></small></h2>
+    <p class="lede" id="seg-desc"></p>
+    <div class="bar"><h3 style="font-size:1rem">次產業 × 產品線熱點 <small style="font-weight:400;color:var(--muted)">點格子可篩選下方名單與訊號</small></h3></div>
+    <div class="matrix-wrap"><table class="matrix" id="seg-matrix" style="min-width:520px"></table></div>
+    <div class="legend" id="seg-legend"></div>
+    <div class="bar"><h3 style="font-size:1rem">目標客戶開發順序 <small id="acc-count" style="font-weight:400;color:var(--muted)"></small> <small style="font-weight:400;color:var(--muted)">綜合分數 = 0.4 × 產品適配 + 0.6 × 訊號強度 + 0.15 × 擴廠規模(決策樹估算材料需求,有報導金額才加分);點列可展開需求研判、切入重點與佐證</small></h3>
+      <button type="button" class="btn ghost" id="acc-csv">下載開發名單 CSV</button></div>
+    <div id="acc-filters"></div>
+    <div class="table-wrap"><table class="seg-acc" id="seg-acc"></table></div>
+    <div id="acc-others"></div>
+  </section>
+
+  <section aria-labelledby="h-map" id="map-sec">
+    <div class="bar">
+      <h2 id="h-map">需求熱度地圖 <small>點格子可篩選下方名單與訊號</small></h2>
+      <div class="seg" role="group" aria-label="著色方式">
+        <button type="button" data-metric="z" aria-pressed="true">熱點 Gi* z</button>
+        <button type="button" data-metric="heat" aria-pressed="false">熱度</button>
+      </div>
+    </div>
+    <div class="tabs" id="ptabs" role="group" aria-label="產品線"></div>
+    <div class="matrix-wrap"><table class="matrix" id="matrix"></table></div>
+    <div class="legend" id="legend"></div>
+  </section>
+
+  <section aria-labelledby="h-hot" id="hot-sec">
+    <h2 id="h-hot">熱點清單 <small id="hot-note"></small></h2>
+    <div class="hs-grid" id="hotspots"></div>
+  </section>
+
+  <section aria-labelledby="h-leads" id="leads-sec">
+    <div class="bar">
+      <h2 id="h-leads">潛在客戶名單 <small id="lead-count"></small></h2>
+      <button type="button" class="btn ghost" id="csv">下載名單 CSV</button>
+    </div>
+    <div class="filters">
+      <input type="search" id="q" placeholder="搜尋公司、需求、產業…" aria-label="搜尋潛在客戶">
+      <select id="fgrade" aria-label="等級"><option value="">全部等級</option><option value="AB">A + B 級</option><option>A</option><option>B</option><option>C</option><option>D</option></select>
+      <select id="fprod" aria-label="產品線"></select>
+      <label id="facc-wrap"><input type="checkbox" id="facc"> 只看目標客戶</label>
+      <label><input type="checkbox" id="fnew"> 本週新出現</label>
+      <span id="cellchip"></span>
+    </div>
+    <div class="leads" id="leads"></div>
+    <button type="button" class="btn ghost more" id="more" hidden>顯示更多</button>
+    <details class="others" id="others" hidden><summary></summary><p class="others-note">這些公司出現在本客群的新聞中,但不在客群名單內,沒有產品適配評估,只列訊號強度。值得開發的公司請加入設定檔的客群名單。</p><ol id="others-list"></ol></details>
+  </section>
+
+  <section aria-labelledby="h-sig">
+    <h2 id="h-sig">需求訊號 <small id="sig-count"></small></h2>
+    <div class="sig-list" id="signals"></div>
+    <button type="button" class="btn ghost more" id="more-sig" hidden>顯示更多</button>
+  </section>
+
+  <section aria-labelledby="h-method" class="method">
+    <h2 id="h-method">方法說明</h2>
+    <ol>
+      <li><b>訊號蒐集</b>:以「產品字詞 × 應用產業字詞」「產品 × 招標採購」與目標客戶名稱搜尋中英日韓新聞,另可匯入展會名單、詢價紀錄、標案等 CSV。</li>
+      <li><b>網格定位</b>:每則訊號依關鍵字(或 Claude 判讀)歸到產品線、應用產業、地區,並標出意圖:招標採購 &gt; 缺料 / 擴產 &gt; 訂單 / 認證 &gt; 新產品 &gt; 徵才 &gt; 政策。</li>
+      <li><b>熱度</b>:意圖權重 × 相關度 × 時間衰減(半衰期 <span class="mono" id="hl"></span> 天),股價類新聞降權。</li>
+      <li><b>熱點分析(Getis-Ord Gi*)</b>:每一格的鄰域是自己 + 同產業的其他地區 + 同地區的其他產業;鄰域熱度顯著高於整體時 z 值升高,z ≥ <span class="mono" id="zh"></span> 且至少 <span class="mono" id="ms"></span> 則訊號為熱點。逐週重算可看出新興、持續、升溫、零星與降溫熱點。</li>
+      <li><b>潛在客戶分數</b>:公司的訊號熱度總和 × 產業適配(目標客戶 1.2、目標產業 1.0、其他 0.7)× 熱點加權 × 意圖多樣性,換算為 0–100 分並分 A / B / C / D 級。</li>
+    </ol>
+    <p>資料來自公開新聞與自行匯入的紀錄,名單是開發順序的建議,接觸前請人工確認公司與需求。</p>
+  </section>
+</div>
+
+<script>
+const DATA = /*__DATA__*/null;
+(function () {
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+  // only web links from feed data become clickable: never javascript:, data: or anything else a source might carry
+  const webUrl = u => /^https?:\/\//i.test(String(u ?? "").trim()) ? String(u).trim() : "";
+  if (!DATA) { $(".wrap").insertAdjacentHTML("beforeend", '<p class="empty-note">尚無資料:請先執行 <code>python -m lead_radar run</code>。</p>'); return; }
+  const L = DATA.labels, st = DATA.stats;
+  const name = (k, v) => (L[k] && L[k][v]) || v;
+  const sigById = Object.fromEntries(DATA.signals.map(s => [s.id, s]));
+  const cellKey = c => c.product + "|" + c.industry + "|" + c.region;
+  const cells = Object.fromEntries(DATA.cells.map(c => [cellKey(c), c]));
+  const products = Object.keys(L.products);
+  const regions = Object.keys(L.regions);
+  const hotCount = p => DATA.hotspots.filter(c => c.product === p && c.level === "hot").length;
+  const state = {product: [...products].sort((a, b) => hotCount(b) - hotCount(a))[0], metric: "z", cell: null, shown: 30, shownSig: 40};
+
+  // header + KPIs
+  $("#meta").innerHTML = [
+    `資料日 <b class="mono">${esc(DATA.asof)}</b>`,
+    `時間窗 最近 <span class="mono">${DATA.days}</span> 天`,
+    `熱度比較 <span class="mono">${DATA.slices.length}</span> 個週次`,
+    st.enriched ? `Claude 判讀 <span class="mono">${st.enriched}</span> 則` : "關鍵字規則判讀",
+  ].map(x => `<span>${x}</span>`).join("");
+  $("#hl").textContent = DATA.half_life_days; $("#zh").textContent = DATA.thresholds.z_hot; $("#ms").textContent = DATA.thresholds.min_signals;
+  const kpi = [
+    [st.signals, "需求訊號"], [st.new_signals, "本週新增訊號"], [st.hot_cells, "熱點"], [st.warm_cells, "溫點"],
+    [st.grades.A, "A 級潛在客戶"], [st.grades.B, "B 級潛在客戶"], [st.leads, "已歸戶公司"],
+  ];
+  $("#stats").innerHTML = kpi.map(([v, l]) => `<div class="stat"><b>${v}</b><span>${l}</span></div>`).join("");
+
+  // product tabs
+  $("#ptabs").innerHTML = products.map(p => `<button type="button" class="tab" data-p="${p}">${esc(L.products[p])} <span class="mono">${st.by_product[p] || 0}</span></button>`).join("");
+  $("#ptabs").addEventListener("click", e => { const b = e.target.closest("[data-p]"); if (!b) return; state.product = b.dataset.p; state.cell = null; renderAll(); });
+  document.querySelectorAll("[data-metric]").forEach(b => b.addEventListener("click", () => { state.metric = b.dataset.metric; renderMatrix(); }));
+
+  const ramp = ["--h0", "--h1", "--h2", "--h3", "--h4", "--h5"];
+  function shade(c, maxHeat) {
+    if (!c || !c.count) return null;
+    let t;
+    if (state.metric === "z") t = Math.max(0, Math.min(1, (c.z + 0.5) / 3.5));
+    else t = maxHeat ? Math.sqrt(c.heat / maxHeat) : 0;
+    const i = Math.min(ramp.length - 1, Math.max(1, Math.round(t * (ramp.length - 1))));
+    return {bg: `var(${ramp[i]})`, fg: i >= 4 ? "var(--on-accent)" : "var(--fg)"};
+  }
+  function renderMatrix() {
+    document.querySelectorAll("[data-metric]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.metric === state.metric)));
+    document.querySelectorAll("#ptabs .tab").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.p === state.product)));
+    const inds = L.product_industries[state.product];
+    const pc = DATA.cells.filter(c => c.product === state.product);
+    const maxHeat = Math.max(0, ...pc.map(c => c.heat));
+    const head = `<thead><tr><th scope="col">應用產業 \\ 地區</th>${regions.map(r => `<th scope="col">${esc(L.regions[r])}</th>`).join("")}</tr></thead>`;
+    const body = inds.map(i => `<tr><th scope="row">${esc(name("industries", i))}</th>${regions.map(r => {
+      const k = state.product + "|" + i + "|" + r, c = cells[k], s = shade(c, maxHeat);
+      if (!s) return `<td><div class="hc empty" aria-hidden="true"></div></td>`;
+      const cls = c.level === "hot" ? " is-hot" : c.level === "warm" ? " is-warm" : "";
+      const label = `${name("industries", i)} × ${L.regions[r]}:熱度 ${c.heat.toFixed(1)},z ${c.z.toFixed(2)},${c.count} 則訊號,${L.levels[c.level]}${c.trend ? "、" + L.trends[c.trend] : ""}`;
+      const main = state.metric === "z" ? (c.z >= 0 ? "+" : "") + c.z.toFixed(1) : c.heat.toFixed(1);
+      return `<td><button type="button" class="hc${cls}" data-k="${esc(k)}" aria-pressed="${state.cell === k}" title="${esc(label)}" aria-label="${esc(label)}"
+        style="background:${s.bg};color:${s.fg}">${main}<small>${c.count} 則</small></button></td>`;
+    }).join("")}</tr>`).join("");
+    $("#matrix").innerHTML = head + "<tbody>" + body + "</tbody>";
+    $("#legend").innerHTML = `<span>${state.metric === "z" ? "Gi* z 低 → 高" : "熱度 低 → 高"} <span class="ramp">${ramp.slice(1).map(v => `<i style="background:var(${v})"></i>`).join("")}</span></span>
+      <span><i class="sw"></i>熱點(z ≥ ${DATA.thresholds.z_hot})</span><span><i class="sw w"></i>溫點(z ≥ ${DATA.thresholds.z_warm})</span><span>空白格為無訊號</span>`;
+  }
+  $("#matrix").addEventListener("click", e => {
+    const b = e.target.closest("[data-k]"); if (!b) return;
+    state.cell = state.cell === b.dataset.k ? null : b.dataset.k; state.shown = 30; state.shownSig = 40;
+    renderMatrix(); renderLeads(); renderSignals();
+    if (state.cell) $("#h-leads").scrollIntoView({behavior: "smooth", block: "start"});
+  });
+
+  function spark(hist) {
+    if (!hist || hist.length < 2) return "";
+    const w = 96, h = 26, max = Math.max(...hist, 0.001);
+    const pts = hist.map((v, i) => [i * (w - 4) / (hist.length - 1) + 2, h - 3 - (v / max) * (h - 6)]);
+    const d = pts.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join("");
+    const last = pts[pts.length - 1];
+    return `<svg class="spark" viewBox="0 0 ${w} ${h}" role="img" aria-label="近 ${hist.length} 週熱度走勢"><path d="${d}"/><circle cx="${last[0]}" cy="${last[1]}" r="2.4"/></svg>`;
+  }
+  function renderHotspots() {
+    const list = DATA.hotspots.filter(c => c.product === state.product);
+    $("#hot-note").textContent = `${L.products[state.product]}:${list.length} 個`;
+    if (!list.length) { $("#hotspots").innerHTML = `<p class="empty-note">這條產品線本期沒有達到門檻的熱點,可切換「熱度」檢視訊號分布。</p>`; return; }
+    $("#hotspots").innerHTML = list.slice(0, 12).map(c => {
+      const titles = c.signal_ids.map(id => sigById[id]).filter(Boolean).slice(0, 3);
+      const lv = c.level === "hot" ? "hot" : c.level === "warm" ? "warm" : "";
+      return `<button type="button" class="hs" data-k="${esc(cellKey(c))}">
+        <div class="row"><span class="badge ${lv}">${esc(L.levels[c.level])}</span>${c.trend ? `<span class="badge ${c.trend === "new" ? "new" : ""}">${esc(L.trends[c.trend])}</span>` : ""}
+          <span class="mono">z ${c.z >= 0 ? "+" : ""}${c.z.toFixed(2)},${c.count} 則</span></div>
+        <div class="row" style="justify-content:space-between;flex-wrap:nowrap"><span class="t" style="color:var(--fg)">${esc(name("industries", c.industry))} × ${esc(L.regions[c.region])}</span>${spark(c.history)}</div>
+        <ul>${titles.map(s => `<li>${esc(s.title_zh || s.title)}</li>`).join("")}</ul></button>`;
+    }).join("");
+  }
+  $("#hotspots").addEventListener("click", e => {
+    const b = e.target.closest("[data-k]"); if (!b) return;
+    state.cell = b.dataset.k; renderMatrix(); renderLeads(); renderSignals();
+    $("#h-leads").scrollIntoView({behavior: "smooth", block: "start"});
+  });
+
+  // leads
+  $("#fprod").innerHTML = `<option value="">全部產品線</option>` + products.map(p => `<option value="${p}">${esc(L.products[p])}</option>`).join("");
+  const gradeVar = g => `var(--g${g})`;
+  const segCells = Object.fromEntries((DATA.segment_cells || []).map(c => ["seg|" + c.subsegment + "|" + c.product, new Set(c.signal_ids)]));
+  function inCell(sig) {
+    if (!sig) return false;
+    if (state.cell.startsWith("seg|")) return (segCells[state.cell] || new Set()).has(sig.id);
+    const [p, i, r] = state.cell.split("|");
+    return sig.products.includes(p) && sig.industries[p] === i && sig.region === r;
+  }
+  // segment pages: one overall score (= opportunity) and the tier scale; general pages keep A–D
+  const SEGMODE = !!DATA.segment;
+  let renderAccRows = () => {};
+  const TIER_COLOR = {"優先開發": "var(--gA)", "積極經營": "var(--gB)", "持續觀察": "var(--gD)"};
+  const TIER_SHORT = {"優先開發": "優", "積極經營": "積", "持續觀察": "觀"};
+  if (SEGMODE) {
+    $("#fgrade").innerHTML = `<option value="">全部分級</option>` + Object.keys(TIER_COLOR).map(t => `<option>${t}</option>`).join("");
+    $("#fgrade").setAttribute("aria-label", "分級");
+    $("#facc-wrap").hidden = true;
+    $("#h-leads").firstChild.textContent = "客戶明細(依綜合分數) ";
+    $("#q").placeholder = "搜尋公司、需求、次產業…";
+  }
+  function filteredLeads() {
+    const q = $("#q").value.trim().toLowerCase(), g = $("#fgrade").value, p = $("#fprod").value;
+    return DATA.leads.filter(l =>
+      (!g || (SEGMODE ? l.grade === g : g.includes(l.grade))) && (!p || l.products.includes(p)) && (!$("#facc").checked || l.account) && (!$("#fnew").checked || l.new) &&
+      (!state.cell || l.evidence.some(id => inCell(sigById[id]))) &&
+      (!q || [l.org, l.need, name("industries", l.industry), name("regions", l.region), name("products", l.product), l.next_action,
+              ...l.evidence.map(id => (sigById[id] || {}).title || "")].join(" ").toLowerCase().includes(q)));
+  }
+  function renderLeads() {
+    const list = filteredLeads();
+    $("#lead-count").textContent = `${list.length} / ${DATA.leads.length} 家`;
+    if (state.cell) {
+      const parts = state.cell.split("|");
+      const label = parts[0] === "seg" ? `${DATA.segment.subsegments[parts[1]]}、${L.products[parts[2]]}`
+        : `${L.products[parts[0]]}、${name("industries", parts[1])}、${L.regions[parts[2]]}`;
+      $("#cellchip").innerHTML = `<span class="chip-filter">${esc(label)}<button type="button" aria-label="清除格子篩選" id="clearcell">×</button></span>`;
+      $("#clearcell").onclick = () => { state.cell = null; DATA.segment ? $("#seg-matrix").querySelectorAll("[aria-pressed]").forEach(b => b.setAttribute("aria-pressed", "false")) : renderMatrix(); renderLeads(); renderSignals(); };
+    } else $("#cellchip").innerHTML = "";
+    if (SEGMODE) { renderAccRows(list); renderOthers(); return; }   // segment pages: one table, no cards
+    if (!list.length) { $("#leads").innerHTML = `<p class="empty-note">沒有符合條件的公司。</p>`; $("#more").hidden = true; return; }
+    $("#leads").innerHTML = list.slice(0, state.shown).map(l => {
+      const ev = l.evidence.map(id => sigById[id]).filter(Boolean);
+      const hs = l.hotspot;
+      const gColor = SEGMODE ? (TIER_COLOR[l.grade] || "var(--gD)") : gradeVar(l.grade);
+      const badge = SEGMODE ? `<span class="grade tier" aria-label="${esc(l.grade)}">${TIER_SHORT[l.grade] || "觀"}</span>` : `<span class="grade" aria-label="${l.grade} 級">${l.grade}</span>`;
+      const scoreBox = SEGMODE
+        ? `<div class="score" title="綜合分數 = 產品適配 + 訊號強度 + 擴廠規模">${Math.round(l.score)}<small>綜合分數</small><span class="parts">適配 ${Math.round(l.fit_part)} + 訊號 ${Math.round(l.signal_part)}</span></div>`
+        : `<div class="score">${Math.round(l.score)}<small>分</small></div>`;
+      return `<details class="lead" style="--g:${gColor}"><summary>
+        ${badge}
+        <div><div class="name">${esc(l.org)}${l.account && !SEGMODE ? '<span class="badge acc">目標客戶</span>' : ""}${l.new ? '<span class="badge new">新出現</span>' : ""}
+          ${hs.level === "hot" ? `<span class="badge hot">熱點${hs.trend ? "・" + esc(L.trends[hs.trend]) : ""}</span>` : hs.level === "warm" ? '<span class="badge warm">溫點</span>' : ""}</div>
+          <div class="sub"><span>${esc(L.products[l.product])}</span><span>${esc(name("industries", l.industry))}</span><span>${esc(L.regions[l.region])}</span>
+          <span>${l.top_intent ? esc(L.intents[l.top_intent]) : "一般動態"}</span><span class="mono">${l.signals} 則,最近 ${esc(l.last_signal)}</span></div></div>
+        ${scoreBox}</summary>
+        <div class="body"><dl>
+          ${l.need ? `<dt>需求研判</dt><dd>${esc(l.need)}</dd>` : ""}
+          ${SEGMODE ? `<dt>分數組成</dt><dd>${esc(l.grade)}:產品適配 ${l.fit_max}/3 → ${Math.round(l.fit_part)} 分,訊號強度 ${Math.round(l.signal_score)} → ${Math.round(l.signal_part)} 分</dd>` : ""}
+          <dt>建議行動</dt><dd>${esc(l.next_action)}</dd>
+          <dt>切入重點</dt><dd>${esc(l.pitch)}<span class="src-note">規格依據:${esc(l.pitch_source || "未標示")}</span></dd>
+          ${l.products.length > 1 ? `<dt>其他產品線</dt><dd>${l.products.slice(1).map(p => esc(L.products[p])).join("、")}</dd>` : ""}
+          <dt>訊號類型</dt><dd>${l.intents.map(i => esc(L.intents[i])).join("、") || "—"}</dd></dl>
+          <ol class="ev">${ev.map(s => `<li>${webUrl(s.link) ? `<a href="${esc(webUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title_zh || s.title)}</a>` : esc(s.title_zh || s.title)}
+            <span class="src">${esc(s.source)} · ${esc(s.published)}</span></li>`).join("")}</ol></div></details>`;
+    }).join("");
+    $("#more").hidden = list.length <= state.shown;
+    renderOthers();
+  }
+  function renderOthers() {
+    const others = DATA.other_mentions || [];
+    if (!SEGMODE || !others.length) { $("#others").hidden = true; return; }
+    $("#others").hidden = false;
+    $("#others > summary").textContent = `其他被提及公司(未評估適配)${others.length} 家`;
+    $("#others-list").innerHTML = others.slice(0, 40).map(o => {
+      const s = sigById[o.evidence[0]];
+      return `<li><b>${esc(o.org)}</b> <span class="mono">訊號強度 ${Math.round(o.signal_score)},${o.signals} 則,最近 ${esc(o.last_signal)}</span>
+        ${s ? `<br><span class="src">${webUrl(s.link) ? `<a href="${esc(webUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title_zh || s.title)}</a>` : esc(s.title)} · ${esc(s.source)}</span>` : ""}</li>`;
+    }).join("");
+  }
+  ["#q", "#fgrade", "#fprod", "#facc", "#fnew"].forEach(s => $(s).addEventListener("input", () => { state.shown = 30; renderLeads(); }));
+  $("#more").onclick = () => { state.shown += 30; renderLeads(); };
+
+  // signals
+  function renderSignals() {
+    let list = DATA.signals;
+    if (state.cell) list = list.filter(inCell);
+    $("#sig-count").textContent = `${list.length} 則${state.cell ? "(已依格子篩選)" : ""}`;
+    $("#signals").innerHTML = list.length ? list.slice(0, state.shownSig).map(s => `<article class="sig">
+      <div class="t">${webUrl(s.link) ? `<a href="${esc(webUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title_zh || s.title)}</a>` : esc(s.title_zh || s.title)}</div>
+      ${s.need ? `<div style="font-size:.84rem">${esc(s.need)}</div>` : ""}
+      <div class="row"><span class="mono">${esc(s.published)}</span><span>${esc(s.source)}</span>
+        ${s.intents.slice(0, 2).map(i => `<span class="badge${i === "tender" ? " hot" : ""}">${esc(L.intents[i])}</span>`).join("")}
+        <span>${s.products.map(p => esc(L.products[p]) + "/" + esc(name("industries", s.industries[p]))).join("、")}</span><span>${esc(L.regions[s.region] || s.region)}</span>
+        ${s.orgs.length ? `<span>相關公司:${s.orgs.slice(0, 3).map(esc).join("、")}</span>` : ""}</div></article>`).join("") : `<p class="empty-note">沒有訊號。</p>`;
+    $("#more-sig").hidden = list.length <= state.shownSig;
+  }
+  $("#more-sig").onclick = () => { state.shownSig += 40; renderSignals(); };
+
+  // CSV (raw data files are not published, so build it in the browser)
+  $("#csv").onclick = () => {
+    const cols = [SEGMODE ? "分級" : "等級", SEGMODE ? "綜合分數" : "分數", "公司", "目標客戶", "產品線", "應用產業", "地區", "主要訊號", "訊號數", "最近訊號", "需求研判", "建議行動", "切入重點", "規格依據", "佐證連結"];
+    const q = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+    const rows = filteredLeads().map(l => [l.grade, l.score, l.org, l.account ? "是" : "", L.products[l.product], name("industries", l.industry), L.regions[l.region],
+      l.top_intent ? L.intents[l.top_intent] : "", l.signals, l.last_signal, l.need, l.next_action, l.pitch, l.pitch_source || "",
+      l.evidence.map(id => (sigById[id] || {}).link).filter(Boolean).slice(0, 3).join(" ")]);
+    const blob = new Blob(["﻿" + [cols, ...rows].map(r => r.map(q).join(",")).join("\r\n")], {type: "text/csv;charset=utf-8"});
+    const a = Object.assign(document.createElement("a"), {href: URL.createObjectURL(blob), download: `潛在客戶-${DATA.asof}.csv`});
+    a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+
+  // segment view (客群分析)
+  const SEG = DATA.segment;
+  // configured links (e.g. the business report), opened in a new tab
+  const onPrimary = ((DATA.segment_pages || []).find(p => p.key === (DATA.segment || {}).key) || {primary: true}).primary;
+  const linkHref = l => l.page ? (onPrimary ? `${l.page}/index.html` : `../${l.page}/index.html`) : l.url;
+  const links = (DATA.links || []).filter(l => (l.page && /^[a-z0-9_-]+$/.test(l.page)) || /^https?:\/\//.test(l.url || ""));
+  if (links.length) {
+    const ext = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
+    $("#extlinks").hidden = false;
+    $("#extlinks").innerHTML = links.map(l => l.page
+      ? `<a href="${esc(linkHref(l))}">${esc(l.name)}</a>`
+      : `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.name)}${ext}<span class="sr-only">(在新分頁開啟)</span></a>`).join("");
+  }
+  // segment tabs: the primary segment's page is /leads/index.html, the others /leads/<key>/index.html
+  const pages = (SEG && DATA.segment_pages) || [];
+  if (pages.length > 1) {
+    const herePrimary = (pages.find(p => p.key === SEG.key) || {}).primary;
+    const href = p => herePrimary ? (p.primary ? "index.html" : `${p.key}/index.html`) : (p.primary ? "../index.html" : `../${p.key}/index.html`);
+    $("#seglinks").hidden = false;
+    $("#seglinks").innerHTML = `<span style="font-size:.84rem;color:var(--muted);align-self:center">客群:</span>` +
+      pages.map(p => p.key === SEG.key ? `<a class="tab" aria-current="page" href="${esc(href(p))}">${esc(p.name)}</a>` : `<a class="tab" href="${esc(href(p))}">${esc(p.name)}</a>`).join("");
+  }
+  if (SEG) {
+    $("#seg-sec").hidden = false; $("#map-sec").hidden = true; $("#hot-sec").hidden = true;
+    document.querySelector("h1").textContent = `商機雷達:${DATA.title || SEG.name}`;
+    document.title = DATA.title && DATA.title !== SEG.name ? `商機雷達:${DATA.title}(${SEG.name})` : `商機雷達:${SEG.name}`;
+    $("#seg-name").textContent = SEG.name;
+    $("#seg-note").textContent = `最近 ${SEG.days} 天,半衰期 ${SEG.half_life_days} 天`;
+    $("#seg-desc").hidden = true;
+    document.querySelector(".lede").textContent = SEG.description + "。名單先依產品適配度排出每一家,再以近期需求訊號(擴產、訂單、認證…)與次產業熱點調整順序。";
+    const tiers = st.tiers || {};
+    $("#stats").innerHTML = [[st.accounts, "目標客戶"], ...Object.entries(tiers).map(([k, v]) => [v, k]), [st.signals, "需求訊號"],
+      [DATA.segment_cells.filter(c => c.level === "hot").length, "次產業熱點"]].map(([v, l]) => `<div class="stat"><b>${v}</b><span>${esc(l)}</span></div>`).join("");
+    const subs = Object.keys(SEG.subsegments);
+    const sc = Object.fromEntries(DATA.segment_cells.map(c => [c.subsegment + "|" + c.product, c]));
+    const renderSegMatrix = () => {
+      $("#seg-matrix").innerHTML = `<thead><tr><th scope="col">次產業 \\ 產品線</th>${products.map(p => `<th scope="col">${esc(L.products[p])}</th>`).join("")}</tr></thead><tbody>` +
+        subs.map(sb => `<tr><th scope="row">${esc(SEG.subsegments[sb])}</th>${products.map(p => {
+          const c = sc[sb + "|" + p];
+          if (!c || !c.heat) return `<td><div class="hc empty" aria-hidden="true"></div></td>`;
+          const t = Math.max(0, Math.min(1, (c.z + 0.5) / 3.5)), i = Math.min(5, Math.max(1, Math.round(t * 5)));
+          const cls = c.level === "hot" ? " is-hot" : c.level === "warm" ? " is-warm" : "";
+          const k = "seg|" + sb + "|" + p, label = `${SEG.subsegments[sb]} × ${L.products[p]}:z ${c.z.toFixed(2)},${c.count} 則,${L.levels[c.level]}`;
+          return `<td><button type="button" class="hc${cls}" data-sk="${esc(k)}" aria-pressed="${state.cell === k}" title="${esc(label)}" aria-label="${esc(label)}"
+            style="background:var(${ramp[i]});color:${i >= 4 ? "var(--on-accent)" : "var(--fg)"}">${c.z >= 0 ? "+" : ""}${c.z.toFixed(1)}<small>${c.count} 則</small></button></td>`;
+        }).join("")}</tr>`).join("") + "</tbody>";
+      $("#seg-legend").innerHTML = `<span>Gi* z 低 → 高 <span class="ramp">${ramp.slice(1).map(v => `<i style="background:var(${v})"></i>`).join("")}</span></span>
+        <span><i class="sw"></i>熱點</span><span><i class="sw w"></i>溫點</span><span>「其他未歸戶業者」= 未歸戶到名單公司的產業新聞,參與統計但不標熱點</span>`;
+    };
+    $("#seg-matrix").addEventListener("click", e => {
+      const b = e.target.closest("[data-sk]"); if (!b) return;
+      state.cell = state.cell === b.dataset.sk ? null : b.dataset.sk; state.shown = 30; state.shownSig = 40;
+      renderSegMatrix(); renderLeads(); renderSignals();
+      if (state.cell) $("#acc-filters").scrollIntoView({behavior: "smooth", block: "start"});
+    });
+    const MATS = DATA.signal_materials || {};
+    const matTag = (id, a) => { const b = (a.evidence_basis || {})[id]; if (!b) return "";
+      const terms = esc((MATS[id] || []).join("、"));
+      return b === "explicit" ? `<span class="badge mat-x" title="報導以這家公司為主詞,並提到材料字詞">明確提及:${terms}</span> `
+        : b === "co_mention" ? `<span class="badge mat-i" title="報導提到材料,但主詞是其他公司">他公司提及:${terms}</span> `
+        : b === "manual" ? `<span class="badge mat-m" title="人工整理,材料由整理者標註">人工標註</span> `
+        : `<span class="badge mat-i" title="報導沒有提到材料,依公司產品適配度推估">材料推估</span> `; };
+    const FIT_LABEL = {superalloy: "高溫", titanium: "鈦", aluminum: "鋁", steel: "鋼", cobalt: "鈷"};
+    const dots = n => `<span class="dots" aria-label="適配 ${n} / 3">${[1, 2, 3].map(i => `<i class="${i <= n ? "on" : ""}"></i>`).join("")}</span>`;
+    const tierCls = t => ({"優先開發": "t1", "積極經營": "t2"})[t] || "t3";
+    const accByOrg = Object.fromEntries(DATA.accounts.map((a, i) => [a.org, {a, rank: i + 1}]));
+    renderAccRows = list => {
+      const shown = list.map(l => accByOrg[l.org]).filter(Boolean);
+      $("#acc-count").textContent = `${shown.length} / ${DATA.accounts.length} 家`;
+      $("#seg-acc").innerHTML = `<thead><tr><th>#</th><th>公司</th><th>次產業</th><th>綜合分數</th><th>分級</th><th>主推產品</th><th>產品適配</th><th>近期訊號</th><th>建議行動</th></tr></thead><tbody>` +
+        (shown.length ? "" : `<tr><td colspan="9" class="empty-note">沒有符合條件的公司。</td></tr>`) +
+        shown.map(({a, rank}) => { const l = DATA.leads.find(x => x.org === a.org) || {}; const i = rank - 1; return `<tr class="row" data-i="${i}" tabindex="0" aria-expanded="false"><td class="num">${rank}</td>
+        <td><b>${esc(a.org)}</b>${a.ticker ? ` <span class="mono" style="color:var(--muted);font-size:.78rem">${esc(a.ticker)}</span>` : ""}${l.new ? ' <span class="badge new">新出現</span>' : ""}${a.chain_tier ? ` <span class="badge acc" title="設備大廠${a.chain_tier === 1 ? "一" : "二"}階供應商">${a.chain_tier === 1 ? "一" : "二"}階</span>` : ""}</td>
+        <td>${esc(SEG.subsegments[a.subsegment] || a.subsegment)}${l.hotspot && l.hotspot.level === "hot" ? ' <span class="badge hot">熱點</span>' : l.hotspot && l.hotspot.level === "warm" ? ' <span class="badge warm">溫點</span>' : ""}</td>
+        <td><span class="oppbar"><i style="width:${Math.round(a.opportunity * 0.8)}px"></i><span class="mono">${Math.round(a.opportunity)}</span></span><span class="parts" style="font-size:.7rem;color:var(--muted)">適配 ${Math.round(a.fit_part)} + 訊號 ${Math.round(a.signal_part)}${a.value_part ? ` + 規模 ${Math.round(a.value_part)}` : ""}</span></td>
+        <td><span class="tier ${tierCls(a.tier)}">${esc(a.tier)}</span></td><td>${esc(L.products[a.best_product])}</td>
+        <td><span class="fitcell">${products.map(p => `<span>${esc(FIT_LABEL[p] || L.products[p])} ${dots(a.fit[p] || 0)}</span>`).join("")}</span></td>
+        <td>${a.signals ? `${esc(L.intents[a.top_intent] || "動態")}<br><span class="mono" style="font-size:.76rem;color:var(--muted)">${a.signals} 則,${esc(a.last_signal)}</span><br>${(a.material_basis || {}).explicit ? `<span class="badge mat-x">材料明確 ${a.material_basis.explicit} 則</span>` : (a.material_basis || {}).manual ? '<span class="badge mat-m">人工標註</span>' : '<span class="badge mat-i">材料推估</span>'}` : '<span style="color:var(--muted)">—</span>'}</td>
+        <td>${esc(a.next_action)}</td></tr>
+        <tr class="detail" data-d="${i}" hidden><td></td><td colspan="8"><dl class="acc-dl">
+          <dt>分數組成</dt><dd>產品適配 ${Math.max(...Object.values(a.fit), 0)}/3 → ${Math.round(a.fit_part)} 分,訊號強度 ${Math.round(a.signal_score)} → ${Math.round(a.signal_part)} 分,規模 ${Math.round(a.value_score || 0)} → ${Math.round(a.value_part || 0)} 分</dd>
+          ${a.estimate && a.estimate.value ? `<dt>預估材料需求</dt><dd>${esc(a.estimate.summary)}<span class="src-note">決策樹估算:依報導「${esc(a.estimate.title)}」的金額推算;占比為粗估的規劃假設,不是實際耗用量</span></dd>` : ""}
+          ${l.need ? `<dt>需求研判</dt><dd>${esc(l.need)}</dd>` : ""}
+          ${a.chain_tier ? `<dt>供應鏈位置</dt><dd>設備大廠${a.chain_tier === 1 ? "一" : "二"}階供應商(客戶:${esc((a.customers || []).join("、") || "客戶未公開")})${a.chain_source ? `<span class="src-note">來源:${a.chain_source.split(/;\s*/).map(x => { const m = x.match(/^(.*?)\s+(https?:\/\/\S+)$/); return m ? `<a href="${esc(m[2])}" target="_blank" rel="noopener">${esc(m[1])}</a>` : esc(x); }).join("、")}</span>` : ""}</dd>` : ""}
+          <dt>材料依據</dt><dd>${esc(a.material_summary || "")}</dd>
+          <dt>推估理由</dt><dd>${esc(a.note)}<span class="src-note">產品適配度依公開業務內容推估,尚未經拜訪確認</span></dd>
+          <dt>切入重點</dt><dd>${esc(a.pitch)}<span class="src-note">規格依據:${esc(a.pitch_source || "未標示")}</span></dd>
+          ${(l.intents || []).length ? `<dt>訊號類型</dt><dd>${l.intents.map(k => esc(L.intents[k])).join("、")}</dd>` : ""}</dl>
+          ${a.evidence.length ? `<ol class="ev" style="margin-top:6px">${a.evidence.map(id => sigById[id]).filter(Boolean).map(s => `<li>${matTag(s.id, a)}${webUrl(s.link) ? `<a href="${esc(webUrl(s.link))}" target="_blank" rel="noopener">${esc(s.title_zh || s.title)}</a>` : esc(s.title)} <span class="src">${esc(s.source)} · ${esc(s.published)}</span></li>`).join("")}</ol>` : ""}</td></tr>`; }).join("") + "</tbody>";
+    };
+    // one list on segment pages: filters and the other-companies list move to the table; the card list is hidden
+    $("#acc-filters").appendChild(document.querySelector("#leads-sec .filters"));
+    $("#acc-others").appendChild($("#others"));
+    $("#leads-sec").hidden = true;
+    const toggle = tr => { const d = $(`[data-d="${tr.dataset.i}"]`); d.hidden = !d.hidden; tr.setAttribute("aria-expanded", String(!d.hidden)); };
+    $("#seg-acc").addEventListener("click", e => { const tr = e.target.closest("tr.row"); if (tr && !e.target.closest("a")) toggle(tr); });
+    $("#seg-acc").addEventListener("keydown", e => { const tr = e.target.closest("tr.row"); if (tr && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); toggle(tr); } });
+    $("#acc-csv").onclick = () => {
+      const cols = ["順位", "公司", "代號", "次產業", "綜合分數", "產品適配分", "訊號分", "分級", "主推產品", ...products.map(p => `${L.products[p]}適配`), "訊號數", "最近訊號", "建議行動", "推估理由", "切入重點", "規格依據", "材料依據", "規模分", "預估材料需求(NT$/年)", "估算依據"];
+      const q = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+      const keep = new Set(filteredLeads().map(l => l.org));
+      const rows = DATA.accounts.filter(a => keep.has(a.org)).map(a => [DATA.accounts.indexOf(a) + 1, a.org, a.ticker, SEG.subsegments[a.subsegment], a.opportunity, a.fit_part, a.signal_part, a.tier, L.products[a.best_product],
+        ...products.map(p => a.fit[p] || 0), a.signals, a.last_signal, a.next_action, a.note, a.pitch, a.pitch_source || "", a.material_summary || "", a.value_part || 0, (a.estimate || {}).value || 0, (a.estimate || {}).summary || ""]);
+      const blob = new Blob(["\ufeff" + [cols, ...rows].map(r => r.map(q).join(",")).join("\r\n")], {type: "text/csv;charset=utf-8"});
+      const el = Object.assign(document.createElement("a"), {href: URL.createObjectURL(blob), download: `${SEG.name}-開發名單-${DATA.asof}.csv`});
+      el.click(); setTimeout(() => URL.revokeObjectURL(el.href), 1000);
+    };
+    renderSegMatrix();
+  }
+
+  function renderAll() { if (!SEG) { renderMatrix(); renderHotspots(); } renderLeads(); renderSignals(); }
+  renderAll();
+})();
+</script>
+</body>
+</html>

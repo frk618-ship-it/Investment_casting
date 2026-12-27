@@ -1,0 +1,31 @@
+# 政府採購標案追蹤(tender_watch):用 g0v 標案 API(pcc-api.openfun.app,資料來自政府電子採購網)
+# 依「標案名稱」搜尋下列關鍵字,整理成 <網站>/tenders/ 的標案參考頁。
+# 每個關鍵字是一個片語(API 會加引號精確比對);exclude 是標題含有就排除的字。
+years: 3            # 只保留最近 N 年的公告
+max_pages: 5        # 每個關鍵字最多抓幾頁(每頁 100 筆,依日期新到舊)
+# 另外抓完整公告明細(品項、數量、各家投標金額)的標案 → reports/tenders/details/
+# 例如 - {unit: 漢翔, title: 鑄件, exclude: []}(unit、title 都是「包含」比對)
+details:
+  - {unit: "", title: 精密鑄造}
+  - {unit: "", title: 脫蠟}
+categories:
+  - key: casting
+    label: 精密鑄造與鑄件
+    keywords: [精密鑄造, 精鑄, 脫蠟, 鑄件, 鑄鋼, 鑄造]
+    exclude: [鑄鐵管, 鑄鐵蓋, 人孔, 水溝蓋, 銅像, 雕像, 公共藝術, 鑄造錢幣, 紀念幣, 工程技術服務]
+  - key: turbine
+    label: 渦輪與熱段零件
+    keywords: [渦輪葉片, 動葉片, 靜葉片, 熱段組件, 氣渦輪機, 燃氣渦輪, 導向葉片, 渦輪葉輪]
+    exclude: [風力, 渦輪增壓機油]
+  - key: ni_alloy
+    label: 鎳基與高溫合金
+    keywords: [鎳基合金, 鎳合金, 高溫合金, 超合金, Inconel, 英高鎳, Hastelloy, 赫史特, 鈷基合金, 鈷鉻]
+    exclude: []
+  - key: ti_alloy
+    label: 鈦與鈦合金
+    keywords: [鈦合金, 6Al4V, 純鈦, 鈦鑄件, 鈦棒, 鈦板]
+    exclude: []
+  - key: pump_valve
+    label: 泵浦葉輪與閥體
+    keywords: [葉輪, 泵殼, 閥體, 不鏽鋼閥, 不銹鋼閥, 泵浦零件]
+    exclude: [清洗, 保養工作, 疏濬]

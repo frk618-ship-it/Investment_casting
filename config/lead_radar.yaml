@@ -1,0 +1,437 @@
+# 商機雷達(lead_radar):精密鑄造件首次業務開發 — 找出「正在尋找」高溫合金、鈦合金、鋁合金、不鏽鋼與鈷鉻合金精鑄件的潛在客戶
+#
+# 概念:以「客群」(segments)為單位,把每一則公開資訊(新聞、標案、展會、詢價紀錄)當成一個「需求訊號」,
+# 落到客群的「次產業 × 產品線」熱度網格上,用熱點分析(Getis-Ord Gi*)找出需求集中的區塊,
+# 再把訊號歸到客群內的公司,依「產品適配 × 近期訊號」排出開發順序。
+# 主要客群(primary_segment)是網站 /leads/ 的首頁;其他客群在 /leads/<key>/。
+#
+# 本檔可自由增刪:產品關鍵字、應用產業、需求訊號類型與權重、地區、目標客戶清單。
+# 關鍵字比對不分大小寫,英文字詞以單字邊界比對("Ti" 不會比對到 "Time")。
+
+settings:
+  primary_segment: tw_aero   # 商機雷達的主要客群(網站首頁)
+  title: 台灣航太與國防       # 頁面標題「商機雷達:<title>」;留空則顯示各客群名稱
+  # 每個商機雷達頁面頁首的連結按鈕:url = 外部 http(s) 網址;page = 網站內頁(<網站>/leads/<page>/,只需網站密碼)
+  # 例如 - {name: 業務報告, page: report}:把報告放在 reports/leads/business_report.md,site 指令會產生 /leads/report/
+  links: []
+  days: 30                 # 蒐集最近 N 天的新聞,也是熱度計算的時間窗
+  half_life_days: 14       # 時間衰減半衰期:14 天前的訊號權重剩一半
+  history_weeks: 8         # 回看幾週的熱度,判斷新興 / 持續 / 升溫 / 降溫
+  request_delay: 0.6       # 每次抓取間隔秒數
+  default_editions: [zh-TW, en]
+  google_news: true
+  bing_news: false
+  feeds: []                # 自訂 RSS(例如標案、展會、產業公會新聞稿):- {name: "...", url: "https://...", edition: zh-TW}
+  hotspot:
+    z_hot: 1.96            # Gi* z ≥ 1.96(95% 信心)為熱點
+    z_warm: 1.0            # Gi* z ≥ 1.0 為溫點(值得留意)
+    min_signals: 2         # 熱點至少要有幾則訊號,避免單一新聞撐出熱點
+    neighbor_weight: 0.3   # 鄰格權重(自己 = 1):同產業其他地區、同地區其他產業;1 = 標準二元 Gi*
+  grades: {A: 70, B: 45, C: 25}   # 潛在客戶分數門檻(0–100)
+  # 標題命中這些字詞多半是股市行情或股價新聞,權重 × noise_factor
+  noise_terms: [股價, 漲停, 跌停, 目標價, 外資, 收盤, 盤中, 股東會, 熱門股, 小漲, 小跌, 即時新聞, 利好, 龍頭, 龙头, 淨利, 净利, 預增, 预增, 三季報, 三季报, 年報, 年报, 研報, 研报, 點評, 点评, 概念股,
+                股市, 個股, 早盤, 盤前, 尾盤, 走揚, 上漲, 大漲, 漲勢, 漲幅, 亮燈, 千金股, 看盤, 估值, EPS, 存股, 爆料, 投顧, 選股, 成分股, 剔除, 波段, 操盤, 股倉, 誰更有戲, 誰先吃,
+                台股, 大盤, 殺盤, 血崩, 權值股, 加權指數, 勁揚, 外銷訂單,
+                stock price, shares rose, shares fell, price target, earnings, 株価]
+  noise_factor: 0.3
+  # ── 決策樹:擴廠規模 → 預估材料需求 → 規模分數 ──────────────────────────────
+  # 報導標題中的金額(新台幣)× 意圖係數 × 次產業的材料占比 × 公司適配度 / 3 = 預估每年材料需求金額;
+  # 取該公司最大的一筆,以對數刻度換成 0–100(100 萬元 = 0、10 億元 = 100),占綜合分數 weight。
+  # 綜合分數 = 0.4 × 產品適配 + 0.6 × 訊號強度 + weight × 規模分數(上限 100;沒有金額新聞的公司分數不變)
+  # !! 下列占比都是「粗估的規劃假設」,不是實際耗用量;請依實際接單與拜訪結果修正。
+  # ── 決策樹:擴廠規模 → 預估材料需求 → 規模分數 ──────────────────────────────
+  # 報導標題中的金額(新台幣)× 意圖係數 × 次產業的材料占比 × 公司適配度 / 3 = 預估每年材料需求金額;
+  # 取該公司最大的一筆,以對數刻度換成 0–100(100 萬元 = 0、10 億元 = 100),占綜合分數 weight。
+  # 綜合分數 = 0.4 × 產品適配 + 0.6 × 訊號強度 + weight × 規模分數(上限 100;沒有金額新聞的公司分數不變)
+  # !! 下列占比都是「粗估的規劃假設」,不是實際耗用量;請依實際接單與拜訪結果修正。
+  estimate:
+    weight: 0.15
+    fx: {元: 1, 美元: 32, 日圓: 0.21, 歐元: 35, 人民幣: 4.5}      # 換算新台幣的概略匯率
+    intents: {expansion: 1.0, tender: 1.0, contract: 0.5, maintenance: 0.3}   # 訂單金額是營收不是資本支出,打 5 折;歲修 3 折
+    tree:                         # 客群 → 次產業 → 產品線:每 1 元投資 / 訂單金額對應的年精鑄件需求(粗略假設,請依實績修正)
+      tw_aero:
+        engine:    {superalloy: 0.040, titanium: 0.020, steel: 0.005}
+        structure: {titanium: 0.015, aluminum: 0.015, steel: 0.005}
+        drone:     {aluminum: 0.030, titanium: 0.010}
+      tw_energy:
+        turbine:   {superalloy: 0.020, steel: 0.010}
+        power:     {steel: 0.004, superalloy: 0.001}
+      tw_fluid:
+        pump:      {steel: 0.060, titanium: 0.004}
+        valve:     {steel: 0.080, superalloy: 0.004}
+      tw_medical:
+        ortho:     {cobalt: 0.060, titanium: 0.040}
+        device:    {steel: 0.020, titanium: 0.010}
+      tw_semi_cooling:
+        parts:     {aluminum: 0.020, steel: 0.015}
+        cooling:   {steel: 0.015, aluminum: 0.020}
+      tw_sports:
+        golf:      {titanium: 0.080, steel: 0.050}
+        bike:      {aluminum: 0.020, titanium: 0.004}
+      tw_mobility:
+        auto:      {steel: 0.020, aluminum: 0.015, superalloy: 0.003}
+        machine:   {steel: 0.010, aluminum: 0.010}
+  # 標題命中這些字詞直接捨棄:市場調查報告廣告、遊戲、產品評測與購物優惠(不是採購需求)
+  drop_terms: [市場預測, 市场预测, 市場規模, 市场规模, 市場報告, 市场报告, 研究報告, 研究报告, 年預測, 年预测, CAGR, "Market to Reach", "Market Size", "Market Share",
+               "Market Report", "Market Expansion", "Market Outlook", "Market Forecast", "Market Analysis", "market research",
+               game, games, trailer, gameplay, PS5, Pokémon, hands-on, unboxing, "best gravel", discount, 評測, 开箱, 開箱, 遊戲, 游戏, 優惠, 折扣]
+  # 同業與材料商:不列為潛在客戶(新聞仍計入市場熱度)
+  exclude_orgs: [Howmet, Precision Castparts, PCC, CPP, Doncasters, 鷹普, 鹰普, 應流, 应流, 鋼研高納, 钢研高纳, 圖南股份, 图南股份, 萬澤, 万泽, 永瀚,
+                 榮剛, 精剛, ATI, Carpenter, Haynes, 隆達股份, 隆达股份, 撫順特鋼, 抚顺特钢, 大同特殊鋼, 天陽航太]
+
+  editions:
+    zh-TW: {hl: zh-TW, gl: TW, ceid: "TW:zh-Hant", region: TW}
+    zh-CN: {hl: zh-CN, gl: CN, ceid: "CN:zh-Hans", region: CN}
+    en:    {hl: en-US, gl: US, ceid: "US:en"}
+    ja:    {hl: ja,    gl: JP, ceid: "JP:ja", region: JP}
+    ko:    {hl: ko,    gl: KR, ceid: "KR:ko", region: KR}
+
+# ── 產品線 ──────────────────────────────────────────────────────────────
+# keywords   本地比對:新聞必須提到其中之一才算這條產品線的訊號
+# search     搜尋用的精簡字詞(會與各應用產業的 search 字詞組成查詢)
+# industries 這條產品線的目標應用產業(對應下方 industries 的 key);落在這些產業的公司「產業適配」最高
+# pitch      業務切入話術重點(報告與名單的建議行動會帶出);pitch_source 是規格依據
+products:
+  - key: superalloy
+    name: 高溫合金精鑄件
+    editions: [zh-TW, zh-CN, en]
+    keywords: [高溫合金, 高温合金, 超合金, 鎳基合金, 镍基合金, 渦輪葉片, 涡轮叶片, 導向葉片, 熱段, superalloy, superalloys, Inconel, "alloy 718", IN718, IN738, turbine blade, turbine blades, turbine vane, airfoil, hot section, 耐熱合金, 초내열합금]
+    search: [高溫合金, 渦輪葉片, 高温合金, superalloy, turbine blade]
+    industries: [aerospace, power, automotive, valve_pump, oil_gas]
+    pitch: 真空熔煉澆鑄的葉片、導向葉片、渦輪殼與熱段靜件;等軸晶為主,可談熱均壓、X 光與材質證明
+    pitch_source: "一般產業常見規格,尚未對照自家製造能力與認證"   # 換成自家能力表後請改寫
+
+  - key: titanium
+    name: 鈦合金精鑄件
+    editions: [zh-TW, zh-CN, en]
+    keywords: [鈦合金, 钛合金, 鈦, 钛, titanium, Ti-6Al-4V, Ti6Al4V, TC4, チタン, 티타늄]
+    search: [鈦合金, 鈦鑄件, 钛合金, titanium casting]
+    exclude: [鈦媒體, 钛媒体, 鈦白粉, 钛白粉, 二氧化鈦, 二氧化钛, titanium dioxide, TiO2, 鈦昇, 钛昇]
+    industries: [aerospace, medical, sports, marine, valve_pump, semi_equipment]
+    pitch: Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件
+    pitch_source: "一般產業常見規格,尚未對照自家製造能力與認證"   # 換成自家能力表後請改寫
+
+  - key: aluminum
+    name: 鋁合金精鑄件
+    editions: [zh-TW, zh-CN, en]
+    keywords: [鋁合金, 铝合金, 鋁鑄件, 铝铸件, 鋁殼, 壓鑄, 压铸, A356, A357, aluminum casting, aluminium casting, aluminum alloy, アルミ鋳造, 알루미늄 주조]
+    search: [鋁合金 鑄件, 鋁鑄件, aluminum casting]
+    industries: [aerospace, drone, ai_server, semi_equipment, automotive, robot, sports]
+    pitch: A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣
+    pitch_source: "一般產業常見規格,尚未對照自家製造能力與認證"   # 換成自家能力表後請改寫
+
+  - key: steel
+    name: 不鏽鋼 / 特殊鋼精鑄件
+    editions: [zh-TW, zh-CN, en]
+    keywords: [不鏽鋼, 不銹鋼, 不锈钢, 特殊鋼, 特殊钢, 鑄鋼, 铸钢, 精密鑄造, 精密铸造, 脫蠟, 脱蜡, 鑄件, 铸件, 閥體, 阀体, 葉輪, 叶轮, stainless steel, 17-4PH, duplex, investment casting, castings, valve body, impeller, 鋳鋼, 스테인리스]
+    search: [不鏽鋼 鑄件, 精密鑄造, 閥體, 葉輪, investment casting]
+    industries: [valve_pump, power, chemical, marine, automotive, robot, semi_equipment, ai_server, medical, aerospace, sports, oil_gas]
+    pitch: 304 / 316 / 17-4PH / 雙相鋼的閥體、葉輪、結構件;壓力試驗、非破壞檢測與材質證明一次到位
+    pitch_source: "一般產業常見規格,尚未對照自家製造能力與認證"   # 換成自家能力表後請改寫
+
+  - key: cobalt
+    name: 鈷鉻合金精鑄件
+    editions: [zh-TW, en]
+    keywords: [鈷鉻, 钴铬, 鈷基合金, 人工關節, 人工关节, 人工膝關節, 骨科植入, cobalt chrome, cobalt-chrome, cobalt chromium, CoCrMo, Stellite, orthopedic implant, knee implant, コバルトクロム]
+    search: [鈷鉻合金, 人工關節, cobalt chrome]
+    industries: [medical, valve_pump, power]
+    pitch: CoCrMo 人工關節股骨件等耐磨件;ISO 13485、清潔度與追溯文件
+    pitch_source: "一般產業常見規格,尚未對照自家製造能力與認證"   # 換成自家能力表後請改寫
+
+# ── 應用產業 ───────────────────────────────────────────────────────────
+# keywords  本地比對(判斷訊號屬於哪個產業);search 搜尋用(取 2–4 個最具代表性的字)
+industries:
+  aerospace: {name: 航太與國防, search: [航太, 航空引擎, aerospace, jet engine],
+    keywords: [航太, 航空, 航天, 飛機, 飞机, 發動機, 发动机, 航空引擎, 國防, 国防, 飛彈, 導彈, 衛星, 卫星, 火箭, aerospace, aircraft, jet engine, aero engine, airframe, satellite, defense, missile, 航空機, 항공]}
+  drone: {name: 無人機, search: [無人機, drone],
+    keywords: [無人機, 无人机, 無人載具, drone, drones, UAV, ドローン, 드론]}
+  power: {name: 發電與燃氣渦輪, search: [燃氣渦輪, 燃氣輪機, gas turbine],
+    keywords: [燃氣輪機, 燃气轮机, 燃氣渦輪, 燃機, 汽輪機, 電廠, 电厂, 發電, 核電, 核电, 電網, gas turbine, steam turbine, power plant, nuclear, ガスタービン, 가스터빈]}
+  valve_pump: {name: 泵浦與閥門, search: [泵浦, 閥門, pump, valve],
+    keywords: [泵浦, 泵, 水泵, 閥門, 阀门, 閥, 流體, 流体, pump, pumps, valve, valves, flow control, ポンプ, バルブ, 펌프, 밸브]}
+  chemical: {name: 化工與製藥設備, search: [化工, 石化, chemical plant],
+    keywords: [化工, 石化, 製藥, 制药, 熱交換器, 换热器, 反應器, chemical, petrochemical, pharmaceutical, heat exchanger]}
+  oil_gas: {name: 油氣能源, search: [天然氣, 油氣, oil and gas, LNG],
+    keywords: [石油, 天然氣, 天然气, 油氣, 油气, LNG, 煉油, oil and gas, offshore, subsea, pipeline, refinery]}
+  medical: {name: 醫療器材, search: [醫療器材, 植入物, orthopedic, medical implant],
+    keywords: [醫療, 医疗, 植入物, 人工關節, 骨科, 牙科, 手術器械, 微創, implant, implants, orthopedic, dental, medical device, surgical, 医療機器, 의료기기]}
+  semi_equipment: {name: 半導體設備零組件, search: [半導體設備, 設備零組件, semiconductor equipment],
+    keywords: [半導體設備, 半导体设备, 設備零組件, 零組件, 腔體, 腔体, 真空閥, semiconductor equipment, vacuum chamber, 半導体製造装置]}
+  ai_server: {name: AI 伺服器液冷, search: [液冷, 水冷板, liquid cooling],
+    keywords: [AI伺服器, AI 伺服器, 液冷, 水冷, 水冷板, 快接頭, 分歧管, CDU, 散熱, 機櫃, AI server, liquid cooling, cold plate, manifold, quick disconnect]}
+  automotive: {name: 汽車零組件, search: [汽車零件, 渦輪增壓器, auto parts, turbocharger],
+    keywords: [汽車, 汽车, 車用, 渦輪增壓, 涡轮增压, 電動車, 电动车, automotive, turbocharger, EV, auto parts, 自動車, 자동차]}
+  robot: {name: 機器人與工具機, search: [機器人, 工具機, robot, machine tool],
+    keywords: [機器人, 机器人, 人形機器人, 減速機, 减速器, 工具機, 机床, 自動化, robot, robots, humanoid, machine tool, reducer, ロボット, 로봇]}
+  sports: {name: 運動器材, search: [高爾夫球頭, 自行車, golf club, bicycle],
+    keywords: [高爾夫, 高尔夫, 球頭, 球头, 球桿, 自行車, 自行车, 運動器材, golf, bicycle, e-bike, sporting goods, ゴルフ, 골프]}
+  marine: {name: 船舶與海水淡化, search: [造船, 海水淡化, shipbuilding],
+    keywords: [船舶, 造船, 潛艦, 潜艇, 海水淡化, 離岸風電, shipbuilding, shipyard, desalination, submarine, marine]}
+
+# ── 需求訊號(意圖)──────────────────────────────────────────────────────
+# weight  意圖強度:招標採購最強(明確在找供應商),政策補助最弱(只是可能)
+# action  對應的業務下一步(名單上的「建議行動」)
+intents:
+  tender:        {name: 招標採購,   weight: 5.0, action: "立即索取標案 / RFQ 規格,確認投標資格、交期與截止日",
+                  weak: [採購, 采购, 询价, 詢價, 比價],     # 也常出現在賣方或無關新聞:有 void 字詞時不算
+                  void: [鋼價, 盤價, 開盤, 開出, 客戶, 買氣, 廉政, 庇護工場, 採購策略, 教育訓練, 執行率, 比價行情, 買油, 運費],
+                  keywords: [招標, 招标, 標案, 公開招標, 徵求供應商, 征集供应商, tender, RFQ, RFP, request for quotation, request for proposal, procurement, sourcing, bid,
+                             purchase order, seeks supplier, seeking suppliers, 入札, 調達, 입찰, 구매]}
+  shortage:      {name: 缺料與交期, weight: 4.0, action: "主動提出可交貨量、交期與替代牌號 / 規格方案",
+                  keywords: [缺貨, 缺料, 短缺, 供不應求, 供不应求, 交期, 斷鏈, 断供, 去中化, 吃緊, 吃紧, shortage, supply crunch, lead time, supply constraint, tight supply,
+                             supply stays tight, supply remains tight, supply chain disruption, 品薄, 부족]}
+  expansion:     {name: 擴產與新廠, weight: 4.0, action: "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+                  weak: [投資, 投资, invest, commits],      # 「投資」要搭配廠 / 產線 / 設備等字詞,且不是財務投資
+                  context: [廠, 厂, 產線, 产线, 設備, 设备, 擴, 扩, 興建, 動土, 產能, 产能, 規模, 園區, 基地, plant, fab, facility, capacity, line],
+                  void: [基金, 創投, 现增, 現增, 增資, 私募, 投資收益, 投資人, 轉投資, 投資達人, 合資, 入股, 股權, 持股, 多角化, 投資上限],
+                  keywords: [擴產, 扩产, 擴建, 扩建, 新廠, 新厂, 建廠, 建厂, 動土, 动工, 投產, 投产, 量產, 量产, 產能, 产能, 資本支出, 设厂,
+                             expansion, expand, new plant, new fab, new facility, groundbreaking, capacity, capex, mass production, 増産, 新工場, 증설, 신공장]}
+  maintenance:   {name: 歲修與汰換, weight: 3.5, action: "在歲修 / 停爐排程前提案備品材料、替代牌號與交期,爭取列入備品清單",
+                  keywords: [歲修, 大修, 停爐, 停機檢修, 定修, 汰舊換新, 汰換, 設備更新, 腐蝕洩漏, turnaround, shutdown maintenance, revamp, 定期修理]}
+  contract:      {name: 訂單與專案, weight: 3.0, action: "鎖定得標方與其一階供應商,提案配套材料與備料",
+                  keywords: [訂單, 订单, 合約, 合同, 得標, 中標, 中标, 簽約, 签约, 專案, 項目, 交機, 取得機器設備, 取得設備, order, contract, awarded, deal, backlog, program, programme, 受注, 수주]}
+  qualification: {name: 認證與在地化, weight: 3.0, action: "準備材料認證文件(AS9100、NADCAP、ISO 13485、材質證明),爭取第二供應商資格",
+                  keywords: [認證, 认证, 驗證, 验证, 合格供應商, 供應鏈, 供应链, 在地化, 國產化, 国产化, 第二供應商, 選定, 入選, qualification, qualified supplier, approved supplier, supply chain,
+                             localization, second source, dual source, selected by, approved by, evaluates, evaluate, new supplier, AS9100, NADCAP, ISO 13485, 国産化, 국산화]}
+  new_product:   {name: 新產品研發, weight: 2.5, action: "安排研發端技術拜訪,提供試樣與材料數據",
+                  keywords: [研發, 研发, 新產品, 新产品, 新品, 開發, 开发, 推出, 發表, 量試, 試產, R&D, launch, unveil, prototype, develop, next-generation, 開発, 개발]}
+  hiring:        {name: 徵才擴編,   weight: 1.5, action: "從新設部門或新任主管切入,建立聯繫窗口",
+                  keywords: [徵才, 招募, 招聘, 擴編, 人才, hiring, recruit, job opening, 採用, 채용]}
+  policy:        {name: 政策與補助, weight: 1.0, action: "追蹤補助計畫名單與執行單位,提早布局",
+                  keywords: [補助, 补贴, 政策, 計畫, 计划, 獎勵, 法案, subsidy, grant, incentive, policy, CHIPS Act, 補助金, 보조금]}
+
+# ── 地區(本地比對,命中最多者為訊號地區;都沒命中時用新聞版本的預設地區)───────────
+regions:
+  TW:    {name: 台灣,     keywords: [台灣, 臺灣, 台湾, 新竹, 竹科, 台中, 中科, 台南, 南科, 高雄, 桃園, 屏東, Taiwan, Hsinchu, Taichung, Tainan, Kaohsiung, 대만]}
+  CN:    {name: 中國大陸, keywords: [中國, 中国, 大陸, 大陆, 上海, 江蘇, 江苏, 浙江, 廣東, 广东, 深圳, 四川, 陝西, 陕西, 寶雞, 宝鸡, 西安, 北京, China, Chinese, Shanghai, Shenzhen, 中国]}
+  JP:    {name: 日本,     keywords: [日本, 東京, 东京, 大阪, 九州, 熊本, 北海道, Japan, Japanese, Tokyo, Kumamoto, 일본]}
+  KR:    {name: 韓國,     keywords: [韓國, 韩国, 南韓, 首爾, 平澤, Korea, Korean, Seoul, Pyeongtaek, 韓国, 한국]}
+  SEA:   {name: 東南亞與印度, keywords: [越南, 泰國, 泰国, 馬來西亞, 马来西亚, 新加坡, 印尼, 菲律賓, 印度, Vietnam, Thailand, Malaysia, Singapore, Indonesia, Philippines, India, Penang, 檳城]}
+  US:    {name: 北美,     keywords: [美國, 美国, 加拿大, 墨西哥, 亞利桑那, 德州, 俄亥俄, United States, U.S., USA, America, American, Arizona, Texas, Ohio, Pennsylvania, California, Michigan,
+                                   Carolina, Washington, Utah, Oregon, Connecticut, Canada, Mexico, 米国, 미국]}
+  EU:    {name: 歐洲,     keywords: [歐洲, 欧洲, 德國, 德国, 法國, 法国, 英國, 英国, 義大利, 西班牙, 荷蘭, 瑞典, 波蘭, 挪威, Europe, European, Germany, German, France, French, UK, Britain, British, Italy, Spain,
+                                   Netherlands, Dutch, Sweden, Norway, Norwegian, Poland, 欧州, 유럽]}
+  OTHER: {name: 其他 / 未標示, keywords: [中東, 沙烏地, 阿聯, 以色列, 土耳其, 巴西, 澳洲, 俄羅斯, 俄罗斯, Middle East, Saudi, UAE, Israel, Turkey, Brazil, Australia, Russia, Ukraine, Africa]}
+
+# ── 客群分析(segment)────────────────────────────────────────────────────
+# 針對單一客群的深入分析:python -m lead_radar run --segment <key>
+#   - 名單:客群內每家目標客戶都會列出(沒有新聞也會依產品適配度排名),再疊加近期需求訊號
+#   - 熱點:在「次產業 × 產品線」網格上做 Gi* 熱點分析(例如「引擎零件 × 高溫合金精鑄件」)
+#   query_terms 搜尋公司新聞時附加的字詞;客戶新聞很少直接提到鑄件,所以用擴產、訂單等字詞找動態
+#   days 用 120 天:擴產與認證週期長
+segments:
+  tw_aero:
+    name: 台灣航太與國防
+    description: 台灣航空引擎零件、機體結構件、無人機與國防供應鏈;引擎大廠增產、供應鏈分散與國防自主帶動葉片、機匣與結構鑄件需求
+    industries: [aerospace, drone]
+    regions: [TW]
+    editions: [zh-TW]
+    days: 120
+    half_life_days: 45
+    query_terms: [擴產, 新廠, 訂單, 引擎, 國防, 認證, 法說]
+    subsegments:
+      engine: 引擎零件
+      structure: 機體結構與零組件
+      drone: 無人機
+
+  tw_energy:
+    name: 台灣燃氣渦輪與能源
+    description: 台灣發電、重電與燃氣機組維修供應鏈;天然氣機組更新與電網強韌計畫帶動熱段零件、汽輪機與耐熱鑄件需求
+    industries: [power, oil_gas]
+    regions: [TW]
+    editions: [zh-TW]
+    days: 120
+    half_life_days: 45
+    query_terms: [訂單, 擴產, 燃氣, 機組, 大修, 電網, 得標]
+    subsegments:
+      turbine: 渦輪機組與維修
+      power: 重電與電力設備
+
+  tw_fluid:
+    name: 台灣泵浦與閥門
+    description: 台灣泵浦、閥門與流體控制廠;閥體、泵殼與葉輪多為不鏽鋼與特殊鋼精鑄件,需求穩定、規格多
+    industries: [valve_pump, chemical, marine]
+    regions: [TW]
+    editions: [zh-TW]
+    days: 120
+    half_life_days: 45
+    query_terms: [擴產, 新廠, 訂單, 接單, 法說, 外銷]
+    subsegments:
+      pump: 泵浦
+      valve: 閥門與流體控制
+
+  tw_medical:
+    name: 台灣醫療骨科
+    description: 台灣人工關節、骨科植入物與手術器械廠;鈷鉻與鈦合金精鑄件是人工關節的關鍵零件,認證週期長、黏著度高
+    industries: [medical]
+    regions: [TW]
+    editions: [zh-TW]
+    days: 120
+    half_life_days: 45
+    query_terms: [擴產, 新廠, 訂單, 認證, 取證, 法說]
+    subsegments:
+      ortho: 骨科植入物
+      device: 手術與醫療器材
+
+  tw_semi_cooling:
+    name: 台灣半導體設備與液冷
+    description: 台灣半導體設備零組件與 AI 伺服器液冷廠;真空件、流體接頭、分歧管與殼體可用精鑄件取代整塊切削
+    industries: [semi_equipment, ai_server]
+    regions: [TW]
+    editions: [zh-TW]
+    days: 120
+    half_life_days: 45
+    query_terms: [擴產, 新廠, 訂單, 液冷, 零組件, 法說]
+    subsegments:
+      parts: 設備零組件
+      cooling: 液冷與散熱
+
+  tw_sports:
+    name: 台灣高爾夫與自行車
+    description: 台灣高爾夫球頭與自行車品牌、零件廠;本身多有鑄造能力,可談外包製程、特殊合金與新材料打樣
+    industries: [sports]
+    regions: [TW]
+    editions: [zh-TW]
+    days: 120
+    half_life_days: 45
+    query_terms: [訂單, 擴產, 越南, 新品, 接單, 法說]
+    subsegments:
+      golf: 高爾夫球頭
+      bike: 自行車與零件
+
+  tw_mobility:
+    name: 台灣汽車與精密機械
+    description: 台灣汽車零組件、工具機與機器人廠;渦輪增壓零件、減速機與關節殼體是精鑄切入點
+    industries: [automotive, robot]
+    regions: [TW]
+    editions: [zh-TW]
+    days: 120
+    half_life_days: 45
+    query_terms: [擴產, 新廠, 訂單, 機器人, 接單, 法說]
+    subsegments:
+      auto: 汽車零組件
+      machine: 工具機與機器人
+
+# ── 目標客戶清單 ──────────────────────────────────────────────────────
+# 有 segment 的公司屬於該客群,每週以「公司名稱 + 客群搜尋字詞」搜尋並排入開發名單。
+# fit:產品適配度 0–3(3 = 核心需求、2 = 可能需求、1 = 少量 / 間接、0 = 無),依公開業務內容推估的「初步假設」,
+#     沒有拜訪或採購資料佐證,請依實際接觸結果修正;note 說明推估理由與切入點。
+accounts:
+  # ── tw_aero ──
+  - {name: 漢翔, aliases: [漢翔, 漢翔航空, AIDC], ticker: "2634", segment: tw_aero, subsegment: engine,
+     industry: aerospace, region: TW, products: [superalloy, titanium, aluminum, steel], fit: {superalloy: 3, titanium: 3, aluminum: 2, steel: 2, cobalt: 0},
+     note: "引擎機匣與機體結構整合廠;引擎靜件與結構件可談高溫合金、鈦合金鑄件(初步假設)"}
+  - {name: 寶一科技, aliases: [寶一科技, 寶一], ticker: "8222", segment: tw_aero, subsegment: engine,
+     industry: aerospace, region: TW, products: [superalloy, titanium], fit: {superalloy: 3, titanium: 2, aluminum: 0, steel: 1, cobalt: 0},
+     note: "引擎燃燒段鈑金與零件;熱段零件供應鏈(初步假設)"}
+  - {name: 晟田科技, aliases: [晟田科技, 晟田], ticker: "4541", segment: tw_aero, subsegment: engine,
+     industry: aerospace, region: TW, products: [superalloy, titanium, steel], fit: {superalloy: 2, titanium: 2, aluminum: 1, steel: 2, cobalt: 0},
+     note: "航太與起落架精密加工;近淨形鑄件可減少切削(初步假設)"}
+  - {name: 長榮航太, aliases: [長榮航太, EGAT], ticker: "2645", segment: tw_aero, subsegment: structure,
+     industry: aerospace, region: TW, products: [superalloy, titanium], fit: {superalloy: 2, titanium: 2, aluminum: 1, steel: 1, cobalt: 0},
+     note: "飛機維修與零件製造;維修件與結構件(初步假設)"}
+  - {name: 駐龍精密, aliases: [駐龍精密, 駐龍], ticker: "4572", segment: tw_aero, subsegment: structure,
+     industry: aerospace, region: TW, products: [titanium, aluminum, steel], fit: {superalloy: 1, titanium: 3, aluminum: 2, steel: 2, cobalt: 0},
+     note: "航太結構件精密加工;鈦與鋁合金毛坯(初步假設)"}
+  - {name: 公準精密, aliases: [公準精密, 公準], ticker: "3178", segment: tw_aero, subsegment: structure,
+     industry: aerospace, region: TW, products: [titanium, aluminum, steel], fit: {superalloy: 1, titanium: 2, aluminum: 2, steel: 2, cobalt: 0},
+     note: "航太、半導體與醫療精密加工;多種合金毛坯(初步假設)"}
+  - {name: 雷虎科技, aliases: [雷虎科技, 雷虎], ticker: "8033", segment: tw_aero, subsegment: drone,
+     industry: drone, region: TW, products: [aluminum], fit: {superalloy: 0, titanium: 1, aluminum: 3, steel: 1, cobalt: 0},
+     note: "無人機與模型;輕量化鋁合金殼體與支架(初步假設)"}
+  - {name: 中光電智能機器人, aliases: [中光電智能機器人, 中光電智能], segment: tw_aero, subsegment: drone,
+     industry: drone, region: TW, products: [aluminum], fit: {superalloy: 0, titanium: 1, aluminum: 2, steel: 1, cobalt: 0},
+     note: "無人機整機;機構件輕量化(初步假設)"}
+  # ── tw_energy ──
+  - {name: 中興電工, aliases: [中興電工, 中興電], ticker: "1513", segment: tw_energy, subsegment: power,
+     industry: power, region: TW, products: [aluminum, steel], fit: {superalloy: 1, titanium: 0, aluminum: 2, steel: 2, cobalt: 0},
+     note: "重電與氫能;開關設備殼體與接頭(初步假設)"}
+  - {name: 華城電機, aliases: [華城電機, 華城], ticker: "1519", segment: tw_energy, subsegment: power,
+     industry: power, region: TW, products: [steel], fit: {superalloy: 0, titanium: 0, aluminum: 1, steel: 2, cobalt: 0},
+     note: "變壓器與重電;不鏽鋼接頭與閥件(初步假設)"}
+  - {name: 東元電機, aliases: [東元電機, 東元], ticker: "1504", segment: tw_energy, subsegment: power,
+     industry: power, region: TW, products: [aluminum, steel], fit: {superalloy: 0, titanium: 0, aluminum: 2, steel: 2, cobalt: 0},
+     note: "馬達與機電;機殼與葉輪(初步假設)"}
+  - {name: 士林電機, aliases: [士林電機, 士電], ticker: "1503", segment: tw_energy, subsegment: power,
+     industry: power, region: TW, products: [steel], fit: {superalloy: 0, titanium: 0, aluminum: 1, steel: 2, cobalt: 0},
+     note: "重電與汽車電裝;結構件(初步假設)"}
+  - {name: 台灣汽電共生, aliases: [台灣汽電共生, 台汽電], ticker: "8926", segment: tw_energy, subsegment: turbine,
+     industry: power, region: TW, products: [superalloy, steel], fit: {superalloy: 3, titanium: 0, aluminum: 0, steel: 2, cobalt: 0},
+     note: "燃氣電廠投資、興建與維運;熱段與大修備品(初步假設)"}
+  # ── tw_fluid ──
+  - {name: 大井泵浦, aliases: [大井泵浦], ticker: "6982", segment: tw_fluid, subsegment: pump,
+     industry: valve_pump, region: TW, products: [steel], fit: {superalloy: 0, titanium: 1, aluminum: 1, steel: 3, cobalt: 0},
+     note: "不鏽鋼泵浦;泵殼與葉輪(初步假設)"}
+  - {name: 川源, aliases: [川源, GSD], segment: tw_fluid, subsegment: pump,
+     industry: valve_pump, region: TW, products: [steel], fit: {superalloy: 0, titanium: 1, aluminum: 0, steel: 3, cobalt: 0},
+     note: "工業泵浦;泵殼與葉輪(初步假設)"}
+  - {name: 捷流閥業, aliases: [捷流, 捷流閥業], ticker: "4580", segment: tw_fluid, subsegment: valve,
+     industry: valve_pump, region: TW, products: [steel], fit: {superalloy: 1, titanium: 1, aluminum: 0, steel: 3, cobalt: 1},
+     note: "控制閥與球閥;閥體鑄件(初步假設)"}
+  - {name: 東光閥門, aliases: [東光閥門], segment: tw_fluid, subsegment: valve,
+     industry: valve_pump, region: TW, products: [steel], fit: {superalloy: 1, titanium: 0, aluminum: 0, steel: 3, cobalt: 1},
+     note: "工業閥門;閥體與閥瓣(初步假設)"}
+  # ── tw_medical ──
+  - {name: 聯合骨科, aliases: [聯合骨科, 聯合骨科器材], ticker: "4129", segment: tw_medical, subsegment: ortho,
+     industry: medical, region: TW, products: [titanium, cobalt], fit: {superalloy: 0, titanium: 3, aluminum: 0, steel: 1, cobalt: 3},
+     note: "人工關節品牌廠;股骨件與脛骨托盤(初步假設)"}
+  - {name: 寶楠生技, aliases: [寶楠, 寶楠生技], ticker: "6712", segment: tw_medical, subsegment: ortho,
+     industry: medical, region: TW, products: [titanium], fit: {superalloy: 0, titanium: 2, aluminum: 0, steel: 1, cobalt: 1},
+     note: "骨科植入物;鈦合金零件(初步假設)"}
+  - {name: 鐿鈦科技, aliases: [鐿鈦科技, 鐿鈦], ticker: "4163", segment: tw_medical, subsegment: device,
+     industry: medical, region: TW, products: [titanium, steel], fit: {superalloy: 0, titanium: 2, aluminum: 0, steel: 3, cobalt: 1},
+     note: "微創手術器械零件;不鏽鋼與鈦合金(初步假設)"}
+  # ── tw_semi_cooling ──
+  - {name: 京鼎精密, aliases: [京鼎精密, 京鼎], ticker: "3413", segment: tw_semi_cooling, subsegment: parts,
+     industry: semi_equipment, region: TW, products: [aluminum, steel], fit: {superalloy: 0, titanium: 1, aluminum: 2, steel: 2, cobalt: 0},
+     note: "半導體設備模組;腔體與真空件(初步假設)"}
+  - {name: 千附精密, aliases: [千附精密], ticker: "6829", segment: tw_semi_cooling, subsegment: parts,
+     industry: semi_equipment, region: TW, products: [titanium, aluminum, steel], fit: {superalloy: 1, titanium: 2, aluminum: 2, steel: 2, cobalt: 0},
+     note: "設備零組件與航太;大型結構件毛坯(初步假設)"}
+  - {name: 翔名科技, aliases: [翔名科技, 翔名], ticker: "8091", segment: tw_semi_cooling, subsegment: parts,
+     industry: semi_equipment, region: TW, products: [steel], fit: {superalloy: 1, titanium: 1, aluminum: 1, steel: 2, cobalt: 0},
+     note: "製程零組件與特化管路;不鏽鋼接頭(初步假設)"}
+  - {name: 奇鋐科技, aliases: [奇鋐科技, 奇鋐], ticker: "3017", segment: tw_semi_cooling, subsegment: cooling,
+     industry: ai_server, region: TW, products: [aluminum, steel], fit: {superalloy: 0, titanium: 0, aluminum: 2, steel: 2, cobalt: 0},
+     note: "水冷模組;分歧管與接頭殼體(初步假設)"}
+  - {name: 雙鴻科技, aliases: [雙鴻科技, 雙鴻], ticker: "3324", segment: tw_semi_cooling, subsegment: cooling,
+     industry: ai_server, region: TW, products: [aluminum, steel], fit: {superalloy: 0, titanium: 0, aluminum: 2, steel: 2, cobalt: 0},
+     note: "水冷模組;分歧管與接頭殼體(初步假設)"}
+  - {name: 高力熱處理, aliases: [高力熱處理, 高力], ticker: "8996", segment: tw_semi_cooling, subsegment: cooling,
+     industry: ai_server, region: TW, products: [steel], fit: {superalloy: 1, titanium: 0, aluminum: 1, steel: 3, cobalt: 0},
+     note: "板式熱交換器、液冷與燃料電池零件(初步假設)"}
+  # ── tw_sports ──
+  - {name: 復盛應用, aliases: [復盛應用], ticker: "6670", segment: tw_sports, subsegment: golf,
+     industry: sports, region: TW, products: [titanium, steel], fit: {superalloy: 0, titanium: 3, aluminum: 0, steel: 3, cobalt: 0},
+     note: "球頭大廠;自有鑄造,可談外包與新合金(初步假設)"}
+  - {name: 明安國際, aliases: [明安國際, 明安], ticker: "8938", segment: tw_sports, subsegment: golf,
+     industry: sports, region: TW, products: [titanium, steel], fit: {superalloy: 0, titanium: 3, aluminum: 0, steel: 3, cobalt: 0},
+     note: "球頭與碳纖維;自有鑄造(初步假設)"}
+  - {name: 鉅明, aliases: [鉅明股份, 鉅明], ticker: "8928", segment: tw_sports, subsegment: golf,
+     industry: sports, region: TW, products: [titanium, steel], fit: {superalloy: 0, titanium: 3, aluminum: 0, steel: 3, cobalt: 0},
+     note: "球頭代工;自有鑄造(初步假設)"}
+  - {name: 大田精密, aliases: [大田精密], ticker: "8924", segment: tw_sports, subsegment: golf,
+     industry: sports, region: TW, products: [titanium, steel], fit: {superalloy: 0, titanium: 3, aluminum: 0, steel: 3, cobalt: 0},
+     note: "球頭與鈦合金鑄件;同業合作可能大於採購(初步假設)"}
+  - {name: 巨大, aliases: [巨大集團, 巨大機械, 捷安特], ticker: "9921", segment: tw_sports, subsegment: bike,
+     industry: sports, region: TW, products: [aluminum], fit: {superalloy: 0, titanium: 1, aluminum: 2, steel: 1, cobalt: 0},
+     note: "自行車品牌;接頭與零件(初步假設)"}
+  - {name: 美利達, aliases: [美利達], ticker: "9914", segment: tw_sports, subsegment: bike,
+     industry: sports, region: TW, products: [aluminum], fit: {superalloy: 0, titanium: 1, aluminum: 2, steel: 1, cobalt: 0},
+     note: "自行車品牌;接頭與零件(初步假設)"}
+  # ── tw_mobility ──
+  - {name: 智伸科, aliases: [智伸科], ticker: "4551", segment: tw_mobility, subsegment: auto,
+     industry: automotive, region: TW, products: [aluminum, steel], fit: {superalloy: 1, titanium: 0, aluminum: 2, steel: 3, cobalt: 0},
+     note: "汽車與醫療精密零件;不鏽鋼近淨形毛坯(初步假設)"}
+  - {name: 時碩工業, aliases: [時碩工業], ticker: "4566", segment: tw_mobility, subsegment: auto,
+     industry: automotive, region: TW, products: [superalloy, steel], fit: {superalloy: 2, titanium: 1, aluminum: 1, steel: 3, cobalt: 0},
+     note: "汽車、航太與工業零組件;旗下已有航太件公司(初步假設)"}
+  - {name: 鈞興, aliases: [鈞興機電, 鈞興-KY], ticker: "4571", segment: tw_mobility, subsegment: machine,
+     industry: robot, region: TW, products: [aluminum, steel], fit: {superalloy: 0, titanium: 0, aluminum: 2, steel: 2, cobalt: 0},
+     note: "齒輪與減速機零件;關節殼體(初步假設)"}
+  - {name: 東台精機, aliases: [東台精機, 東台], ticker: "4526", segment: tw_mobility, subsegment: machine,
+     industry: robot, region: TW, products: [], fit: {superalloy: 0, titanium: 0, aluminum: 1, steel: 1, cobalt: 0},
+     note: "工具機;結構件以灰鑄鐵為主,關聯較低(初步假設)"}
+  - {name: 上銀科技, aliases: [上銀科技, 上銀], ticker: "2049", segment: tw_mobility, subsegment: machine,
+     industry: robot, region: TW, products: [aluminum, steel], fit: {superalloy: 0, titanium: 0, aluminum: 2, steel: 2, cobalt: 0},
+     note: "線性傳動與機器人零件;關節殼體(初步假設)"}
