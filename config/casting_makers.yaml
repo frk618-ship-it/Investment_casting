@@ -50,9 +50,9 @@ settings:
   report_dir: reports/financials
   dashboard_dir: reports/dashboard
   # 儀表板標題列的新聞網站連結(用絕對網址;留空則不顯示)
-  news_url: https://frk618-ship-it.github.io/investment_casting/news/
+  news_url: https://frk618-ship-it.github.io/Investment_casting/news/
   # 儀表板公開網址:分享到 LINE / Slack / Teams 時預覽卡片(og:image)需要絕對網址
-  site_url: https://frk618-ship-it.github.io/investment_casting/financials/
+  site_url: https://frk618-ship-it.github.io/Investment_casting/financials/
   display_currency: TWD         # 儀表板金額換算幣別
   # 參考匯率(1 單位外幣 = ? 台幣)。fetch 會從 Yahoo Finance 取得最新匯率存到 data/financials/fx.json 並優先使用;
   # 取不到時才用這裡的數字,請定期更新。

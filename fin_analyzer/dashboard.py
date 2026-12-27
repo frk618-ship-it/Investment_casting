@@ -220,12 +220,13 @@ def refresh_switcher(html_path: str | Path) -> bool:
 
 
 def page_switcher(data: dict) -> str:
-    """The news site's floating page switcher; the site root is the folder above news_url (…/news/)."""
-    news = (data.get("news_url") or "").rstrip("/")
-    if not news:
+    """The news site's floating page switcher. Links are relative (the dashboard is served at
+    <site root>/financials/), so they work under the secret path, on the intranet and whatever
+    the letter case of the repo name, which GitHub Pages URLs are sensitive to."""
+    if not data.get("news_url"):
         return ""
     from casting_news_agent.fabnav import fab_nav
-    return fab_nav("financials", news.rsplit("/", 1)[0] + "/", news_site_skip())
+    return fab_nav("financials", "../", news_site_skip())
 
 
 def news_site_skip(path: Path = Path(__file__).resolve().parents[1] / "config" / "watchlist.yaml") -> set[str]:

@@ -18,7 +18,7 @@
 
 settings:
   # 網站公開網址:分享到 LINE / Slack / Teams 時預覽卡片的圖片與連結需要絕對網址
-  site_url: https://frk618-ship-it.github.io/investment_casting/news/
+  site_url: https://frk618-ship-it.github.io/Investment_casting/news/
   days: 7                     # 每次只蒐集最近 N 天內發布的新聞
   keep_days: 365              # 每日報告保存天數;0 = 永久保存
   request_delay: 0.6          # 每次抓取之間的間隔秒數,避免被來源限流

@@ -30,14 +30,10 @@ p{font-size:31px;color:#4d4e4f;margin-top:22px;line-height:1.45;max-width:700px;
 .bar{position:absolute;left:80px;bottom:150px;width:96px;height:10px;background:#f39043}
 .row{position:absolute;left:80px;bottom:72px;display:flex;gap:14px}
 .chip{background:#fbfcfd;color:#131415;border:2px solid #dfe1e5;border-radius:6px;padding:10px 20px;font-size:26px;font-weight:700}
-.logo{position:absolute;left:80px;top:72px;width:0;height:0}
-.tile{position:absolute;right:80px;top:72px;width:112px;height:112px;border-radius:10px;background:#173c66;display:grid;place-items:center}
 </style></head><body>
 <svg class=rings width=620 height=620 viewBox="0 0 620 620" aria-hidden=true>
 <circle cx=310 cy=310 r=300 fill=#e4eaf2 /><circle cx=310 cy=310 r=230 fill=#c9d6e6 /><circle cx=310 cy=310 r=160 fill=#a9c0dc />
 <circle cx=310 cy=310 r=90 fill=#7f9fc6 /><circle cx=310 cy=310 r=30 fill=#173c66 /></svg>
-<div class=tile><svg width=68 height=68 viewBox="0 0 24 24" fill=none stroke=#ffffff stroke-width=1.8 stroke-linecap=round>
-<circle cx=12 cy=12 r=9 /><circle cx=12 cy=12 r=5.5 /><circle cx=12 cy=12 r=1.8 fill=#ffffff /></svg></div>
 <div class=eyebrow>EYEBROW</div><h1>TITLE</h1><p>SUB</p><div class=bar></div><div class=row>CHIPS</div></body></html>"""
 
 CARDS = [
