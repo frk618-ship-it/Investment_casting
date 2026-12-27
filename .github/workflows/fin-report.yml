@@ -57,4 +57,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/financials reports/financials reports/dashboard fin_analyzer/assets/logos
           git diff --cached --quiet || git commit -m "fin: 精密鑄造廠財務儀表板 $(TZ=Asia/Taipei date +%F)"
+          git pull --rebase origin main   # main may have moved during the long fetch
           git push
