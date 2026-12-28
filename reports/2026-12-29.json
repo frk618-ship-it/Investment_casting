@@ -2,19 +2,19 @@
   "generated": "2026-12-29T07:28:33.455998+08:00",
   "days": 7,
   "digest": {
-    "overview": "本期蒐集 24 則,其中新聞與公司公告 19 則;報導最多的是 隆達股份(7 則)、Howmet Aerospace(3 則)、長榮航太(2 則)、精剛精密(2 則)。依主題:產業動態 14 則、客戶與供應鏈 2 則、擴產與投資 1 則、原物料與價格 1 則、技術與新產品 1 則。",
+    "overview": "今天的重點是鈦與鎳基材料供應偏緊:精剛訂單能見度到 2027 年第 3 季,2027 年接單有機會超過 2,600 噸,鈦合金 VAR 產線已滿載,規劃增設 6 噸 VAR 並擴充板材產能。原料端則相反,日經報導鎳供應過剩預期升高,鎳價處於約一年低點,有助減輕鎳基合金與不鏽鋼鑄件的材料成本。航太需求方面,法人看好長榮航太 2027 年維修業務量價齊升,Airbus 與 Boeing 預計提高交機數。其餘多為股價與公司公告,隆達股份通過 5,000 萬至 1 億元人民幣的股份回購方案,沒有精鑄廠擴產或併購的新消息。",
     "key_trends": [
-      "產業動態(14 則):長榮航太、中華電法人青睞- 日報",
-      "客戶與供應鏈(2 則):產線爆滿！ 精剛訂單看到2027第三季 | 民視新聞網",
-      "擴產與投資(1 則):Mitsubishi Heavy Industries and Mitsubishi Shipbuilding to Build New Shimonoseki Plant $618 Million Capacity Expansion Plan",
-      "原物料與價格(1 則):Buy ATI For Price Appreciation But Hold On To Howmet For Stability (NYSE:ATI)"
+      "鈦合金熔煉產能滿載,台廠擴充 VAR 與板材產能",
+      "鎳供應過剩預期升高,鎳價處於約一年低點",
+      "引擎維修與飛機交機量增加,支撐航太鑄件需求",
+      "中國高溫合金廠近期消息集中在回購與擔保等資金運作"
     ],
     "watch_points": [
-      "Mitsubishi Heavy Industries and Mitsubishi Shipbuilding to Build New Shimonoseki Plant $618 Million Capacity Expansion Plan(iMarine)",
-      "Buy ATI For Price Appreciation But Hold On To Howmet For Stability (NYSE:ATI)(Seeking Alpha)",
-      "不只培養航空技術！長榮航太從員工獎酬到生活照顧打造幸福職場(PChome Online 新聞)"
+      "精剛 6 噸 VAR 的投產時間與鈦材交期",
+      "鎳價走低後,母合金與鎳基鑄件報價是否下修",
+      "國防部無人機標案 2027 年 1 月中的開標結果"
     ],
-    "source": "auto"
+    "source": "claude"
   },
   "items": [
     {
@@ -32,10 +32,10 @@
         "擴產與投資"
       ],
       "score": 3.84,
-      "summary": "",
-      "importance": 0,
+      "summary": "三菱重工與三菱造船將在日本下關興建新廠,擴產計畫金額 6.18 億美元;屬造船產能,與燃氣渦輪或精鑄件沒有直接關聯。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "三菱重工與三菱造船將興建下關新廠,擴產計畫金額 6.18 億美元",
       "snippet_zh": ""
     },
     {
@@ -50,13 +50,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "原物料與價格"
       ],
       "score": 3.75,
-      "summary": "",
-      "importance": 0,
+      "summary": "投資文章建議買進 ATI、續抱 Howmet,理由是 ATI 營收有 94% 來自航太與國防,並轉往成品;屬投資看法,沒有新的產能或訂單消息。",
+      "importance": 2,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "買進 ATI 看漲價空間,續抱 Howmet 求穩定(NYSE:ATI)",
       "snippet_zh": ""
     },
     {
@@ -71,11 +72,12 @@
         "長榮航太 (EGAT)"
       ],
       "categories": [
+        "客戶與供應鏈",
         "技術與新產品"
       ],
       "score": 3.7,
-      "summary": "",
-      "importance": 0,
+      "summary": "長榮航太介紹團體保險、健康檢查、餐食交通等員工福利,屬企業形象報導。",
+      "importance": 1,
       "reason": "",
       "title_zh": "",
       "snippet_zh": ""
@@ -95,30 +97,9 @@
         "客戶與供應鏈"
       ],
       "score": 3.65,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": "凱基投顧整理特殊合金廠精剛(1584)法說會之重點摘要：目前訂單能見度至2027第三季，2027年接單有機會逾2,600噸，以油氣、能源、生醫及半導體為成長主軸。鈦合金VAR產線稼動率已達滿載。因應大尺寸鈦材及非紅供應鏈需求，公司規劃新增一臺6噸VAR設備，投產細節尚未揭露。公司持續佈局高附加價值應用。能源業務將深化燃氣渦輪材料供應、中長期佈局SMR/MMR核能材料；航太則推進認證與板材擴產，目標2030年切入Boeing材料供應體系。公司將鞏固油氣業務，拓展能源、生醫及半導體應用，並佈局航太市場；後續關注商機轉單、擴產及客戶認證進展。 最新營運展望正向，2026年前三季營收達16.06億元、每股盈餘0.39元，外銷佔比高達82%，其中歐洲與印度分別佔31%及26%，產品以鈦合金（47%）與鎳基合金（34%）為主。目前公司訂單能見度已延伸至2027年第三季，全年接單量有機會突破2,600噸。由於鈦合金真空電弧重熔（VAR）產線稼動率已達滿載，因應大尺寸鈦材與非紅供應鏈轉單需求，精剛規劃新增一臺6噸VAR設備並擴充板材產能，中長期亦不排除投資電子束設備以強化鈦料回收純化。 產線爆滿！"
-    },
-    {
-      "id": "6230514b35b30928",
-      "title": "討論牆 | 產線爆滿！ 精剛訂單看到2027第三季",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50ZXhOUVVpLTRBM3FLdU1QaHlWZXI3Qm40NkFJRkFsWnNyanYyT1hMMllZUUU0eGtsQ2tGczlnZlpUeVpSd0c1VU92blJnSUI1ejNEVTBDdTU5NEF2V2RVUXdyWXY?oc=5",
-      "source": "LINE TODAY",
-      "published": "2026-12-26T11:04:11+00:00",
-      "snippet": "凱基投顧整理特殊合金廠精剛(1584)法說會之重點摘要：目前訂單能見度至2027第三季，2027年接單有機會逾2,600噸，以油氣、能源、生醫及半導體為成長主軸。鈦合金VAR產線稼動率已達滿載。因應大尺寸鈦材及非紅供應鏈需求，公司規劃新增一台6噸VAR設備，投產細節尚未揭露。公司持續布局高附加價值應用。能源業務將深化燃氣渦輪材料供應、中長期布局SMR/MMR核能材料；航太則推進認證與板材擴產，目標2030年切入Boeing材料供應體系。公司將鞏固油氣業務，拓展能源、生醫及半導體應用，並布局航太市場；後續關注商機轉單、擴產及客戶認證進展。 最新營運展望正向，2026年前三季營收達16.06億元、每股盈餘0.39元，外銷占比高達82%，其中歐洲與印度分別占31%及26%，產品以鈦合金（47%）與鎳基合金（34%）為主。目前公司訂單能見度已延伸至2027年第三季，全年接單量有機會突破2,600噸。由於鈦合金真空電弧重熔（VAR）產線稼動率已達滿載，因應大尺寸鈦材與非紅供應鏈轉單需求，精剛規劃新增一台6噸VAR設備並擴充板材產能，中長期亦不排除投資電子束設備以強化鈦料回收純化。 產線爆滿！",
-      "edition": "zh-TW",
-      "entities": [
-        "精剛精密 (S-Tech)"
-      ],
-      "categories": [
-        "客戶與供應鏈"
-      ],
-      "score": 3.64,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
+      "summary": "精剛法說會重點:訂單能見度到 2027 年第 3 季,2027 年接單有機會超過 2,600 噸;鈦合金 VAR 產線滿載,規劃增設 6 噸 VAR 並擴充板材產能,目標 2030 年切入 Boeing 材料供應體系。鈦與鎳基材料供應偏緊,精鑄廠宜提早排料。",
+      "importance": 4,
+      "reason": "鑄件供給:精剛鈦合金滿載,擬增 6 噸 VAR",
       "title_zh": "",
       "snippet_zh": "凱基投顧整理特殊合金廠精剛(1584)法說會之重點摘要：目前訂單能見度至2027第三季，2027年接單有機會逾2,600噸，以油氣、能源、生醫及半導體為成長主軸。鈦合金VAR產線稼動率已達滿載。因應大尺寸鈦材及非紅供應鏈需求，公司規劃新增一臺6噸VAR設備，投產細節尚未揭露。公司持續佈局高附加價值應用。能源業務將深化燃氣渦輪材料供應、中長期佈局SMR/MMR核能材料；航太則推進認證與板材擴產，目標2030年切入Boeing材料供應體系。公司將鞏固油氣業務，拓展能源、生醫及半導體應用，並佈局航太市場；後續關注商機轉單、擴產及客戶認證進展。 最新營運展望正向，2026年前三季營收達16.06億元、每股盈餘0.39元，外銷佔比高達82%，其中歐洲與印度分別佔31%及26%，產品以鈦合金（47%）與鎳基合金（34%）為主。目前公司訂單能見度已延伸至2027年第三季，全年接單量有機會突破2,600噸。由於鈦合金真空電弧重熔（VAR）產線稼動率已達滿載，因應大尺寸鈦材與非紅供應鏈轉單需求，精剛規劃新增一臺6噸VAR設備並擴充板材產能，中長期亦不排除投資電子束設備以強化鈦料回收純化。 產線爆滿！"
     },
@@ -134,13 +115,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "原物料與價格"
       ],
       "score": 3.22,
-      "summary": "",
-      "importance": 0,
+      "summary": "StockInvest.us 的 Howmet 股價預測頁,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "Howmet Aerospace 股價預測:該買進 HWM 嗎?",
       "snippet_zh": ""
     },
     {
@@ -158,8 +140,8 @@
         "原物料與價格"
       ],
       "score": 3.2,
-      "summary": "",
-      "importance": 0,
+      "summary": "日經報導鎳供應過剩的預期升高,鎳價處於約一年低點;中國不含鎳的磷酸鐵鋰電池占比由 2023 年 67.3% 升到 2025 年 81.2%,加上印尼政策變化,銅價則因 AI 熱潮走高。鎳基合金的原料成本壓力可望減輕。",
+      "importance": 3,
       "reason": "",
       "title_zh": "",
       "snippet_zh": "日經中文網是日本最大財經媒體《日本經濟新聞》的中文網站。日經中文網洞悉東亞經濟動態，聚集政治、文化、國際關係熱點。 市場對鎳供應過剩的預期正在增強。在中國，不使用鎳的磷酸鐵鋰電池的佔比已從2023年的67.3%升至2025年的81.2%，再疊加印尼的政策變化，鎳價目前處於約一年來的低位。而銅價則因為AI熱潮在不斷走高……"
@@ -176,56 +158,15 @@
         "長榮航太 (EGAT)"
       ],
       "categories": [
+        "客戶與供應鏈",
         "產業動態"
       ],
       "score": 2.97,
-      "summary": "",
-      "importance": 0,
+      "summary": "統一投顧看好長榮航太 2027 年維修業務量價齊升,Airbus 與 Boeing 預計提高交機數,有利觀音一、二廠量產;軍備局沉浸式 5 型無人機標案預計 2027 年 1 月中開標。以上為法人看法。",
+      "importance": 3,
       "reason": "",
       "title_zh": "",
       "snippet_zh": "臺股歲末年終維持震盪格局，市場積極尋求資金避風港，同時兼顧未來漲升期望。軍工指標股長榮航太（2645）明年航空維修業務預期延續價量齊升，且可望有無人機標案挹注，獲統一投顧重申看好；中華電信（2412）身為臺灣電信龍頭，營運穩健增長，亦獲得法人青睞。 法人指出，軍備局沉浸式5型無人機標案將於明年1月中開標，此次標案採複數決標（可多間廠商共分一案）。統一投顧考量，長榮航太曾於2024年得標「陸用監偵型」無人機，總價80億元；以交期6～12個月計算，預估2027年第四季認列20億元，預估2027年無人機營收佔比為8％。 統一投顧看好長榮航太，維修部門收費是採工加料方式，原物料成本可完全轉嫁，每年工錢穩定漲價帶動毛利率提升，2025年維修部門毛利率為28％，2026、2027年毛利率估30％與33％。再者，全球二大巨頭廠商Airbus與Boeing皆表示明年交機數將提升，有利長榮航太觀音一、二廠量產，推升製造部門營收。 中華電信今年受惠電信本業表現穩健、ICT業務成長及資產活化收益挹注，預估營收2,620.13億元、年增10.97％。"
-    },
-    {
-      "id": "5440114ee0de596c",
-      "title": "隆达股份(688231):第三届董事会第三次会议决议",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVVGV3Uzl1eG9mRzJDU0E1NEdPMkVLc2RkbVQydGNxa0ViT1ptanNQOUZraFlocWptSWxnNDhKR3BRQmxPV194c3lXdXp1U0p6TTJzTVVB?oc=5",
-      "source": "中财网",
-      "published": "2026-12-28T16:17:55+00:00",
-      "snippet": "",
-      "edition": "zh-CN",
-      "entities": [
-        "隆達股份 (Longda Superalloy)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.96,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "隆達股份(688231):第三屆董事會第三次會議決議",
-      "snippet_zh": ""
-    },
-    {
-      "id": "307469a24d3517e1",
-      "title": "隆达股份(688231):以集中竞价交易方式回购股份方案",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05dVBrS0dLdHl5eFJibzJLVnNqaFctT3Q0ZlJELWdxV2xNZTNmRGZtQzdtdGJkbjRRdGNjM0ZHN0RUeS1vZEJyZkhMQWphTHA1V3dUUUdn?oc=5",
-      "source": "中财网",
-      "published": "2026-12-28T16:17:55+00:00",
-      "snippet": "",
-      "edition": "zh-CN",
-      "entities": [
-        "隆達股份 (Longda Superalloy)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.96,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "隆達股份(688231):以集中競價交易方式回購股份方案",
-      "snippet_zh": ""
     },
     {
       "id": "c9bd67b7496b2ce4",
@@ -239,14 +180,15 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.95,
-      "summary": "",
+      "summary": "這是 2026 年 9 月的舊聞,由 TradingView 重新上架:討論國防航太需求帶動 Howmet 成長的動能能否延續。",
       "importance": 1,
       "reason": "",
       "rerun_of": "2026-09-17 Yahoo Finance",
-      "title_zh": "",
+      "title_zh": "國防航太市場強勁帶動 Howmet,動能能否延續?",
       "snippet_zh": ""
     },
     {
@@ -261,34 +203,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.95,
-      "summary": "",
-      "importance": 0,
+      "summary": "投資平台短文提到 General Dynamics 與 Howmet 可能較具韌性,標題不完整,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "5c3453383daced8c",
-      "title": "隆达股份(688231.SH)拟5000万元至1亿元回购股份 提供者 智通财经",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KZVVrMElfVnZKU0ZBNTBZRDFNZ3J4SDd1bkM5LTg3aUpGMXBqdUx0MGRXbG1YdnBOTVZoVF9XUkFmemx6UU5MS2NkajdCYVBRazFaNVhnXzJqVU9GSjI2cmFrb19HeGhXNXd3ZW9DWTU?oc=5",
-      "source": "英为财情 Investing.com",
-      "published": "2026-12-28T13:54:00+00:00",
-      "snippet": "",
-      "edition": "zh-CN",
-      "entities": [
-        "隆達股份 (Longda Superalloy)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.94,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "隆達股份(688231.SH)擬5000萬元至1億元回購股份 提供者 智通財經",
+      "title_zh": "General Dynamics 與 Howmet 可能對……較具韌性",
       "snippet_zh": ""
     },
     {
@@ -303,34 +225,14 @@
         "隆達股份 (Longda Superalloy)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.94,
-      "summary": "",
-      "importance": 0,
+      "summary": "隆達股份董事會通過回購方案,擬以 5,000 萬至 1 億元人民幣買回股份,用於股權激勵;這是 12 月 23 日控股股東提議後的正式決議,對高溫合金供應沒有直接影響。",
+      "importance": 2,
       "reason": "",
       "title_zh": "隆達股份擬5000萬元至1億元回購股份用於股權激勵",
-      "snippet_zh": ""
-    },
-    {
-      "id": "27946b8efc347e67",
-      "title": "隆达股份：拟5000万元至1亿元回购股份",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ubzhoc3JfZHZMQmJfc0h5WTFlR1RIZ1RXZVlFbmwyV0VpVEFkajdvS0ZqOTJJSVpKa0g1ZVdwa1JoenpNb0Qzakk5d1gyTERZYkpr?oc=5",
-      "source": "大河财立方",
-      "published": "2026-12-28T12:58:35+00:00",
-      "snippet": "",
-      "edition": "zh-CN",
-      "entities": [
-        "隆達股份 (Longda Superalloy)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.94,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "隆達股份：擬5000萬元至1億元回購股份",
       "snippet_zh": ""
     },
     {
@@ -345,55 +247,14 @@
         "萬澤股份 (Wedge)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.93,
-      "summary": "",
-      "importance": 0,
+      "summary": "萬澤股份再公告為下屬子公司提供擔保的進展,屬融資安排;標題未說明金額,也沒有提到葉片產能。",
+      "importance": 2,
       "reason": "",
       "title_zh": "[擔保]萬澤股份(000534):萬澤股份關於為下屬子公司提供擔保的進展公告",
-      "snippet_zh": ""
-    },
-    {
-      "id": "de5ce9c5c854188b",
-      "title": "隆达股份：董事会审议通过《关于以集中竞价交易方式回购公司股份方案的议案》等多项议案",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01dXo5ZWdyOUs4OVZSYnFQOEY1R1NCTXJuMDVBaU1icnMtTkNEeWtHZzQtUndnczdBcXRqV1FPUmUxVGthY3V2NlFydmlXX2RHd080ejZpdkFpUWhPWXdXX0lDa0NjQQ?oc=5",
-      "source": "东方财富",
-      "published": "2026-12-28T05:47:14+00:00",
-      "snippet": "",
-      "edition": "zh-CN",
-      "entities": [
-        "隆達股份 (Longda Superalloy)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.89,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "隆達股份：董事會審議通過《關於以集中競價交易方式回購公司股份方案的議案》等多項議案",
-      "snippet_zh": ""
-    },
-    {
-      "id": "dfc845433af3360b",
-      "title": "隆达股份：拟以5000万元至10000万元回购公司股份",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vMXhZVWVWZy1Md0VPNGM3d3F1aFp3LTFPVjhkTlRoWksxVnlPazdnV0R1VldSU3hnZ2RIcWNHU3k0OHprMW1iT1BycUk5bVRyaUtLNGNIcGsxaWxwbmUtZzFDb082QQ?oc=5",
-      "source": "东方财富",
-      "published": "2026-12-28T05:43:31+00:00",
-      "snippet": "",
-      "edition": "zh-CN",
-      "entities": [
-        "隆達股份 (Longda Superalloy)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.89,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "隆達股份：擬以5000萬元至10000萬元回購公司股份",
       "snippet_zh": ""
     },
     {
@@ -408,13 +269,14 @@
         "ATI (Allegheny Technologies)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.88,
-      "summary": "",
-      "importance": 0,
+      "summary": "GuruFocus 的基金持股紀錄頁,列出 AZL 中型股指數基金持有 ATI 的歷史,沒有營運消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "AZL 中型股指數基金持有 ATI Inc(ATI)的歷史紀錄",
       "snippet_zh": ""
     },
     {
@@ -429,11 +291,12 @@
         "精剛精密 (S-Tech)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.87,
-      "summary": "",
-      "importance": 0,
+      "summary": "股市論壇精剛討論區的政治話題貼文,與公司營運及精密鑄造無關。",
+      "importance": 1,
       "reason": "",
       "title_zh": "",
       "snippet_zh": ""
@@ -450,11 +313,12 @@
         "圖南股份 (Tunan)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.84,
-      "summary": "",
-      "importance": 0,
+      "summary": "圖南股份 12 月 10 日股價下跌 0.62% 的盤勢解析,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
       "title_zh": "12月10日，圖南股份下跌0.62%，解碼當前機構狀態",
       "snippet_zh": ""
@@ -474,8 +338,8 @@
         "原物料與價格"
       ],
       "score": 2.81,
-      "summary": "",
-      "importance": 0,
+      "summary": "投資平台文章討論鎳價跌到每噸 14,900 美元後是否值得進場;屬投資看法,但也反映鎳價偏低,有利鎳基合金與不鏽鋼鑄件的材料成本。",
+      "importance": 2,
       "reason": "",
       "title_zh": "",
       "snippet_zh": ""
@@ -492,13 +356,14 @@
         "產業綜合:Investment Casting"
       ],
       "categories": [
+        "技術與新產品",
         "產業動態"
       ],
       "score": 2.43,
-      "summary": "",
-      "importance": 0,
+      "summary": "Cprint 3D 推出 SJ-1200 設備,支援鑄造砂模與砂芯的數位化製造;應用在砂模鑄造,與脫蠟鑄造的殼模製程不同。",
+      "importance": 2,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "Cprint 3D SJ-1200 支援鑄造砂模與砂芯數位製造",
       "snippet_zh": ""
     },
     {
@@ -513,13 +378,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.13,
-      "summary": "",
-      "importance": 0,
+      "summary": "Howmet 週二股價表現落後同業,收盤比 8 月 6 日創下的 52 週高點 310 美元低 21.33%,屬行情消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "Howmet Aerospace 週二股價表現落後同業",
       "snippet_zh": ""
     }
   ],

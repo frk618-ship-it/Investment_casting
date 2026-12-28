@@ -1024,6 +1024,12 @@
      "price": 200.5,
      "source": "SMM",
      "url": "https://news.metal.com/newscontent/PL7B5QDBCUIN2B23LVJ7UFQ2Z66BVP2CY5NVIKQ-review-of-tantalum-markets-11-december-2026"
+    },
+    {
+     "date": "2026-12-28",
+     "price": 201.5,
+     "source": "SMM",
+     "url": "https://news.metal.com/newscontent/YVSFO6Q5IKLGQU6S63ZLEOBUHGBFJNP5U3OG6DY-review-of-tantalum-markets-28-december-2026"
     }
    ]
   },
@@ -1202,6 +1208,15 @@
    "detail": "因礦場開採順序;SMM 視為鉬供給續緊的因素之一。",
    "source": "SMM",
    "url": "https://news.metal.com/newscontent/LJZMQSQFYAF3WOPEX3GJJEEYMLS4U3UUK72ODQQ"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "廠商動態",
+   "maker": "Signicast",
+   "title": "Signicast 母公司併購歐洲鈦鑄件廠 Castingpar",
+   "detail": "Form Technologies 已簽約,交易完成後併入旗下 CIREX;新增比利時與法國廠,Signicast 歐洲據點增至 7 個,補上鈦與鋼精密鑄造產能。交易金額未公布。",
+   "source": "PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/form-technologies-to-acquire-castingpar-group-expanding-global-aerospace--defense-investment-casting-capabilities-302966786.html"
   },
   {
    "date": "2026-12-10",
