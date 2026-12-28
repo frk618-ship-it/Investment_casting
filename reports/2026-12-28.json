@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T07:28:14.085737+08:00",
+  "generated": "2026-12-28T09:40:17.063685+08:00",
   "days": 7,
   "digest": {
     "overview": "今天新增的新聞很少,去除轉載後只有 6 則,多為股價行情與例行公告,沒有精鑄廠擴產、接單或併購的新消息。中國精鑄與葉片廠方面,應流股份公告股東持股質押異動,萬澤股份公告與子公司互相擔保的進展,都屬資金安排,看不出對葉片供給的影響。技術面較有內容:一篇回顧整理重型燃氣渦輪大型空心葉片的精密鑄造與品質控制,另一篇以 AlSi12 精密鑄造散熱器並完成風洞驗證。金屬方面,鋁期貨報每噸 2,644.5 美元,比前一筆跌 3.33%;銅報每磅 5.55 美元,上漲 1.83%。",
@@ -17,6 +17,91 @@
     "source": "claude"
   },
   "items": [
+    {
+      "id": "95cf527b6d433e53",
+      "title": "三菱重工と三菱造船、下関に新工場建設へ、国内の船舶建造能力を拡大",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DeVplTXlMTlRMRzYtR0pOamVNNzhGTHdiWkVxT0JuQm9KR1htX1M1RDVVbFFKS29VU1VnZUt0d1dTMFI3NFdpVUdGRDlCbHFKeUNlbA?oc=5",
+      "source": "https://kabu-ir.com/",
+      "published": "2026-12-28T01:00:00+00:00",
+      "snippet": "■２０２７年着工、２０３０年以降に順次稼働、既存２工場と一体的に生産体制を再編 三菱重工業＜７０１１＞（東証プライム）とグループ会社の三菱造船は１２月２４日、山口県および下関市と新工場建設に関する協定を締結したと発表した。下関市の人工島「長州出島」に船体ブロックの製造工場を新設し、船舶の建造能力拡大と生産性向上を図る。",
+      "edition": "ja",
+      "entities": [
+        "三菱重工 (Mitsubishi Heavy Industries)"
+      ],
+      "categories": [
+        "擴產與投資",
+        "客戶與供應鏈"
+      ],
+      "score": 5.5,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
+    {
+      "id": "06f39fcc210df1d0",
+      "title": "Howmet Aerospace (HWM) Earnings Dates, Call Summary & Reports",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FTk5SVFk2Q0M4RGlVdTY3cEhSWGdWWGNTdjNhamozV3F6SzdubktUZWttUkRqb28xLWN6T0JVRllYbXZTeXgxblpXT2Vfc09vNTg2MjJkRQ?oc=5",
+      "source": "TipRanks",
+      "published": "2026-12-24T18:00:02+00:00",
+      "snippet": "",
+      "edition": "en",
+      "entities": [
+        "Howmet Aerospace"
+      ],
+      "categories": [
+        "營收與財報"
+      ],
+      "score": 3.53,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
+    {
+      "id": "eab803aaa546f306",
+      "title": "PTC Industries secures order from HAL for aerospace-grade titanium alloy materials",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSGpUWUhBQUFhc0piOGx0ZkFYSm81ck5EWE0wREFVRVMtakVCMVFVV1ZBYjBqRldZdkJza0g2eVVKSXBwb1hFUGt5anRtUjZPeG1GUGlLRmhQU0UzVnRQbVozMWVhTkprSjRKLW9GUXdJX1FhRC1mTWhSa0wwMERQME1zNkJDdW1fZGJqb3dMMzgyRHRNMFk1RkhGazQ4UXloT09ISWxYc1R2V2tFOTJ6N2ZGTjlncENxTzQ0?oc=5",
+      "source": "Business Upturn",
+      "published": "2026-12-21T05:45:32+00:00",
+      "snippet": "",
+      "edition": "en",
+      "entities": [
+        "PTC Industries"
+      ],
+      "categories": [
+        "客戶與供應鏈"
+      ],
+      "score": 3.02,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
+    {
+      "id": "6b5405999b967fed",
+      "title": "個股：長榮航太線上學習系統遭異常存取，初步評估對公司財務及業務無影響",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZzRaVURKOUZ4ejg5eXN0RmF4YkMyam1WRm41MmxKSWhiV2liUGNrSGdGaklmNTk3aWVyeHlHNnBtZk81Q2c3Q0NkZ3Q1UXlBYXdFZWFubGI2SVhLeDgwMzdHbmpoNXRwbUtCc2EwSGdXejVuY2JXaUpVS0F5MzFwWmNkUGZCZ1pkZ3k0NHl1cFczdw?oc=5",
+      "source": "富聯網",
+      "published": "2026-12-27T23:03:00+00:00",
+      "snippet": "",
+      "edition": "zh-TW",
+      "entities": [
+        "長榮航太 (EGAT)"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.98,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
     {
       "id": "6a873569feb67b6a",
       "title": "【12/24 產業即時新聞】液冷散熱族群漲幅居前 奇鋐強彈領軍AI伺服器供應鏈",
@@ -173,12 +258,12 @@
     {
       "name": "銅",
       "code": "Cu",
-      "price": 5.55,
+      "price": 5.49,
       "prev": 5.45,
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "unit": "USD/lb",
       "source": "Yahoo Finance",
-      "change_pct": 1.83
+      "change_pct": 0.73
     },
     {
       "name": "熱軋鋼捲",

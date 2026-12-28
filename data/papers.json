@@ -130,12 +130,13 @@
   "doi": "",
   "source": "arXiv",
   "topics": [
+   "鈦與輕合金",
    "模擬與數位製造"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "以拓樸最佳化設計氣冷散熱器,並用 AlSi12 精密鑄造出 8 件做風洞測試;熱阻實測與模擬平均相差 6.8%。加上最大尺寸限制後,3D 設計的壓降降低 39%、材料少用 26%,顯示精鑄可實現複雜散熱結構。",
+  "importance": 4,
+  "title_zh": "氣冷散熱器的拓樸最佳化:設計策略、數值模擬與實驗驗證",
+  "abstract_zh": "只以熱傳導為基礎的拓樸最佳化(TO)在最佳化過程中不必解析流場,成本遠低於完全耦合的做法,但容易得到濕潤表面積小的厚重設計。本研究探討以熱傳導為基礎的 TO 在強制氣冷條件下,與傳統板鰭、針鰭散熱器相比表現如何。研究以三種模型取得 6 個 2D 與 3D 設計:純熱傳導、加上最大長度尺度限制的純熱傳導(包括用於 3D 設計的新型異向性限制),以及含均勻對流熱匯的熱傳導。這些設計與 8 個目標固體體積分率相同的基準散熱器,都以共軛熱傳(CHT)模擬評估,其中 8 件散熱器以 AlSi12 精密鑄造製作並在風洞中測試。實測與模擬的熱阻平均相差 6.8%,與實驗不確定度同一量級,實驗也重現了各設計的排名。沒有長度尺度限制時,TO 設計不如基準散熱器;加上限制後,2D 與 3D 設計在熱阻與壓降上都落在所研究設計的 Pareto 前緣,3D 設計的壓降比無限制設計低 39%,熱阻幾乎相同,材料少用 26%。(原文摘要至此截斷)",
   "tier": "core",
   "collected": "2026-12-28"
  },
@@ -799,12 +800,13 @@
   "doi": "",
   "source": "Journal of Manufacturing Processes",
   "topics": [
+   "缺陷與品質檢測",
    "其他精鑄研究"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "回顧重型燃氣渦輪大型空心葉片的精密鑄造與品質控制,主題正是目前燃機增產的關鍵鑄件;來源只有書目資料,具體結論須看全文。",
+  "importance": 4,
+  "title_zh": "重型燃氣渦輪用大型複雜空心渦輪葉片的精密鑄造與品質控制:文獻回顧",
+  "abstract_zh": "原始來源只提供書目資料,沒有摘要內文。出版日期:2027 年 1 月;來源:Journal of Manufacturing Processes, Volume 181;作者:Haoqin Yang, Dandan Yan, Nianlin Zhang, Zhongde Shan。",
   "tier": "core",
   "collected": "2026-12-28"
  },
@@ -822,10 +824,10 @@
    "鈦與輕合金",
    "3D 列印與快速鑄造"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "比較鑄造與積層製造兩種製程的雙相鈦合金,探討微結構差異如何影響熱變形行為;來源未提供摘要。",
+  "importance": 3,
+  "title_zh": "鑄造與積層製造雙相鈦合金因微結構差異造成的熱變形行為差異",
+  "abstract_zh": "原始來源只提供書目資料,沒有摘要內文。出版日期:2026 年 9 月 25 日;來源:Additive Manufacturing, Volume 132;作者:Hongwei Gao, Yanyan Zhu, Haibo Tang。",
   "tier": "core",
   "collected": "2026-12-28"
  },
@@ -840,12 +842,13 @@
   "doi": "",
   "source": "Materials Science and Engineering A",
   "topics": [
+   "熱處理與熱均壓",
    "其他精鑄研究"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "研究薄帶鑄造的 Al-Co-Cr-Fe-Ni 共晶高熵合金退火後的微結構與強化機制;屬薄帶鑄造而非脫蠟鑄造,關聯較弱。",
+  "importance": 1,
+  "title_zh": "退火 Al-Co-Cr-Fe-Ni 薄帶鑄造共晶高熵合金的微結構演變與異質變形誘發強化",
+  "abstract_zh": "原始來源只提供書目資料,沒有摘要內文。出版日期:2027 年 2 月;來源:Materials Science and Engineering: A, Volume 982;作者:Weiming Pan, Yang Yi, Wanlin Wang, Peisheng Lyu。",
   "tier": "core",
   "collected": "2026-12-28"
  },
@@ -863,10 +866,10 @@
    "定向凝固與單晶",
    "高溫合金"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "探討低成本鎳基單晶超合金中,鋁含量對界面強化與微結構穩定性的相反影響,可供低成本單晶葉片的合金設計參考;來源未提供摘要。",
+  "importance": 3,
+  "title_zh": "低成本鎳基單晶超合金中鋁對界面強化與微結構不穩定的競爭效應",
+  "abstract_zh": "原始來源只提供書目資料,沒有摘要內文。出版日期:2027 年 1 月;來源:Materials Science and Engineering: A, Volume 981;作者:Shida Huo, Yongmei Li, Xinguang Wang, Zihao Tan, Zhongqiu Liu, Jinguo Li, Yizhou Zhou, Xiaofeng Sun。",
   "tier": "core",
   "collected": "2026-12-28"
  },
@@ -881,14 +884,14 @@
   "doi": "",
   "source": "Materials Characterization",
   "topics": [
-   "定向凝固與單晶",
    "高溫合金",
+   "定向凝固與單晶",
    "缺陷與品質檢測"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "研究珠擊處理對單晶超合金樅樹形榫接微動疲勞損傷的影響,與葉片根部的後加工和壽命有關;來源未提供摘要。",
+  "importance": 3,
+  "title_zh": "不同負載下珠擊對鎳基單晶超合金樅樹形榫接微動疲勞損傷的影響",
+  "abstract_zh": "原始來源只提供書目資料,沒有摘要內文。出版日期:2027 年 1 月;來源:Materials Characterization, Volume 243;作者:Yunhua Wu, Guojie Hu, Guoqing Chen, Wenlong Zhou, Yufei Zu, Chenglin Wang, Pengtao Gai, Dasheng Wei, Xuesong Fu。",
   "tier": "core",
   "collected": "2026-12-28"
  },
@@ -906,10 +909,10 @@
    "定向凝固與單晶",
    "高溫合金"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "測定單晶超合金 TMS-238 的疊差能,屬材料基礎研究;來源未提供摘要與數值。",
+  "importance": 2,
+  "title_zh": "TMS-238 鎳基單晶超合金疊差能的測定",
+  "abstract_zh": "原始來源只提供書目資料,沒有摘要內文。出版日期:2027 年 2 月;來源:Intermetallics, Volume 201;作者:Thomas Lefeuvre, Benoit Mansoz, Pierre Caron, Joël Douin, Kyoko Kawagishi, Satoshi Utada, Jonathan Cormier, Florence Pettinari-Sturmel。",
   "tier": "core",
   "collected": "2026-12-28"
  },
@@ -927,10 +930,10 @@
    "高溫合金",
    "缺陷與品質檢測"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "針對鎳基鑄造超合金做兩階段疲勞試驗,分析保持時間與波形對失效機制的影響並預測壽命;來源未提供摘要。",
+  "importance": 3,
+  "title_zh": "保持時間與循環波形影響下鎳基鑄造超合金兩階段疲勞的失效機制與壽命預測",
+  "abstract_zh": "原始來源只提供書目資料,沒有摘要內文。出版日期:2027 年 2 月;來源:Intermetallics, Volume 201;作者:Changyou Xu, Yantao Sun, Pengfei Ji, Tianyu Fan, Shengliang Zhang, Hongbin Zhou, Jianan Song, Houjun Qin, Jia Huang。",
   "tier": "core",
   "collected": "2026-12-28"
  },
@@ -949,10 +952,10 @@
    "高溫合金",
    "缺陷與品質檢測"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "探討氣膜冷卻孔的傾斜角度如何影響單晶超合金的潛變疲勞損傷與孔間交互作用,可供葉片冷卻孔設計參考;來源未提供摘要。",
+  "importance": 3,
+  "title_zh": "氣膜孔傾角對鎳基單晶超合金潛變疲勞損傷演變與孔間交互作用的影響",
+  "abstract_zh": "原始來源只提供書目資料,沒有摘要內文。出版日期:2027 年 1 月;來源:Intermetallics, Volume 200;作者:Hao Cheng, Zhen Qin, Jundong Wang, Zhenwei Li, Xipeng Yin, Ziyan Wu, Zhixun Wen。",
   "tier": "core",
   "collected": "2026-12-28"
  },
@@ -970,10 +973,10 @@
    "定向凝固與單晶",
    "高溫合金"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "研究溫度與負載都變動時單晶超合金的潛變失效行為,較接近葉片實際運轉情況;來源未提供摘要。",
+  "importance": 3,
+  "title_zh": "非等溫與變動負載條件下鎳基單晶超合金的潛變失效行為研究",
+  "abstract_zh": "原始來源只提供書目資料,沒有摘要內文。出版日期:2027 年 1 月;來源:Intermetallics, Volume 200;作者:Yuan Li, Fei Li, Xi Ren, Zhixun Wen, Zhufeng Yue。",
   "tier": "core",
   "collected": "2026-12-28"
  },
@@ -988,12 +991,13 @@
   "doi": "",
   "source": "International Journal of Fatigue",
   "topics": [
+   "高溫合金",
    "缺陷與品質檢測"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "研究在離心鑄造的 IN713C 渦輪中微量添加釔,對高溫疲勞行為的影響;IN713C 是常見的鑄造超合金,對渦輪轉子鑄件有參考價值。來源未提供摘要。",
+  "importance": 4,
+  "title_zh": "釔微合金化對離心鑄造 IN713C 渦輪高溫疲勞行為的影響",
+  "abstract_zh": "原始來源只提供書目資料,沒有摘要內文。出版日期:2027 年 4 月;來源:International Journal of Fatigue, Volume 217;作者:Xianye Han, Huarui Zhang, Yanyun Sun, Fuwei Wang, Shoubin Zhang, Rui Zhang, Ying Cheng, Hu Zhang。",
   "tier": "core",
   "collected": "2026-12-28"
  },
@@ -1011,10 +1015,10 @@
    "定向凝固與單晶",
    "高溫合金"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "比較連續波與脈衝雷射重熔 DD5 單晶超合金時的熔池流動與微結構變化,與單晶葉片的雷射修復有關;來源未提供摘要。",
+  "importance": 3,
+  "title_zh": "DD5 單晶超合金的熔池熱流與微結構演變機制:連續波與脈衝雷射重熔比較",
+  "abstract_zh": "原始來源只提供書目資料,沒有摘要內文。出版日期:2027 年 1–2 月;來源:Journal of Materials Research and Technology, Volume 46;作者:Min Zhang, Changjun Chen, Lei Li, Haodong Liu, Wei Cao, Dongsheng Wang, Enze Liu, Dunyong Deng。",
   "tier": "core",
   "collected": "2026-12-28"
  },
@@ -1029,12 +1033,13 @@
   "doi": "",
   "source": "Trans. Nonferrous Metals Society of China",
   "topics": [
+   "高溫合金",
    "其他精鑄研究"
   ],
-  "summary": "",
-  "importance": 0,
-  "title_zh": "",
-  "abstract_zh": "",
+  "summary": "以調整鋁含量改善鑄態 Ni-Co-Cr-Al-Ti 高熵合金的機械性質,屬合金開發階段研究;來源未提供摘要。",
+  "importance": 2,
+  "title_zh": "調整鋁含量提升鑄態 Ni35(CoCr)62−xAlxTi3 高熵合金的機械性質",
+  "abstract_zh": "原始來源只提供書目資料,沒有摘要內文。出版日期:2026 年 10 月;來源:Transactions of Nonferrous Metals Society of China, Volume 36, Issue 10;作者:Li-ran HUANG, Jia-qi DUAN, Chen-liang CHU, Hao WANG, Yan LONG, Zhi-qiang FU。",
   "tier": "core",
   "collected": "2026-12-28"
  }
