@@ -1,0 +1,1147 @@
+{
+ "generated": "2026-12-28T02:14:47+00:00",
+ "asof": "2026-12-28",
+ "days": 120,
+ "half_life_days": 45.0,
+ "coverage_start": "2026-08-29",
+ "slices": [
+  "2026-12-28"
+ ],
+ "labels": {
+  "products": {
+   "superalloy": "高溫合金精鑄件",
+   "titanium": "鈦合金精鑄件",
+   "aluminum": "鋁合金精鑄件",
+   "steel": "不鏽鋼 / 特殊鋼精鑄件",
+   "cobalt": "鈷鉻合金精鑄件"
+  },
+  "industries": {
+   "aerospace": "航太與國防",
+   "drone": "無人機",
+   "power": "發電與燃氣渦輪",
+   "valve_pump": "泵浦與閥門",
+   "chemical": "化工與製藥設備",
+   "oil_gas": "油氣能源",
+   "medical": "醫療器材",
+   "semi_equipment": "半導體設備零組件",
+   "ai_server": "AI 伺服器液冷",
+   "automotive": "汽車零組件",
+   "robot": "機器人與工具機",
+   "sports": "運動器材",
+   "marine": "船舶與海水淡化",
+   "other": "其他應用"
+  },
+  "regions": {
+   "TW": "台灣",
+   "CN": "中國大陸",
+   "JP": "日本",
+   "KR": "韓國",
+   "SEA": "東南亞與印度",
+   "US": "北美",
+   "EU": "歐洲",
+   "OTHER": "其他 / 未標示"
+  },
+  "intents": {
+   "tender": "招標採購",
+   "shortage": "缺料與交期",
+   "expansion": "擴產與新廠",
+   "maintenance": "歲修與汰換",
+   "contract": "訂單與專案",
+   "qualification": "認證與在地化",
+   "new_product": "新產品研發",
+   "hiring": "徵才擴編",
+   "policy": "政策與補助"
+  },
+  "levels": {
+   "hot": "熱點",
+   "warm": "溫點",
+   "neutral": "一般",
+   "cold": "冷點"
+  },
+  "trends": {
+   "new": "新興熱點",
+   "persistent": "持續熱點",
+   "intensifying": "升溫熱點",
+   "sporadic": "零星熱點",
+   "diminishing": "降溫",
+   "rising": "升溫中"
+  },
+  "product_industries": {
+   "superalloy": [
+    "aerospace",
+    "power",
+    "automotive",
+    "valve_pump",
+    "oil_gas",
+    "other"
+   ],
+   "titanium": [
+    "aerospace",
+    "medical",
+    "sports",
+    "marine",
+    "valve_pump",
+    "semi_equipment",
+    "other"
+   ],
+   "aluminum": [
+    "aerospace",
+    "drone",
+    "ai_server",
+    "semi_equipment",
+    "automotive",
+    "robot",
+    "sports",
+    "other"
+   ],
+   "steel": [
+    "valve_pump",
+    "power",
+    "chemical",
+    "marine",
+    "automotive",
+    "robot",
+    "semi_equipment",
+    "ai_server",
+    "medical",
+    "aerospace",
+    "sports",
+    "oil_gas",
+    "other"
+   ],
+   "cobalt": [
+    "medical",
+    "valve_pump",
+    "power",
+    "other"
+   ]
+  }
+ },
+ "segment_pages": [
+  {
+   "key": "tw_aero",
+   "name": "台灣航太與國防",
+   "primary": true
+  },
+  {
+   "key": "tw_energy",
+   "name": "台灣燃氣渦輪與能源",
+   "primary": false
+  },
+  {
+   "key": "tw_fluid",
+   "name": "台灣泵浦與閥門",
+   "primary": false
+  },
+  {
+   "key": "tw_medical",
+   "name": "台灣醫療骨科",
+   "primary": false
+  },
+  {
+   "key": "tw_semi_cooling",
+   "name": "台灣半導體設備與液冷",
+   "primary": false
+  },
+  {
+   "key": "tw_sports",
+   "name": "台灣高爾夫與自行車",
+   "primary": false
+  },
+  {
+   "key": "tw_mobility",
+   "name": "台灣汽車與精密機械",
+   "primary": false
+  }
+ ],
+ "thresholds": {
+  "z_hot": 1.96,
+  "z_warm": 1.0,
+  "min_signals": 2,
+  "grades": {
+   "A": 70.0,
+   "B": 45.0,
+   "C": 25.0
+  }
+ },
+ "stats": {
+  "signals": 11,
+  "attributed": 7,
+  "new_signals": 2,
+  "hot_cells": 2,
+  "warm_cells": 0,
+  "leads": 3,
+  "grades": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 2
+  },
+  "enriched": 0,
+  "by_product": {
+   "superalloy": 0,
+   "titanium": 9,
+   "aluminum": 0,
+   "steel": 0,
+   "cobalt": 6
+  },
+  "other_mentions": 0,
+  "accounts": 3,
+  "tiers": {
+   "優先開發": 0,
+   "積極經營": 1,
+   "持續觀察": 2
+  }
+ },
+ "cells": [
+  {
+   "product": "titanium",
+   "industry": "medical",
+   "region": "TW",
+   "heat": 5.212,
+   "count": 5,
+   "z": 5.17,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    5.212
+   ],
+   "signal_ids": [
+    "d98e55d39def25fd",
+    "bddef19c32021811",
+    "c3ad1204946efafc",
+    "d33f7994b81ea8b4",
+    "237d08ae632390ef",
+    "f223924ed419ab19",
+    "caed09f65749d6c6",
+    "f6aa0876b781f806",
+    "c958779f126027a7"
+   ]
+  },
+  {
+   "product": "cobalt",
+   "industry": "medical",
+   "region": "TW",
+   "heat": 4.727,
+   "count": 5,
+   "z": 4.18,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    4.727
+   ],
+   "signal_ids": [
+    "173040be99ca5c54",
+    "bddef19c32021811",
+    "c3ad1204946efafc",
+    "d33f7994b81ea8b4",
+    "8edb4d07f3f39d35",
+    "f223924ed419ab19"
+   ]
+  }
+ ],
+ "hotspots": [
+  {
+   "product": "titanium",
+   "industry": "medical",
+   "region": "TW",
+   "heat": 5.212,
+   "count": 5,
+   "z": 5.17,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    5.212
+   ],
+   "signal_ids": [
+    "d98e55d39def25fd",
+    "bddef19c32021811",
+    "c3ad1204946efafc",
+    "d33f7994b81ea8b4",
+    "237d08ae632390ef",
+    "f223924ed419ab19",
+    "caed09f65749d6c6",
+    "f6aa0876b781f806",
+    "c958779f126027a7"
+   ]
+  },
+  {
+   "product": "cobalt",
+   "industry": "medical",
+   "region": "TW",
+   "heat": 4.727,
+   "count": 5,
+   "z": 4.18,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    4.727
+   ],
+   "signal_ids": [
+    "173040be99ca5c54",
+    "bddef19c32021811",
+    "c3ad1204946efafc",
+    "d33f7994b81ea8b4",
+    "8edb4d07f3f39d35",
+    "f223924ed419ab19"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "org": "聯合骨科",
+   "account": true,
+   "score": 51.5,
+   "grade": "積極經營",
+   "product": "titanium",
+   "products": [
+    "titanium",
+    "cobalt"
+   ],
+   "industry": "medical",
+   "region": "TW",
+   "top_intent": "expansion",
+   "intents": [
+    "expansion",
+    "new_product"
+   ],
+   "signals": 2,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-11-17",
+   "new": true,
+   "hotspot": {
+    "level": "warm",
+    "trend": "",
+    "z": 1.86
+   },
+   "next_action": "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+   "pitch": "Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "c3ad1204946efafc",
+    "d33f7994b81ea8b4",
+    "bddef19c32021811"
+   ],
+   "signal_score": 19.2,
+   "fit_max": 3,
+   "fit_part": 40.0,
+   "signal_part": 11.5,
+   "value_part": 0.0
+  },
+  {
+   "org": "鐿鈦科技",
+   "account": true,
+   "score": 42.6,
+   "grade": "持續觀察",
+   "product": "titanium",
+   "products": [
+    "titanium"
+   ],
+   "industry": "medical",
+   "region": "TW",
+   "top_intent": "",
+   "intents": [],
+   "signals": 2,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-12-23",
+   "new": true,
+   "hotspot": {
+    "level": "neutral",
+    "trend": "",
+    "z": 0.12
+   },
+   "next_action": "以產品型錄與應用案例做首次接觸,確認需求窗口(採購 / 研發 / 廠務)",
+   "pitch": "Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "d98e55d39def25fd",
+    "c958779f126027a7",
+    "f6aa0876b781f806",
+    "caed09f65749d6c6"
+   ],
+   "signal_score": 4.4,
+   "fit_max": 3,
+   "fit_part": 40.0,
+   "signal_part": 2.6,
+   "value_part": 0.0
+  },
+  {
+   "org": "寶楠生技",
+   "products": [
+    "titanium"
+   ],
+   "industry": "medical",
+   "region": "TW",
+   "top_intent": "",
+   "intents": [],
+   "signals": 0,
+   "first_seen": "",
+   "last_signal": "",
+   "new": false,
+   "hotspot": {
+    "level": "warm",
+    "trend": "",
+    "z": 1.86
+   },
+   "need": "",
+   "evidence": [],
+   "account": true,
+   "score": 26.7,
+   "grade": "持續觀察",
+   "signal_score": 0.0,
+   "fit_max": 2,
+   "fit_part": 26.7,
+   "signal_part": 0.0,
+   "value_part": 0.0,
+   "product": "titanium",
+   "next_action": "首次拜訪:以鈦合金精鑄件的應用案例切入,確認採購與研發窗口",
+   "pitch": "Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證"
+  }
+ ],
+ "signals": [
+  {
+   "id": "c958779f126027a7",
+   "title": "【即時新聞】鐿鈦高頻微波開關切入量子運算，去年營收達1.53億元，迎AI商機！",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVm13SWhBSVlyUjRYREQzdWpGcUdRR3NWdElad1dwQ1BEdUdTbGYwaE1XWlBzZ1YwakpYalZyR2tFUzhnSEdIaE5WQWc0LUdIRGE1c1JhR3VvZHllWFFJeE45TE8yam5JWlRLZkJrOWx3UmxZQ1ctZ0pSRklDRnBoWURHTkszN1o2TktNdkhkaHk?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-23",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium"
+   ],
+   "industries": {
+    "titanium": "medical"
+   },
+   "intents": [],
+   "region": "TW",
+   "orgs": [
+    "鐿鈦科技"
+   ],
+   "accounts": [
+    "鐿鈦科技"
+   ],
+   "relevance": 1.0,
+   "inferred": false,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.139
+  },
+  {
+   "id": "f6aa0876b781f806",
+   "title": "鐿鈦新布局 搶量子商機",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rNjdqSVo4QnBhX0RDWmNxYWJtQlhWTVFmbUh4YXdPVGRsaDA2VTVkb0dMV2NEVFNMcFhXT1g1VzlmTTlqOFJsSFZSU1pET1820gFWQVVfeXFMT0lJMU8wN3RfaHJTZE8yUG9odTdGdm9OalFhSUl2R2c2Tlh6WjgxZ3dpajM1aVZLSjZMcnRxN2E5a19RWXZ4cHdSZG5nc2ZkaWFXZ2d0VXc?oc=5",
+   "source": "UDN",
+   "published": "2026-12-22",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium"
+   ],
+   "industries": {
+    "titanium": "medical"
+   },
+   "intents": [],
+   "region": "TW",
+   "orgs": [
+    "鐿鈦科技"
+   ],
+   "accounts": [
+    "鐿鈦科技"
+   ],
+   "relevance": 1.0,
+   "inferred": false,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.456
+  },
+  {
+   "id": "caed09f65749d6c6",
+   "title": "鐿鈦（4163）投資分析報告：微波開關測試需求轉強與醫材現金流雙軌評估｜殘差研究員 - 方格子",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LUG1DazJoRUZ1X3ppLWhORHN4YjJ2VDlIemprSjNETTFvOXhpQ0huV0E4bHVTUnU1OFlSc2duSVh2YzVlVjFCam51SUZIOUZhdUhRY183R2N6R2IzNHfSAWNBVV95cUxOeU1zVjNjaTZPWUYtek5QV2hSOVZjSEk3a3FVcGk4X29UTVFSOEw4bks3RGVFeEZOU2pha3Y2T1N2X2Y5cnJBOHVGYy1vT05zRHo0cUZCNGdXNDRaaGlxR25EXzA?oc=5",
+   "source": "vocus.cc",
+   "published": "2026-12-19",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium"
+   ],
+   "industries": {
+    "titanium": "medical"
+   },
+   "intents": [],
+   "region": "TW",
+   "orgs": [
+    "鐿鈦科技"
+   ],
+   "accounts": [
+    "鐿鈦科技"
+   ],
+   "relevance": 1.0,
+   "inferred": false,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.435
+  },
+  {
+   "id": "f223924ed419ab19",
+   "title": "髖關節置換術｜中大研發機器人輔助及3D打印人工髖關節技術度身訂造鈦合金關節精準貼合提升耐用度",
+   "link": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxQU19UNXBGTlhocFFRYktvcDZkLXJoN0h5T1BCMFdqaGlBOWhjU2JNVE00c2NpYVRUb2Nlb0FFN1VJMXMzLWtER0RKSElOR0JRYkNhTHFSdHRmc0lWWFRXcEwzRXprbE45NTF0NWFsLXFVNkR3ektueFBMR2NvM3M5UXRja2xCeHhxOHlLVFVSWTA1aWR0YW9BUXlfNXJDcFM3TGkxM3FrQlNSQkdTRENRNmY3LW9uUTZJQ29aMlhNOVdwN3JsZEJUSmo4V0dwVWM1aU5BQm5VelBIQXl0NTB5VnlVbFN6TEs3ZzNZUHN0ZjJZcTNmZW51SlFDSEpuZ0U5dkZXWTJabWRUeEVla2dTYlVuSmthX0F0aDh4SUE2cVJNd2prV1puVXJ2R05SbE5sZl9hbHo1UEJhc2JzWFZoMlpuczlKLUl0bEotMGZfOXFLaVhuZ0hOS2FzcTl3U2g0bDBral9ZcGFhVHl5NTR6dU1ZdXowUmFhVGROdUZOUGg5S2FueklWeE0xVWx0enNXV0stUWQ2M01uaFljdk9MR2IxMWN4RlhTRXI3N0tJbW44WUJlYWF3THAwWDNPOHlxeElQX0ZrTnluRXB1aWFwWnp2b0lncHlFNGNKMDZ1UDZ4Y0FKQ0MtcW8zb2JfdkxOMW9aUS1nUkpzMk1uVlE0V01INWRhMHJXTFVxNTdlYTg4cHZWTU9QUE1POFhXdnhjdDJERm5LUEdLMXcwWk52ZWVoNzI4M3pyOUpWdzVFQXVxWVpWeElDY3dja1hpdmtEZnFkT1lBSlZ4N0FVN0ZlRk16VWdYMVdDZ3puSVVB?oc=5",
+   "source": "香港經濟日報HKET",
+   "published": "2026-12-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "cobalt"
+   ],
+   "industries": {
+    "titanium": "medical",
+    "cobalt": "medical"
+   },
+   "intents": [
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [],
+   "accounts": [],
+   "relevance": 1.0,
+   "inferred": false,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.954
+  },
+  {
+   "id": "237d08ae632390ef",
+   "title": "機械人結合3D打印 鈦合金髖關節更耐用",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPSUhzRVIzcGdUZjFqSzluNjBDYjlXbDBGOHcxTFRab2VaVWxtYU9Vdmw2ZW1wVTBsRjBPelA3dDc4TU5LRkx5T1JtU052S1FvcXE0NHVwZXMtTlZ0M01OWno5R3IxOTdYMjZGOGsteC1lNm0tVktVZGNsNXRFVnBkdjFDN0lTUndyN3lXaF9UVjNYcU0tOHJxZmc1aHI4MUlVODZFaHh3ck15bEVNM3JiY1VvZTJldEhwZFRzdTNuckkzbGRjUkZ4S3hERW04UkdLVDRHQk9XV0ItakNIaGFaM2dnaWtsZzhmTkNhSFVsS0RZd2l1bmxmNFZLSlBKLXRELUlOQlpjdTJQNUpjb05mMmRIak1qV1k?oc=5",
+   "source": "香港經濟日報HKET",
+   "published": "2026-12-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium"
+   ],
+   "industries": {
+    "titanium": "medical"
+   },
+   "intents": [],
+   "region": "TW",
+   "orgs": [],
+   "accounts": [],
+   "relevance": 1.0,
+   "inferred": false,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.391
+  },
+  {
+   "id": "8edb4d07f3f39d35",
+   "title": "智慧人工膝關節暗藏感測器 美病患控術前未獲告知恐洩隱私",
+   "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxPV0RqYWdUakpTd1FLV2R3X09abDlYaXpLZ05MbDFJRktPMXZJeVhSd0tMSEZUbDFIY3FhX0dCbkVwSDM3ZXpZckNHSmJocFgwTmlBX3dxVnhzSTJjWTJlUkM2SFJOSTZQT2RNUW5XMkI2aUFxN3htekM2UmFPbHppZE1DOXdmU21IV1VxOGktVllHSFJ3VVdmQ2ZfaW1sakhfUjcyUWlNTVJNdlVYaGM1SGlkYjJhdkFudEQybnNTSkZkNG5NTUhJVFpwb0ZfT0JJNUVjOVVZclhxbWhkeE9jdXp4M2U2aGRNOFhFcDBpUm9fQVJqTDNPZ1FhTk4zaFF2SC10U3ctM1VUaGRfRmJ0S2xxV2pEV2pHOGxlQ0NYcjB6THF5SkVrd3lQTFNRamlfTzV5aE44LVRzcWdIdEQzcExTZDdaZEFrdXFCRngxYlUwdFZuS1BZTGtxN3pHd0FVTWpMR21wZ1lZNDI5bFp5bWVBR2tYa2JYVlhZUHZaRGU?oc=5",
+   "source": "LIFE 生活網",
+   "published": "2026-12-03",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "cobalt"
+   ],
+   "industries": {
+    "cobalt": "medical"
+   },
+   "intents": [],
+   "region": "TW",
+   "orgs": [],
+   "accounts": [],
+   "relevance": 1.0,
+   "inferred": false,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.34
+  },
+  {
+   "id": "d33f7994b81ea8b4",
+   "title": "國家藥物科技研發獎揭曉！安基、邦睿、聯合骨科獲金獎",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MR3ZNY1Uya0JYY3JzTEVUaGdwSGdzV2pzcExVUGZ4Z25odHhIR0p1WGMteTBwdldOY1RrN3V3UG8xNDJMQmFuaWFqX0NzNVpsd1p1OU1qSG9RZm1rajhGY0dzeE95V2M?oc=5",
+   "source": "環球生技月刊",
+   "published": "2026-11-17",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "cobalt"
+   ],
+   "industries": {
+    "titanium": "medical",
+    "cobalt": "medical"
+   },
+   "intents": [
+    "new_product"
+   ],
+   "region": "TW",
+   "orgs": [
+    "聯合骨科"
+   ],
+   "accounts": [
+    "聯合骨科"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.798
+  },
+  {
+   "id": "c3ad1204946efafc",
+   "title": "聯合骨科高雄二廠動土，2029啟用擴大全球產能 - 頭條新聞 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeHJIV2szS2tUUmhKT00wYkRpbkpWbmdBamZqUV9qRk1GMU1TM2pQVG9mT3J6MjlvLU1rR05RWGZjeGxlV0hZYmpNWnh1MTNvTnBEMGhZMHdScnFielB3cnpGc0hrYW03alFUNm5EYjRjWnhpdWt5RzNYakhQdmtfQ19oZ3FXSFlCckJWbXlFbU5hdw?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-11-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "cobalt"
+   ],
+   "industries": {
+    "titanium": "medical",
+    "cobalt": "medical"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "聯合骨科"
+   ],
+   "accounts": [
+    "聯合骨科"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.182
+  },
+  {
+   "id": "bddef19c32021811",
+   "title": "聯合骨科高雄二廠動土 深耕台灣 邁向全球品牌",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HQTh6a0Z6c1BhRXo1YkM4RUlBdDFzejJ5WjRPT211dzRkLUd1NE5SdVFYX3NKS05RZDNMaW53YmtUSzZGZFpPbXJ3bXFGNURJSGxBbWNWS25rTDhkdldZ0gFkQVVfeXFMUHdJN0VodzBBd1VMdjU2NTNIRUJNV1RuOGdYMFRZZEVqM09QMWFDbkxyN3prT0R0UzlkaXBYNl9BQTUyUVhTUk5FWER2M1o0X2hfYU1kbjRwRXg1NlBIU1Y2V2ttSQ?oc=5",
+   "source": "自由財經",
+   "published": "2026-11-11",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium",
+    "cobalt"
+   ],
+   "industries": {
+    "titanium": "medical",
+    "cobalt": "medical"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "聯合骨科"
+   ],
+   "accounts": [
+    "聯合骨科"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.164
+  },
+  {
+   "id": "d98e55d39def25fd",
+   "title": "鐿鈦科技股份有限公司",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUjdQU2dYWUpNRjVubXpMMGlsd2FVWGNMcFhhU0NlUlQyRFlvWXJLX3djVjZfVVBXS3YwNTAtTHZ0em96dU5ubkZXdmphUzl0clVnRVFMTDNYb29XeEw1MkRIa3RHY1ZCbWdUUkJPLXctVE5BbmV3anpfdUlRYXFuY3FvaWhZajkwRjBCenM3NkUtMXJwRGkw?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-11-09",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "titanium"
+   ],
+   "industries": {
+    "titanium": "medical"
+   },
+   "intents": [],
+   "region": "TW",
+   "orgs": [
+    "鐿鈦科技"
+   ],
+   "accounts": [
+    "鐿鈦科技"
+   ],
+   "relevance": 1.0,
+   "inferred": false,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.235
+  },
+  {
+   "id": "173040be99ca5c54",
+   "title": "健康網》膝蓋痛到受不了怕開刀！ 醫揭人工關節手術2關鍵",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IYmRJMlg5OEFJc3ZvR3dfeVZPUzllTERHVkpQR0ZmcFVhcW92RzRldmVuQ3d3cjVrY2pUMS1iaXpaZ0lhb1VZNlRLQ2cyX19qYnFXZ3ZtRVlFVUtJVTE1a2xseHo?oc=5",
+   "source": "自由健康網",
+   "published": "2026-10-16",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "cobalt"
+   ],
+   "industries": {
+    "cobalt": "medical"
+   },
+   "intents": [],
+   "region": "TW",
+   "orgs": [],
+   "accounts": [],
+   "relevance": 1.0,
+   "inferred": false,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.162
+  }
+ ],
+ "segment": {
+  "key": "tw_medical",
+  "name": "台灣醫療骨科",
+  "description": "台灣人工關節、骨科植入物與手術器械廠;鈷鉻與鈦合金精鑄件是人工關節的關鍵零件,認證週期長、黏著度高",
+  "subsegments": {
+   "ortho": "骨科植入物",
+   "device": "手術與醫療器材",
+   "other": "其他未歸戶業者"
+  },
+  "days": 120,
+  "half_life_days": 45.0
+ },
+ "links": [],
+ "title": "台灣航太與國防",
+ "accounts": [
+  {
+   "org": "聯合骨科",
+   "ticker": "4129",
+   "subsegment": "ortho",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 3,
+    "aluminum": 0,
+    "steel": 1,
+    "cobalt": 3
+   },
+   "note": "人工關節品牌廠;股骨件與脛骨托盤(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 2.27,
+    "aluminum": 0.0,
+    "steel": 0.0,
+    "cobalt": 2.27
+   },
+   "signal_score": 19.2,
+   "signals": 2,
+   "top_intent": "expansion",
+   "last_signal": "2026-11-17",
+   "opportunity": 51.5,
+   "fit_part": 40.0,
+   "signal_part": 11.5,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "積極經營",
+   "best_product": "titanium",
+   "next_action": "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+   "pitch": "Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "c3ad1204946efafc",
+    "d33f7994b81ea8b4",
+    "bddef19c32021811"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 3
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 3 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "c3ad1204946efafc": "inferred",
+    "d33f7994b81ea8b4": "inferred",
+    "bddef19c32021811": "inferred"
+   }
+  },
+  {
+   "org": "鐿鈦科技",
+   "ticker": "4163",
+   "subsegment": "device",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 2,
+    "aluminum": 0,
+    "steel": 3,
+    "cobalt": 1
+   },
+   "note": "微創手術器械零件;不鏽鋼與鈦合金(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 0.6,
+    "aluminum": 0.0,
+    "steel": 0.0,
+    "cobalt": 0.0
+   },
+   "signal_score": 4.4,
+   "signals": 2,
+   "top_intent": "",
+   "last_signal": "2026-12-23",
+   "opportunity": 42.6,
+   "fit_part": 40.0,
+   "signal_part": 2.6,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "持續觀察",
+   "best_product": "titanium",
+   "next_action": "以產品型錄與應用案例做首次接觸,確認需求窗口(採購 / 研發 / 廠務)",
+   "pitch": "Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "d98e55d39def25fd",
+    "c958779f126027a7",
+    "f6aa0876b781f806",
+    "caed09f65749d6c6"
+   ],
+   "material_basis": {
+    "explicit": 4,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 0
+   },
+   "material_terms": [
+    "鈦"
+   ],
+   "material_summary": "明確提及材料 4 則(鈦)",
+   "evidence_basis": {
+    "d98e55d39def25fd": "explicit",
+    "c958779f126027a7": "explicit",
+    "f6aa0876b781f806": "explicit",
+    "caed09f65749d6c6": "explicit"
+   }
+  },
+  {
+   "org": "寶楠生技",
+   "ticker": "6712",
+   "subsegment": "ortho",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 2,
+    "aluminum": 0,
+    "steel": 1,
+    "cobalt": 1
+   },
+   "note": "骨科植入物;鈦合金零件(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 0.0,
+    "aluminum": 0.0,
+    "steel": 0.0,
+    "cobalt": 0.0
+   },
+   "signal_score": 0.0,
+   "signals": 0,
+   "top_intent": "",
+   "last_signal": "",
+   "opportunity": 26.7,
+   "fit_part": 26.7,
+   "signal_part": 0.0,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "持續觀察",
+   "best_product": "titanium",
+   "next_action": "首次拜訪:以鈦合金精鑄件的應用案例切入,確認採購與研發窗口",
+   "pitch": "Ti-6Al-4V 近淨形鑄件,減少切削與材料浪費;化學銑削去除 α 層、熱均壓與航太 / 醫療文件",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 0
+   },
+   "material_terms": [],
+   "material_summary": "近期沒有新聞;材料依產品適配度推估",
+   "evidence_basis": {}
+  }
+ ],
+ "other_mentions": [],
+ "segment_cells": [
+  {
+   "subsegment": "ortho",
+   "product": "superalloy",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.46,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "ortho",
+   "product": "titanium",
+   "heat": 2.27,
+   "count": 2,
+   "z": 1.86,
+   "level": "warm",
+   "signal_ids": [
+    "bddef19c32021811",
+    "c3ad1204946efafc",
+    "d33f7994b81ea8b4"
+   ]
+  },
+  {
+   "subsegment": "ortho",
+   "product": "aluminum",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.46,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "ortho",
+   "product": "steel",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.46,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "ortho",
+   "product": "cobalt",
+   "heat": 2.27,
+   "count": 2,
+   "z": 1.72,
+   "level": "warm",
+   "signal_ids": [
+    "bddef19c32021811",
+    "c3ad1204946efafc",
+    "d33f7994b81ea8b4"
+   ]
+  },
+  {
+   "subsegment": "device",
+   "product": "superalloy",
+   "heat": 0.0,
+   "count": 0,
+   "z": -1.57,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "device",
+   "product": "titanium",
+   "heat": 0.597,
+   "count": 1,
+   "z": 0.12,
+   "level": "neutral",
+   "signal_ids": [
+    "d98e55d39def25fd",
+    "caed09f65749d6c6",
+    "f6aa0876b781f806",
+    "c958779f126027a7"
+   ]
+  },
+  {
+   "subsegment": "device",
+   "product": "aluminum",
+   "heat": 0.0,
+   "count": 0,
+   "z": -1.57,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "device",
+   "product": "steel",
+   "heat": 0.0,
+   "count": 0,
+   "z": -1.57,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "device",
+   "product": "cobalt",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.24,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "superalloy",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.39,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "titanium",
+   "heat": 2.345,
+   "count": 2,
+   "z": 1.96,
+   "level": "neutral",
+   "signal_ids": [
+    "237d08ae632390ef",
+    "f223924ed419ab19"
+   ]
+  },
+  {
+   "subsegment": "other",
+   "product": "aluminum",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.39,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "steel",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.39,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "cobalt",
+   "heat": 2.457,
+   "count": 3,
+   "z": 1.86,
+   "level": "neutral",
+   "signal_ids": [
+    "173040be99ca5c54",
+    "8edb4d07f3f39d35",
+    "f223924ed419ab19"
+   ]
+  }
+ ],
+ "signal_materials": {
+  "bddef19c32021811": [],
+  "c3ad1204946efafc": [],
+  "c958779f126027a7": [
+   "鈦"
+  ],
+  "caed09f65749d6c6": [
+   "鈦"
+  ],
+  "d33f7994b81ea8b4": [],
+  "d98e55d39def25fd": [
+   "鈦"
+  ],
+  "f6aa0876b781f806": [
+   "鈦"
+  ]
+ }
+}

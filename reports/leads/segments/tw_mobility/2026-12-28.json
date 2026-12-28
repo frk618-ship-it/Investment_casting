@@ -1,0 +1,3293 @@
+{
+ "generated": "2026-12-28T02:15:27+00:00",
+ "asof": "2026-12-28",
+ "days": 120,
+ "half_life_days": 45.0,
+ "coverage_start": "2026-08-29",
+ "slices": [
+  "2026-12-28"
+ ],
+ "labels": {
+  "products": {
+   "superalloy": "高溫合金精鑄件",
+   "titanium": "鈦合金精鑄件",
+   "aluminum": "鋁合金精鑄件",
+   "steel": "不鏽鋼 / 特殊鋼精鑄件",
+   "cobalt": "鈷鉻合金精鑄件"
+  },
+  "industries": {
+   "aerospace": "航太與國防",
+   "drone": "無人機",
+   "power": "發電與燃氣渦輪",
+   "valve_pump": "泵浦與閥門",
+   "chemical": "化工與製藥設備",
+   "oil_gas": "油氣能源",
+   "medical": "醫療器材",
+   "semi_equipment": "半導體設備零組件",
+   "ai_server": "AI 伺服器液冷",
+   "automotive": "汽車零組件",
+   "robot": "機器人與工具機",
+   "sports": "運動器材",
+   "marine": "船舶與海水淡化",
+   "other": "其他應用"
+  },
+  "regions": {
+   "TW": "台灣",
+   "CN": "中國大陸",
+   "JP": "日本",
+   "KR": "韓國",
+   "SEA": "東南亞與印度",
+   "US": "北美",
+   "EU": "歐洲",
+   "OTHER": "其他 / 未標示"
+  },
+  "intents": {
+   "tender": "招標採購",
+   "shortage": "缺料與交期",
+   "expansion": "擴產與新廠",
+   "maintenance": "歲修與汰換",
+   "contract": "訂單與專案",
+   "qualification": "認證與在地化",
+   "new_product": "新產品研發",
+   "hiring": "徵才擴編",
+   "policy": "政策與補助"
+  },
+  "levels": {
+   "hot": "熱點",
+   "warm": "溫點",
+   "neutral": "一般",
+   "cold": "冷點"
+  },
+  "trends": {
+   "new": "新興熱點",
+   "persistent": "持續熱點",
+   "intensifying": "升溫熱點",
+   "sporadic": "零星熱點",
+   "diminishing": "降溫",
+   "rising": "升溫中"
+  },
+  "product_industries": {
+   "superalloy": [
+    "aerospace",
+    "power",
+    "automotive",
+    "valve_pump",
+    "oil_gas",
+    "other"
+   ],
+   "titanium": [
+    "aerospace",
+    "medical",
+    "sports",
+    "marine",
+    "valve_pump",
+    "semi_equipment",
+    "other"
+   ],
+   "aluminum": [
+    "aerospace",
+    "drone",
+    "ai_server",
+    "semi_equipment",
+    "automotive",
+    "robot",
+    "sports",
+    "other"
+   ],
+   "steel": [
+    "valve_pump",
+    "power",
+    "chemical",
+    "marine",
+    "automotive",
+    "robot",
+    "semi_equipment",
+    "ai_server",
+    "medical",
+    "aerospace",
+    "sports",
+    "oil_gas",
+    "other"
+   ],
+   "cobalt": [
+    "medical",
+    "valve_pump",
+    "power",
+    "other"
+   ]
+  }
+ },
+ "segment_pages": [
+  {
+   "key": "tw_aero",
+   "name": "台灣航太與國防",
+   "primary": true
+  },
+  {
+   "key": "tw_energy",
+   "name": "台灣燃氣渦輪與能源",
+   "primary": false
+  },
+  {
+   "key": "tw_fluid",
+   "name": "台灣泵浦與閥門",
+   "primary": false
+  },
+  {
+   "key": "tw_medical",
+   "name": "台灣醫療骨科",
+   "primary": false
+  },
+  {
+   "key": "tw_semi_cooling",
+   "name": "台灣半導體設備與液冷",
+   "primary": false
+  },
+  {
+   "key": "tw_sports",
+   "name": "台灣高爾夫與自行車",
+   "primary": false
+  },
+  {
+   "key": "tw_mobility",
+   "name": "台灣汽車與精密機械",
+   "primary": false
+  }
+ ],
+ "thresholds": {
+  "z_hot": 1.96,
+  "z_warm": 1.0,
+  "min_signals": 2,
+  "grades": {
+   "A": 70.0,
+   "B": 45.0,
+   "C": 25.0
+  }
+ },
+ "stats": {
+  "signals": 53,
+  "attributed": 53,
+  "new_signals": 2,
+  "hot_cells": 4,
+  "warm_cells": 1,
+  "leads": 5,
+  "grades": {
+   "A": 0,
+   "B": 0,
+   "C": 2,
+   "D": 3
+  },
+  "enriched": 0,
+  "by_product": {
+   "superalloy": 7,
+   "titanium": 0,
+   "aluminum": 46,
+   "steel": 53,
+   "cobalt": 0
+  },
+  "other_mentions": 1,
+  "accounts": 5,
+  "tiers": {
+   "優先開發": 0,
+   "積極經營": 3,
+   "持續觀察": 2
+  }
+ },
+ "cells": [
+  {
+   "product": "superalloy",
+   "industry": "automotive",
+   "region": "TW",
+   "heat": 5.34,
+   "count": 5,
+   "z": 4.89,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    5.34
+   ],
+   "signal_ids": [
+    "bcf14853c05d7b7e",
+    "ec7b9490ea1ba21e",
+    "5a215226065ead8c",
+    "8a491d5477f66e5f",
+    "896a7a2462907ab5",
+    "63dbce11304ea64b",
+    "dfac73d39c98aa72"
+   ]
+  },
+  {
+   "product": "aluminum",
+   "industry": "automotive",
+   "region": "TW",
+   "heat": 1.634,
+   "count": 3,
+   "z": 1.77,
+   "level": "warm",
+   "trend": "",
+   "history": [
+    1.634
+   ],
+   "signal_ids": [
+    "9da12f0e162beb89",
+    "33f848b3413e5e20",
+    "0c71713850a4b719",
+    "8fefac29cf6c7cec",
+    "de08c0624a4e0a26"
+   ]
+  },
+  {
+   "product": "aluminum",
+   "industry": "robot",
+   "region": "TW",
+   "heat": 18.204,
+   "count": 14,
+   "z": 5.52,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    18.204
+   ],
+   "signal_ids": [
+    "012b18521b14a4d3",
+    "f1250a0dcd39a49e",
+    "4dd2e9d9157eda13",
+    "36e2000fcd9f6fb6",
+    "17eebd001d9f55b4",
+    "e5e384c339996449",
+    "c739b526c2d8445e",
+    "f4181879e3b4035e",
+    "9f4d7e6b9e94e377",
+    "2300a8998b2300ce",
+    "13521e7115735ad3",
+    "3591189ab0ed2c81",
+    "0ad4639a604b1142",
+    "1d4fe947dee70fe1",
+    "d5474450a8fb435e",
+    "f5fbffc99da89171",
+    "0bf67ac3aa1b6dd3",
+    "36b5479227413458",
+    "2a78a32b31a1b920",
+    "319767f62fec2f2d",
+    "83e07bc8a3a738fa",
+    "f9808105e1b92f7a",
+    "27aa60eecec80a00",
+    "541476414e4eef44",
+    "e2dd3406a3fc8aab",
+    "6e840e64dd10bc14",
+    "b83ed227a9378424",
+    "39e3928048f5209b",
+    "c9f8ae9fe7792912",
+    "3b24730e0f160704",
+    "cdc0eb9f41aaba60",
+    "647c1bef0c938aa3",
+    "90dbac9209dbf210",
+    "553c5f4969151608",
+    "8d3ba52143d26444",
+    "a84745fbee51ad46",
+    "8f0bf9f68b878564",
+    "ce4340a8db7a312b",
+    "123e399bd8f6d0af",
+    "424c805daca9a5bd",
+    "7231374cb391e610"
+   ]
+  },
+  {
+   "product": "steel",
+   "industry": "automotive",
+   "region": "TW",
+   "heat": 6.974,
+   "count": 8,
+   "z": 3.76,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    6.974
+   ],
+   "signal_ids": [
+    "9da12f0e162beb89",
+    "33f848b3413e5e20",
+    "0c71713850a4b719",
+    "8fefac29cf6c7cec",
+    "bcf14853c05d7b7e",
+    "ec7b9490ea1ba21e",
+    "5a215226065ead8c",
+    "8a491d5477f66e5f",
+    "896a7a2462907ab5",
+    "de08c0624a4e0a26",
+    "63dbce11304ea64b",
+    "dfac73d39c98aa72"
+   ]
+  },
+  {
+   "product": "steel",
+   "industry": "robot",
+   "region": "TW",
+   "heat": 18.204,
+   "count": 14,
+   "z": 6.49,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    18.204
+   ],
+   "signal_ids": [
+    "012b18521b14a4d3",
+    "f1250a0dcd39a49e",
+    "4dd2e9d9157eda13",
+    "36e2000fcd9f6fb6",
+    "17eebd001d9f55b4",
+    "e5e384c339996449",
+    "c739b526c2d8445e",
+    "f4181879e3b4035e",
+    "9f4d7e6b9e94e377",
+    "2300a8998b2300ce",
+    "13521e7115735ad3",
+    "3591189ab0ed2c81",
+    "0ad4639a604b1142",
+    "1d4fe947dee70fe1",
+    "d5474450a8fb435e",
+    "f5fbffc99da89171",
+    "0bf67ac3aa1b6dd3",
+    "36b5479227413458",
+    "2a78a32b31a1b920",
+    "319767f62fec2f2d",
+    "83e07bc8a3a738fa",
+    "f9808105e1b92f7a",
+    "27aa60eecec80a00",
+    "541476414e4eef44",
+    "e2dd3406a3fc8aab",
+    "6e840e64dd10bc14",
+    "b83ed227a9378424",
+    "39e3928048f5209b",
+    "c9f8ae9fe7792912",
+    "3b24730e0f160704",
+    "cdc0eb9f41aaba60",
+    "647c1bef0c938aa3",
+    "90dbac9209dbf210",
+    "553c5f4969151608",
+    "8d3ba52143d26444",
+    "a84745fbee51ad46",
+    "8f0bf9f68b878564",
+    "ce4340a8db7a312b",
+    "123e399bd8f6d0af",
+    "424c805daca9a5bd",
+    "7231374cb391e610"
+   ]
+  }
+ ],
+ "hotspots": [
+  {
+   "product": "steel",
+   "industry": "robot",
+   "region": "TW",
+   "heat": 18.204,
+   "count": 14,
+   "z": 6.49,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    18.204
+   ],
+   "signal_ids": [
+    "012b18521b14a4d3",
+    "f1250a0dcd39a49e",
+    "4dd2e9d9157eda13",
+    "36e2000fcd9f6fb6",
+    "17eebd001d9f55b4",
+    "e5e384c339996449",
+    "c739b526c2d8445e",
+    "f4181879e3b4035e",
+    "9f4d7e6b9e94e377",
+    "2300a8998b2300ce",
+    "13521e7115735ad3",
+    "3591189ab0ed2c81"
+   ]
+  },
+  {
+   "product": "aluminum",
+   "industry": "robot",
+   "region": "TW",
+   "heat": 18.204,
+   "count": 14,
+   "z": 5.52,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    18.204
+   ],
+   "signal_ids": [
+    "012b18521b14a4d3",
+    "f1250a0dcd39a49e",
+    "4dd2e9d9157eda13",
+    "36e2000fcd9f6fb6",
+    "17eebd001d9f55b4",
+    "e5e384c339996449",
+    "c739b526c2d8445e",
+    "f4181879e3b4035e",
+    "9f4d7e6b9e94e377",
+    "2300a8998b2300ce",
+    "13521e7115735ad3",
+    "3591189ab0ed2c81"
+   ]
+  },
+  {
+   "product": "superalloy",
+   "industry": "automotive",
+   "region": "TW",
+   "heat": 5.34,
+   "count": 5,
+   "z": 4.89,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    5.34
+   ],
+   "signal_ids": [
+    "bcf14853c05d7b7e",
+    "ec7b9490ea1ba21e",
+    "5a215226065ead8c",
+    "8a491d5477f66e5f",
+    "896a7a2462907ab5",
+    "63dbce11304ea64b",
+    "dfac73d39c98aa72"
+   ]
+  },
+  {
+   "product": "steel",
+   "industry": "automotive",
+   "region": "TW",
+   "heat": 6.974,
+   "count": 8,
+   "z": 3.76,
+   "level": "hot",
+   "trend": "new",
+   "history": [
+    6.974
+   ],
+   "signal_ids": [
+    "9da12f0e162beb89",
+    "33f848b3413e5e20",
+    "0c71713850a4b719",
+    "8fefac29cf6c7cec",
+    "bcf14853c05d7b7e",
+    "ec7b9490ea1ba21e",
+    "5a215226065ead8c",
+    "8a491d5477f66e5f",
+    "896a7a2462907ab5",
+    "de08c0624a4e0a26",
+    "63dbce11304ea64b",
+    "dfac73d39c98aa72"
+   ]
+  },
+  {
+   "product": "aluminum",
+   "industry": "automotive",
+   "region": "TW",
+   "heat": 1.634,
+   "count": 3,
+   "z": 1.77,
+   "level": "warm",
+   "trend": "",
+   "history": [
+    1.634
+   ],
+   "signal_ids": [
+    "9da12f0e162beb89",
+    "33f848b3413e5e20",
+    "0c71713850a4b719",
+    "8fefac29cf6c7cec",
+    "de08c0624a4e0a26"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "org": "時碩工業",
+   "account": true,
+   "score": 60.0,
+   "grade": "積極經營",
+   "product": "steel",
+   "products": [
+    "superalloy",
+    "steel"
+   ],
+   "industry": "automotive",
+   "region": "TW",
+   "top_intent": "expansion",
+   "intents": [
+    "expansion",
+    "qualification",
+    "contract"
+   ],
+   "signals": 5,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-11-26",
+   "new": true,
+   "hotspot": {
+    "level": "neutral",
+    "trend": "",
+    "z": 0.79
+   },
+   "next_action": "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+   "pitch": "304 / 316 / 17-4PH / 雙相鋼的閥體、葉輪、結構件;壓力試驗、非破壞檢測與材質證明一次到位",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "63dbce11304ea64b",
+    "dfac73d39c98aa72",
+    "896a7a2462907ab5",
+    "5a215226065ead8c",
+    "bcf14853c05d7b7e",
+    "8a491d5477f66e5f",
+    "ec7b9490ea1ba21e"
+   ],
+   "signal_score": 33.4,
+   "fit_max": 3,
+   "fit_part": 40.0,
+   "signal_part": 20.0,
+   "value_part": 0.0
+  },
+  {
+   "org": "上銀科技",
+   "account": true,
+   "score": 51.9,
+   "grade": "積極經營",
+   "product": "aluminum",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industry": "robot",
+   "region": "TW",
+   "top_intent": "contract",
+   "intents": [
+    "contract",
+    "expansion",
+    "shortage",
+    "qualification"
+   ],
+   "signals": 15,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-12-21",
+   "new": true,
+   "hotspot": {
+    "level": "hot",
+    "trend": "",
+    "z": 2.29
+   },
+   "next_action": "鎖定得標方與其一階供應商,提案配套材料與備料",
+   "pitch": "A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "8d3ba52143d26444",
+    "f5fbffc99da89171",
+    "541476414e4eef44",
+    "39e3928048f5209b",
+    "2300a8998b2300ce",
+    "e2dd3406a3fc8aab",
+    "0bf67ac3aa1b6dd3",
+    "7231374cb391e610"
+   ],
+   "signal_score": 42.1,
+   "fit_max": 2,
+   "fit_part": 26.7,
+   "signal_part": 25.3,
+   "value_part": 0.0
+  },
+  {
+   "org": "智伸科",
+   "account": true,
+   "score": 46.3,
+   "grade": "積極經營",
+   "product": "steel",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industry": "automotive",
+   "region": "TW",
+   "top_intent": "expansion",
+   "intents": [
+    "expansion",
+    "contract",
+    "qualification"
+   ],
+   "signals": 4,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-11-11",
+   "new": true,
+   "hotspot": {
+    "level": "neutral",
+    "trend": "",
+    "z": 0.79
+   },
+   "next_action": "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+   "pitch": "304 / 316 / 17-4PH / 雙相鋼的閥體、葉輪、結構件;壓力試驗、非破壞檢測與材質證明一次到位",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "8fefac29cf6c7cec",
+    "9da12f0e162beb89",
+    "0c71713850a4b719",
+    "de08c0624a4e0a26",
+    "33f848b3413e5e20"
+   ],
+   "signal_score": 10.5,
+   "fit_max": 3,
+   "fit_part": 40.0,
+   "signal_part": 6.3,
+   "value_part": 0.0
+  },
+  {
+   "org": "鈞興",
+   "account": true,
+   "score": 40.9,
+   "grade": "持續觀察",
+   "product": "aluminum",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industry": "robot",
+   "region": "TW",
+   "top_intent": "expansion",
+   "intents": [
+    "expansion"
+   ],
+   "signals": 2,
+   "first_seen": "2026-12-27",
+   "last_signal": "2026-12-08",
+   "new": true,
+   "hotspot": {
+    "level": "hot",
+    "trend": "",
+    "z": 2.29
+   },
+   "next_action": "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+   "pitch": "A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "need": "",
+   "evidence": [
+    "553c5f4969151608",
+    "c9f8ae9fe7792912"
+   ],
+   "signal_score": 23.7,
+   "fit_max": 2,
+   "fit_part": 26.7,
+   "signal_part": 14.2,
+   "value_part": 0.0
+  },
+  {
+   "org": "東台精機",
+   "products": [
+    "aluminum"
+   ],
+   "industry": "automotive",
+   "region": "TW",
+   "top_intent": "",
+   "intents": [],
+   "signals": 0,
+   "first_seen": "",
+   "last_signal": "",
+   "new": false,
+   "hotspot": {
+    "level": "hot",
+    "trend": "",
+    "z": 2.29
+   },
+   "need": "",
+   "evidence": [],
+   "account": true,
+   "score": 13.3,
+   "grade": "持續觀察",
+   "signal_score": 0.0,
+   "fit_max": 1,
+   "fit_part": 13.3,
+   "signal_part": 0.0,
+   "value_part": 0.0,
+   "product": "aluminum",
+   "next_action": "首次拜訪:以鋁合金精鑄件的應用案例切入,確認採購與研發窗口",
+   "pitch": "A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證"
+  }
+ ],
+ "signals": [
+  {
+   "id": "7231374cb391e610",
+   "title": "美系機器人廠規劃明年量產，上銀(2049)強勢亮燈漲停-CMoney研究員發文",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbW1YTFJpcWk3MDVVbnJDVWthcFV4VFZXNGlTWkdWRUpwWVFCNFMxQ2h2V3dKX2dmREVpR3l6RERzR1BTb0RmeE04d1pYRXBMbWdKNzJKZl9zVDlWYUw0NzJWN0xrWjkwY0JBcTBIS3Exbmo4RWZ0QWlwcFZ4YkM0YTlxVGhxN29LYXc?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-21",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.646
+  },
+  {
+   "id": "424c805daca9a5bd",
+   "title": "機器人點火！研華攻漲停、營收創高 上銀訂單看至明年",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6aFZXWjdUdE9lZ1Q3SjVXT0dTWGpPcFdYOGFjTXpqeFJRUGVTVkZxSlZtZXpkS2YzQnlCSXQ0ZjcwQXMxRUJsLUR1WkFHVDQ?oc=5",
+   "source": "TVBS新聞",
+   "published": "2026-12-21",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.485
+  },
+  {
+   "id": "123e399bd8f6d0af",
+   "title": "美系機器人規劃明年量產 上銀等逾10檔概念股攻漲停",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iZlNuZUluX1BlUmZnRUNBSEswb2VKTlpyS3dpendONU9mMjh2ejlZN3NaMjg4dUFjZE9EYmlvV19hNnRndGNLeWhidU41dG93c29hREtRRFdXd9IBX0FVX3lxTE1US1dueWNIakhpUE1KNUMtSXktQTl0MkF2RGRqT3diNHZ2S1d2ejFpUXY4bWJOcS1RWDJYQktCcTgyV0NzZlJzZkhnTVg0cVRVdzFqTFVpdDltNWdaQmdZ?oc=5",
+   "source": "經濟日報",
+   "published": "2026-12-18",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.617
+  },
+  {
+   "id": "ce4340a8db7a312b",
+   "title": "AI機器人商機從想像走向量產！上銀、大銀微、盟立誰的成長動能更強",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WYlc1ZHFndlMtZWlOTHpNM0RqNlV2bEZ5WEs5MmVlY0R6Q1BjVm9iSWpVZnpac0VMRmE1bl9IQTQwQWRLVXpZRHJfa0ZZMTBySTBMUzlKcXNLd9IBX0FVX3lxTE92MmF6MkdDLU85S0FaMW5hRjY1bFJRaENMLUJhcGhpSFRCVjdKZWR6TFFzWFBDMzdLU2dtUlhKdXJndmVXOHpjTUs4ZVZTVUFmS1NPV2xMNW05N3dDNXo4?oc=5",
+   "source": "經濟日報",
+   "published": "2026-12-12",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.876
+  },
+  {
+   "id": "a84745fbee51ad46",
+   "title": "上銀 11 月營收 29.02 億創高！大摩喊訂單到明年 8 月維持目標價 450 元",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrOU53Szk2NGdNeVRtMXBSZ3pDenMwRmZWUGFsMkozaEJybmZsQXJQX0k5eVo0STBQS1p0X2dvaC1FazdRY1pUaEFuYnE5Y0tVZmdIX1MzSnZ5dlRsaExz?oc=5",
+   "source": "TechNews 科技新報",
+   "published": "2026-12-08",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.397
+  },
+  {
+   "id": "8f0bf9f68b878564",
+   "title": "【即時新聞】上銀11月營收達29億元創新高！受惠AI半導體訂單能見度看至2027年",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdWt5cUxza3g5czNUSWFRVWtZX2xSQ1ppb1RRejRrY0pfUW9vbWwtS1hnUjVoSzl1Z2JVaW9hZk5zdEUwRVFSTHgxbko2Ukk4TG5MMkxfVEtSbXBGcEN1a1U5V2RJb0pteXRldWRTQ0xvSThaSUNqUXdGZzljdnppZ0txZkNvcFBsNGU5d2xDc2c?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-08",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.397
+  },
+  {
+   "id": "8d3ba52143d26444",
+   "title": "上銀、大銀營收旺 訂單能見度看到2027 Q2",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01MjZrbVl1SGxaNGZlNFA3RS1jSXR4N0dybDRCT2R2N0dMcllXOVZHeTN2WWlsY0FQbmZlRzJmQmM0VTRjeGlYSGRaVHk4RTJLV2RScDMwN2pEaUx3M013?oc=5",
+   "source": "工商時報",
+   "published": "2026-12-08",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.323
+  },
+  {
+   "id": "553c5f4969151608",
+   "title": "鈞興-KY前11月營收創同期新高 機器人齒輪明年拚量產",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHUy1YVXZoUFdjVGRTZDBtZjNNeVc0NE8xNm5SWTlFNEVGWERBdkg0VjRERmZaOWxlNlNXYzU2a3BROHhrNHhWVG1hSWcyU1d0OS1GbjZJdWRtekZTM1pv0gFkQVVfeXFMTXpEVGstOGtWTU5iaDJURFlJTFI2a3QxNWdQS0ZJZW1RcFBldmQydWVCYUxUX0FreGtIcmRaNUFqNWVnQjE3OERkdHlURmwxVmtVanZmTXZLWHBfTkE4MVV6RFcwUg?oc=5",
+   "source": "自由財經",
+   "published": "2026-12-08",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "鈞興"
+   ],
+   "accounts": [
+    "鈞興"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.764
+  },
+  {
+   "id": "90dbac9209dbf210",
+   "title": "加班消化訂單！上銀11月營收29.02億元、大銀4.29億元 雙寫單月新高",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwZmQzczRuUV9zZTlsQnByb3l2em9BbUxRbnZIVl9YYUlJYzVNWWRocmtFRzBPWkIxZEJXVm54djBYMlpCc1NsSmhRNzZJeUE?oc=5",
+   "source": "鉅亨網",
+   "published": "2026-12-07",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.303
+  },
+  {
+   "id": "647c1bef0c938aa3",
+   "title": "上銀 訂單看到2027年",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yT2h0QlRtUi1WdE8xZUNyVVhYQ0ROQTVZc1M5TzJiNXQ0OEJsM2gyVXRhQlVhSldHMFFCZFUwb21uSWxMYU1rOU9ZYlNSRUQtRG9vTGsxSlVuX2VTODBV?oc=5",
+   "source": "工商時報",
+   "published": "2026-12-07",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.303
+  },
+  {
+   "id": "cdc0eb9f41aaba60",
+   "title": "上銀行星滾柱螺桿將量產；明年營收雙位數增 - 頭條新聞 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSk9DTUNmX1k4dTI3TW4zVmE3TXR2WjYtaDB2SzRCMnpGdTlkSllfakdXX2hKSnVRcE41ajlPeXpGOWVSRFVweHQ3R2tPMnJLSFE3UjVOcm1yOExEMVNNLW1JX3ZmR09YLWFXQW1jajNYLVBKb2U4Yi12Vy1YOGdYeVUyQlR2aDE1TURFSHdkRXVFQQ?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-11-30",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.559
+  },
+  {
+   "id": "3b24730e0f160704",
+   "title": "人形機器人量產前哨戰開打！特斯拉擬收購工具機廠 上銀等七檔漲停",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50T3dxRnhCSEJJcVFUcWZxcWhUSFBhc2ZsRGtGR2h2LVF1NkZhUVZaTXktVnJkb3ZkRUM3RzVkTnZ3Z0RraWptZXZrNnVhdWU00gFWQVVfeXFMUDNjNmJjVnV4RFR1ejN2ejJUVVp1dUVESTlwUEZtMWJDYkJsMVhrWEllS1gzMnFzaW9GVU8zcUtxQ0hleWFTZXYyMWpKOE01Um9peUd0bGc?oc=5",
+   "source": "UDN",
+   "published": "2026-11-30",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.468
+  },
+  {
+   "id": "dfac73d39c98aa72",
+   "title": "時碩工業（4566）：航太認證、AI液冷與半導體布局，精密製造平台迎來轉型契機｜JO - 方格子",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fdUFZZi1nak5wWVlTbnhDS2F2a0dZcE9yZDQ0UDRGaDBmOFdydFFmTzhTYnhDb2I5ZGg0MzZXaDhtcjJCX29YV0JzTlFSN0tacWRTVHlTSlhBNVdKX1HSAWNBVV95cUxQZ1FiWmNVWGFiWEF1Yk1qU3cyYWxhQUlnUFdoZGlpQUZTSzZQTmNiMlVOdld5UW9BUEplaXY0Q2F5Y01RRjZmZ1oyS2ZyNHh2N21Fc1ozd1p6aEl0NTBsZFgtVU0?oc=5",
+   "source": "vocus.cc",
+   "published": "2026-11-26",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "automotive",
+    "steel": "automotive"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "時碩工業"
+   ],
+   "accounts": [
+    "時碩工業"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.1
+  },
+  {
+   "id": "63dbce11304ea64b",
+   "title": "時碩工業泰國擴建航太線，水冷機器人同步放量",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYy1hbWlSUnhidDZpVmY3ckpIZFVXbFpqRkhlbXhlMDFoWXFxV1dSM3Qyc1k1ZXAwbmRTQWppU1Z3STZpejBvOWxVRTRpQUxhNHRzLVpVRjdxUXk5aXBSRVVsTHN5WVVCRllWYWpHdVYxOWxvOFBkSi1HSURFQTgxSE9tUGIwaVZpUE1ZWnIwOFEzZw?oc=5",
+   "source": "台視全球資訊網",
+   "published": "2026-11-23",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "automotive",
+    "steel": "automotive"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "時碩工業"
+   ],
+   "accounts": [
+    "時碩工業"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.4
+  },
+  {
+   "id": "c9f8ae9fe7792912",
+   "title": "越南擴產、機器人新廠卻留珠海！鈞興-KY(4571) 兩地布局對應不同客戶",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96WFVmeXZPdFNQRWUzdWk5QUlTUkVkcGRZcjJOcjg2T25sOWFEVnVNcTJSdURBbERYUnhmbTh0ejdaVGpjWkVKdEcxQ2RiTjQ2OU5tbDdn?oc=5",
+   "source": "優分析 UAnalyze",
+   "published": "2026-11-17",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "鈞興"
+   ],
+   "accounts": [
+    "鈞興"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.276
+  },
+  {
+   "id": "39e3928048f5209b",
+   "title": "上銀(2049) - 3Q26獲利優於預期、傳動元件訂單能見度拉長、機器人具營運實績｜豐雲學堂2026 年 12 月",
+   "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNZm5mWEJRUllGOEJ5U3R0Q1hheUsxaVdYRDJxQ0NmdW9OYXVPSG5TVmx2cVhsR2lXSm1jRUpNTE1lU3R4aERxWTNBSUpDazlfYjFsRF9NUFhBSTM0dkRGVVBxVklTTG5qSlBWY2J0cENRYmwtSzBYLVI2ZlVMTHJIMGoyVGYtdTBad1FoZm5ncFRNZ0pYY1gwTGl0RDRyQ0RxSUxTaWJzR2M5OHA0aFlMRDg4ZUY3MFRXdmoybGlfcHY4VS13dnR3Tkh2NkpGczQ1LWFSYV9FWUIyY2JocU16TzJYOEFaYVY1eng4MTlod3Fzc3NwTms1R1RnUjBJSGRYOVlqd3dSMDk1Rmo4ZGF4bGgxcmN6clJCb3ZoX3FwWnhWZDVkcnZxd0R4TnY4bXNUVnpGUUFzd1UybjlqdExYNlVGalVVUm5zNV9xZDFvbF9mWWhRODAtQ2JRUm9QMXoxTUxxOEtrMnZpTHBoMGxST2w4NWh2MFBWaHFXN3RQVWVJWFBKZkdsZ0F4RVdpNDhPV3doemlyZkVEeVhvb2dVdkJVMV9jdE1hUzJLNUtKNVJ4RGJYaEFKeGplOXR0a1VNMTJiTFVZVHU0YkxibDltTC0tOVRuaEdtTF9CMlp3?oc=5",
+   "source": "永豐金證券",
+   "published": "2026-11-16",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.943
+  },
+  {
+   "id": "e2dd3406a3fc8aab",
+   "title": "被訂單追著跑！上銀半導體市場邁收割- 日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QOGxOZ1Y2bzVXb2FOUHBIWFkxeFpKeU5PQjYyVkhWeURYaGlHNmlBR0NVSTNWX0lfc1d3alNVN3pJUXJPR01TOTdjMGg4QWU3V0NfSUxIQWpTZFlIU3JV?oc=5",
+   "source": "工商時報",
+   "published": "2026-11-11",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.873
+  },
+  {
+   "id": "de08c0624a4e0a26",
+   "title": "〈焦點股〉智伸科切入AI供應鏈 前三季獲利年增逾9成 亮漲停燈",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50QTJVb1ZYeWJ6Q3JRUFIzUlBIYWJTYWFsNWpZRzd4QVl0cVZNaUQzYjNfdG1iQ1U5WFdsZmZ5YzY1V0hmVkFQcW9raGJPc3c?oc=5",
+   "source": "鉅亨網",
+   "published": "2026-11-11",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "automotive",
+    "steel": "automotive"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "智伸科"
+   ],
+   "accounts": [
+    "智伸科"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.262
+  },
+  {
+   "id": "b83ed227a9378424",
+   "title": "被訂單追著跑！上銀半導體市場邁收割- 財經要聞- 工商時報",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wWXAyMjBXUDBOclVMQVF2dVltd0xCOF84QWxPNVdqSkZNUkxmaW8zdXBMVTkzTl9pT0t2YjR0emlCLUVpWWJyZkw1ZnVhZ2doeTJXVFVJaDk3YXFFSGNRQzVaVU5YVnZKVVVj?oc=5",
+   "source": "中時新聞網",
+   "published": "2026-11-11",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.873
+  },
+  {
+   "id": "6e840e64dd10bc14",
+   "title": "上銀AI轉型1》AI訂單旺到明年中 上銀從缺單變挑單",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LbURlYU0zVTZ2a2d5UGpiQ3V2emt0clZBVVRqTUpvcWhHT2tGeXNVUUhIM3J6ckxQR3l3TUFiLTBvS0FoTi0xS2w2MGwwaklOTnRONGhveXVpU3N0SWlNUDRULWs?oc=5",
+   "source": "民報",
+   "published": "2026-11-11",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.873
+  },
+  {
+   "id": "541476414e4eef44",
+   "title": "上銀AI轉型2》上銀搶進人形機器人 卓文恒卻點出量產三大難題",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCT09FYk9GRXlBMXkwUUgzWUp2X2xrcVdZYzVBV1pJM3BnUGZDWFdqWll6TG1xakpNZEJsVlF3ZlZpWEVpb3VHLTNxeUpvQWNZUFZaMG9NZHpNMUFBclBULWdsbXo?oc=5",
+   "source": "民報",
+   "published": "2026-11-11",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.164
+  },
+  {
+   "id": "f9808105e1b92f7a",
+   "title": "【上銀法說2-2】打入美系人形機器人供應鏈！卓文恒：萬支線軌明年初出貨",
+   "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOelJiX0NJem5VbkhvX0JJZnBKTTcyakkxR3ZEekJUeUJHM0hyMnJFX2xxM0NUSm1YSDUxT3RKWU9UR1RRRjcwd2lPY011dXdCQ0tDaVg1dlhPYW5WSGxjWThKb0lXSTB6Vk9KYUF2U2puUUR2SHltSGtBcjB4ckJVMWZ3QWlkclQxXzNsaEFXQ3dhdG9uQzVEUW9UeXRvUEliZ3ZhNS1rRExHWU4zaUlYUHpGYmZnZlFjdFNaUFBzRTZJSTZUSTVkRWZ3QkU1MDl0djhxNlVQLTlZcUtXcmZyV0NzdEUxWl8ySlhBajV6YjdwRU9KY1JHbjFQS1hwVXZ0X0dwNnlETDF6WUVjbUJJWlZJNnItNzZ3VVR5VWpUeFN2V0g0dV8tQlJDQXRMMFFkdXFpMm5mWUxjV0ZyRmxxN3JXcmRpNlN5b0doS2tqdHZkMzlpUnk3dmhiN2NrbVROcklXQjB2RU02dFp1UDhwSHN5ZjVkdndaSXo5SVpNZE5FRGh1MW5tOW00ajJ4NWY1X3R3cXg0NjVSc29jdFV6UkZzMUhEa2tQMGh3?oc=5",
+   "source": "Yahoo新聞",
+   "published": "2026-11-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.859
+  },
+  {
+   "id": "f5fbffc99da89171",
+   "title": "訂單做不完！上銀交期排至明年中 卓文恒看好2027年也會很不錯",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZOExQNjRSQWFTRmoyaE5wcTlFREJzNHBGU21CUkdlOWpyZVN4ODlfV19PXzNES2dld1hRRXJzWFBta2J5R3lUQ1gwbUZPbVMtUzROTTF4NlRiM2ZxYmln0gFkQVVfeXFMTmE0c1JybEdxeDN3S2V4MmNmTGsyaEZmY05qQUxZQVVVNGNrR0ZJbU1IVkJnTVZOcFd5N051bDQta01uZXo1cXBhd2FFS1FNWWpadE9RcVpob3Vkbnp2M1RqczlISg?oc=5",
+   "source": "自由財經",
+   "published": "2026-11-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "shortage",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.217
+  },
+  {
+   "id": "83e07bc8a3a738fa",
+   "title": "上銀第三季EPS衝3.48元 卓文恒：今年供不應求、Q4可優於Q3",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCNl90SU82NTk0U1ZIVmd2Y2cxZHU1WUNzeWMyU1YwYTZPVFZmbVNZbGNFVkd5RU5McEVQTXFqNGkzdm5QbWl3aFp3TzcyajhHNXdqc2tzQkNoVk43WEV30gFkQVVfeXFMT2kyY2ZrSEtSMVU4akphbGMtQUN4TmhyLWtOY3YzR1hOakxhTGZhXzcyeW9pS2E0NVFNc2tqczVxeGd3N0VKQzBSczc1dUlxY21PY1BJdEI1X2hEcFRMVXQ4b2Y0MQ?oc=5",
+   "source": "自由財經",
+   "published": "2026-11-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "shortage"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.344
+  },
+  {
+   "id": "36b5479227413458",
+   "title": "上銀機器人訂單報喜 每月上萬支線軌交貨美系T客戶",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tekJQVVBVTmZzZW5VXzRWTlZhd1FsX0lqWjlsYWxDZ0Nyb1FyZ2I0WHdJVU11Z1VwZ20tOG50NTJUTURZdno4Z0pKX1FlaUdlcGMwWThnTXF1a1g3Y09V?oc=5",
+   "source": "自由財經",
+   "published": "2026-11-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.859
+  },
+  {
+   "id": "319767f62fec2f2d",
+   "title": "上銀明年營運看佳產品交期拉長獲人形機器人小批訂單| 產經",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zX0QtaHNuNTAxQndVSkpqNVlPaFktNm5BQW9sanBocUNDSjRjR29nQVM4V0d3ZV9mWjBlY1lNSVRQZGFRREV5WU41SmN5X2xZRmo4cFdKUU56bVBWRmc?oc=5",
+   "source": "中央社 CNA",
+   "published": "2026-11-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "shortage",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.217
+  },
+  {
+   "id": "2a78a32b31a1b920",
+   "title": "上銀半導體訂單看到2027年中，螺桿線軌持續擴產 - 頭條新聞 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU2p1UmZCb25MM1BSSjlYYzFoZUluaGp2UE5mUEVpMTBkZzhwVElpSmM2VDZyTmd0QlBFRVJmMG5MUjA3YklEeE5xUkM5RjN0TlhhazF2c3A0aWNJS29NNlVaY0gwOHRxYVllYU9sbnpTWGxtNmppQVpfQ3pnZXhublI3QmtvUnZDZXlHWkR5eGZmdw?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-11-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.217
+  },
+  {
+   "id": "27aa60eecec80a00",
+   "title": "人形機器人供應鏈迎利多！蘋果最新HALO系統問世，上銀等4檔概念股搶新商機-財經焦點情報站",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSW56dTNnRk01VVlSRi1sajZxeTVVNl8tUTY4QnNWLXZGQmFtcVM0S3FObS12LTlEbXJPTkhCNE96UzBPOGluVThQTUlsd2RjZXVmUTBfU3Z1QldUeFFLbXB5aURxYnQ0QkkydEk3anhBUVpuMkZMQlVQak91NVRSLUxB?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-11-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": true,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.258
+  },
+  {
+   "id": "0bf67ac3aa1b6dd3",
+   "title": "上銀打入美系人形機器人供應鏈，明年初出貨 - 頭條新聞 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc2VJMHY0VktYVDdvSVcwVXNyZnZERU9GWGtGMlRwWHNZSG1EdTlhcDN0WDVGaUs1X090X091cm1zUTg0VE8wRVJOTHVHeEdmeklFYm9qNXE1aFNkcG5tSFZMWmRGcDFuSGxUQ1JydDdkNS1PamtHVFl4Q1o5Umw1d1lrZE91RjBpX0NSNGsxLTl2UQ?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-11-10",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.859
+  },
+  {
+   "id": "d5474450a8fb435e",
+   "title": "上銀法說前看哪些重點？10月營收28.5億創高訂單、產能與機器人業務受矚- 要聞",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Hd0lHWnA5NFNaVDA4TzBsOUxfN1hlNm1uWkxwODFrRm5RVGhUTVREQVNTZ2lXVnQ3MTNBQkx2bkN2bHRHTUh0UE4xdVlQYS1YeEZQVDRhSEdfcEltX3F3?oc=5",
+   "source": "工商時報",
+   "published": "2026-11-08",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 1.18
+  },
+  {
+   "id": "1d4fe947dee70fe1",
+   "title": "訂單熱 上銀、大銀10月營收威",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83Q2swYlBPd1BnTDU2aTRjS05MVFFsN0VGTkttS3V3UGNTYW1ybzRTNk1Yd3ZZUUhWZ3g0RnVVcEJhaC1haFVNWHUxWGs5c3dFcHVqYWdCMUtzb1VKUkpfREN4aFM0cVNVWFlr?oc=5",
+   "source": "中時新聞網",
+   "published": "2026-11-06",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.808
+  },
+  {
+   "id": "0ad4639a604b1142",
+   "title": "訂單熱上銀、大銀10月營收威- 日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fc2hHS0pCbDlYajEtdnBHRkZpSUlsMWMxbDNJLTV4RGNEczZGaEpWbUtjakotSTJ1Z2R5YVllcnI5czl1bXRDV2ZmMUdxbTZyYmlWRXg1aEJNSmFyT2NN?oc=5",
+   "source": "工商時報",
+   "published": "2026-11-06",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.808
+  },
+  {
+   "id": "3591189ab0ed2c81",
+   "title": "權證市場焦點－上銀 訂單能見度高",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhcXFreXVacHc2YmNROUo1YU9WSXd0Z3M0TXctQXdxdkVEVTZSQnNOYUN6amJnNnQxQXE1VjdNbGNISnNfbjRXdEFiV1FQX1Z4QnBIX1VROUstRW93Tk9VWGExTkZDdEdhX2Vz?oc=5",
+   "source": "中時新聞網",
+   "published": "2026-11-02",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.76
+  },
+  {
+   "id": "13521e7115735ad3",
+   "title": "上銀訂單能見度高- 日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TUTh6NTBCVG1ad0hObWg0LVN4NFgwZTBmYXZ5ZmFBdm9NMUg2T04xejF5Q3NveVEwOUdqXzZJc0hELXNNQWxzMGhQZjRCVW5GLWVacC1BM3JfLXRyZDY0?oc=5",
+   "source": "工商時報",
+   "published": "2026-11-02",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.76
+  },
+  {
+   "id": "896a7a2462907ab5",
+   "title": "時碩工業泰國建航太鑄造線，水冷/機器人齊擴產",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZU00aFN4SzhLZURWZUg5RlJINWtrVzFMTllBTFJJSEZaRXU0YzR0Wk9hTXdycTAxeEU1R1lqZHFvZVlpQWJaSXUtamNSNUlnWUN3SWdfX3ZWRUhKdzlocnNzTjVieXk3NnNvVUFBQnZnMmx4U3NtNUcxWmx3SFNrSk9JMmV2eDdFUTh4eHlnRXlDZw?oc=5",
+   "source": "台視全球資訊網",
+   "published": "2026-10-30",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "automotive",
+    "steel": "automotive"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "時碩工業"
+   ],
+   "accounts": [
+    "時碩工業"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.967
+  },
+  {
+   "id": "f4181879e3b4035e",
+   "title": "不只半導體、AI 上銀打入美企機器人供應鏈訂單滿到全線加班- 日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwRnNuVmZGZkwtTkd0U2dKeVVCSG9hbmRwSHVrLVd5ZEk3Y1FDc2ZaMzFUYTVlQ0J2OXhrbE1HLVlvMGJ4Tl9BOTl2Y21JVVc4akhzSGlxTEdoWXRNYzhJ?oc=5",
+   "source": "工商時報",
+   "published": "2026-10-27",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract",
+    "qualification"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技",
+    "不只半導體"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.75
+  },
+  {
+   "id": "9f4d7e6b9e94e377",
+   "title": "上銀訂單爆滿 日本市場今年訂單預估年成長4成",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hQXRqdmN0Y2oxb0UxT0lQZHVscnE0MEUtNXdvUTNnbVhYWE9na1NhZkNGZ0hGTDlhcXMyX2Fjam1BTzBWc2NHbjg5elBLQjNiNlhVcTI5TmQ0WEpkYnBr?oc=5",
+   "source": "工商時報",
+   "published": "2026-10-27",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.693
+  },
+  {
+   "id": "2300a8998b2300ce",
+   "title": "上銀接單發燙全線加班衝產能- 財經要聞- 工商時報",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4VERWNlhmNHZlQ3FhdHd0RWlqMTY4UHNBNnNfczFLdXdFYmlySnF3alVMRXYwcENSSkVNUWw1TWRHZnJTbHN0LW9hRzRsbk15b2xTa1JJYTZUMHFtT1VqN05QRjgxd2Zac05B?oc=5",
+   "source": "中時新聞網",
+   "published": "2026-10-27",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.924
+  },
+  {
+   "id": "c739b526c2d8445e",
+   "title": "上銀訂單看到明年- 日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaZUNpLXU4OVN1bUpjWVRqSDduUUtZQXZIV2JldXRCTGZ0VHZXdWZDdzhNRkN0LU9yc29QbzNoS1hkSk9mUnNRbTdGMDFBR0FfdmtQUHpIMG5wNnUtY0dF?oc=5",
+   "source": "工商時報",
+   "published": "2026-10-19",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.612
+  },
+  {
+   "id": "8a491d5477f66e5f",
+   "title": "時碩工業(4566)連四月營收創高！AI水冷從送樣走到量產，20億元年單能撐多久？",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0dXlKcVFBbk5aUExZcThtemlFMFVOb3dHQXA2RzQ3ZDZyZ1Y0TnF1UTVzajRYbURad1BPQ1V0ZkdQemZOZ1d3MFJMV0F5UjFYY0p1YkJR?oc=5",
+   "source": "優分析 UAnalyze",
+   "published": "2026-10-19",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "automotive",
+    "steel": "automotive"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "時碩工業"
+   ],
+   "accounts": [
+    "時碩工業"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.816
+  },
+  {
+   "id": "5a215226065ead8c",
+   "title": "時碩工業明年營收續拚高；泰國新廠10/20啟用 - 頭條新聞 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTjRDUk92LWphWkxuUVZZY3drWDRhVXRTX0tmd3o4bDFkWFNnTV9YbXhSTUZLd1U5VzFnc25CTXFBSE8tMl9kODVIUGY1SG5CU0o3dzFnclhnZ3A5M2lsNHdmSnV1VnRVZE9WV21kMFBnc3hmRFBqYXFGeDNCaU92Y1NpV0l1ZHhqTi01QmI0WVh0dw?oc=5",
+   "source": "MoneyDJ理財網",
+   "published": "2026-10-19",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "automotive",
+    "steel": "automotive"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "時碩工業"
+   ],
+   "accounts": [
+    "時碩工業"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.816
+  },
+  {
+   "id": "ec7b9490ea1ba21e",
+   "title": "時碩工業TPU水冷出貨排至明年H1，磁浮壓縮機再擴產",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT193RjZBNGVVbjVWZ2pnZ2p0aGNFU0hmWE03YWJ2V1BYY0dCOXlKYnpyQ1k0UVM0dkZoUF9nT2pBSzVjZUQ5Qm5iYlVRVTZxck1sbDctUXdGSEpLMURXZ3VrSEtCWjB6SmxZVlhMbllmNllsZl9RaVZzVlhDWWxEYWhVZWU1ZkZLV25keW5CdXp6Zw?oc=5",
+   "source": "台視全球資訊網",
+   "published": "2026-10-16",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "automotive",
+    "steel": "automotive"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "時碩工業"
+   ],
+   "accounts": [
+    "時碩工業"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.78
+  },
+  {
+   "id": "e5e384c339996449",
+   "title": "上銀(2049)9月營收創近50個月新高年增30.14%，訂單能見度延伸至2027年第二季、半導體與機器人雙引擎點火",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BWUVhSTRlbDVqQmlvM2ZlS0lvVF9nRUpETFlfQWhCSWp3aDlwUVM0OEZWUl8zTUs0RzZ4cDI3QjFGMEhXTVF3bjJJc08wcTA?oc=5",
+   "source": "鉅亨網",
+   "published": "2026-10-13",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.558
+  },
+  {
+   "id": "17eebd001d9f55b4",
+   "title": "大銀9月營收連2月創新高、上銀攀近50月高點 訂單能見度看到明年Q2",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sV0tqQm1SNTFYdWlXa2RKU1JvTUFIc2owRlpYOFY0M1lkTXJXOUY0Rl90bDBrQzJ2eEtobk1CWnJUajk4cHpMWG9WWDdVOGc?oc=5",
+   "source": "鉅亨網",
+   "published": "2026-10-07",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.509
+  },
+  {
+   "id": "bcf14853c05d7b7e",
+   "title": "時碩工業TPU水冷訂單旺，磁浮壓縮機明年再擴產",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNazVXalNfWjRJY1JXejhoOXNUZlZaRTI3SmZkWVFQTGZXZDVGQWE4WGkyR0h5UE0yQlNNM0hOQlEzWW00ZnlDWHJJcHpVUXItck5JZ2NXajc5eWNDUUpoeWNMeWpOeVF1b0pIMkNuSi04TERzYXlnNlFWcmdWVF9mNE9rYncxWlRyR0xBQlpDWEZqUQ?oc=5",
+   "source": "台視全球資訊網",
+   "published": "2026-10-01",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "superalloy",
+    "steel"
+   ],
+   "industries": {
+    "superalloy": "automotive",
+    "steel": "automotive"
+   },
+   "intents": [
+    "expansion",
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "時碩工業"
+   ],
+   "accounts": [
+    "時碩工業"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.657
+  },
+  {
+   "id": "36e2000fcd9f6fb6",
+   "title": "上銀擴滑軌螺桿產能，明年推八軸機器人量產",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb2JnQ0sxbmU0Mm9HdUgyZ2RmM1I0RnZBUU9fU0ZvWVg3NFp6STFQeDF3QUs0dDVmaER4cHYwWS1TaDI0cWtKYXJmN1cyc1NEa2dzOWdadGx3QUxNU0MzY0dJR092d0hlRWdUcm9ZNzdtVFM3eFpWc1B1bGgtbnRIeVFMLU8wdXVmc05NYkEyRUZYZw?oc=5",
+   "source": "台視全球資訊網",
+   "published": "2026-09-29",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.6
+  },
+  {
+   "id": "8fefac29cf6c7cec",
+   "title": "智伸科受惠客戶擴產+越南新廠，Q4營收拚創高 - 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM001WjZUUTYtbVVNeW1aZ1lfT2MwTExQeTZCRnBMbUtERWFDYWdQVDhSQTRzQ21mYk92MGlCTERESzZPM2V4NnJkTlRzeThabnNnY1o0RVVTYkV6RjVKZUFLcUZIZnR0X3h4eEVidS04N2dVRlhlaHJGdXZjcHdHTlNWU19zbnlvOTRMWVZvbWFNQQ?oc=5",
+   "source": "MoneyDJ",
+   "published": "2026-09-23",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "automotive",
+    "steel": "automotive"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "智伸科"
+   ],
+   "accounts": [
+    "智伸科"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.547
+  },
+  {
+   "id": "0c71713850a4b719",
+   "title": "半導體關鍵零件出貨增溫 智伸科：訂單能見度直通2027年",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWDZLU1I2bmsxQWxlM0VjcU16OV9GU3ZWeHRubjI0a0RxWkloR1pxR0d4WDhqcy0zd3o5NC1fc0lBNnJyQnVxdjEzVGdjX3NLODEzaGlJOWpuTXJoN2VWRkRjTWZkX1ByNjcwNVdDcjhDaUZrZmNtMkhkNzBjS1VNUjk2bXNKcV80RmVYeER3?oc=5",
+   "source": "DIGITIMES",
+   "published": "2026-09-09",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "automotive",
+    "steel": "automotive"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "智伸科"
+   ],
+   "accounts": [
+    "智伸科"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.331
+  },
+  {
+   "id": "4dd2e9d9157eda13",
+   "title": "AI擴產潮燒進工具機！上銀、大銀等6廠搶單這家過半營收都靠半導體- 日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xcGppSUttc0VnS212d0g0bGFxbzVnVlBnSlliVC1NVVJWMlQyU3BrS0N1VWI5Q3RDbGlHeTZULUdYSVlpa2p3YjhMb3ZMNGc2VGp3aGR1X2gxT1kxMzVn?oc=5",
+   "source": "工商時報",
+   "published": "2026-09-06",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.421
+  },
+  {
+   "id": "9da12f0e162beb89",
+   "title": "老牌黑手變AI散熱黑馬！智伸科1月決定做、第二季就量產...總座揭驚人拿單速度關鍵，每3、5年就在「打怪」",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMHNfbkthQVNyLUdWcjBOM09lZEJ1SWx4akNfUGt0YnNqZl95WFBGLTFydHkyOXhfRTlJUEtRQTN0TVgydTdEWDVzYnNGM0FWWUplLWtvUzU5ckRndG9id1ZqWkJCd25SbmRLZmNVblhKaG81bVRuZVNaNHREcnRsdg?oc=5",
+   "source": "今周刊",
+   "published": "2026-09-02",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "automotive",
+    "steel": "automotive"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "智伸科"
+   ],
+   "accounts": [
+    "智伸科"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.396
+  },
+  {
+   "id": "33f848b3413e5e20",
+   "title": "老牌黑手變AI散熱黑馬！智伸科1月決定做、第二季就量產..總座揭驚人拿單速度關鍵",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VQnRPZElXMzFXaEdIbFJGMGNheDVHWExQdlYyQWczUzlJelBTRnNaMjh6VjdoM3JtWV9OMFVEZWgwODVxTnJLYzhVN0pVeGYyUnFZT0wxazFmdWs0SHEySUMtenY?oc=5",
+   "source": "民視健康長照網",
+   "published": "2026-09-02",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "automotive",
+    "steel": "automotive"
+   },
+   "intents": [
+    "expansion"
+   ],
+   "region": "TW",
+   "orgs": [
+    "智伸科"
+   ],
+   "accounts": [
+    "智伸科"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.396
+  },
+  {
+   "id": "f1250a0dcd39a49e",
+   "title": "上銀訂單排到明年Q1，八軸機器人拚H2送樣",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ0o5bXJfSU5XV3BwMkNMTWU0LWhINU1wR0hkX0o3TG1yNFZXcjhVVEplTDFmUkpPSGNvTVFMV2x6bTNydHVhREpZWUZGTUhuZWVQYVNWU1l1enpwTDQxWHlHbV9FbmVsaXV2dFVVZGljeWhHQ3preDNTQjFzeGtUSDNJblJRTU44WWdJYmFMVkxXUQ?oc=5",
+   "source": "台視全球資訊網",
+   "published": "2026-09-01",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.292
+  },
+  {
+   "id": "012b18521b14a4d3",
+   "title": "上銀 訂單能見度旺",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OX2QzOTE2WTlRYVFzM0RYM3ZEaDNCMEhuenZnanM1MVdMcTRxTEFqdmh5T2FmQ0xmeVZJNkg3S1ZwT2tzSmFwUHJXNzhndmJKbWpUaEtZMVhQbVFRejYwTnB0TkRHR2pVNzhr?oc=5",
+   "source": "中時新聞網",
+   "published": "2026-08-30",
+   "snippet": "",
+   "edition": "zh-TW",
+   "origin": "news",
+   "products": [
+    "aluminum",
+    "steel"
+   ],
+   "industries": {
+    "aluminum": "robot",
+    "steel": "robot"
+   },
+   "intents": [
+    "contract"
+   ],
+   "region": "TW",
+   "orgs": [
+    "上銀科技"
+   ],
+   "accounts": [
+    "上銀科技"
+   ],
+   "relevance": 0.6,
+   "inferred": true,
+   "noise": false,
+   "weight_hint": 0.0,
+   "need": "",
+   "urgency": 0,
+   "suppliers": [],
+   "title_zh": "",
+   "enriched": false,
+   "heat": 0.283
+  }
+ ],
+ "segment": {
+  "key": "tw_mobility",
+  "name": "台灣汽車與精密機械",
+  "description": "台灣汽車零組件、工具機與機器人廠;渦輪增壓零件、減速機與關節殼體是精鑄切入點",
+  "subsegments": {
+   "auto": "汽車零組件",
+   "machine": "工具機與機器人",
+   "other": "其他未歸戶業者"
+  },
+  "days": 120,
+  "half_life_days": 45.0
+ },
+ "links": [],
+ "title": "台灣航太與國防",
+ "accounts": [
+  {
+   "org": "時碩工業",
+   "ticker": "4566",
+   "subsegment": "auto",
+   "fit": {
+    "superalloy": 2,
+    "titanium": 1,
+    "aluminum": 1,
+    "steel": 3,
+    "cobalt": 0
+   },
+   "note": "汽車、航太與工業零組件;旗下已有航太件公司(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 5.34,
+    "titanium": 0.0,
+    "aluminum": 0.0,
+    "steel": 5.34,
+    "cobalt": 0.0
+   },
+   "signal_score": 33.4,
+   "signals": 5,
+   "top_intent": "expansion",
+   "last_signal": "2026-11-26",
+   "opportunity": 60.0,
+   "fit_part": 40.0,
+   "signal_part": 20.0,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "積極經營",
+   "best_product": "steel",
+   "next_action": "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+   "pitch": "304 / 316 / 17-4PH / 雙相鋼的閥體、葉輪、結構件;壓力試驗、非破壞檢測與材質證明一次到位",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "63dbce11304ea64b",
+    "dfac73d39c98aa72",
+    "896a7a2462907ab5",
+    "5a215226065ead8c",
+    "bcf14853c05d7b7e",
+    "8a491d5477f66e5f",
+    "ec7b9490ea1ba21e"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 7
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 7 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "63dbce11304ea64b": "inferred",
+    "dfac73d39c98aa72": "inferred",
+    "896a7a2462907ab5": "inferred",
+    "5a215226065ead8c": "inferred",
+    "bcf14853c05d7b7e": "inferred",
+    "8a491d5477f66e5f": "inferred",
+    "ec7b9490ea1ba21e": "inferred"
+   }
+  },
+  {
+   "org": "上銀科技",
+   "ticker": "2049",
+   "subsegment": "machine",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 0,
+    "aluminum": 2,
+    "steel": 2,
+    "cobalt": 0
+   },
+   "note": "線性傳動與機器人零件;關節殼體(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 0.0,
+    "aluminum": 14.79,
+    "steel": 14.79,
+    "cobalt": 0.0
+   },
+   "signal_score": 42.1,
+   "signals": 15,
+   "top_intent": "contract",
+   "last_signal": "2026-12-21",
+   "opportunity": 51.9,
+   "fit_part": 26.7,
+   "signal_part": 25.3,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "積極經營",
+   "best_product": "aluminum",
+   "next_action": "鎖定得標方與其一階供應商,提案配套材料與備料",
+   "pitch": "A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "8d3ba52143d26444",
+    "f5fbffc99da89171",
+    "541476414e4eef44",
+    "39e3928048f5209b",
+    "2300a8998b2300ce",
+    "e2dd3406a3fc8aab",
+    "0bf67ac3aa1b6dd3",
+    "7231374cb391e610"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 39
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 39 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "8d3ba52143d26444": "inferred",
+    "f5fbffc99da89171": "inferred",
+    "541476414e4eef44": "inferred",
+    "39e3928048f5209b": "inferred",
+    "2300a8998b2300ce": "inferred",
+    "e2dd3406a3fc8aab": "inferred",
+    "0bf67ac3aa1b6dd3": "inferred",
+    "7231374cb391e610": "inferred"
+   }
+  },
+  {
+   "org": "智伸科",
+   "ticker": "4551",
+   "subsegment": "auto",
+   "fit": {
+    "superalloy": 1,
+    "titanium": 0,
+    "aluminum": 2,
+    "steel": 3,
+    "cobalt": 0
+   },
+   "note": "汽車與醫療精密零件;不鏽鋼近淨形毛坯(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 0.0,
+    "aluminum": 1.63,
+    "steel": 1.63,
+    "cobalt": 0.0
+   },
+   "signal_score": 10.5,
+   "signals": 4,
+   "top_intent": "expansion",
+   "last_signal": "2026-11-11",
+   "opportunity": 46.3,
+   "fit_part": 40.0,
+   "signal_part": 6.3,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "積極經營",
+   "best_product": "steel",
+   "next_action": "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+   "pitch": "304 / 316 / 17-4PH / 雙相鋼的閥體、葉輪、結構件;壓力試驗、非破壞檢測與材質證明一次到位",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "8fefac29cf6c7cec",
+    "9da12f0e162beb89",
+    "0c71713850a4b719",
+    "de08c0624a4e0a26",
+    "33f848b3413e5e20"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 5
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 5 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "8fefac29cf6c7cec": "inferred",
+    "9da12f0e162beb89": "inferred",
+    "0c71713850a4b719": "inferred",
+    "de08c0624a4e0a26": "inferred",
+    "33f848b3413e5e20": "inferred"
+   }
+  },
+  {
+   "org": "鈞興",
+   "ticker": "4571",
+   "subsegment": "machine",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 0,
+    "aluminum": 2,
+    "steel": 2,
+    "cobalt": 0
+   },
+   "note": "齒輪與減速機零件;關節殼體(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 0.0,
+    "aluminum": 3.04,
+    "steel": 3.04,
+    "cobalt": 0.0
+   },
+   "signal_score": 23.7,
+   "signals": 2,
+   "top_intent": "expansion",
+   "last_signal": "2026-12-08",
+   "opportunity": 40.9,
+   "fit_part": 26.7,
+   "signal_part": 14.2,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "持續觀察",
+   "best_product": "aluminum",
+   "next_action": "聯繫採購與廠務,提案新產線材料認證並安排送樣",
+   "pitch": "A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [
+    "553c5f4969151608",
+    "c9f8ae9fe7792912"
+   ],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 2
+   },
+   "material_terms": [],
+   "material_summary": "未提材料的公司動態 2 則;材料依產品適配度推估",
+   "evidence_basis": {
+    "553c5f4969151608": "inferred",
+    "c9f8ae9fe7792912": "inferred"
+   }
+  },
+  {
+   "org": "東台精機",
+   "ticker": "4526",
+   "subsegment": "machine",
+   "fit": {
+    "superalloy": 0,
+    "titanium": 0,
+    "aluminum": 1,
+    "steel": 1,
+    "cobalt": 0
+   },
+   "note": "工具機;結構件以灰鑄鐵為主,關聯較低(初步假設)",
+   "chain_tier": 0,
+   "customers": [],
+   "chain_source": "",
+   "heat": {
+    "superalloy": 0.0,
+    "titanium": 0.0,
+    "aluminum": 0.0,
+    "steel": 0.0,
+    "cobalt": 0.0
+   },
+   "signal_score": 0.0,
+   "signals": 0,
+   "top_intent": "",
+   "last_signal": "",
+   "opportunity": 13.3,
+   "fit_part": 13.3,
+   "signal_part": 0.0,
+   "value_part": 0.0,
+   "value_score": 0.0,
+   "estimate": {
+    "value": 0,
+    "score": 0.0,
+    "summary": ""
+   },
+   "tier": "持續觀察",
+   "best_product": "aluminum",
+   "next_action": "首次拜訪:以鋁合金精鑄件的應用案例切入,確認採購與研發窗口",
+   "pitch": "A356 / A357 薄壁殼體與支架、內流道零件;小量多樣、蠟型 3D 列印快速打樣",
+   "pitch_source": "一般產業常見規格,尚未對照自家製造能力與認證",
+   "evidence": [],
+   "material_basis": {
+    "explicit": 0,
+    "co_mention": 0,
+    "manual": 0,
+    "inferred": 0
+   },
+   "material_terms": [],
+   "material_summary": "近期沒有新聞;材料依產品適配度推估",
+   "evidence_basis": {}
+  }
+ ],
+ "other_mentions": [
+  {
+   "org": "不只半導體",
+   "signal_score": 6.6,
+   "signals": 1,
+   "last_signal": "2026-10-27",
+   "product": "aluminum",
+   "evidence": [
+    "f4181879e3b4035e"
+   ]
+  }
+ ],
+ "segment_cells": [
+  {
+   "subsegment": "auto",
+   "product": "superalloy",
+   "heat": 5.34,
+   "count": 5,
+   "z": -0.23,
+   "level": "neutral",
+   "signal_ids": [
+    "bcf14853c05d7b7e",
+    "ec7b9490ea1ba21e",
+    "5a215226065ead8c",
+    "8a491d5477f66e5f",
+    "896a7a2462907ab5",
+    "63dbce11304ea64b",
+    "dfac73d39c98aa72"
+   ]
+  },
+  {
+   "subsegment": "auto",
+   "product": "titanium",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.81,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "auto",
+   "product": "aluminum",
+   "heat": 1.634,
+   "count": 3,
+   "z": 0.22,
+   "level": "neutral",
+   "signal_ids": [
+    "9da12f0e162beb89",
+    "33f848b3413e5e20",
+    "0c71713850a4b719",
+    "8fefac29cf6c7cec",
+    "de08c0624a4e0a26"
+   ]
+  },
+  {
+   "subsegment": "auto",
+   "product": "steel",
+   "heat": 6.974,
+   "count": 8,
+   "z": 0.79,
+   "level": "neutral",
+   "signal_ids": [
+    "9da12f0e162beb89",
+    "33f848b3413e5e20",
+    "0c71713850a4b719",
+    "8fefac29cf6c7cec",
+    "bcf14853c05d7b7e",
+    "ec7b9490ea1ba21e",
+    "5a215226065ead8c",
+    "8a491d5477f66e5f",
+    "896a7a2462907ab5",
+    "de08c0624a4e0a26",
+    "63dbce11304ea64b",
+    "dfac73d39c98aa72"
+   ]
+  },
+  {
+   "subsegment": "auto",
+   "product": "cobalt",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.81,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "machine",
+   "product": "superalloy",
+   "heat": 0.0,
+   "count": 0,
+   "z": 0.48,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "machine",
+   "product": "titanium",
+   "heat": 0.0,
+   "count": 0,
+   "z": 0.24,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "machine",
+   "product": "aluminum",
+   "heat": 18.204,
+   "count": 14,
+   "z": 2.29,
+   "level": "hot",
+   "signal_ids": [
+    "012b18521b14a4d3",
+    "f1250a0dcd39a49e",
+    "4dd2e9d9157eda13",
+    "36e2000fcd9f6fb6",
+    "17eebd001d9f55b4",
+    "e5e384c339996449",
+    "c739b526c2d8445e",
+    "f4181879e3b4035e",
+    "9f4d7e6b9e94e377",
+    "2300a8998b2300ce",
+    "13521e7115735ad3",
+    "3591189ab0ed2c81"
+   ]
+  },
+  {
+   "subsegment": "machine",
+   "product": "steel",
+   "heat": 18.204,
+   "count": 14,
+   "z": 2.53,
+   "level": "hot",
+   "signal_ids": [
+    "012b18521b14a4d3",
+    "f1250a0dcd39a49e",
+    "4dd2e9d9157eda13",
+    "36e2000fcd9f6fb6",
+    "17eebd001d9f55b4",
+    "e5e384c339996449",
+    "c739b526c2d8445e",
+    "f4181879e3b4035e",
+    "9f4d7e6b9e94e377",
+    "2300a8998b2300ce",
+    "13521e7115735ad3",
+    "3591189ab0ed2c81"
+   ]
+  },
+  {
+   "subsegment": "machine",
+   "product": "cobalt",
+   "heat": 0.0,
+   "count": 0,
+   "z": 0.24,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "superalloy",
+   "heat": 0.0,
+   "count": 0,
+   "z": -1.21,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "titanium",
+   "heat": 0.0,
+   "count": 0,
+   "z": -1.46,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "aluminum",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.53,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "steel",
+   "heat": 0.0,
+   "count": 0,
+   "z": -0.29,
+   "level": "neutral",
+   "signal_ids": []
+  },
+  {
+   "subsegment": "other",
+   "product": "cobalt",
+   "heat": 0.0,
+   "count": 0,
+   "z": -1.46,
+   "level": "neutral",
+   "signal_ids": []
+  }
+ ],
+ "signal_materials": {
+  "0bf67ac3aa1b6dd3": [],
+  "0c71713850a4b719": [],
+  "2300a8998b2300ce": [],
+  "33f848b3413e5e20": [],
+  "39e3928048f5209b": [],
+  "541476414e4eef44": [],
+  "553c5f4969151608": [],
+  "5a215226065ead8c": [],
+  "63dbce11304ea64b": [],
+  "7231374cb391e610": [],
+  "896a7a2462907ab5": [],
+  "8a491d5477f66e5f": [],
+  "8d3ba52143d26444": [],
+  "8fefac29cf6c7cec": [],
+  "9da12f0e162beb89": [],
+  "bcf14853c05d7b7e": [],
+  "c9f8ae9fe7792912": [],
+  "de08c0624a4e0a26": [],
+  "dfac73d39c98aa72": [],
+  "e2dd3406a3fc8aab": [],
+  "ec7b9490ea1ba21e": [],
+  "f5fbffc99da89171": []
+ }
+}
