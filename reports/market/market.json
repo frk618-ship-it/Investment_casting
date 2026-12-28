@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "prices": [
   {
    "id": "ni",
@@ -1078,6 +1078,19 @@
    "announced": "2026-12-01",
    "url": "https://tw.stock.yahoo.com/news/%E5%BE%A9%E7%9B%9B%E6%87%89%E7%94%A8%E6%98%8E%E5%B9%B4%E7%9C%8B%E5%AF%A9%E6%85%8E%E6%AD%A3%E5%90%91-%E7%BA%8C%E6%93%B4%E8%B6%8A%E5%8D%97%E7%94%A2%E8%83%BD-121200416.html",
    "source": "MoneyDJ(Yahoo 股市)"
+  },
+  {
+   "id": "doncasters_bochum",
+   "maker": "Doncasters",
+   "site": "德國波鴻",
+   "what": "增設定向凝固(DS)爐、3,000 平方公尺新廠房、大型陶芯與全自動殼模產線,生產大型燃氣渦輪葉片鑄件",
+   "invest": "5,200 萬美元",
+   "target_label": "新廠房 2026 年底完工;2027 年中起裝自動殼模線,延續至 2028 年",
+   "target_date": "2027-06-30",
+   "status": "進行中",
+   "announced": "2026-04-13",
+   "source": "Foundry Management & Technology",
+   "url": "https://www.foundrymag.com/molds-cores/news/55369906/investment-casting-plant-expansion-underway-doncasters-precision-castings"
   }
  ],
  "fabs": [
@@ -1230,6 +1243,15 @@
    "url": "https://technews.tw/2026/11/02/mitsubishi-heavy-industries-expands-us-gas-turbine-capacity-tackle-ai-power-demand/"
   },
   {
+   "date": "2026-11-02",
+   "cat": "產能",
+   "maker": "Howmet",
+   "title": "Howmet 準備擴充德州燃氣渦輪葉片鑄造廠",
+   "detail": "威契托福爾斯市議會 9 月核准 527.5 萬美元補助,最快 2027 年 2 月動工;執行長引述燃機客戶說法,2031 年產能也已售罄。",
+   "source": "Industrial Info Resources",
+   "url": "https://www.industrialinfo.com/news/article/howmet-adds-capacity-as-gas-turbine-demand-skyrockets--364394"
+  },
+  {
    "date": "2026-10-27",
    "cat": "下游需求",
    "title": "普惠在波蘭熱舒夫投資 1 億美元建渦輪盤新廠",
@@ -1281,12 +1303,30 @@
    "url": "https://technews.tw/2026/07/23/ge-vernova-natural-gas-demand-strong-sst-commercialization-2027/"
   },
   {
+   "date": "2026-07-22",
+   "cat": "產能",
+   "maker": "Doncasters",
+   "title": "Doncasters 投資 5,000 萬美元在阿拉巴馬建超合金廠",
+   "detail": "奧本新廠專做真空熔煉母合金,供航太與工業燃氣渦輪使用,三年內聘用約 70 人。",
+   "source": "Trade and Industry Development",
+   "url": "https://www.tradeandindustrydev.com/region/alabama/news/al-superalloy-manufacturer-doncasters-expand-36108"
+  },
+  {
    "date": "2026-06-29",
    "cat": "下游需求",
    "title": "三菱重工擬在日美投資逾 1,000 億日圓倍增燃氣渦輪產能",
    "detail": "財務長表示葉片、燃燒器等維修零件也要增產。",
    "source": "科技新報(MoneyDJ 引日經)",
    "url": "https://technews.tw/2026/06/29/mitsubishi-heavy-industries-invest-billions-double-gas-turbine-output-ai-power-demand/"
+  },
+  {
+   "date": "2026-04-13",
+   "cat": "產能",
+   "maker": "Doncasters",
+   "title": "Doncasters 投資 5,200 萬美元擴建德國波鴻廠",
+   "detail": "三年計畫,增設定向凝固爐與大型陶芯產能,2027 年中起安裝全自動殼模產線。",
+   "source": "Foundry Management & Technology",
+   "url": "https://www.foundrymag.com/molds-cores/news/55369906/investment-casting-plant-expansion-underway-doncasters-precision-castings"
   }
  ]
 }
