@@ -67,7 +67,29 @@ def complete_weeks(reports: list[tuple[str, dict]]) -> list[date]:
     return sorted((m for m in mondays if m + timedelta(days=6) <= latest), reverse=True)
 
 
-def _metals(reports: list[tuple[str, dict]], monday: date) -> list[dict]:
+def _settled_week(days: dict[str, dict], monday: date) -> dict | None:
+    """The week's last settlement, change and range on one contract; None when a session is missing.
+
+    Each session's change is measured on its own contract and the changes are chained, so a roll
+    during the week adds nothing. Earlier prices are restated to the contract the week ended on.
+    """
+    sunday = monday + timedelta(days=6)
+    inside = [d for d in sorted(days) if monday.isoformat() <= d <= sunday.isoformat()]
+    earlier = [d for d in sorted(days) if d < monday.isoformat()]
+    if not inside or days[inside[0]]["prev_date"] >= monday.isoformat() or (earlier and days[inside[0]]["prev_date"] != earlier[-1]):
+        return None
+    if any(days[b]["prev_date"] != a for a, b in zip(inside, inside[1:])):
+        return None
+    last = days[inside[-1]]["price"]
+    growth, levels = 1.0, [last]
+    for d in reversed(inside):
+        growth *= days[d]["price"] / days[d]["prev"]
+        levels.append(last / growth)      # the settlement before `d`, on the closing contract's level
+    return {"price": round(last, 2), "date": inside[-1], "change_pct": round((growth - 1) * 100, 2),
+            "high": round(max(levels[:-1]), 2), "low": round(min(levels[:-1]), 2)}
+
+
+def _metals(reports: list[tuple[str, dict]], monday: date, settlements: dict | None = None) -> list[dict]:
     """Each metal's last quote in the week, against the last quote before it, with the week's range."""
     sunday = monday + timedelta(days=6)
     inside = sorted((d, r) for d, r in reports if monday <= date.fromisoformat(d) <= sunday)
@@ -84,6 +106,10 @@ def _metals(reports: list[tuple[str, dict]], monday: date) -> list[dict]:
             continue
         prev = next((m for _, r in reversed(before) for m in r.get("metals") or [] if m.get("code") == code and m.get("price")), None)
         last = prices[-1]
+        settled = _settled_week((settlements or {}).get(code) or {}, monday)
+        if settled and settled.pop("date") >= str(last.get("date") or ""):
+            out.append({"name": last.get("name", code), "code": code, "unit": last.get("unit", ""), **settled})
+            continue
         # The source names the futures contract; quotes of another contract sit at another level.
         prices = [m for m in prices if m.get("source") == last.get("source")]
         if prev and prev.get("source") != last.get("source"):
@@ -95,7 +121,7 @@ def _metals(reports: list[tuple[str, dict]], monday: date) -> list[dict]:
     return out
 
 
-def build_week(reports: list[tuple[str, dict]], config: Config, monday: date) -> dict:
+def build_week(reports: list[tuple[str, dict]], config: Config, monday: date, settlements: dict | None = None) -> dict:
     sunday = monday + timedelta(days=6)
     days = sorted(((d, r) for d, r in reports if monday <= date.fromisoformat(d) <= sunday), reverse=True)
     role_of = {e.name: e.role for e in config.entities}
@@ -125,7 +151,7 @@ def build_week(reports: list[tuple[str, dict]], config: Config, monday: date) ->
     return {"monday": monday.isoformat(), "sunday": sunday.isoformat(), "reports": len(days), "items": len(items),
             "events": len(events), "signal": len(signal), "key": key,
             "categories": Counter((ev.get("categories") or ["未分類"])[0] for ev in signal).most_common(),
-            "companies": companies.most_common(10), "headlines": headlines, "metals": _metals(reports, monday)}
+            "companies": companies.most_common(10), "headlines": headlines, "metals": _metals(reports, monday, settlements)}
 
 
 def _span(week: dict) -> str:
@@ -139,7 +165,7 @@ def _metal_rows(week: dict) -> str:
         ch = m["change_pct"]
         cls = "up" if ch and ch > 0 else "down" if ch and ch < 0 else ""
         sign = f"{ch:+.2f}%" if ch is not None else "—"
-        rows.append(f'<tr><th scope="row">{esc(m["name"])} <span class="tk">{esc(m["code"])}</span></th><td class="num">{m["price"]:,}</td>'
+        rows.append(f'<tr><th scope="row">{esc(m["name"])} <span class="tk">{esc(m["code"])}</span><span class="mu">{esc(m["unit"])}</span></th><td class="num">{m["price"]:,}</td>'
                     f'<td class="num {cls}">{sign}</td><td class="num">{m["low"]:,} – {m["high"]:,}</td><td>{esc(m["unit"])}</td></tr>')
     return "".join(rows)
 
@@ -147,6 +173,7 @@ def _metal_rows(week: dict) -> str:
 WEEK_STYLE = """
 .mt{width:100%;border-collapse:collapse;font-size:.92rem}.mt th,.mt td{padding:var(--space-xs) var(--space-sm);border-bottom:1px solid var(--line);text-align:left}
 .mt thead th{font-size:.78rem;color:var(--muted);font-weight:500}.mt .num{font-family:var(--font-data);text-align:right;white-space:nowrap}
+.mt tbody th{white-space:nowrap}.mt .mu{display:none}@media (max-width:600px){.mt{font-size:.82rem}.mt th,.mt td{padding:var(--space-xs) 4px}.mt th:last-child,.mt td:last-child{display:none}.mt td:nth-child(4){white-space:normal}.mt .mu{display:block;font-size:.72rem;font-weight:400;color:var(--muted)}}
 .mt .up{color:var(--up)}.mt .down{color:var(--down)}.daily{margin:0;padding-left:1.2em;display:grid;gap:var(--space-xs)}.daily time{font-family:var(--font-data);color:var(--muted);margin-right:var(--space-xs)}
 .weeks{display:flex;flex-wrap:wrap;gap:var(--space-xs)}.weeks a{font-family:var(--font-data);font-size:.85rem}
 """
@@ -155,7 +182,7 @@ WEEK_STYLE = """
 def render_week(week: dict, config: Config, weeks: list[date], generated: str) -> str:
     key_html = "".join(_item_html(ev) for ev in week["key"]) or "<p>本週沒有評為 4 分以上的重點新聞。</p>"
     metals = (f'<table class="mt"><thead><tr><th>品項</th><th class="num">週末價</th><th class="num">週漲跌</th><th class="num">本週區間</th><th>單位</th></tr></thead>'
-              f'<tbody>{_metal_rows(week)}</tbody></table><p class="sub">週漲跌:本週最後一筆收盤價對上週最後一筆;區間為本週每日報告的收盤價高低。</p>'
+              f'<tbody>{_metal_rows(week)}</tbody></table><p class="sub">週漲跌:本週最後一筆收盤價對上週最後一筆;區間為本週收盤價高低。主力合約換月時,都換算成同一張合約比較。</p>'
               if week["metals"] else "<p>本週沒有原料金屬報價。</p>")
     daily = "".join(f'<li><time>{d[5:].replace("-", "/")}({WEEKDAYS[date.fromisoformat(d).weekday()]})</time>{esc(h)}</li>'
                     for d, h in week["headlines"])
@@ -185,11 +212,12 @@ def render_week(week: dict, config: Config, weeks: list[date], generated: str) -
     )
 
 
-def build_weekly_pages(reports: list[tuple[str, dict]], config: Config, out: Path, generated: str) -> list[Path]:
+def build_weekly_pages(reports: list[tuple[str, dict]], config: Config, out: Path, generated: str,
+                       settlements: dict | None = None) -> list[Path]:
     weeks = complete_weeks(reports)
     written = []
     for i, monday in enumerate(weeks):
-        page = render_week(build_week(reports, config, monday), config, weeks, generated)
+        page = render_week(build_week(reports, config, monday, settlements), config, weeks, generated)
         path = out / f"week-{monday.isoformat()}.html"
         path.write_text(page, encoding="utf-8")
         written.append(path)

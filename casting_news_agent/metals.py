@@ -16,8 +16,9 @@ import csv
 import io
 import json
 import logging
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, field
 from datetime import datetime, time, timedelta, timezone
+from pathlib import Path
 from typing import Callable
 from zoneinfo import ZoneInfo
 
@@ -50,13 +51,16 @@ class Quote:
     date: str           # YYYY-MM-DD of the latest close
     unit: str
     source: str
+    contract: str = ""  # dated futures contract the price belongs to, when known
+    settlements: list[tuple[str, float]] = field(default_factory=list, repr=False)  # that contract's recent ones
 
     @property
     def change_pct(self) -> float | None:
         return (self.price / self.prev - 1) * 100 if self.prev else None
 
     def to_dict(self) -> dict:
-        return {**asdict(self), "change_pct": None if self.change_pct is None else round(self.change_pct, 2)}
+        base = {k: v for k, v in asdict(self).items() if k not in ("contract", "settlements")}
+        return {**base, "change_pct": None if self.change_pct is None else round(self.change_pct, 2)}
 
 
 def stooq_url(symbol: str) -> str:
@@ -119,10 +123,10 @@ def fetch_quote(spec: MetalSpec, fetch: Fetcher, now: datetime | None = None) ->
     if stitched:
         found = active_contract(spec.yahoo, fetch, now)
         if found:
-            contract, series = found
+            contract, series = found[0].split(".")[0], found[1]
             (_, prev), (date, price) = series[-2:]
             return Quote(spec.name, spec.code, round(price, 2), round(prev, 2), date, spec.unit,
-                         f"Yahoo Finance {contract.split('.')[0]}")
+                         f"Yahoo Finance {contract}", contract, series)
         log.warning("metal quote %s: no dated contract, using %s without a change", spec.name, spec.yahoo)
     sources = []
     if spec.settle and spec.yahoo:
@@ -154,3 +158,37 @@ def fetch_quotes(specs: list[MetalSpec], fetch: Fetcher) -> list[Quote]:
             log.info("metal %-4s %10.2f %s (%s, %s)", spec.code, q.price, spec.unit, q.date, q.source)
             quotes.append(q)
     return quotes
+
+
+def settlements_file(reports_dir: str | Path) -> Path:
+    return Path(reports_dir) / "market" / "settlements.json"
+
+
+def load_settlements(reports_dir: str | Path) -> dict[str, dict[str, dict]]:
+    """{metal code: {date: {contract, price, prev, prev_date}}}, where ``prev`` is the same contract's
+    settlement before, so chaining price / prev gives a change that no contract roll distorts."""
+    try:
+        data = json.loads(settlements_file(reports_dir).read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+    except (OSError, ValueError) as exc:
+        log.warning("settlement history unreadable: %s", exc)
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def record_settlements(reports_dir: str | Path, quotes: list[Quote]) -> None:
+    """Add the sessions not recorded yet; the one-month window also fills days a run missed."""
+    data = load_settlements(reports_dir)
+    added = 0
+    for q in quotes:
+        days = data.setdefault(q.code, {}) if q.contract else {}
+        for (prev_date, prev), (day, price) in zip(q.settlements, q.settlements[1:]):
+            if day not in days:
+                days[day] = {"contract": q.contract, "price": round(price, 4), "prev": round(prev, 4), "prev_date": prev_date}
+                added += 1
+    if added:
+        path = settlements_file(reports_dir)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        body = {code: dict(sorted(days.items())) for code, days in data.items()}
+        path.write_text(json.dumps(body, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

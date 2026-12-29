@@ -32,7 +32,7 @@ set -o pipefail; python -m pytest -q
 - **來源角色**:`watchlist.yaml` 的 role 沿用靶材版代號,意思不同:producer=精鑄廠、distributor=母合金與材料商、equipment=設備與耗材、process=航太與能源客戶、packaging=其他應用客戶。
 - **「casting」是常見字**:`research.py` 的 `relevance()` 排除 tape / slip / solution casting 等;改規則後跑 `test_relevance_tiers`。
 - **鎳價**:行情頁是 `NICK.L`(ETC)代理值;首頁的精煉鎳是 SMM 人民幣/噸,兩者不能直接比較。
-- **期貨報價**:Yahoo 的 `ALI=F`、`HRC=F`、`HG=F` 最新價是主力合約、歷史卻是快到期合約,換月時會算出假漲跌(鋁曾顯示 -8.58%,實際 -3.02%)。`casting_news_agent/futures.py` 改讀成交量最大的單一合約(如 `ALIH27`),只用已收盤的日線;每日報告、行情預警與週報都靠它,不要改回直接用 `=F` 算漲跌。
+- **期貨報價**:Yahoo 的 `ALI=F`、`HRC=F`、`HG=F` 最新價是主力合約、歷史卻是快到期合約,換月時會算出假漲跌(鋁曾顯示 -8.58%,實際 -3.02%)。`casting_news_agent/futures.py` 改讀成交量最大的單一合約(如 `ALIH27`),只用已收盤的日線;每日報告、行情預警與週報都靠它,`reports/market/settlements.json` 逐日記錄收盤價與同一張合約的前一日價,週報用它串接算整週漲跌(缺資料時退回每日報告)。不要改回直接用 `=F` 算漲跌。
 - **FinMind** 在雲端常回 402(限流);**MOPS** 金額單位是千元,`mops.py` 已換算。
 - **發布網站**:`pages.yml`、`casting-news.yml`、`metal-alert.yml` 都會整站覆蓋,`deploy/intranet/collector/build-site.sh` 也要同步;新增頁面時四處都要加(有測試檢查)。
 - **小遊戲**:`assets/casting/game.js` 的模型是程式產生的,沒有外部模型檔;three.js 在 `assets/vendor/`。
