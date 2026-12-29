@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T07:28:33.455998+08:00",
+  "generated": "2026-12-29T11:58:55.004801+08:00",
   "days": 7,
   "digest": {
     "overview": "今天的重點是鈦與鎳基材料供應偏緊:精剛訂單能見度到 2027 年第 3 季,2027 年接單有機會超過 2,600 噸,鈦合金 VAR 產線已滿載,規劃增設 6 噸 VAR 並擴充板材產能。原料端則相反,日經報導鎳供應過剩預期升高,鎳價處於約一年低點,有助減輕鎳基合金與不鏽鋼鑄件的材料成本。航太需求方面,法人看好長榮航太 2027 年維修業務量價齊升,Airbus 與 Boeing 預計提高交機數。其餘多為股價與公司公告,隆達股份通過 5,000 萬至 1 億元人民幣的股份回購方案,沒有精鑄廠擴產或併購的新消息。",
@@ -17,6 +17,69 @@
     "source": "claude"
   },
   "items": [
+    {
+      "id": "2c6c036de8013bd9",
+      "title": "4566 時碩工業- 台股築底完成了嗎？台股短線走勢依然偏弱，月線支撐著未轉多頭- 股市爆料同學會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3MDZpVm1Vc1JtYTZEQW9Mb3d2WXlaay04Qk9lOUJqZlAtUkF2Q2hoa01DVmNBQWoyRWh5dEhmeG9NU1VybnJTdzJjQ1JEOW9kVkFtMjNoeng?oc=5",
+      "source": "CMoney",
+      "published": "2026-12-29T03:00:24+00:00",
+      "snippet": "",
+      "edition": "zh-TW",
+      "entities": [
+        "時碩工業/天陽航太 (Global Tek)"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.99,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "4566 時碩工業- 臺股築底完成了嗎？臺股短線走勢依然偏弱，月線支撐著未轉多頭- 股市爆料同學會",
+      "snippet_zh": ""
+    },
+    {
+      "id": "d9d02e9c65c1f1bc",
+      "title": "图南股份11月13日下跌2.31%，主力宝解析未来趋势",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWXVRMWJRUDB1endQNnJiX0ZwVDZxMndyVFlDUVc2WlRkRW81cUNfQV9RNnNjRUNLU2JVdUR3OHBuLTJCaURpOTJtR3VvZXlqaHF4ZUx0YUMtcHZjMjZ3VWxRUjNlTGt2TnVTTnVpZzVRMVZOaE5MYzE3cGFQYV9VMDJoNA?oc=5",
+      "source": "www.9fzt.com",
+      "published": "2026-12-28T22:04:28+00:00",
+      "snippet": "",
+      "edition": "zh-CN",
+      "entities": [
+        "圖南股份 (Tunan)"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.96,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "圖南股份11月13日下跌2.31%，主力寶解析未來趨勢",
+      "snippet_zh": ""
+    },
+    {
+      "id": "113d22024392c457",
+      "title": "세아슈퍼알로이테크놀로지스/ SST, 美 텍사스 공장 주조 잉곳 생산 본격화",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwY19JejJ5RUlGbUVxYUVVbXg4U1dFdkR1TEdxcUp5bU5SVGE4SFFOa2UzaG91SEVfa1FrYXF4ZW5aMGJJNmNsQ25fR2JINm5uMzRjWkl1VzVlSkM5ekZtaGJJdW9YWFlMa1E?oc=5",
+      "source": "철강금속신문",
+      "published": "2026-12-29T01:50:15+00:00",
+      "snippet": "세아그룹의 미국 특수합금 생산법인 세아슈퍼알로이테크놀로지스(SeAH Superalloy Technologies, SST)가 텍사스 공장의 주조 잉곳 생산을 본격화하고 항공우주 분야 품질인증을 잇달아 확보하며 현지 생산체제 구축에 속도를 내고 있다. SST는 지난 17일 공식 홈페이지를 통해 발표한 2026년 주요 경영 성과에서 텍사스주 템플(Temple) 공장의 주조 잉곳(Cast Ingot) 생산설비 가동과 실제 생산 개시를 올해 핵심 성과로 꼽았다. 회사는 생산설비 구축과 시운전 등 준비 과정을 거쳐 주조 잉곳 생산에 돌입했으며, 현재 생산공정 최적화와 운영 안정성 확보에 주력하고 있다. 항공우주와 정밀주조, 발전 산업 등에 공급할 고성능 특수합금의 현지 생산 기반을 강화한다는 방침이다. 적층제조(AM)용 금속 분말 생산 역량도 확대하고 있다. SST는 주조 잉곳과 금속 분말을 양대 생산 분야로 육성하고 있으며, 향후 생산공정 고도화와 고객사 요구사항 충족에 집중할 계획이다.",
+      "edition": "ko",
+      "entities": [
+        "產業綜合:정밀주조"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.49,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
     {
       "id": "ef077010edf29254",
       "title": "Mitsubishi Heavy Industries and Mitsubishi Shipbuilding to Build New Shimonoseki Plant $618 Million Capacity Expansion Plan",
@@ -403,22 +466,22 @@
     {
       "name": "鋁",
       "code": "Al",
-      "price": 2500.75,
-      "prev": 2735.5,
-      "date": "2026-12-28",
+      "price": 2587.75,
+      "prev": 2655.75,
+      "date": "2026-12-29",
       "unit": "USD/t",
       "source": "Yahoo Finance",
-      "change_pct": -8.58
+      "change_pct": -2.56
     },
     {
       "name": "銅",
       "code": "Cu",
-      "price": 5.48,
-      "prev": 5.45,
-      "date": "2026-12-28",
+      "price": 5.49,
+      "prev": 5.39,
+      "date": "2026-12-29",
       "unit": "USD/lb",
       "source": "Yahoo Finance",
-      "change_pct": 0.55
+      "change_pct": 1.86
     },
     {
       "name": "熱軋鋼捲",
@@ -430,7 +493,5 @@
       "source": "Yahoo Finance",
       "change_pct": 5.35
     }
-  ],
-  "papers": [],
-  "research_days": 30
+  ]
 }
