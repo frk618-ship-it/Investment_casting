@@ -1,6 +1,6 @@
 import json
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from types import SimpleNamespace
 
 import pytest
@@ -1814,3 +1814,62 @@ def test_adverts_and_jewellery_are_not_papers(title):
 
     assert relevance(Paper(title, "https://x", None)) == ""
     assert relevance(Paper("Investment casting of turbine blades", "https://x", None)) == "core"
+
+
+def _daily_chart(rows):
+    """[(YYYY-MM-DD, close, volume)] -> Yahoo daily chart JSON with bars stamped at midnight New York."""
+    from zoneinfo import ZoneInfo
+    ts = [int(datetime.fromisoformat(d).replace(tzinfo=ZoneInfo("America/New_York")).timestamp()) for d, _, _ in rows]
+    return json.dumps({"chart": {"result": [{"timestamp": ts, "indicators": {"quote": [
+        {"close": [c for _, c, _ in rows], "volume": [v for _, _, v in rows]}]}}]}}).encode()
+
+
+def test_futures_change_compares_one_contract():
+    from casting_news_agent.metals import MetalSpec, fetch_quote
+
+    charts = {
+        "ALIZ26.CMX": [("2026-12-24", 2735.5, 0), ("2026-12-28", 2655.75, 0)],                             # expiring, no trades
+        "ALIF27.CMX": [("2026-12-24", 2700.75, 2), ("2026-12-28", 2621.0, 2)],
+        "ALIH27.CMX": [("2026-12-24", 2644.5, 95), ("2026-12-28", 2564.75, 95), ("2026-12-29", 2500.75, 37)],  # active
+    }
+
+    def fetch(url):
+        for name, rows in charts.items():
+            if name in url:
+                return _daily_chart(rows)
+        if "ALI=F" in url:
+            return _daily_chart([("2026-12-28", 2735.5, 0), ("2026-12-29", 2500.75, 37)])  # stitched: -8.6%
+        raise OSError("404")
+
+    spec = MetalSpec("鋁", "Al", yahoo="ALI=F", unit="USD/t")
+    during = datetime(2026, 12, 29, 12, tzinfo=timezone.utc)      # 12/29 is still trading: use 12/28
+    q = fetch_quote(spec, fetch, during)
+    assert (q.price, q.prev, q.date, q.source) == (2564.75, 2644.5, "2026-12-28", "Yahoo Finance ALIH27")
+    assert round(q.change_pct, 2) == -3.02
+    assert fetch_quote(spec, fetch, datetime(2026, 12, 29, 22, 30, tzinfo=timezone.utc)).date == "2026-12-29"  # after the close
+    charts.clear()                                                 # contracts unavailable: a price, but no invented change
+    q = fetch_quote(spec, fetch, during)
+    assert q.price == 2500.75 and q.prev is None and q.to_dict()["change_pct"] is None
+
+
+def test_metal_alert_reads_the_dated_contract():
+    from metal_alert.engine import dated_symbol
+
+    rows = [((datetime.now(timezone.utc) - timedelta(days=k)).date().isoformat(), 5.4, 100) for k in (4, 3, 2)]
+    assert dated_symbol("NICK.L", None) == "NICK.L"
+    assert dated_symbol("HG=F", lambda url: _daily_chart(rows)).endswith(".CMX")
+    assert dated_symbol("HG=F", lambda url: (_ for _ in ()).throw(OSError())) == "HG=F"
+
+
+def test_weekly_metal_change_stays_on_one_contract():
+    from datetime import date
+
+    from casting_news_agent.weekly import _metals
+
+    def rep(price, prev, source):
+        return {"metals": [{"code": "Al", "name": "鋁", "unit": "USD/t", "price": price, "prev": prev, "source": source}]}
+
+    reports = [("2026-12-20", rep(2929.0, 2922.75, "Z26")), ("2026-12-21", rep(2892.75, 2929.0, "Z26")),
+               ("2026-12-22", rep(2700.0, 2750.0, "H27")), ("2026-12-23", rep(2640.0, 2700.0, "H27"))]
+    m = _metals(reports, date(2026, 12, 21))[0]
+    assert m["change_pct"] == -4.0 and (m["high"], m["low"]) == (2700.0, 2640.0)  # 2750 -> 2640, never against Z26

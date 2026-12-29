@@ -5,6 +5,8 @@ active contract at the last COMEX / NYMEX settlement and its change from the set
 read from Yahoo's 5-minute bars. Yahoo's daily bars cannot give that: the newest one holds the
 live after-hours price until the next day, and older ones follow the expiring contract, which
 settles at a different level. Stooq and Yahoo daily closes are the fallbacks.
+Futures listed in ``futures.CONTRACTS`` are read from their most traded dated contract instead, so the
+price and the one before it always belong to the same contract.
 A failure only leaves that metal out; it never stops the news run.
 """
 
@@ -18,6 +20,8 @@ from dataclasses import asdict, dataclass
 from datetime import datetime, time, timedelta, timezone
 from typing import Callable
 from zoneinfo import ZoneInfo
+
+from .futures import CONTRACTS, active_contract
 
 log = logging.getLogger(__name__)
 
@@ -110,7 +114,16 @@ def parse_settlements(data: bytes, settle: str) -> list[tuple[str, float]]:
     return sorted(out.items())
 
 
-def fetch_quote(spec: MetalSpec, fetch: Fetcher) -> Quote | None:
+def fetch_quote(spec: MetalSpec, fetch: Fetcher, now: datetime | None = None) -> Quote | None:
+    stitched = spec.yahoo in CONTRACTS
+    if stitched:
+        found = active_contract(spec.yahoo, fetch, now)
+        if found:
+            contract, series = found
+            (_, prev), (date, price) = series[-2:]
+            return Quote(spec.name, spec.code, round(price, 2), round(prev, 2), date, spec.unit,
+                         f"Yahoo Finance {contract.split('.')[0]}")
+        log.warning("metal quote %s: no dated contract, using %s without a change", spec.name, spec.yahoo)
     sources = []
     if spec.settle and spec.yahoo:
         sources.append(("Yahoo Finance", yahoo_intraday_url(spec.yahoo), lambda data: parse_settlements(data, spec.settle)))
@@ -128,7 +141,7 @@ def fetch_quote(spec: MetalSpec, fetch: Fetcher) -> Quote | None:
             log.warning("metal quote %s from %s: no data", spec.name, label)
             continue
         date, price = series[-1]
-        prev = series[-2][1] if len(series) > 1 else None
+        prev = series[-2][1] if len(series) > 1 and not stitched else None  # another contract: not comparable
         return Quote(spec.name, spec.code, round(price, 2), prev and round(prev, 2), date, spec.unit, label)
     return None
 

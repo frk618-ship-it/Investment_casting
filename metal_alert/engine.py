@@ -9,6 +9,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from casting_news_agent.futures import CONTRACTS, active_contract
+
 from . import alerts as al
 from .config import Config
 from .forecast import forecast
@@ -18,13 +20,24 @@ from .yahoo import Fetcher, fetch_bars, http_fetch
 log = logging.getLogger(__name__)
 
 
+def dated_symbol(symbol: str, fetch: Fetcher) -> str:
+    """The active dated contract for a stitched futures symbol, so indicators never see a contract-roll jump."""
+    if symbol not in CONTRACTS:
+        return symbol
+    found = active_contract(symbol, fetch)
+    if not found:
+        log.warning("%s: no dated contract found, using the continuous series", symbol)
+    return found[0] if found else symbol
+
+
 def collect(cfg: Config, fetch: Fetcher = http_fetch, retries: int = 2) -> tuple[list[dict], list[str]]:
     metals, errors = [], []
     for spec in cfg.metals:
         try:
-            bars, _ = fetch_bars(spec.symbol, cfg.bar_interval, cfg.history_range, fetch, retries)
+            symbol = dated_symbol(spec.symbol, fetch)
+            bars, _ = fetch_bars(symbol, cfg.bar_interval, cfg.history_range, fetch, retries)
             try:
-                daily, _ = fetch_bars(spec.symbol, "1d", cfg.daily_range, fetch, retries)
+                daily, _ = fetch_bars(symbol, "1d", cfg.daily_range, fetch, retries)
             except Exception as exc:  # trend filter falls back to hourly data only
                 log.warning("%s daily bars unavailable: %s", spec.symbol, exc)
                 daily = []

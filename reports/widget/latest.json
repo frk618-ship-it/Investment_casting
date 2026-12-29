@@ -40,22 +40,22 @@
   {
    "code": "Al",
    "name": "鋁",
-   "price": 2587.75,
-   "change_pct": -2.56,
-   "date": "2026-12-29"
+   "price": 2564.75,
+   "change_pct": -3.02,
+   "date": "2026-12-28"
   },
   {
    "code": "Cu",
    "name": "銅",
-   "price": 5.49,
-   "change_pct": 1.86,
-   "date": "2026-12-29"
+   "price": 5.45,
+   "change_pct": -1.09,
+   "date": "2026-12-28"
   },
   {
    "code": "HRC",
    "name": "熱軋鋼捲",
-   "price": 1497.0,
-   "change_pct": 5.35,
+   "price": 1471.0,
+   "change_pct": 0.34,
    "date": "2026-12-28"
   }
  ],

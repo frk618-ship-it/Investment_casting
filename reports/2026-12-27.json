@@ -1681,32 +1681,32 @@
     {
       "name": "鋁",
       "code": "Al",
-      "price": 2624.5,
-      "prev": 2756.25,
+      "price": 2644.5,
+      "prev": 2655.75,
       "date": "2026-12-24",
       "unit": "USD/t",
-      "source": "Yahoo Finance",
-      "change_pct": -4.78
+      "source": "Yahoo Finance ALIH27",
+      "change_pct": -0.42
     },
     {
       "name": "銅",
       "code": "Cu",
       "price": 5.51,
-      "prev": 5.41,
+      "prev": 5.47,
       "date": "2026-12-24",
       "unit": "USD/lb",
-      "source": "Yahoo Finance",
-      "change_pct": 1.85
+      "source": "Yahoo Finance HGH27",
+      "change_pct": 0.73
     },
     {
       "name": "熱軋鋼捲",
       "code": "HRC",
-      "price": 1472.0,
-      "prev": 1416.0,
+      "price": 1466.0,
+      "prev": 1468.0,
       "date": "2026-12-24",
       "unit": "USD/st",
-      "source": "Yahoo Finance",
-      "change_pct": 3.95
+      "source": "Yahoo Finance HRCF27",
+      "change_pct": -0.14
     }
   ],
   "papers": [

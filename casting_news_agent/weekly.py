@@ -84,6 +84,10 @@ def _metals(reports: list[tuple[str, dict]], monday: date) -> list[dict]:
             continue
         prev = next((m for _, r in reversed(before) for m in r.get("metals") or [] if m.get("code") == code and m.get("price")), None)
         last = prices[-1]
+        # The source names the futures contract; quotes of another contract sit at another level.
+        prices = [m for m in prices if m.get("source") == last.get("source")]
+        if prev and prev.get("source") != last.get("source"):
+            prev = None
         base = prev["price"] if prev else prices[0].get("prev") or prices[0]["price"]
         out.append({"name": last.get("name", code), "code": code, "unit": last.get("unit", ""), "price": last["price"],
                     "change_pct": round((last["price"] - base) / base * 100, 2) if base else None,
