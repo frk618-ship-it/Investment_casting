@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "prices": [
   {
    "id": "ni",
@@ -1145,6 +1145,22 @@
   }
  ],
  "events": [
+  {
+   "date": "2026-12-29",
+   "cat": "政策",
+   "title": "中國 2027 年起含鈮鐵合金進口暫定稅率降為 0%",
+   "detail": "新增項目為含鈮量超過 10% 的鐵合金,原暫定稅率 2%,2027/1/1 生效;鈮鐵已自 2026 年起適用 0%。鈮是鎳基高溫合金的常用添加元素。",
+   "source": "SMM",
+   "url": "https://news.metal.com/newscontent/DUGCCWTRKDQAJWQVTB2EOHLF75VY6EXXMSE3VRY-2027-tantalum-and-niobium-related-products-import-and-export-tariff-adjustment-details-smm-analysis"
+  },
+  {
+   "date": "2026-12-27",
+   "cat": "價格與供應",
+   "title": "印尼部分鎳礦等待 2027 年配額核准,暫時讓員工返家",
+   "detail": "中蘇拉威西 Banggai 兩家礦商尚待許可或年度生產計畫(RKAB)核准;印尼能礦部規劃 2027 年鎳礦配額上限 2.25~2.5 億噸。",
+   "source": "SMM",
+   "url": "https://news.metal.com/newscontent/3DJLDOWN6HPSHMRF6BOS4DPYOBPZY5TUBYEWGUI-smm-nickel-market-flash-banggai-nickel-miners-send-staff-home-pending-2027-rkab"
+  },
   {
    "date": "2026-12-26",
    "cat": "價格與供應",

@@ -2,16 +2,18 @@
   "generated": "2026-12-30T07:28:17.537790+08:00",
   "days": 7,
   "digest": {
-    "overview": "本期蒐集 14 則,其中新聞與公司公告 9 則;報導最多的是 隆達股份(5 則)、應流股份(2 則)、Howmet Aerospace(1 則)。依主題:產業動態 9 則。",
+    "overview": "今天新增的新聞以股價行情與例行公告為主,沒有精鑄廠擴產、接單或併購的新消息。較值得注意的是昨天晚到的一則:世亞集團的美國特殊合金廠 SST 宣布德州廠鑄造錠投產,產品鎖定航太、精密鑄造與發電,北美高溫合金料源可望增加。隆達股份公告開立募集資金專戶並簽署監管協議,屬例行程序,看不出對產能的影響。原料方面,鎳 ETC 12/29 下跌 2.93%,鋁期貨小漲 0.55%,銅期貨小跌 0.37%。",
     "key_trends": [
-      "產業動態(9 則):隆達股份:關於開立募集資金專戶並簽署募集資金專戶存儲四方監管協議的公告"
+      "北美高溫合金鑄造錠出現新的在地料源",
+      "市調機構看好陶瓷殼模漿料需求成長到 2035 年",
+      "鎳價代理指標續弱,鎳基鑄件的材料成本壓力減輕"
     ],
     "watch_points": [
-      "隆達股份:關於開立募集資金專戶並簽署募集資金專戶存儲四方監管協議的公告(巨潮資訊)",
-      "隆達股份(688231):開立募集資金專戶並簽署募集資金專戶存儲四方監管協議(中财网)",
-      "隆達股份：擬5000萬至1億元回購股份，上限25.60元/股(搜狐网)"
+      "SST 德州廠鑄造錠的航太認證進度與實際供貨",
+      "隆達股份募集資金的用途與高溫合金擴產時程",
+      "鎳價走低後,母合金報價是否跟著下修"
     ],
-    "source": "auto"
+    "source": "claude"
   },
   "items": [
     {
@@ -26,14 +28,15 @@
         "Carpenter Technology"
       ],
       "categories": [
+        "營收與財報",
         "技術與新產品"
       ],
       "score": 3.74,
-      "summary": "",
+      "summary": "這是 2026 年 7 月的舊聞,重新上架:比較 Carpenter Technology 今年股價是否勝過基礎材料同業。",
       "importance": 1,
       "reason": "",
       "rerun_of": "2026-07-13 Yahoo Finance",
-      "title_zh": "",
+      "title_zh": "Carpenter Technology(CRS)今年股價是否勝過基礎材料同業?",
       "snippet_zh": ""
     },
     {
@@ -48,55 +51,14 @@
         "隆達股份 (Longda Superalloy)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.96,
-      "summary": "",
-      "importance": 0,
+      "summary": "隆達股份公告開立募集資金專戶,並簽署四方監管協議,屬募資款項的例行管理程序;標題未說明資金用途,看不出對高溫合金產能的影響。",
+      "importance": 2,
       "reason": "",
       "title_zh": "隆達股份:關於開立募集資金專戶並簽署募集資金專戶存儲四方監管協議的公告",
-      "snippet_zh": ""
-    },
-    {
-      "id": "a6e7a6ca7f119849",
-      "title": "隆达股份(688231):开立募集资金专户并签署募集资金专户存储四方监管协议",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ESDdUdlNHbUFTQ3J2R0VNNjVpNEg3Mk4zeTJJdjhQMEs3aklZX3VVeXBJaHduOWtubW1jcHNMOHUyWk5leHNSOVdWbG9pUjFiUWlGYXpB?oc=5",
-      "source": "中财网",
-      "published": "2026-12-29T13:22:00+00:00",
-      "snippet": "",
-      "edition": "zh-CN",
-      "entities": [
-        "隆達股份 (Longda Superalloy)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.94,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "隆達股份(688231):開立募集資金專戶並簽署募集資金專戶存儲四方監管協議",
-      "snippet_zh": ""
-    },
-    {
-      "id": "d1c15e3b4558de39",
-      "title": "隆达股份：拟5000万至1亿元回购股份，上限25.60元/股",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeEpzVUZqNUFMSFZxZnJwTVFWOERWRTB5NjJ0VXlzZVpHNUo2YUtFWUxjclBfcEhhdkgyaUVOcjh1UUg4ME0wYW4xdmdhNHhET2VDLW9NVS1Hd3ZBQ0wtN1pZSGRaM0dFbVdsZ0VZVThhaDV2Y1NKei1ZQ09aTHdHeGl3VDJ4ckZX?oc=5",
-      "source": "搜狐网",
-      "published": "2026-12-29T10:23:27+00:00",
-      "snippet": "",
-      "edition": "zh-CN",
-      "entities": [
-        "隆達股份 (Longda Superalloy)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.92,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "隆達股份：擬5000萬至1億元回購股份，上限25.60元/股",
       "snippet_zh": ""
     },
     {
@@ -111,13 +73,14 @@
         "Doncasters"
       ],
       "categories": [
+        "營收與財報",
         "原物料與價格"
       ],
       "score": 2.91,
-      "summary": "",
-      "importance": 0,
+      "summary": "Doncasters 母公司 DPC Holdings 的股價與資料頁,沒有新消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "DPC Holdings PLC(DPC)股價與資料",
       "snippet_zh": ""
     },
     {
@@ -132,11 +95,12 @@
         "時碩工業/天陽航太 (Global Tek)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.89,
-      "summary": "",
-      "importance": 0,
+      "summary": "時碩工業的個股概覽頁,沒有新消息。",
+      "importance": 1,
       "reason": "",
       "title_zh": "",
       "snippet_zh": ""
@@ -153,11 +117,12 @@
         "應流股份 (Yingliu)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.87,
-      "summary": "",
-      "importance": 0,
+      "summary": "應流股份 11 月 18 日股價下跌 1.44% 的盤勢解析,屬舊行情資料,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
       "title_zh": "11月18日，應流股份下跌1.44%，解碼當前機構狀態",
       "snippet_zh": ""
@@ -174,11 +139,12 @@
         "應流股份 (Yingliu)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.85,
-      "summary": "",
-      "importance": 0,
+      "summary": "應流股份 11 月 27 日股價上漲 8.85% 的盤勢解析,屬舊行情資料,標題未說明上漲原因。",
+      "importance": 1,
       "reason": "",
       "title_zh": "11月27日，應流股份上漲8.85%，解碼當前機構狀態",
       "snippet_zh": ""
@@ -195,34 +161,14 @@
         "隆達股份 (Longda Superalloy)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.81,
-      "summary": "",
-      "importance": 0,
+      "summary": "隆達股份 12 月 22 日股價下跌 2.49% 的盤勢解析,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
       "title_zh": "12月22日，隆達股份下跌2.49%，解碼當前機構狀態",
-      "snippet_zh": ""
-    },
-    {
-      "id": "7b1ab843965a5e7c",
-      "title": "隆达股份(688231.SH)拟5000万元至1亿元回购股份_公司公告_每日必读",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vcmlkVVUtUVlVTDVrblRSMmx4c1RqX19KTHp6NW9PYUpqOHljWlV3bGp0QmtuYVFEZGJkRkhjQ2NYZy1PRHdGTUtKRGIxcVZfWXBzT1NvTmE4bnd1c190MTRiUFFZU3J4MUhV?oc=5",
-      "source": "证券之星",
-      "published": "2026-12-28T13:54:06+00:00",
-      "snippet": "",
-      "edition": "zh-CN",
-      "entities": [
-        "隆達股份 (Longda Superalloy)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.8,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "隆達股份(688231.SH)擬5000萬元至1億元回購股份_公司公告_每日必讀",
       "snippet_zh": ""
     },
     {
@@ -237,13 +183,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "客戶與供應鏈",
         "產業動態"
       ],
       "score": 2.49,
-      "summary": "",
-      "importance": 0,
+      "summary": "Howmet 在密西根州 Whitehall 據點釋出多個製造職缺,顯示當地仍在補充人力;標題未說明人數,也沒有提到擴產。",
+      "importance": 2,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "Howmet 密西根州 Whitehall 據點招募多個製造職缺",
       "snippet_zh": ""
     },
     {
@@ -255,37 +202,18 @@
       "snippet": "",
       "edition": "zh-CN",
       "entities": [
-        "產業綜合:熔模铸造"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.42,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "精密鑄造需求走強，全球陶瓷殼型漿料市場有望持續增長至2035年 - 新聞和統計",
-      "snippet_zh": ""
-    },
-    {
-      "id": "80994b8a864bfc19",
-      "title": "Ceramic Shell Slurry Market Forecast Points Higher Toward 2035 on Precision Casting Demand - News and Statistics",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY2N1c3Q0aldyZ200bkRCOTlHQ3k3bnJRUG1GRkRPRWlGd2stVzFIMEhSRzhmZ1RKMnZYOG51QXdRZUs3MExkazFuZVRxVGZlUlg4Mk90cElQVHRVakxiMHdITDU4MVQxWG1ieHpBdzhmMnFlRlJWLWFXZTBXYU9GbWkyd0tLa0NMRWQ3TlZZWUV2U1ByQkJNYncxNEMwOU9nQ0lyQ29kdlZLY3dMM1pfOURCME1ESUxDSXYtZF93VGhfVXJ5?oc=5",
-      "source": "IndexBox",
-      "published": "2026-12-29T10:41:17+00:00",
-      "snippet": "",
-      "edition": "en",
-      "entities": [
+        "產業綜合:熔模铸造",
         "產業綜合:Investment Casting"
       ],
       "categories": [
+        "原物料與價格",
         "產業動態"
       ],
       "score": 2.42,
-      "summary": "",
-      "importance": 0,
+      "summary": "市調網站 IndexBox 預測,精密鑄造需求走強,將帶動全球陶瓷殼模漿料市場持續成長到 2035 年;屬市場預測,標題沒有提供規模數字。",
+      "importance": 2,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "精密鑄造需求走強，全球陶瓷殼型漿料市場有望持續增長至2035年 - 新聞和統計",
       "snippet_zh": ""
     },
     {
@@ -300,13 +228,14 @@
         "產業綜合:Investment Casting"
       ],
       "categories": [
+        "技術與新產品",
         "產業動態"
       ],
       "score": 2.4,
-      "summary": "",
-      "importance": 0,
+      "summary": "Rangeview 的公司介紹頁,自稱「數位脫蠟鑄造廠」;沒有新的接單或產能消息,可留意數位化精鑄的新競爭者。",
+      "importance": 2,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "Rangeview:數位脫蠟鑄造廠",
       "snippet_zh": ""
     }
   ],
@@ -364,12 +293,13 @@
       "doi": "",
       "source": "Journal of Materials Science & Technology",
       "topics": [
+        "高溫合金",
         "其他精鑄研究"
       ],
-      "summary": "",
-      "importance": 0,
-      "title_zh": "",
-      "abstract_zh": "",
+      "summary": "以氮摻雜調整鑄態 Ti-Zr-Hf-V-Nb 耐火高熵合金的晶粒組織並大幅強化,屬材料開發階段研究;來源未提供摘要。",
+      "importance": 2,
+      "title_zh": "以氮摻雜調整鑄態 Ti2−xZrHf0.5VNb0.5(TiN)x 耐火高熵合金的晶粒組織並大幅強化",
+      "abstract_zh": "2026 年 12 月 28 日線上發表;來源:Journal of Materials Science & Technology;作者:Dongxu Qiao、Muhong Zheng、Hui Jiang、Zewei Liu、Yuhui Zhang、Siyong Gu、Houan Zhang、Yingjie Qiao。",
       "tier": "core"
     }
   ],
