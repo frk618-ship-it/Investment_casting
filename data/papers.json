@@ -30,6 +30,35 @@
   "collected": "2026-12-27"
  },
  {
+  "id": "p-00b6a3ca2c8a461f",
+  "title": "Conventional Casting vs. Selective Laser Melting in Removable Partial Denture Frameworks: A Critical Narrative Review",
+  "link": "https://doi.org/10.3390/dj0004737304",
+  "published": "2026-12-28T00:00:00+00:00",
+  "venue": "Dentistry Journal",
+  "authors": [
+   "Diana Elena Oiță",
+   "Irina Grădinaru",
+   "Cristina Marina Iordache",
+   "Arina Alice Pendefunda",
+   "Roxana-Ionela Vasluianu",
+   "Magda Ecaterina Antohe"
+  ],
+  "abstract": "Background/Objectives: Removable partial dentures (RPDs) remain a common choice for patients with extensive partial edentulism, often because of financial constraints or medical limitations to implant therapy. As populations age, the number of partially edentulous patients is growing, and the quality of the metal framework largely determines how well these prostheses support and protect the remaining oral tissues. This review compares the two main ways of producing cobalt–chromium (Co–Cr) RPD frameworks: conventional lost-wax casting and selective laser melting (SLM). Methods: A critical narrative review was carried out. PubMed and Google Scholar were searched with predefined strategies up to September 2026; 54 sources, mainly from 2021–2026, were included, and the comparative studies were tabulated by design, comparator, measurement method and limitations. Results: SLM Co–Cr is generally denser and less porous than cast alloy, with equal or higher strength, depending on the alloy, process parameters and post-processing; as-built surfaces are rougher. An in vitro meta-analysis found a small fit advantage (about 26 µm) for digital methods as a group, but not for the SLM subgroup, and clinical trials show clinically acceptable fit with both techniques without a consistent advantage for SLM. Casting remains inexpensive and well documented, whereas SLM requires a substantial initial investment. SLM titanium and milled PEEK are emerging alternatives with limited clinical evidence. Conclusions: Both techniques can produce frameworks with clinically acceptable fit. Current evidence does not show clinical superiority of SLM; it is a reliable alternative rather than a replacement for casting, and the choice should follow the clinical case and the resources available. Prospective clinical studies comparing fabrication technologies within otherwise identical workflows, with standardized protocols and longer follow-up, are still needed.",
+  "doi": "10.3390/dj0004737304",
+  "source": "OpenAlex",
+  "topics": [
+   "蠟模與脫蠟",
+   "熔煉與澆鑄",
+   "鈦與輕合金"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2026-12-31"
+ },
+ {
   "id": "p-bace528d6bc91ba5",
   "title": "基于石膏型精密铸造的项目制实验教学设计",
   "link": "https://cjournal.hep.com.cn/1672-4550/CN/1342089988556612513",
