@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "prices": [
   {
    "id": "ni",
@@ -392,6 +392,12 @@
      "price": 5565,
      "source": "SMM",
      "url": "https://news.metal.com/newscontent/BBTJM5RJYZYVD2MVV3KYPHX4M4VLWJ5LZ7KXFRY-smm-molybdenum-weekly-review-europe-holds-over-holiday-asian-ports-overtake-rotterdam-china-tenders-climb"
+    },
+    {
+     "date": "2026-12-30",
+     "price": 5875,
+     "source": "SMM",
+     "url": "https://news.metal.com/newscontent/5JVID74EMIKYZSAPMMKNUKTHJWR7OPY5IMJS73A-molybdenum-prices-surge-to-a-20-year-high-in-a-single-day-minor-metal-sector-strengthens-with-shenglong-co-ltd-and-several-other-stocks-hitting-limit-up-smm-flash"
     }
    ]
   },
@@ -431,6 +437,12 @@
      "price": 355000,
      "source": "SMM",
      "url": "https://news.metal.com/newscontent/BBTJM5RJYZYVD2MVV3KYPHX4M4VLWJ5LZ7KXFRY-smm-molybdenum-weekly-review-europe-holds-over-holiday-asian-ports-overtake-rotterdam-china-tenders-climb"
+    },
+    {
+     "date": "2026-12-30",
+     "price": 365000,
+     "source": "SMM",
+     "url": "https://news.metal.com/newscontent/37THOLR2ILXHKSYSFOAMOH64LAJIV364VZQNZKA-smm-stainless-steel-flash-molybdenum-concentrate-hits-multi-year-high-as-ferromolybdenum-gains-lift-316l-costs"
     }
    ]
   },
@@ -1149,6 +1161,14 @@
  ],
  "events": [
   {
+   "date": "2026-12-30",
+   "cat": "價格與供應",
+   "title": "鉬精礦單日漲 5.57%,創 2005 年 5 月以來新高",
+   "detail": "SMM 45% 鉬精礦均價升至 5,875 元人民幣/噸度,今年以來漲 56.88%;60% 鉬鐵報 36.2~36.8 萬元/噸,推升 316L 等含鉬不鏽鋼成本。",
+   "source": "SMM",
+   "url": "https://news.metal.com/newscontent/5JVID74EMIKYZSAPMMKNUKTHJWR7OPY5IMJS73A-molybdenum-prices-surge-to-a-20-year-high-in-a-single-day-minor-metal-sector-strengthens-with-shenglong-co-ltd-and-several-other-stocks-hitting-limit-up-smm-flash"
+  },
+  {
    "date": "2026-12-29",
    "cat": "政策",
    "title": "中國 2027 年起含鈮鐵合金進口暫定稅率降為 0%",
@@ -1211,6 +1231,15 @@
    "detail": "45% 鉬精礦 5,435 元/噸度,60% 鉬鐵 342,500 元/噸(今年 +37.83%);SMM 預估 2027 Q1 漲幅有限。",
    "source": "SMM",
    "url": "https://news.metal.com/newscontent/52KPPRWJUXWCROCRQO4EKT22GUSSKRH2K45TFUY-smm-analysismolybdenum-prices-surged-over-45-at-year-end-can-the-supply-shortage-persist-into-q1"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "廠商動態",
+   "maker": "AeroEdge",
+   "title": "AeroEdge 自製鈦鋁葉片材料取得 Safran 量產認證",
+   "detail": "LEAP 引擎鈦鋁葉片由熔煉、鑄造到加工可一貫生產;2027 年初交付首批自製材料葉片,規劃興建鑄造新廠,大型鑄造爐 2028 會計年度啟用。鈦鋁鑄件原由歐洲廠供應。",
+   "source": "SMM",
+   "url": "https://news.metal.com/newscontent/UZHSEOI57CIIBH2KGFK4IQYXJO6UHSQYIIZDWEA-aeroedge-achieves-safran-certification-for-titanium-aluminum-blade-mass-production-first-in-leap-engine-field"
   },
   {
    "date": "2026-12-15",

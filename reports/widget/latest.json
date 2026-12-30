@@ -1,68 +1,59 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-31",
  "news": [
   {
-   "id": "113d22024392c457",
-   "head": "SST 德州廠投產精鑄用合金錠",
-   "side": "鑄件供給",
-   "title": "世亞超合金科技(SST)美國德州廠鑄造錠量產上軌道",
-   "source": "철강금속신문",
-   "importance": 4,
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwY19JejJ5RUlGbUVxYUVVbXg4U1dFdkR1TEdxcUp5bU5SVGE4SFFOa2UzaG91SEVfa1FrYXF4ZW5aMGJJNmNsQ25fR2JINm5uMzRjWkl1VzVlSkM5ekZtaGJJdW9YWFlMa1E?oc=5"
-  },
-  {
-   "id": "7d65eb9e3fc4ac41",
-   "head": "精剛鈦合金滿載,擬增 6 噸 VAR",
-   "side": "鑄件供給",
-   "title": "產線爆滿！ 精剛訂單看到2027第三季",
-   "source": "LINE TODAY",
-   "importance": 4,
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN0VFeHVLTFJZdEQ0QzYxbGh4ay1xck1Hd0FTUmVPVWNQWjgxd2lDOXlPWEJCdGhVbWdZTXRDMUxvWnd6b2pSQ08zajdEaUdUUHpYdFZsZjV2RUJfVkxVY2UxbnE1cEk1V1ZDXzhXRnVncGZ1WnkyOGttSDhpMk1mdzQwdw?oc=5"
-  },
-  {
-   "id": "208771c3361c5e49",
-   "head": "長榮航太、中華電法人青睞- 日報",
+   "id": "5c3644486943cc60",
+   "head": "全自動化直升機引擎渦輪葉片生產線",
    "side": "",
-   "title": "長榮航太、中華電法人青睞- 日報",
-   "source": "工商時報",
+   "title": "全自動化直升機引擎渦輪葉片生產線",
+   "source": "Safran",
    "importance": 3,
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRZnRJN2UzNlV5UXJyYmZrSldQenU5QUJjNGlIaXhhOFpBdjNkTC1COVoxaXFQSmJDRHJLSUVfclNsY2FlMGYwMUhxT096UUlIUHVMZzh0Vkg0UlkwZFdV?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WRG1VVDZPeUE3S2lpN09adVE0TUkwLXZMTGdHbVF2T0N1U2tUejNwMTJzbmFwTVFUbFFXMjNsVWhoOU52QzJ5WDJ6VDF2QzRMc3hFeEN2TzVweGM?oc=5"
+  },
+  {
+   "id": "813907bc718044da",
+   "head": "鎳價跌至一年新低 中國銅進口溢價反創歷史新高",
+   "side": "",
+   "title": "鎳價跌至一年新低 中國銅進口溢價反創歷史新高",
+   "source": "優分析 UAnalyze",
+   "importance": 3,
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fWWphcVBwS3ZtdDZDSVM3RThnZ2E0SXctWkVCZGxWeTktTmM2UlJKRVd5TUV4ZXVNX0ZzMzZMTXFaLTNNVDVUREFmU3lvU2dFYWF5aHdn?oc=5"
   }
  ],
  "metals": [
   {
    "code": "Ni",
    "name": "鎳 ETC",
-   "price": 12.97,
-   "change_pct": 1.81,
-   "date": "2026-12-24"
+   "price": 12.56,
+   "change_pct": -0.24,
+   "date": "2026-12-30"
   },
   {
    "code": "Al",
    "name": "鋁",
-   "price": 2564.75,
-   "change_pct": -3.02,
-   "date": "2026-12-28"
+   "price": 2571.0,
+   "change_pct": -0.44,
+   "date": "2026-12-30"
   },
   {
    "code": "Cu",
    "name": "銅",
-   "price": 5.45,
-   "change_pct": -1.09,
-   "date": "2026-12-28"
+   "price": 5.51,
+   "change_pct": 1.29,
+   "date": "2026-12-30"
   },
   {
    "code": "HRC",
    "name": "熱軋鋼捲",
-   "price": 1471.0,
-   "change_pct": 0.34,
-   "date": "2026-12-28"
+   "price": 1488.0,
+   "change_pct": 0.2,
+   "date": "2026-12-30"
   }
  ],
  "trends": [
-  "鈦合金熔煉產能滿載,台廠擴充 VAR 與板材產能",
-  "鎳供應過剩預期升高,鎳價處於約一年低點",
-  "引擎維修與飛機交機量增加,支撐航太鑄件需求",
-  "中國高溫合金廠近期消息集中在回購與擔保等資金運作"
+  "鎳供給過剩,倫敦鎳價創一年新低",
+  "引擎廠自製渦輪葉片走向全自動化生產",
+  "散熱廠持續在越南布局土地與產能",
+  "金屬 3D 列印與脫蠟鑄造在小型鈷鉻件上直接競爭"
  ]
 }

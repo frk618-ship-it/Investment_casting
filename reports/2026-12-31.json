@@ -2,43 +2,21 @@
   "generated": "2026-12-31T07:28:10.616223+08:00",
   "days": 7,
   "digest": {
-    "overview": "本期蒐集 9 則,其中新聞與公司公告 7 則;報導最多的是 Howmet Aerospace(2 則)、GE Aerospace(1 則)、賽峰(1 則)、奇鋐(1 則)。依主題:產業動態 3 則、擴產與投資 1 則、營收與財報 1 則、客戶與供應鏈 1 則、原物料與價格 1 則。",
+    "overview": "今天沒有 4 分以上的重大新聞,焦點是鎳價續跌:倫敦三個月期鎳 12/30 盤中報每噸 14,425 美元,創一年新低,印尼產能續增、減產計畫又傳暫緩,鎳基合金與不鏽鋼鑄件的原料成本壓力可望減輕。擴產方面,奇鋐子公司以 4,876 萬美元取得越南興安省 46 萬平方公尺土地使用權,公告未說明用途。Safran 介紹直升機引擎渦輪葉片全自動化生產線,顯示引擎廠自製葉片持續走向自動化。原料方面,鎳 ETC 12/30 小跌 0.24%,鋁期貨跌 0.44%,銅期貨漲 1.29%。",
     "key_trends": [
-      "產業動態(3 則):Top Stock Reports for Snowflake, Howmet & UPS",
-      "擴產與投資(1 則):GE Aerospace to invest $350 million in new Ohio facility",
-      "營收與財報(1 則):George Soros, Ken Fisher and 8 Other Big Funds Bought Howmet Aerospace Last Quarter, While 6 Sold. Who’s Right?",
-      "客戶與供應鏈(1 則):Fully-automated helicopter engine turbine blade production line - Safran"
+      "鎳供給過剩,倫敦鎳價創一年新低",
+      "引擎廠自製渦輪葉片走向全自動化生產",
+      "散熱廠持續在越南布局土地與產能",
+      "金屬 3D 列印與脫蠟鑄造在小型鈷鉻件上直接競爭"
     ],
     "watch_points": [
-      "GE Aerospace to invest $350 million in new Ohio facility(Evertiq)",
-      "George Soros, Ken Fisher and 8 Other Big Funds Bought Howmet Aerospace Last Quarter, While 6 Sold. Who’s Right?(TIKR.com)",
-      "Fully-automated helicopter engine turbine blade production line - Safran(Safran)"
+      "鎳價走低後,母合金與不鏽鋼鑄件報價是否下修",
+      "印尼 2027 年鎳礦配額核准與減產計畫進度",
+      "奇鋐越南新土地的建廠時程與用途"
     ],
-    "source": "auto"
+    "source": "claude"
   },
   "items": [
-    {
-      "id": "751e23ab149ec4b4",
-      "title": "GE Aerospace to invest $350 million in new Ohio facility",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQclVkX3dUdHJtYVl1eVktTXhHSUpuX2EwdUVSc2ptY3BiV1lFdkpESjNZbUZmMTZZd1loNFhTUGpOU1hqUndqUzJ5a0xJMV9lQkd5YWV3V2JvYVFBVEdtcDJFQURUTnI0LWgteUEyU2tuR0RKbTdSSTAyR184enRxUmtQZTI4S0gwZ0s1dEtoeEp3T1lIcXc?oc=5",
-      "source": "Evertiq",
-      "published": "2026-12-30T05:00:00+00:00",
-      "snippet": "",
-      "edition": "en",
-      "entities": [
-        "GE Aerospace"
-      ],
-      "categories": [
-        "擴產與投資",
-        "客戶與供應鏈"
-      ],
-      "score": 5.39,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
     {
       "id": "59fee60550a68d4a",
       "title": "George Soros, Ken Fisher and 8 Other Big Funds Bought Howmet Aerospace Last Quarter, While 6 Sold. Who’s Right?",
@@ -54,10 +32,10 @@
         "營收與財報"
       ],
       "score": 3.93,
-      "summary": "",
-      "importance": 0,
+      "summary": "第 3 季 13F 申報顯示,482 家大型基金中有 10 家買進 Howmet、6 家賣出;文中提到 Howmet 於 10 月上調 2026 年財測,主要引擎客戶 GE Aerospace 與 RTX 也調高展望。",
+      "importance": 2,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "索羅斯、Ken Fisher 等 10 家大型基金上季買進 Howmet,6 家賣出,誰看對了?",
       "snippet_zh": ""
     },
     {
@@ -72,13 +50,14 @@
         "賽峰 (Safran)"
       ],
       "categories": [
+        "技術與新產品",
         "客戶與供應鏈"
       ],
       "score": 3.89,
-      "summary": "",
-      "importance": 0,
+      "summary": "Safran 介紹直升機引擎渦輪葉片的全自動化生產線;標題未說明地點、產能與啟用時間。引擎廠自製葉片走向自動化,供應商的良率與成本競爭壓力可能升高。",
+      "importance": 3,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "全自動化直升機引擎渦輪葉片生產線 - Safran",
       "snippet_zh": ""
     },
     {
@@ -93,11 +72,12 @@
         "奇鋐 (AVC)"
       ],
       "categories": [
+        "擴產與投資",
         "原物料與價格"
       ],
       "score": 3.71,
-      "summary": "",
-      "importance": 0,
+      "summary": "奇鋐子公司以 4,876 萬美元(約 16.07 億元)取得越南興安省土黃工業區 46 萬平方公尺土地使用權,公告未說明用途。奇鋐是散熱與液冷廠,可留意後續建廠與金屬零件需求。",
+      "importance": 3,
       "reason": "",
       "title_zh": "",
       "snippet_zh": "1.標的物之名稱及性質（如坐落臺中市北區ＸＸ段ＸＸ小段土地）: 興安省春竹社土黃工業區第CN-16號地塊土地使用權 2.事實發生日:115/12/30~115/12/30 3.董事會通過日期: 民國115年12月30日 4.其他核決日期: 不適用 5.交易單位數量（如ＸＸ平方公尺，摺合ＸＸ坪）、每單位價格及交易總金額: 數量460,000平方米，每平方米單價USD106 交易總金額美金4,876萬元(未稅)（約NTD 16.07億元） 6.交易相對人及其與公司之關係（交易相對人如屬自然人，且非公司之關 係人者，得免揭露其姓名）: C&#212;NG TY C&#7892; PH&#7846;N"
@@ -114,13 +94,14 @@
         "產業綜合:ロストワックス精密鋳造"
       ],
       "categories": [
+        "原物料與價格",
         "客戶與供應鏈"
       ],
       "score": 3.28,
-      "summary": "",
-      "importance": 0,
+      "summary": "市調文章預估高溫合金鑄造市場 2032 年達 25.84 億美元,前三大業者合占 48.8%,需求來自航空與能源;屬市場預測,來源為部落格平台,引用前宜再查證。",
+      "importance": 2,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "高溫合金鑄造市場 2032 年將擴大至 25.84 億美元,前三大業者占 48.8%,需求來自航空與能源",
       "snippet_zh": ""
     },
     {
@@ -138,8 +119,8 @@
         "原物料與價格"
       ],
       "score": 3.18,
-      "summary": "",
-      "importance": 0,
+      "summary": "供給過剩拖累鎳價,倫敦三個月期鎳 30 日盤中報每噸 14,425 美元,創一年新低,上海鎳期貨也觸及 2020 年以來低點;印尼產能續增、聯合減產計畫傳已暫緩。鎳基合金與不鏽鋼鑄件的原料成本壓力可望減輕。",
+      "importance": 3,
       "reason": "",
       "title_zh": "",
       "snippet_zh": "基本金屬30日走勢分歧，鎳價受供給過剩拖累創一年新低，銅市現貨供應卻仍吃緊。截至臺北時間10:30，倫敦金屬交易所（LME）三個月期鎳下跌1.44%，報每公噸14,425美元；上海鎳期貨跌2.38%，報109,130元人民幣，盤中最低觸及107,980元，創2020年以來新低。 印尼鎳產能持續增加，但先前中國鎳業者討論的聯合減產計畫傳已暫緩。印尼進口硫磺價格較6月高峰每公噸1,275美元下跌逾六成，電池用鎳中間品（MHP）的原料投入成本隨之由每公噸含鎳逾14,000美元降至10,000至11,000美元，加上副產品鈷價上漲，改善業者獲利，使減產誘因降低。 供給仍在增加。印尼去年約佔全球鎳礦產量三分之二，而澳洲Nickel Industries與青山集團合資的鎳廠預計2027年初達到年產7.2萬公噸鎳的滿載水準，今年10至11月產能利用率僅三成。倫敦鎳價已較5月每公噸2萬美元高點下跌近28%。 銅價則由跌轉漲，倫敦三個月期銅上漲0.54%，報每公噸11,983美元。"
@@ -156,13 +137,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.98,
-      "summary": "",
-      "importance": 0,
+      "summary": "Zacks 每日研究報告摘要,Howmet 是當天更新的 16 檔大型股之一,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "Snowflake、Howmet 與 UPS 重點個股報告",
       "snippet_zh": ""
     },
     {
@@ -177,11 +159,12 @@
         "鋼研高納 (Gaona)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.92,
-      "summary": "",
-      "importance": 0,
+      "summary": "鋼研高納表示將依託資本市場規範公司治理、提升經營管理水準;屬公司例行說明,沒有產能或訂單消息。",
+      "importance": 1,
       "reason": "",
       "title_zh": "鋼研高納：依託資本市場規範公司治理、提升經營管理水平，促進主業穩健發展_公司新聞",
       "snippet_zh": ""
@@ -198,11 +181,12 @@
         "萬澤股份 (Wedge)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.12,
-      "summary": "",
-      "importance": 0,
+      "summary": "萬澤股份 12 月 21 日股價上漲 2.93% 的盤勢解析,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
       "title_zh": "12月21日，萬澤股份上漲2.93%，解碼當前機構狀態",
       "snippet_zh": ""
@@ -269,14 +253,15 @@
       "doi": "10.3390/dj0004737304",
       "source": "OpenAlex",
       "topics": [
+        "3D 列印與快速鑄造",
         "蠟模與脫蠟",
         "熔煉與澆鑄",
         "鈦與輕合金"
       ],
-      "summary": "",
-      "importance": 0,
-      "title_zh": "",
-      "abstract_zh": "",
+      "summary": "回顧 54 篇文獻,比較活動假牙鈷鉻支架的脫蠟鑄造與選擇性雷射熔融(SLM):SLM 較緻密、孔隙較少,強度相當或更高,但表面較粗糙;臨床適合度沒有一致優勢,鑄造則成本低、資料完整。",
+      "importance": 3,
+      "title_zh": "活動式局部假牙支架:傳統鑄造與選擇性雷射熔融的批判性敘述回顧",
+      "abstract_zh": "背景與目的:活動式局部假牙(RPD)仍是大範圍缺牙患者的常見選擇,多半是因為經濟考量,或因健康狀況不適合植牙。隨著人口老化,局部缺牙患者增加,金屬支架的品質大幅決定假牙對剩餘口腔組織的支撐與保護效果。本文比較製作鈷鉻(Co–Cr)RPD 支架的兩種主要方法:傳統脫蠟鑄造與選擇性雷射熔融(SLM)。方法:進行批判性敘述回顧,以預先設定的策略檢索 PubMed 與 Google Scholar 至 2026 年 9 月,共納入 54 篇文獻,主要為 2021–2026 年發表,並將比較性研究依設計、對照組、量測方法與限制製表。結果:SLM 鈷鉻合金通常比鑄造合金更緻密、孔隙更少,強度相當或更高,視合金、製程參數與後處理而定;列印後未加工的表面較粗糙。一項體外統合分析發現,數位方法整體有約 26 µm 的小幅適合度優勢,但 SLM 子群則無;臨床試驗顯示兩種技術的適合度都在臨床可接受範圍,SLM 沒有一致的優勢。鑄造成本低且資料完整,SLM 則需要大筆初期投資。SLM 鈦與切削 PEEK 是新興替代方案,但臨床證據有限。",
       "tier": "core"
     }
   ],
