@@ -24,9 +24,9 @@
   {
    "code": "Ni",
    "name": "鎳 ETC",
-   "price": 12.56,
-   "change_pct": -0.24,
-   "date": "2026-12-30"
+   "price": 12.59,
+   "change_pct": -2.93,
+   "date": "2026-12-29"
   },
   {
    "code": "Al",
@@ -38,8 +38,8 @@
   {
    "code": "Cu",
    "name": "銅",
-   "price": 5.51,
-   "change_pct": 1.29,
+   "price": 5.49,
+   "change_pct": 0.92,
    "date": "2026-12-30"
   },
   {

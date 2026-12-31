@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T07:28:10.616223+08:00",
+  "generated": "2026-12-31T09:55:19.824198+08:00",
   "days": 7,
   "digest": {
     "overview": "今天沒有 4 分以上的重大新聞,焦點是鎳價續跌:倫敦三個月期鎳 12/30 盤中報每噸 14,425 美元,創一年新低,印尼產能續增、減產計畫又傳暫緩,鎳基合金與不鏽鋼鑄件的原料成本壓力可望減輕。擴產方面,奇鋐子公司以 4,876 萬美元取得越南興安省 46 萬平方公尺土地使用權,公告未說明用途。Safran 介紹直升機引擎渦輪葉片全自動化生產線,顯示引擎廠自製葉片持續走向自動化。原料方面,鎳 ETC 12/30 小跌 0.24%,鋁期貨跌 0.44%,銅期貨漲 1.29%。",
@@ -17,6 +17,27 @@
     "source": "claude"
   },
   "items": [
+    {
+      "id": "bd8115a07a35f676",
+      "title": "不只培養航空技術！長榮航太從員工獎酬到生活照顧打造幸福職場- 生活新聞",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcGwwN1RuQ1dMcldkWEZHclpZUGdfQ3Z4M3lzU2k4Q2k5di1JTFVhYnBpejRJTTc1LUJReFRYQ005OVJxM21SaGUzVWZLbWNFZGtta1ZHUzZLb0d3QzBpQTljUktMeE1yWS1XNWd0c1hqUVNyRXFIS0w2Y1pvTkZYTE8xYkl0VmlaU2FZ?oc=5",
+      "source": "PChome Online 新聞",
+      "published": "2026-12-28T07:08:17+00:00",
+      "snippet": "長榮航太提供團體保險、健康檢查、餐食及交通等福利，並透過職工福利委員會提供婚喪補助、節慶及生日禮品。（示意圖／123RF） 長榮航太科技深耕航空維修與製造領域，職務涵蓋工程、維修、製造、品質管理及營運支援等專業。航空維修與製造講求精密、可靠及嚴謹的作業程序，從零組件處理、檢驗到工作紀錄，都需要依照規範執行，員工除了具備專業技能，也須培養責任感、紀律與持續學習的能力。 在員工福利方面，長榮航太提供團 ...",
+      "edition": "zh-TW",
+      "entities": [
+        "長榮航太 (EGAT)"
+      ],
+      "categories": [
+        "技術與新產品"
+      ],
+      "score": 3.4,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
     {
       "id": "59fee60550a68d4a",
       "title": "George Soros, Ken Fisher and 8 Other Big Funds Bought Howmet Aerospace Last Quarter, While 6 Sold. Who’s Right?",
@@ -196,12 +217,12 @@
     {
       "name": "鎳 ETC",
       "code": "Ni",
-      "price": 12.56,
-      "prev": 12.59,
-      "date": "2026-12-30",
+      "price": 12.59,
+      "prev": 12.97,
+      "date": "2026-12-29",
       "unit": "USD/單位",
       "source": "Yahoo Finance",
-      "change_pct": -0.24
+      "change_pct": -2.93
     },
     {
       "name": "鋁",
@@ -216,12 +237,12 @@
     {
       "name": "銅",
       "code": "Cu",
-      "price": 5.51,
+      "price": 5.49,
       "prev": 5.44,
       "date": "2026-12-30",
       "unit": "USD/lb",
       "source": "Yahoo Finance HGH27",
-      "change_pct": 1.29
+      "change_pct": 0.92
     },
     {
       "name": "熱軋鋼捲",
