@@ -2,18 +2,18 @@
   "generated": "2027-01-01T07:28:23.613364+08:00",
   "days": 7,
   "digest": {
-    "overview": "本期蒐集 11 則,其中新聞與公司公告 9 則;報導最多的是 漢翔(2 則)、ATI(2 則)、Howmet Aerospace(2 則)、GE Vernova(1 則)。依主題:產業動態 6 則、原物料與價格 2 則、客戶與供應鏈 1 則。",
+    "overview": "元旦新聞清淡,沒有 4 分以上的重大新聞,多為 Howmet、ATI 等公司的股市文章。最大變動在原料:美國宣布 2027/1/1 起對精煉銅課 15% 關稅,2028 年升至 30%,COMEX 銅期貨 12/31 單日上漲 10.04%,收每磅 6.03 美元,銅合金鑄件的美國料價壓力明顯升高。鎳 ETC 反彈 0.96%,鋁期貨跌 0.90%,熱軋鋼捲漲 0.13%。產業面以漢翔為主:續租台中廠區約 29.1 萬平方公尺土地,使用權資產約 11.24 億元,每平方公尺單價比前約高出一倍以上。",
     "key_trends": [
-      "產業動態(6 則):Arxis and ATI Inc Tie at 1.10 atop 76-Stock U.S. Industrials Consensus Screen for 2027",
-      "原物料與價格(2 則):漢翔:公告本公司提前一年終止供營業使用之土地使用權資產事宜。",
-      "客戶與供應鏈(1 則):GE Vernova uses camera and LiDAR robots to inspect wind turbine blades, issuing over 9,000 AI-assisted quality certificates worldwide"
+      "美國精煉銅關稅使 COMEX 銅價單日大漲約一成",
+      "鎳價自低點小幅反彈,鋁價續跌",
+      "航太廠區用地續租成本明顯上升"
     ],
     "watch_points": [
-      "GE Vernova uses camera and LiDAR robots to inspect wind turbine blades, issuing over 9,000 AI-assisted quality certificates worldwide(Energies Media)",
-      "漢翔:公告本公司提前一年終止供營業使用之土地使用權資產事宜。(公開資訊觀測站)",
-      "漢翔:公告本公司續約取得供營業使用之土地使用權資產事宜(公開資訊觀測站)"
+      "美國與倫敦銅價價差是否持續擴大,影響銅合金鑄件報價",
+      "美國銅關稅是否再擴及更多銅製品",
+      "漢翔新租約的期間與後續折舊負擔"
     ],
-    "source": "auto"
+    "source": "claude"
   },
   "items": [
     {
@@ -28,13 +28,14 @@
         "GE Vernova"
       ],
       "categories": [
+        "技術與新產品",
         "客戶與供應鏈"
       ],
       "score": 3.98,
-      "summary": "",
-      "importance": 0,
+      "summary": "GE Vernova 以搭載相機與光達的機器人檢查風力機葉片,已在全球發出超過 9,000 份 AI 輔助品質證明;對象是風機葉片,不是燃氣渦輪鑄件,但自動化檢測的做法可供鑄件檢驗參考。",
+      "importance": 2,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "GE Vernova 用相機與光達機器人檢查風力機葉片,全球已發出逾 9,000 份 AI 輔助品質證明",
       "snippet_zh": ""
     },
     {
@@ -49,11 +50,12 @@
         "漢翔 (AIDC)"
       ],
       "categories": [
+        "營收與財報",
         "原物料與價格"
       ],
       "score": 3.71,
-      "summary": "",
-      "importance": 0,
+      "summary": "漢翔公告水湳廠區用地原租約提前一年於 12/31 終止,面積約 29.1 萬平方公尺;公司表示不影響廠區營運。同日另公告續租同一塊土地,屬換約程序。",
+      "importance": 2,
       "reason": "",
       "title_zh": "",
       "snippet_zh": "1. 原公告日期： 108/12/10 2. 簡述原公告申報內容： 交易單位數量：291,410.46平方公尺，摺合88,151.66坪。 每單位價格：新臺幣 1,618.04元/平方公尺，摺合5,348.89元/坪。 交易總金額：471,513,967元(含公告地價調整)。 原租期：自民國108年01月01日起至民國116年12月31日止。 3. 變動緣由及主要內容： 原租約提前一年於115年12月31日終止，原使用權資產依實際租賃期間 辦理除列，並調整相關帳面金額。 4. 變動後對公司財務業務之影響： 本次契約提前一年終止，不影響水湳廠區正常營運，對公司業務無重大不利 影響。財務方面，依I"
@@ -70,11 +72,12 @@
         "漢翔 (AIDC)"
       ],
       "categories": [
+        "營收與財報",
         "原物料與價格"
       ],
       "score": 3.7,
-      "summary": "",
-      "importance": 0,
+      "summary": "漢翔續租台中西屯廣明段土地約 29.1 萬平方公尺,使用權資產總額約 11.24 億元,每平方公尺單價由前約的 1,618 元升至 3,857 元;廠區用地得以延續,但租約期間未在片段中說明。",
+      "importance": 2,
       "reason": "",
       "title_zh": "",
       "snippet_zh": "1.標的物之名稱及性質（如坐落臺中市北區ＸＸ段ＸＸ小段土地）: 坐落臺中市西屯區廣明段土地 2.事實發生日:115/12/31~115/12/31 3.董事會通過日期: 民國115年12月31日 4.其他核決日期: 不適用 5.交易單位數量（如ＸＸ平方公尺，摺合ＸＸ坪）、每單位價格及交易總金額: 交易單位數量:291,410.46平方公尺，摺合88,151.66坪。 每單位價格:新臺幣3,857.40元/平方公尺，摺合12,751.74元/坪。 交易總金額: 1,124,087,157元。 6.交易相對人及其與公司之關係（交易相對人如屬自然人，且非公司之關 係人者，得免揭露其姓名）: 財政部國"
@@ -91,14 +94,15 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.99,
-      "summary": "",
+      "summary": "這是 2026 年 7 月的舊聞,內容為 Howmet 單日股價跌幅大於大盤的例行分析,沒有營運新消息。",
       "importance": 1,
       "reason": "",
       "rerun_of": "2026-07-29 Yahoo Finance",
-      "title_zh": "",
+      "title_zh": "Howmet(HWM)跌幅大於大盤:投資人須知",
       "snippet_zh": ""
     },
     {
@@ -113,13 +117,14 @@
         "ATI (Allegheny Technologies)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.96,
-      "summary": "",
-      "importance": 0,
+      "summary": "一份涵蓋 76 檔美國工業股的 2027 年分析師共識篩選中,Arxis 與 ATI 以 1.10 並列第一;屬投資評等資訊,沒有產能或訂單消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "2027 年美國工業股共識篩選:Arxis 與 ATI 以 1.10 並列 76 檔之首",
       "snippet_zh": ""
     },
     {
@@ -134,14 +139,15 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.94,
-      "summary": "",
+      "summary": "這是 2026 年 11 月的舊聞,討論 Howmet 能否維持較高的股東配發,沒有營運新消息。",
       "importance": 1,
       "reason": "",
       "rerun_of": "2026-11-17 Yahoo Finance",
-      "title_zh": "",
+      "title_zh": "Howmet 的資本配發策略:能否維持更高的配發?",
       "snippet_zh": ""
     },
     {
@@ -156,13 +162,14 @@
         "PTC Industries"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.92,
-      "summary": "",
-      "importance": 0,
+      "summary": "印度鈦與高溫合金鑄件廠 PTC Industries 公告 2027 年 1 月起的內部人交易禁止期,屬例行公告。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "PTC Industries(PTCIL)2027 年 1 月交易窗口關閉",
       "snippet_zh": ""
     },
     {
@@ -177,11 +184,12 @@
         "圖南股份 (Tunan)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.91,
-      "summary": "",
-      "importance": 0,
+      "summary": "圖南股份股價上漲 5.05% 的行情報導,提到中航證券兩個月前給予買入評級、目標價 45 元人民幣;沒有營運新消息。",
+      "importance": 1,
       "reason": "",
       "title_zh": "圖南股份漲5.05%，中航證券二個月前給出“買入”評級，目標價45.00元",
       "snippet_zh": ""
@@ -198,13 +206,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.91,
-      "summary": "",
-      "importance": 0,
+      "summary": "回顧 Howmet 股價漲勢與持有者報酬的投資文章,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "錯過 Howmet Aerospace(HWM)的漲勢?持有者的經歷如下",
       "snippet_zh": ""
     },
     {
@@ -219,13 +228,14 @@
         "Howmet Aerospace"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.9,
-      "summary": "",
-      "importance": 0,
+      "summary": "Zacks 分析師部落格的每日名單,Howmet 為其中一檔,內容延續前一天的研究報告摘要,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "Zacks 分析師部落格重點:Snowflake、Howmet、UPS、BranchOut Food 與 Zeo",
       "snippet_zh": ""
     },
     {
@@ -240,13 +250,14 @@
         "ATI (Allegheny Technologies)"
       ],
       "categories": [
+        "營收與財報",
         "產業動態"
       ],
       "score": 2.63,
-      "summary": "",
-      "importance": 0,
+      "summary": "一檔指數基金持有 ATI 股票的歷史紀錄頁,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "Index 400 Stock Portfolio 持有 ATI Inc(ATI)的歷史紀錄",
       "snippet_zh": ""
     }
   ],
