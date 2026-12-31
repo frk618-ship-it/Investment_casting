@@ -1,0 +1,297 @@
+{
+  "generated": "2027-01-01T07:28:23.613364+08:00",
+  "days": 7,
+  "digest": {
+    "overview": "本期蒐集 11 則,其中新聞與公司公告 9 則;報導最多的是 漢翔(2 則)、ATI(2 則)、Howmet Aerospace(2 則)、GE Vernova(1 則)。依主題:產業動態 6 則、原物料與價格 2 則、客戶與供應鏈 1 則。",
+    "key_trends": [
+      "產業動態(6 則):Arxis and ATI Inc Tie at 1.10 atop 76-Stock U.S. Industrials Consensus Screen for 2027",
+      "原物料與價格(2 則):漢翔:公告本公司提前一年終止供營業使用之土地使用權資產事宜。",
+      "客戶與供應鏈(1 則):GE Vernova uses camera and LiDAR robots to inspect wind turbine blades, issuing over 9,000 AI-assisted quality certificates worldwide"
+    ],
+    "watch_points": [
+      "GE Vernova uses camera and LiDAR robots to inspect wind turbine blades, issuing over 9,000 AI-assisted quality certificates worldwide(Energies Media)",
+      "漢翔:公告本公司提前一年終止供營業使用之土地使用權資產事宜。(公開資訊觀測站)",
+      "漢翔:公告本公司續約取得供營業使用之土地使用權資產事宜(公開資訊觀測站)"
+    ],
+    "source": "auto"
+  },
+  "items": [
+    {
+      "id": "a5de3357849ced0f",
+      "title": "GE Vernova uses camera and LiDAR robots to inspect wind turbine blades, issuing over 9,000 AI-assisted quality certificates worldwide",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xXzR1b3hBX2M2US04aWxQQmZwZDJLOXRSY0xzelo3ZW1hZDVUYjBjaC1kQjY3SUE0SkR2czExbWwzZVdpSmdlcnJScXdKWVlsR2NPZG5LU2JqNHlDVU1aT0l1a0NyQ2VsSDRERlBaaV9tcnEzWnJTQjBQcw?oc=5",
+      "source": "Energies Media",
+      "published": "2026-12-31T20:40:08+00:00",
+      "snippet": "",
+      "edition": "en",
+      "entities": [
+        "GE Vernova"
+      ],
+      "categories": [
+        "客戶與供應鏈"
+      ],
+      "score": 3.98,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
+    {
+      "id": "aa057718f7124945",
+      "title": "漢翔:公告本公司提前一年終止供營業使用之土地使用權資產事宜。",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01?co_id=2634&date=1151231&time=170038",
+      "source": "公開資訊觀測站",
+      "published": "2026-12-31T17:00:38+08:00",
+      "snippet": "1. 原公告日期： 108/12/10 2. 簡述原公告申報內容： 交易單位數量：291,410.46平方公尺，折合88,151.66坪。 每單位價格：新台幣 1,618.04元/平方公尺，折合5,348.89元/坪。 交易總金額：471,513,967元(含公告地價調整)。 原租期：自民國108年01月01日起至民國116年12月31日止。 3. 變動緣由及主要內容： 原租約提前一年於115年12月31日終止，原使用權資產依實際租賃期間 辦理除列，並調整相關帳面金額。 4. 變動後對公司財務業務之影響： 本次契約提前一年終止，不影響水湳廠區正常營運，對公司業務無重大不利 影響。財務方面，依I",
+      "edition": "official",
+      "entities": [
+        "漢翔 (AIDC)"
+      ],
+      "categories": [
+        "原物料與價格"
+      ],
+      "score": 3.71,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": "1. 原公告日期： 108/12/10 2. 簡述原公告申報內容： 交易單位數量：291,410.46平方公尺，摺合88,151.66坪。 每單位價格：新臺幣 1,618.04元/平方公尺，摺合5,348.89元/坪。 交易總金額：471,513,967元(含公告地價調整)。 原租期：自民國108年01月01日起至民國116年12月31日止。 3. 變動緣由及主要內容： 原租約提前一年於115年12月31日終止，原使用權資產依實際租賃期間 辦理除列，並調整相關帳面金額。 4. 變動後對公司財務業務之影響： 本次契約提前一年終止，不影響水湳廠區正常營運，對公司業務無重大不利 影響。財務方面，依I"
+    },
+    {
+      "id": "a180abd7ddb0bbe6",
+      "title": "漢翔:公告本公司續約取得供營業使用之土地使用權資產事宜",
+      "link": "https://mopsov.twse.com.tw/mops/web/t05st01?co_id=2634&date=1151231&time=144138",
+      "source": "公開資訊觀測站",
+      "published": "2026-12-31T14:41:38+08:00",
+      "snippet": "1.標的物之名稱及性質（如坐落台中市北區ＸＸ段ＸＸ小段土地）: 坐落台中市西屯區廣明段土地 2.事實發生日:115/12/31~115/12/31 3.董事會通過日期: 民國115年12月31日 4.其他核決日期: 不適用 5.交易單位數量（如ＸＸ平方公尺，折合ＸＸ坪）、每單位價格及交易總金額: 交易單位數量:291,410.46平方公尺，折合88,151.66坪。 每單位價格:新台幣3,857.40元/平方公尺，折合12,751.74元/坪。 交易總金額: 1,124,087,157元。 6.交易相對人及其與公司之關係（交易相對人如屬自然人，且非公司之關 係人者，得免揭露其姓名）: 財政部國",
+      "edition": "official",
+      "entities": [
+        "漢翔 (AIDC)"
+      ],
+      "categories": [
+        "原物料與價格"
+      ],
+      "score": 3.7,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": "1.標的物之名稱及性質（如坐落臺中市北區ＸＸ段ＸＸ小段土地）: 坐落臺中市西屯區廣明段土地 2.事實發生日:115/12/31~115/12/31 3.董事會通過日期: 民國115年12月31日 4.其他核決日期: 不適用 5.交易單位數量（如ＸＸ平方公尺，摺合ＸＸ坪）、每單位價格及交易總金額: 交易單位數量:291,410.46平方公尺，摺合88,151.66坪。 每單位價格:新臺幣3,857.40元/平方公尺，摺合12,751.74元/坪。 交易總金額: 1,124,087,157元。 6.交易相對人及其與公司之關係（交易相對人如屬自然人，且非公司之關 係人者，得免揭露其姓名）: 財政部國"
+    },
+    {
+      "id": "84ca64458b71803c",
+      "title": "Howmet (HWM) Falls More Steeply Than Broader Market: What Investors Need to Know",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMGV4SnFmQTFTMFIzRXNoSXlvdjN4TGdSZS1tdFJoUWVlbUdTNTBCYWkwRXlTcW5zUmJpempnV2VvYzlkbElpbTlYSWZnNHI3UmRvYURyM096YUpPQnpqeWllUHl4cG0xMEluVWlQcGJiSDJ5amc0U0EyczJtbk45R0FtR3U?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "2026-12-31T22:00:03+00:00",
+      "snippet": "",
+      "edition": "en",
+      "entities": [
+        "Howmet Aerospace"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.99,
+      "summary": "",
+      "importance": 1,
+      "reason": "",
+      "rerun_of": "2026-07-29 Yahoo Finance",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
+    {
+      "id": "51b2a464e361ad08",
+      "title": "Arxis and ATI Inc Tie at 1.10 atop 76-Stock U.S. Industrials Consensus Screen for 2027",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNkZvSkxkb19HNG55WldOcHBqUWFtREZLZmgzejhMSjlsN0p6TVF2TW4ySEhNcHEwOTA4MFZuanZ5WGdfT3JkMkxrMUJxVnRMQnUwRGtvRlRiREp2Zy1TSWRyYU90eDA1dE9Gak05ZjRwMERPMnlZSFNhd3cza2U4LVQtdmZWYUNwSk9XUkR2NTNkNTB1YjluSUgwWWFPMXYtS3lMUlU2YVFONThyYlpCMHNKRERyZXNucGlUYVF5OHdvUQ?oc=5",
+      "source": "JournalArta",
+      "published": "2026-12-31T16:30:00+00:00",
+      "snippet": "",
+      "edition": "en",
+      "entities": [
+        "ATI (Allegheny Technologies)"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.96,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
+    {
+      "id": "81a2c6d60a8ed081",
+      "title": "Howmet's Capital Distribution Strategy: Can It Sustain Higher Payouts?",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMk81QTlwaDFRbjJ2SjZWREZjR2pScmZFWkVzckMweG5Ca0lYSDQwcXhyVlVGQTE0dmd2Q1BfT09nZWViWXl1OWg1Y1BzT21CSE1SbGxWcjBFcko2R04tUlpPaXg3ZnpqTWRabmpndkYwVzZwRjJ4NHR3bmhQcjZ0VU53RlFLbzdsX0tHdUtqM2pMRG9XU3ktVktreWJ5QXZFU3pHN2UtaFAxd2NPUUtlTmNCSDltTFVMZWJ3aUt3OFg2dw?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-31T13:51:00+00:00",
+      "snippet": "",
+      "edition": "en",
+      "entities": [
+        "Howmet Aerospace"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.94,
+      "summary": "",
+      "importance": 1,
+      "reason": "",
+      "rerun_of": "2026-11-17 Yahoo Finance",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
+    {
+      "id": "15fd09f34f72dfaa",
+      "title": "PTC Industries PTCIL Trading Window Closure Jan 2027",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUXRlUDh4cjNVQVEzMWNDaXhLLWNjYmxYeVJDSjZsakRlZVNqUkhtcERFOXV4Rno3Zmp6QXd4RjdZbmw4MHQ1UGRvd2hxMXdyTmsyVzJNekJTUG83UjRhMktaT0ZTei1mVC1YNHQtUnYyRmNCMDVvcUluX3MzeFpHZV85cy1tRmY4YkFpUTR1XzdDUFNwU0ZEM1FYbERUaGVfZ0xrMHl2WTZkTkg4REVQYjhpOXJMMk00RVhndmR2V0FndHJK?oc=5",
+      "source": "Kalkine India",
+      "published": "2026-12-31T10:37:00+00:00",
+      "snippet": "",
+      "edition": "en",
+      "entities": [
+        "PTC Industries"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.92,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
+    {
+      "id": "3e163c21490410b7",
+      "title": "图南股份涨5.05%，中航证券二个月前给出“买入”评级，目标价45.00元",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORlltVVNSRVdxdWtPaFFDQ2lnTnJDTFI3WmpZenIzUTN3U2lNdzExVHQ2OUJfbXA0X2VDSUZnMi04R043djk5WlJDUG1BNjc2a1J6ckRYY0poMWNOZGxLWm1IdXNtQ2hLc1FlanIwS3VKbG1FY1VpeWd5Q19XX2xGcTFESHIxbXEz?oc=5",
+      "source": "搜狐网",
+      "published": "2026-12-31T09:08:12+00:00",
+      "snippet": "",
+      "edition": "zh-CN",
+      "entities": [
+        "圖南股份 (Tunan)"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.91,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "圖南股份漲5.05%，中航證券二個月前給出“買入”評級，目標價45.00元",
+      "snippet_zh": ""
+    },
+    {
+      "id": "285914808ea6e4f5",
+      "title": "Missed Howmet Aerospace (HWM)'s Rally? Here's What Holders Saw",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRzVpd1F5U29oV090bWhjSHlWdmhsRm95WXYzem9GM3l5Rnk4d3FGRXhvTGx1aFBTMFdweGZaTmE2bF9RN2R6QzhfT1ZjcDJpUi1IMUFxUnNCWmE5RFJ2cVFLTXpIam9HMDducmNoZjNGUm5nYlc4X0tiUG9hUjFoUkJGd3BWbWZ6UkNKWW9MT3RvdVNCczhyYUFYWDJTcERQRElnV3JUbHFjS0ZISHEwcExTZV9ocGVMSjlURG9fYWdEYmVjRUlrV1YwbDBwUXPSAdQBQVVfeXFMTXZsREppS2pHd3M4dkhTUFlfVHUzQ291ZDZwMThmQUh6dzhjNk9DQXByUDItMDExZWhlbEhUOGRlMmhIY3c0QTBOTFZsdE55M2w0UU12ck5PTlFzemF6RHJ4T0ZXcEJpUVNGeE1lSVN4UGtMdjc3bmVHNmxGSFFISzVEY3M2RDVPaWNWVHgxR1NQdWFwbTJWVFQxWWVRYmdaYU1kWHp2eXhtMkRlMTdMUWljamEzb0EyaDFMRFUyLVJQUks3QWRlYUVxM1N3N1VXcVNQNHQ?oc=5",
+      "source": "Simply Wall St",
+      "published": "2026-12-31T08:09:39+00:00",
+      "snippet": "",
+      "edition": "en",
+      "entities": [
+        "Howmet Aerospace"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.91,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
+    {
+      "id": "82d3a6357f77c33d",
+      "title": "The Zacks Analyst Blog Highlights Snowflake, Howmet, United Parcel, BranchOut Food and Zeo",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZWNOb3pIYldPLUlzSDNKTHlrRHhKX3ZWV1M4R0xqMzZjVFRvTjlXMVlWbmFuRlNqdHpsaUNQMnFUTmQ1MnVrRGVZT1VrWlh0R3laWVpoc1pSSzNEMmZwem5pUzFubS1OalFXVExaNmNiUE1pUVhlVzhiSnJuT1ZBWWdXODEyT1k4TUNmd0NuRjBzYy1WVVd6R1pTRzl4eHozR3l0QlMtSQ?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T06:41:00+00:00",
+      "snippet": "Chicago, IL – December 31, 2026 – Zacks.com announces the list of stocks featured in the Analyst Blog. Every day the Zacks Equity Research analysts discuss the latest news and events impacting stocks and the financial markets. Stocks recently featured in the blog include: Snowflake Inc. SNOW, Howmet Aerospace Inc. HWM, United Parcel Service, Inc. UPS, BranchOut Food Inc. BOF and Zeo Energy Corp. ZEO. The Zacks Research Daily presents the best research output of our analyst team.",
+      "edition": "en",
+      "entities": [
+        "Howmet Aerospace"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.9,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
+    {
+      "id": "91b2b1d6fc9feb8e",
+      "title": "Index 400 Stock Portfolio's ATI Inc(ATI) Holding History",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWWc0dkZIQTJUenFQaHEtdmJOS2dtVjJCUm9wNkhXYU4xckxtcGZaOHFQVzhldFRfV0RmWnhvenJTZFZXaHBoRjRVVU01blpqdUc3NmtpTlZsSWVVRDZyaVM5MUlibnAzRnd2MXFBNDZyZ0FnMGVDSXU0Tlp0Y2pOb0xR?oc=5",
+      "source": "GuruFocus",
+      "published": "2026-12-29T09:16:12+00:00",
+      "snippet": "",
+      "edition": "en",
+      "entities": [
+        "ATI (Allegheny Technologies)"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.63,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    }
+  ],
+  "metals": [
+    {
+      "name": "鎳 ETC",
+      "code": "Ni",
+      "price": 12.68,
+      "prev": 12.56,
+      "date": "2026-12-31",
+      "unit": "USD/單位",
+      "source": "Yahoo Finance",
+      "change_pct": 0.96
+    },
+    {
+      "name": "鋁",
+      "code": "Al",
+      "price": 2547.75,
+      "prev": 2571.0,
+      "date": "2026-12-31",
+      "unit": "USD/t",
+      "source": "Yahoo Finance ALIH27",
+      "change_pct": -0.9
+    },
+    {
+      "name": "銅",
+      "code": "Cu",
+      "price": 6.03,
+      "prev": 5.48,
+      "date": "2026-12-31",
+      "unit": "USD/lb",
+      "source": "Yahoo Finance HGH27",
+      "change_pct": 10.04
+    },
+    {
+      "name": "熱軋鋼捲",
+      "code": "HRC",
+      "price": 1487.0,
+      "prev": 1485.0,
+      "date": "2026-12-31",
+      "unit": "USD/st",
+      "source": "Yahoo Finance HRCG27",
+      "change_pct": 0.13
+    }
+  ],
+  "papers": [],
+  "research_days": 30
+}
