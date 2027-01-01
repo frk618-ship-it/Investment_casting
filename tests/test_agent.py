@@ -1020,6 +1020,29 @@ def test_general_blade_news_does_not_match_the_hot_section_topic(config):
     assert match_entities(item, config.entities, config.settings.context_terms) == [topic]
 
 
+def test_drone_news_topics(config):
+    from casting_news_agent.processing import match_entities
+    from casting_news_agent.site import item_kind, short_name
+    from casting_news_agent.sources import build_query
+
+    topics = [e for e in load_config("config/watchlist.yaml").entities if e.name.startswith("無人機綜合")]
+    assert {ed for e in topics for ed in e.editions} == {"zh-TW", "zh-CN", "en", "ja", "ko"}
+    assert all(e.is_topic and e.max_items and short_name(e.name) != e.name for e in topics)
+    # one plain expression each: Google returns nothing for nested groups
+    assert all(len(e.aliases) == 1 and build_query(e, []) == e.aliases[0] for e in topics)
+
+    def ents(title, name):
+        item = NewsItem(title=title, link="", source="", published=NOW, query_entity="無人機綜合:" + name)
+        return match_entities(item, topics, config.settings.context_terms)
+
+    assert ents("無人機作戰高低配 改用微型噴射引擎", "無人機引擎")
+    assert ents("Ukraine Will Fund 70 Percent of Turbojet Production Expansion", "Drone Engines")
+    assert ents("達運光電AIoT與無人機雙引擎點火 鎖漲停", "無人機引擎") == []  # "twin engines" of growth
+    assert ents("Chinese-made drones banned from events", "Drone Engines") == []
+    assert ents("某鑄造廠營收創高", "無人機鑄件") == []
+    assert item_kind({"title": "無人機鑄件新廠動土", "entities": ["無人機綜合:無人機鑄件"]}) == "news"
+
+
 def test_engine_makers_only_match_casting_or_capacity_news(config):
     from casting_news_agent.processing import match_entities
 

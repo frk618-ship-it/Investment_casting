@@ -51,6 +51,8 @@ def build_query(entity: Entity, context_terms: list[str]) -> str:
     Topics: aliases are already keyword queries, OR them as-is.
     """
     if entity.is_topic:
+        if len(entity.aliases) == 1:  # a full search expression; Google returns nothing for nested parentheses
+            return entity.aliases[0]
         return " OR ".join(f"({a})" if " " in a else a for a in entity.aliases)
     names = " OR ".join(f'"{a}"' for a in entity.aliases)
     query = f"({names})"

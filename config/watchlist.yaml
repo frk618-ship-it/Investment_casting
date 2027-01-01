@@ -656,6 +656,88 @@ entities:
     max_items: 10
     editions: [ko]
 
+  # ---------- 無人機的鑄件、金屬零件與小型引擎 ----------
+  # 鑄件:標題要有無人機(intitle:),內文要有鑄造或輕合金。「鑄件」多半只出現在內文,而 Google 新聞只給標題,所以由搜尋條件把關,本地只檢查無人機。
+  # 引擎:標題必須同時提到無人機(或微型渦噴)與引擎;「雙引擎成長」這類比喻不算。
+  # 每個搜尋只放一組條件:多組條件用 OR 串起來,或外面再包一層括號,Google 新聞幾乎不回結果。
+  - name: 無人機綜合:無人機鑄件
+    role: topic
+    region: 全球
+    aliases: ['intitle:無人機 (精密鑄造 OR 鑄件 OR 鑄造 OR 壓鑄 OR 鎂合金 OR 鋁合金 OR 鈦合金)']
+    context_terms: &drone_ctx [無人機, 无人机, 無人載具, 无人飞行, 低空經濟, 低空经济, 巡飛彈, 巡飞弹, drone, drones, UAV, UAVs, UAS, unmanned aerial, unmanned aircraft, eVTOL, loitering munition, ドローン, 無人航空機, 드론, 무인기,
+      微型發動機, 微型发动机, 渦噴, 涡喷, 渦輪噴射, 涡轮喷气, turbojet, turbojets, turbojet engine, 터보제트, ターボジェット]
+    max_items: 6
+    editions: [zh-TW]
+  - name: 無人機綜合:无人机铸件
+    role: topic
+    region: 全球
+    aliases: ['intitle:无人机 (熔模铸造 OR 精密铸造 OR 铸件 OR 压铸 OR 镁合金 OR 钛合金 OR 铝合金)']
+    context_terms: *drone_ctx
+    max_items: 6
+    editions: [zh-CN]
+  - name: 無人機綜合:Drone Castings
+    role: topic
+    region: 全球
+    aliases: ['intitle:drone ("investment casting" OR "metal casting" OR "die casting" OR "magnesium alloy" OR "titanium alloy" OR "3D-printed engine")']
+    context_terms: *drone_ctx
+    max_items: 6
+    editions: [en]
+  - name: 無人機綜合:ドローン鋳造
+    role: topic
+    region: 全球
+    aliases: ['intitle:ドローン (鋳造 OR 鋳物 OR ダイカスト OR マグネシウム OR チタン)']
+    context_terms: *drone_ctx
+    max_items: 4
+    editions: [ja]
+  - name: 無人機綜合:드론 주조
+    role: topic
+    region: 全球
+    aliases: ['intitle:드론 (주조 OR 주물 OR 마그네슘 OR 티타늄)']
+    context_terms: *drone_ctx
+    max_items: 4
+    editions: [ko]
+  - name: 無人機綜合:無人機引擎
+    role: topic
+    region: 全球
+    aliases: ['無人機 (引擎 OR 發動機 OR 渦輪) (量產 OR 國產 OR 製造 OR 供應鏈)']
+    context_terms: *drone_ctx
+    also_terms: &drone_engine [噴射引擎, 噴氣引擎, 喷气引擎, 噴射發動機, 渦輪引擎, 无人机引擎, 無人機引擎, 引擎出口, 引擎量產, 引擎零件, 引擎廠, 引擎技術, 發動機, 发动机, 渦噴, 涡喷, 渦輪, 涡轮, 葉片, 叶片,
+      engine, engines, turbojet, turbojets, turbofan, turbine, propulsion, エンジン, タービン, ターボジェット, 엔진, 터빈, 터보제트]
+    max_items: 5
+    editions: [zh-TW]
+  - name: 無人機綜合:无人机发动机
+    role: topic
+    region: 全球
+    aliases: ['无人机 (涡喷 OR 涡轮 OR 航空发动机) (量产 OR 交付 OR 制造 OR 零部件)']
+    context_terms: *drone_ctx
+    also_terms: *drone_engine
+    max_items: 5
+    editions: [zh-CN]
+  - name: 無人機綜合:Drone Engines
+    role: topic
+    region: 全球
+    aliases: ['(drone OR UAV) (turbojet OR turbofan OR "jet engine" OR "turbine engine") (production OR manufacturing OR supplier OR contract)']
+    context_terms: *drone_ctx
+    also_terms: *drone_engine
+    max_items: 6
+    editions: [en]
+  - name: 無人機綜合:ドローンエンジン
+    role: topic
+    region: 全球
+    aliases: ['ドローン (エンジン OR タービン) (量産 OR 工場 OR 製造)']
+    context_terms: *drone_ctx
+    also_terms: *drone_engine
+    max_items: 4
+    editions: [ja]
+  - name: 無人機綜合:드론 엔진
+    role: topic
+    region: 全球
+    aliases: ['(드론 OR 무인기) 엔진 (국산화 OR 양산 OR 생산)']
+    context_terms: *drone_ctx
+    also_terms: *drone_engine
+    max_items: 4
+    editions: [ko]
+
   # ---------- 原料行情:鎳、鈷、鈦、鉬、錸(精鑄合金的原料成本);新聞量大,每次各保留最新的 max_items 則 ----------
   - name: 行情綜合:鎳鈷鈦行情
     role: metals
