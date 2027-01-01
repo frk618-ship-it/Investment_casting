@@ -1,59 +1,76 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-02",
  "news": [
   {
-   "id": "5c3644486943cc60",
-   "head": "全自動化直升機引擎渦輪葉片生產線",
+   "id": "4be8902fbbf41b5c",
+   "head": "剛果金重啟鈷出口禁令 預計鈷價易漲難跌｜微研報",
    "side": "",
-   "title": "全自動化直升機引擎渦輪葉片生產線",
-   "source": "Safran",
+   "title": "剛果金重啟鈷出口禁令 預計鈷價易漲難跌｜微研報",
+   "source": "第一财经",
    "importance": 3,
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WRG1VVDZPeUE3S2lpN09adVE0TUkwLXZMTGdHbVF2T0N1U2tUejNwMTJzbmFwTVFUbFFXMjNsVWhoOU52QzJ5WDJ6VDF2QzRMc3hFeEN2TzVweGM?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hME9PNk9TYnp6M01scXhtUENSZGdicnVTa3M4d0JvVm5xTlFYVjNDRFlxaGRiLW5hUlM3bm41Z2ZzM05Ja2tzV3RnSGFZUjhzLW9tRQ?oc=5"
   },
   {
-   "id": "813907bc718044da",
-   "head": "鎳價跌至一年新低 中國銅進口溢價反創歷史新高",
+   "id": "1eee1d7a0f8834e3",
+   "head": "專家:中國製引擎為俄羅斯新一波無人機提供動力",
    "side": "",
-   "title": "鎳價跌至一年新低 中國銅進口溢價反創歷史新高",
-   "source": "優分析 UAnalyze",
+   "title": "專家:中國製引擎為俄羅斯新一波無人機提供動力",
+   "source": "The Guardian",
    "importance": 3,
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fWWphcVBwS3ZtdDZDSVM3RThnZ2E0SXctWkVCZGxWeTktTmM2UlJKRVd5TUV4ZXVNX0ZzMzZMTXFaLTNNVDVUREFmU3lvU2dFYWF5aHdn?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONHkyWVFaNUpaRDQtNk54Y1ZXdFM2WXJ0OHkyc0VFTGphMTN4RGs1a3pudTMtXy1waFl3bEEzZVMwOU9xbmlvTF9hVFF2aUY5dTNsYUxqRmttTWF3TXAzbWRieXlCWldIcmlZSTAwWVRLRVNwemQ5RjFVTERTZVlVbHZFTUR2UzNtS240aFc4aw?oc=5"
+  },
+  {
+   "id": "fb3e5d1e60523571",
+   "head": "北京收緊引擎出口衝擊烏克蘭無人機生產？專家：烏有能力降低對華依賴",
+   "side": "",
+   "title": "北京收緊引擎出口衝擊烏克蘭無人機生產？專家：烏有能力降低對華依賴",
+   "source": "美国之音",
+   "importance": 3,
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcnQ1c0YxcVI4OUIydVl5OVpmYTg1bXRYYnRud0FmUjlFYWpqMmdOUTBDNE5wdnN1SGRpc2xJY3QyYjE3S3V3a2pNbUJ4ajdTRnNOZjdNdzIxbkZSWGhpWGp3ZUpiMnBEU1NSNDBHajhERUpTNWpiREFnN0lMTlVnOUtiaWQzbmdEYWNDVlc2Sk90aWdIMWEyWU9OZ0pqbUROektMN3F4eUZtV2lhbmY4QjZQcUp6QdIBuAFBVV95cUxPLU1PWjgyRDhHSUR1X19ZeUNuNWM3LVRsblZubnd4aHQ4ZXRrR28zbWJUajRWMUNKaWlfWWs5RXBMSWRwMWl6ZWFjRzM0SjZDcTkzSWtTUjItU2NqVmlGTDZyNHdrcG1QWE54VVVVaTRvUVNYZkNKR2FIY19EUGtSTkp1d2FaNWJWTE1oUXB3ekpoU0lZSHcxblpJOFJhVlJ2ZWVlUXFjbTVtVnlLdEtrd3lKR0RQTjRr?oc=5"
+  },
+  {
+   "id": "343bba8f89532703",
+   "head": "擴大渦輪噴射引擎生產:烏克蘭提供新補助",
+   "side": "",
+   "title": "擴大渦輪噴射引擎生產:烏克蘭提供新補助",
+   "source": "ArmyInform",
+   "importance": 3,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUlmakx3WUtJQ200TEUxUFVjbEppREppM2pKcUt2UHRMX0ZpaHFpcUxpaUJjUF9obnVUbGF2N2VFWVk1cjNKX2hoNVpYdGhOd3d5a0dvVVB6NS1kU3VEemt6NXdlQkg5UXZHWXpZVHNqNm5pd2F0S1JVMVk1X2pjbllVdHNudVhXY3FubnNueVZqeDZ2V2JGZFQwM0Rpb0dkNTl1OEJtdw?oc=5"
   }
  ],
  "metals": [
   {
    "code": "Ni",
    "name": "鎳 ETC",
-   "price": 12.59,
-   "change_pct": -2.93,
-   "date": "2026-12-29"
+   "price": 12.68,
+   "change_pct": 0.96,
+   "date": "2026-12-31"
   },
   {
    "code": "Al",
    "name": "鋁",
-   "price": 2571.0,
-   "change_pct": -0.44,
-   "date": "2026-12-30"
+   "price": 2547.75,
+   "change_pct": -0.9,
+   "date": "2026-12-31"
   },
   {
    "code": "Cu",
    "name": "銅",
-   "price": 5.49,
-   "change_pct": 0.92,
-   "date": "2026-12-30"
+   "price": 6.03,
+   "change_pct": 10.04,
+   "date": "2026-12-31"
   },
   {
    "code": "HRC",
    "name": "熱軋鋼捲",
    "price": 1488.0,
    "change_pct": 0.2,
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   }
  ],
  "trends": [
-  "鎳供給過剩,倫敦鎳價創一年新低",
-  "引擎廠自製渦輪葉片走向全自動化生產",
-  "散熱廠持續在越南布局土地與產能",
-  "金屬 3D 列印與脫蠟鑄造在小型鈷鉻件上直接競爭"
+  "無人機用微型噴射引擎需求快速放大",
+  "引擎出口管制促使各國扶植在地產能",
+  "剛果(金)鈷出口禁令支撐鈷價"
  ]
 }

@@ -2,17 +2,18 @@
   "generated": "2027-01-02T01:43:32.291956+08:00",
   "days": 7,
   "digest": {
-    "overview": "本期蒐集 17 則,其中新聞與公司公告 13 則;報導最多的是 奇鋐(1 則)、隆達股份(1 則)。依主題:產業動態 12 則、營收與財報 1 則。",
+    "overview": "今天新增無人機專題,焦點是小型噴射引擎供應鏈:《衛報》引述專家指出,俄羅斯新一代噴射式無人機的引擎多半來自中國;中國收緊引擎出口後,烏克蘭推出新補助擴大渦輪噴射引擎生產,非中國供應鏈可能擴大,帶動渦輪、葉輪等小型熱段鑄件的需求。原料方面,剛果(金)重啟鈷出口禁令,市場預期鈷價易漲難跌。金屬行情沿用 12/31 收盤:銅期貨單日漲 10.04%,鋁期貨跌 0.90%,鎳 ETC 漲 0.96%。今天沒有 4 分以上的新聞。",
     "key_trends": [
-      "產業動態(12 則):調查：俄新型無人機使用中國產噴氣發動機",
-      "營收與財報(1 則):振盪四月天，關注四家AI供應鏈三月營收，臺燿、研華、富世達強勢達標，奇鋐持平｜豐雲學堂2026 年 12 月"
+      "無人機用微型噴射引擎需求快速放大",
+      "引擎出口管制促使各國扶植在地產能",
+      "剛果(金)鈷出口禁令支撐鈷價"
     ],
     "watch_points": [
-      "振盪四月天，關注四家AI供應鏈三月營收，臺燿、研華、富世達強勢達標，奇鋐持平｜豐雲學堂2026 年 12 月(永豐金證券)",
-      "調查：俄新型無人機使用中國產噴氣發動機(大紀元)",
-      "俄軍無人機頻現中國發動機 民用幌子引質疑(新唐人電視台)"
+      "中國引擎出口管制是否再擴大到零組件",
+      "烏克蘭引擎補助的得主與零件採購來源",
+      "鈷價上漲是否反映到鈷基合金鑄件報價"
     ],
-    "source": "auto"
+    "source": "claude"
   },
   "items": [
     {
@@ -31,8 +32,8 @@
         "客戶與供應鏈"
       ],
       "score": 4.93,
-      "summary": "",
-      "importance": 0,
+      "summary": "券商的 AI 供應鏈 3 月營收評論,提到奇鋐表現持平;內容與現在的時間不符,沒有營運新消息。",
+      "importance": 1,
       "reason": "",
       "title_zh": "振盪四月天，關注四家AI供應鏈三月營收，臺燿、研華、富世達強勢達標，奇鋐持平｜豐雲學堂2026 年 12 月",
       "snippet_zh": ""
@@ -52,8 +53,8 @@
         "客戶與供應鏈"
       ],
       "score": 3.46,
-      "summary": "",
-      "importance": 0,
+      "summary": "股市論壇貼文,談雷虎延長非紅供應鏈期程是台廠的機會;屬個人意見,沒有訂單或產能消息。",
+      "importance": 1,
       "reason": "",
       "title_zh": "8033 雷虎- 延長非紅供應鏈，是給臺廠一個機會- 股市爆料同學會",
       "snippet_zh": ""
@@ -73,201 +74,10 @@
         "原物料與價格"
       ],
       "score": 3.19,
-      "summary": "",
-      "importance": 0,
+      "summary": "剛果(金)重啟鈷出口禁令,研究機構預期鈷價易漲難跌;鈷基合金與含鈷高溫合金鑄件的原料成本有上升壓力。",
+      "importance": 3,
       "reason": "",
       "title_zh": "剛果金重啟鈷出口禁令 預計鈷價易漲難跌｜微研報",
-      "snippet_zh": ""
-    },
-    {
-      "id": "8527a0318996a971",
-      "title": "調查：俄新型無人機使用中國產噴氣發動機",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92X24xRTNoRUFyWGYzd0d2azZTWUVvRnlROW92elBNZ2c4Tk8tZnAtWGcxcUpLOHZFU2VzdjdiaFBVbFZkUERha3pqZFV3dk0yRVJyZG5sbFpsMDczN0xGcVd30gFnQVVfeXFMTWEyWEF2UjVvb1gxVG5GdEFCRHppOWNjUndJN2RHZWxacmlCTWwwN2d4cjg3d1piak9UZ2tST1ZmUWwxSzg1cWFCMmZuNmNYS05ESWx5M2NTWVYwMmU0NHNRSVNTeUgtQQ?oc=5",
-      "source": "大紀元",
-      "published": "2027-01-01T00:00:00+00:00",
-      "snippet": "2025年11月25日，摩爾多瓦警方回收了一架俄羅斯製造的Gerbera無人機。(Elena Covalenco/AFP via Getty Images)中港台時間2027-01-0108:00發表 周四（12月31日），英國《衛報》報導，俄羅斯用於襲擊烏克蘭的最新一代攻擊型無人機，由中國製造的噴氣發動機提供動力。 這些發動機使俄羅斯能部署速度更快的攻擊無人機：其最新型號時速可達600公里（373英里），這大大增加了烏克蘭防空系統的攔截難度。 專家表示，這些中國產發動機的推力超過400牛頓的許可門檻，遠遠超出「民用」範疇。北京宣稱，對俄羅斯的敏感軍事技術及軍民兩用技術的出口實施了限制。 烏克蘭國防部情報總局（HUR）此前報告，俄羅斯的「天竺葵-4」（Geran-4）無人機中大量使用了外國製造的零部件，其中包括中國生產的發動機、英國製造的微型計算機，以及美國生產的電子元件。 2026年1月，烏克蘭情報部門在一架繳獲的俄羅斯「天竺葵-5」（Geran-5）無人機中，發現了一台深圳翔浩通訊（Telefly）公司生產的渦輪噴氣發動機。",
-      "edition": "zh-TW",
-      "entities": [
-        "無人機綜合:無人機引擎",
-        "無人機綜合:无人机发动机"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.89,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": "2025年11月25日，摩爾多瓦警方回收了一架俄羅斯製造的Gerbera無人機。(Elena Covalenco/AFP via Getty Images)中港臺時間2027-01-0108:00發表 週四（12月31日），英國《衛報》報導，俄羅斯用於襲擊烏克蘭的最新一代攻擊型無人機，由中國製造的噴氣發動機提供動力。 這些發動機使俄羅斯能部署速度更快的攻擊無人機：其最新型號時速可達600公里（373英里），這大大增加了烏克蘭防空系統的攔截難度。 專家表示，這些中國產發動機的推力超過400牛頓的許可門檻，遠遠超出「民用」範疇。北京宣稱，對俄羅斯的敏感軍事技術及軍民兩用技術的出口實施了限制。 烏克蘭國防部情報總局（HUR）此前報告，俄羅斯的「天竺葵-4」（Geran-4）無人機中大量使用了外國製造的零部件，其中包括中國生產的發動機、英國製造的微型計算機，以及美國生產的電子元件。 2026年1月，烏克蘭情報部門在一架繳獲的俄羅斯「天竺葵-5」（Geran-5）無人機中，發現了一臺深圳翔浩通訊（Telefly）公司生產的渦輪噴氣發動機。"
-    },
-    {
-      "id": "1c134f6fcaafdab0",
-      "title": "俄軍無人機頻現中國發動機 民用幌子引質疑",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yV3FZcVlMckVKU1RkNm9uNWFwVUtGdzZTVTkzU3R5alI5MFZFa1VYOFMwRlI1NjdMY1ZzandZbFd3R28wY3pmYURuVzFqZTFXZC1lalc0Z3NLRVJqUHNSctIBZkFVX3lxTE42c19UWFNXOW5RRVNSX3psNk1SS1FaNXF4M0h0TlJaM0Fjb1JneXJtdVNMS1A4TEd2VnZLMlVVLWcyMjlzanczaHJVN0stZnJtcF9NLTBmYVZ6VF9GTGNnZGFQQzRMZw?oc=5",
-      "source": "新唐人電視台",
-      "published": "2026-12-31T15:52:05+00:00",
-      "snippet": "【新唐人北京時間2026年12月31日訊】12月31日週四，俄烏雙方在新年前夕進行戰俘交換，各自接回350人。這是俄羅斯全面入侵烏克蘭以來第78次換俘。烏克蘭至今已接回近1.17萬人，其中包括900多名平民。基輔還要求俄方釋放被關押的兩千名烏克蘭平民。 與此同時，俄羅斯在烏克蘭戰場投入的新一代噴氣式攻擊無人機，正對烏克蘭防空系統構成越來越大的威脅。烏克蘭的調查發現，這些無人機使用的關鍵發動機，很多來自中國企業。這也讓北京宣稱在俄烏戰爭中保持中立的立場再次受到質疑。 據烏克蘭軍事情報部門披露，俄軍天竺葵系列攻擊無人機，搭載了多款中國製造的渦噴發動機，包括深圳翔浩通信設備有限公司（Telefly）和保定玄雲渦噴動力設備研發有限公司（Swiwin）生產的產品。 這類無人機時速最高可達600公里，遠超傳統螺旋槳無人機，給烏克蘭防空系統帶來巨大挑戰。烏克蘭安全問題專家布恰茨基（Catarina Buchatskiy）指出，噴氣式見證者無人機可能是今年對戰爭影響最大的武器之一。",
-      "edition": "zh-TW",
-      "entities": [
-        "無人機綜合:無人機引擎",
-        "無人機綜合:无人机发动机"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.85,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "70f1bac68948fc17",
-      "title": "ロシアの最新型攻撃ドローンに中国製エンジン",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BT3l3TG9fenJPX09Ua2p0STZ5TEdCRnkwLTBHV2dWMnNaOWVwWGl4b01tS2U4M3Q4U1JyRld0TkNFbGxrNDlJVG5jMDMxU2xVZldIMGZDTlE?oc=5",
-      "source": "大紀元 エポックタイムズ",
-      "published": "2027-01-01T14:25:42+00:00",
-      "snippet": "英紙ガーディアンは12月31日、ロシアがウクライナへの攻撃に投入している最新型の攻撃ドローンに、中国製のジェットエンジンが搭載されていると報じた。 中国製エンジンの搭載によって攻撃ドローンの高速化が進み、最新機種は時速600キロに達する。これにより、ウクライナの防空システムによる迎撃は一段と難しくなっている。 ウクライナ国防省情報総局は以前、ロシアの攻撃ドローン「ゲラン4（Geran-4）」に、中国製エンジンや英国製の小型コンピューター、米国製の電子部品など、多数の外国製部品が使用されていると報告した。 2026年1月には、ウクライナの情報機関が捕獲したロシアのドローン「ゲラン5」から、中国企業の深圳翔浩通訊が製造したターボジェットエンジンを発見した。 ガーディアンの調査によると、一部の中国メーカーは自社製品が民生用であると公に主張する一方、実際には軍用エンジンを製造していた。 2025年5月、ウクライナ当局はロシアの巡航ミサイル「S8000 Banderol」から、中国のエンジンメーカー、玄雲動力（Swiwin Turbine）が製造したエンジンを発見した。",
-      "edition": "ja",
-      "entities": [
-        "無人機綜合:ドローンエンジン"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.48,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "8e1eab09c993dd61",
-      "title": "隆达股份(688231.SH)拟5000万元至1亿元回购股份",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XdHhPTnl4ZVRuLV9BdzM5cVZhLS1EWjlZWjB0Y2Y3Z0pmbTliUlZjTUtSWE1fNkJHUDdIOVdfY1l0WVpJbUxtZWpJMXQ?oc=5",
-      "source": "凤凰网",
-      "published": "2026-12-28T13:54:06+00:00",
-      "snippet": "",
-      "edition": "zh-CN",
-      "entities": [
-        "隆達股份 (Longda Superalloy)"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.41,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "隆達股份(688231.SH)擬5000萬元至1億元回購股份",
-      "snippet_zh": ""
-    },
-    {
-      "id": "90eea67f28a071fd",
-      "title": "Telefly 無人機引擎現身俄羅斯噴射式無人機",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQTFLam9yTzJVMTMxbFYwTm1LYmxaangwWnBpRUp6VjJxUGtmWjFJaVVNOUxneERDN2J6MXo3U2VlcmhZZWo2cUp4aGNsbHdRdzJJTlMxWFI4S3k4RnptRE5nU240amdLNmladThldzBqNUQ3alN1MkozV18wSzIxUnhZSW02ckdQREZpRFlxSQ?oc=5",
-      "source": "remio",
-      "published": "2026-12-31T19:06:59+00:00",
-      "snippet": "",
-      "edition": "zh-TW",
-      "entities": [
-        "無人機綜合:無人機引擎"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.37,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "11098c9289d6a194",
-      "title": "러시아 제트 드론에서 확인된 Telefly 엔진",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVWZGY3A4VjlHQzFDZGMwWXVEcjRPUzM0LXNVdkRvelMtdW01bWJFTG8tcEFHZ3cwdVlhZzN3cU5oR2pHVC1QOVNadzlFRllZdTRJN2tWM3c0MERzT29YNkJCZG42RkFKMWNOWFlWQ0JyNVBHMmpNWEpidFR2T1dUdC0wZEhrbUtMcmxZ?oc=5",
-      "source": "remio",
-      "published": "2026-12-31T19:06:57+00:00",
-      "snippet": "",
-      "edition": "ko",
-      "entities": [
-        "無人機綜合:드론 엔진"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.37,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "7e3f6a581f22700c",
-      "title": "俄罗斯喷气式无人机发现 Telefly 发动机",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMTB2N3o1Y3AwZnBURF8yOHBXQ1JqdWEyekFRcXBZWTJMcWtWX2Y4cU5nc3lMUEZnZjQycUJjbXRRQXpGT0htcXE5RjZOb3BBTnZrc2lCVjlUSnR1TFVqMk5fbWNfd2FXMEZTTFo3S2RyOXVrZS0zWV9UdVU3b0Q0aHhJelMtczZhUnNN?oc=5",
-      "source": "remio",
-      "published": "2026-12-31T19:02:14+00:00",
-      "snippet": "",
-      "edition": "zh-CN",
-      "entities": [
-        "無人機綜合:无人机发动机"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.36,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "俄羅斯噴氣式無人機發現 Telefly 發動機",
-      "snippet_zh": ""
-    },
-    {
-      "id": "8ac09287d1c084a1",
-      "title": "ロシアのジェット推進ドローンからTelefly製エンジン",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdUVYYnN3d1VlcXpoUk9vUG5EaDdtS2ZBaU4tWU5idV8xaDI5OXFVZWtJbzFUWG9mUUJUVnk0THc4cEVlZkpVY2FPbjgzWjNRS2p2c2U0SnlxM1RFUFhHMkVkT2VCWDAxQnZoUWdVZXZYeHRZejhSd2FpWXh5NHFLaGZMT2ltZmVoc3lr?oc=5",
-      "source": "remio",
-      "published": "2026-12-31T18:57:46+00:00",
-      "snippet": "",
-      "edition": "ja",
-      "entities": [
-        "無人機綜合:ドローンエンジン"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.36,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
-      "snippet_zh": ""
-    },
-    {
-      "id": "ce1a7df7f81c2bd1",
-      "title": "Russia’s New Attack Drones Run on Chinese-Made Jet Engines, Investigation Finds",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWnZBelR1cHZpZEk0RXZKUzVxN2hNYktVcTQzSGJlTVd4Nm43LTFDcWRJWW1lOVVaSnV5dFpRRk9KQkFQVTRUd2NOYXJpN3hUZFJKT3Qtcmh2RUJubFpsVUxhOHZCNkJFYWtjQXRqNW9INzVYSEUxTGRmRGEyZEt0ZXdfLXlQY3NvcjJRb2hhSVh4Q2duNlJrN25fMHRhUXRRTG0xbC10M0ZPWW1GZWRDWS1tREZ3bExmRDNiSldZSkx4Zw?oc=5",
-      "source": "UNITED24 Media",
-      "published": "2026-12-31T17:57:33+00:00",
-      "snippet": "Chinese-made jet engines are powering Russia’s latest generation of attack drones used against Ukraine, Amy Hawkins of The Guardian reported on December 31. Most of these engines originate from China despite Beijing’s restrictions on exports of sensitive military and dual-use technology. We bring you stories from the ground. Your support keeps our team in the field.",
-      "edition": "en",
-      "entities": [
-        "無人機綜合:Drone Engines"
-      ],
-      "categories": [
-        "產業動態"
-      ],
-      "score": 2.36,
-      "summary": "",
-      "importance": 0,
-      "reason": "",
-      "title_zh": "",
       "snippet_zh": ""
     },
     {
@@ -282,14 +92,15 @@
         "無人機綜合:Drone Engines"
       ],
       "categories": [
+        "技術與新產品",
         "產業動態"
       ],
       "score": 2.35,
-      "summary": "",
+      "summary": "這是 2026 年 8 月的舊聞,內容為印度國家航太實驗室(CSIR-NAL)發表用於無人機與攔截機的自製燃氣渦輪引擎。",
       "importance": 1,
       "reason": "",
       "rerun_of": "2026-08-25 DD India",
-      "title_zh": "",
+      "title_zh": "CSIR-NAL 發表用於無人機、無人機攔截器與飛彈的自製燃氣渦輪引擎",
       "snippet_zh": ""
     },
     {
@@ -301,16 +112,21 @@
       "snippet": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts. Russia’s latest model of attack drone can reach speeds of up to 370mph (600km/h), making it extremely difficult for Ukraine’s air defences to intercept.",
       "edition": "en",
       "entities": [
-        "無人機綜合:Drone Engines"
+        "無人機綜合:Drone Engines",
+        "無人機綜合:無人機引擎",
+        "無人機綜合:无人机发动机",
+        "無人機綜合:ドローンエンジン",
+        "無人機綜合:드론 엔진"
       ],
       "categories": [
+        "政策與貿易",
         "產業動態"
       ],
       "score": 2.28,
-      "summary": "",
-      "importance": 0,
+      "summary": "英國《衛報》引述專家報導,俄羅斯新一代噴射式無人機的引擎多半來自中國廠商。顯示低成本微型渦輪噴射引擎需求正快速放大,渦輪葉輪等熱段小件是精鑄的潛在市場,但出口管制與制裁風險也隨之升高。",
+      "importance": 3,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "專家:中國製引擎為俄羅斯新一波無人機提供動力",
       "snippet_zh": ""
     },
     {
@@ -325,10 +141,11 @@
         "無人機綜合:无人机发动机"
       ],
       "categories": [
+        "技術與新產品",
         "產業動態"
       ],
       "score": 2.21,
-      "summary": "",
+      "summary": "這是 2026 年 7 月的舊聞,內容為韓華航空航太首度公開自製無人機引擎。",
       "importance": 1,
       "reason": "",
       "rerun_of": "2026-07-07 朝鮮日報中文版",
@@ -347,11 +164,12 @@
         "無人機綜合:无人机发动机"
       ],
       "categories": [
+        "政策與貿易",
         "產業動態"
       ],
       "score": 2.06,
-      "summary": "",
-      "importance": 0,
+      "summary": "美國之音討論中國收緊引擎出口對烏克蘭無人機生產的衝擊,專家認為烏方有能力降低對中國的依賴;微型噴射引擎的非中國供應鏈可能因此擴大,渦輪零件鑄造廠可留意機會。",
+      "importance": 3,
       "reason": "",
       "title_zh": "北京收緊引擎出口衝擊烏克蘭無人機生產？專家：烏有能力降低對華依賴",
       "snippet_zh": ""
@@ -368,13 +186,14 @@
         "無人機綜合:Drone Engines"
       ],
       "categories": [
+        "擴產與投資",
         "產業動態"
       ],
       "score": 1.91,
-      "summary": "",
-      "importance": 0,
+      "summary": "烏克蘭提供新補助,協助業者擴大渦輪噴射引擎產量;標題未列金額與條件。微型引擎在地增產,會帶動渦輪、葉輪與機匣等小型鑄件需求。",
+      "importance": 3,
       "reason": "",
-      "title_zh": "",
+      "title_zh": "擴大渦輪噴射引擎生產:烏克蘭提供新補助",
       "snippet_zh": ""
     }
   ],
