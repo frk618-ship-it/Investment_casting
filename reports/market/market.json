@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "prices": [
   {
    "id": "ni",
@@ -321,6 +321,12 @@
      "price": 319000,
      "source": "SMM",
      "url": "https://news.metal.com/newscontent/TCS6XEGWDLY6O7DU4AB2Z7SUH5ZWW35WMK5MMUY-nearing-the-end-of-the-year-cobalt-market-transactions-enter-a-vacuum-period-with-quote-centers-shifting-slightly-downward-as-the-market-awaits-new-years-day-weekly-observation"
+    },
+    {
+     "date": "2026-12-31",
+     "price": 317000,
+     "source": "SMM",
+     "url": "https://news.metal.com/newscontent/CYQBFTZHJ3SJVQSPPMWZLXL5LTDML5ZYZKKS7IY-cobalt-prices-stable-in-final-new-year-holiday-week-downstream-awaits-post-holiday-restocking"
     }
    ]
   },
@@ -1348,6 +1354,14 @@
    "detail": "東非鉭礦同期跌約 12.1%;五氧化二鉭價格持平,跌勢集中在原料端。12/11 仍持平。",
    "source": "SMM",
    "url": "https://news.metal.com/newscontent/4WPBV3AWYPAFWQLNCL7YVAFRRVDWWFCRQKKIVFQ-review-of-tantalum-markets-1-december-2026"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "政策",
+   "title": "剛果(金)11/30 起暫停鈷出口,四個月後檢討",
+   "detail": "SMM:消息公布後精煉鈷電子盤一度升到 35 萬元人民幣/噸;12/31 現貨均價回落至 31.7 萬元,年底需求清淡。",
+   "source": "SMM",
+   "url": "https://news.metal.com/newscontent/I6CWZAESKYDIPAITUGJDJFSYCO25SHBVEEGTCLY-smm-analysis-drc-export-ban-lifts-cobalt-salts-above-metal-how-far-can-this-rally-run"
   },
   {
    "date": "2026-11-02",
