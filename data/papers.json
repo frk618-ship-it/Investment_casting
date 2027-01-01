@@ -820,6 +820,509 @@
   "collected": "2026-12-27"
  },
  {
+  "id": "p-8ed12384582fe145",
+  "title": "Additive manufacturing in UAV development: a review of processes, materials, mechanical performance, and component applications",
+  "link": "https://doi.org/10.30811/jpl.v24i5.9064",
+  "published": "2026-10-30T00:00:00+00:00",
+  "venue": "Jurnal POLIMESIN",
+  "authors": [
+   "Muhammad Ikhlas",
+   "Mohammad Zaini Ma'ruf",
+   "Yasya Khalif Perdana Saleh",
+   "Nurul Jumiati",
+   "Taufik Kurniawan",
+   "Abubakar As’siddiq",
+   "Fakhril Husain"
+  ],
+  "abstract": "Unmanned Aerial Vehicles (UAVs) increasingly require lightweight structures, complex geometries, and high functional efficiency, while conventional manufacturing is constrained by geometric limitations, lengthy assembly, and high tooling costs. Additive Manufacturing (AM) offers an alternative through layer-by-layer fabrication, design flexibility, and reduced material waste. This review examines the role of AM in UAV fabrication by comparing five principal AM routes: Fused Deposition Modeling (FDM), Selective Laser Sintering (SLS), Stereolithography (SLA), Selective Laser Melting/Laser Powder Bed Fusion (SLM/LPBF), and Directed Energy Deposition (DED). The review evaluates the relationships among manufacturing process, material system, mechanical performance, and UAV component requirements, including lightweight design, geometric complexity, rapid prototyping, and low-volume production. The findings indicate that FDM with continuous carbon fiber reinforcement is well suited to lightweight structural frames and landing gear, while SLS using PA12 is advantageous for geometrically complex polymer components. SLA is suitable for precision mechanisms, whereas SLM/LPBF using titanium alloys is more appropriate for high-strength brackets and load-bearing components. DED is mainly applicable to repair and large-scale metallic fabrication. However, limitations including anisotropy, process sensitivity, dimensional variability, and limited operational validation remain important challenges. Overall, no single AM process satisfies all UAV requirements. Process selection should therefore consider component function, material behavior, mechanical loading, and service conditions. By mapping these interdependencies, this review provides a structured basis for evidence-based AM process selection and highlights future research directions for reliable UAV development.",
+  "doi": "10.30811/jpl.v24i5.9064",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用",
+   "熔煉與澆鑄",
+   "鈦與輕合金",
+   "模擬與數位製造",
+   "3D 列印與快速鑄造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "related",
+  "collected": "2027-01-01"
+ },
+ {
+  "id": "p-34786524b461a301",
+  "title": "Thermal monitoring of solidification in molded casting of drone landing leg",
+  "link": "https://doi.org/10.1007/s00170-026-19162-7",
+  "published": "2026-09-18T00:00:00+00:00",
+  "venue": "The International Journal of Advanced Manufacturing Technology",
+  "authors": [
+   "Sadettin Cem Altıparmak",
+   "Maher Zayed",
+   "Samuel Hawk",
+   "M. Baddi",
+   "Jesus Degollado",
+   "Ahmed Bendaouia",
+   "Jianzhi Li"
+  ],
+  "abstract": "This paper presents the design, fabrication, and thermal characterization of an acrylonitrile butadiene styrene (ABS) mold produced by fused deposition modeling (FDM) extrusion-based additive manufacturing used for the wax casting of a drone landing leg. A thermal monitoring framework, consisting of four K-type thermocouples logged at 1 s intervals, was deployed across six casting trials to capture the complete solidification cycle, yielding 84,717 time-stamped measurements. The study focuses on thermal data analysis and materials science interpretation through descriptive statistics, normality diagnostics, inter-trial Kruskal–Wallis tests, phase-duration analysis, rolling-variance monitoring, and inter-channel Pearson correlation. Key findings include a persistent spatial temperature hierarchy among the four sensor channels (CH2 > CH1 > CH4 > CH3) with temperature differences of 6–8 $$ ^{\\circ }\\text {C}$$ across all trials, a propagation delay of up to 3.2 min between the first-contact and thermally inertial sensor locations, non-Gaussian right-skewed temperature distributions in every channel (consistent with Newtonian cooling), and statistically significant inter-trial variability ( $$H_{\\textrm{CH3}} = 3{,}190$$ , $$p < 0.0001$$ ), driven primarily by pour temperature differences. The rolling 60 s standard deviation is identified as the most effective real-time indicator for monitoring the solidification process in this geometry. The results are discussed in the context of soy wax solidification physics, the thermal resistance of the ABS mold, and their implications for future aluminum casting applications.",
+  "doi": "10.1007/s00170-026-19162-7",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用",
+   "蠟模與脫蠟",
+   "模擬與數位製造",
+   "3D 列印與快速鑄造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2027-01-01"
+ },
+ {
+  "id": "p-49064d8676b21257",
+  "title": "Metal additive manufacturing for unmanned aerial vehicle propulsion: a narrative review of recent advances in gas turbine systems",
+  "link": "https://doi.org/10.3389/fmats.2026.1910551",
+  "published": "2026-08-27T00:00:00+00:00",
+  "venue": "Frontiers in Materials",
+  "authors": [
+   "Alberto A. Boretti"
+  ],
+  "abstract": "Metal additive manufacturing (MAM) is revolutionizing the design and production of high-performance components across the aerospace sector. This narrative review examines recent research on gas turbine propulsion systems for unmanned aerial vehicles (UAVs), with a particular focus on the transformative role of metal additive manufacturing (MAM) in enabling lighter, more efficient, and more complex engine architectures. The study analyzes the operating principles, performance characteristics, and applications of turbojet, turbofan, and turboprop engines while highlighting key technological advances in hybridization, cycle optimization, and advanced manufacturing. Particular attention is given to MAM of high-temperature alloys (e.g., Inconel, titanium aluminides) and the integration of topology-optimized lattice structures, internal cooling channels, and monolithic rotors. Recent studies on additive manufacturing (AM) for drone components—including metal-doped plastics, composite filaments, and high-performance polymers—provide complementary insights into material selection, structural integrity, and functional integration that are directly relevant to gas turbine development. The study also incorporates the emerging roles of Life Cycle Assessment (LCA) in evaluating environmental sustainability and the use of machine learning for advanced fault diagnostics. Drawing on thermodynamic analyses, experimental studies, and modelling efforts, this review identifies current challenges and future directions in MAM for UAV propulsion, and briefly discusses potential cross-fertilization with biomedical AM, where similar challenges in process control, microstructure optimization, and post-processing are being addressed.",
+  "doi": "10.3389/fmats.2026.1910551",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用",
+   "高溫合金",
+   "鈦與輕合金",
+   "模擬與數位製造",
+   "3D 列印與快速鑄造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "related",
+  "collected": "2027-01-01"
+ },
+ {
+  "id": "p-2b91f5ad7e04d0a9",
+  "title": "铝镁合金有色铸造缺陷控制工艺分析",
+  "link": "https://doi.org/10.64216/3080-1508.26.07.113",
+  "published": "2026-06-20T00:00:00+00:00",
+  "venue": "工程技术论坛",
+  "authors": [
+   "Xiaolong Chen"
+  ],
+  "abstract": "铝镁合金凭借低密度、高比强度及优良的耐蚀性、电磁屏蔽性能，成为航天领域非承力、次承力结构件的核心选材，广泛应用于航天器舱体、发动机机匣、无人机舵面等关键部件制造。有色铸造作为铝镁合金成型的核心工艺，其过程稳定性直接关系航天部件服役可靠性与运行安全性，实际生产中，裂纹、针孔、偏析及夹渣等缺陷频发，严重制约该类合金在航天领域的规模化应用。结合航天铝镁合金铸件严苛服役标准，本文系统剖析典型铸造缺陷形成机制，整合近年航天铸造领域实践经验与技术研究成果，提出针对性缺陷控制工艺方案，通过优化熔炼、浇注、凝固等关键环节工艺参数，实现铸造缺陷精准管控，为航天用铝镁合金有色铸造件高质量生产提供技术支撑。",
+  "doi": "10.64216/3080-1508.26.07.113",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用",
+   "熔煉與澆鑄",
+   "缺陷與品質檢測"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "鋁鎂合金有色鑄造缺陷控制工藝分析",
+  "abstract_zh": "鋁鎂合金憑藉低密度、高比強度及優良的耐蝕性、電磁屏蔽性能，成為航天領域非承力、次承力結構件的核心選材，廣泛應用於航天器艙體、發動機機匣、無人機舵面等關鍵部件製造。有色鑄造作為鋁鎂合金成型的核心工藝，其過程穩定性直接關係航天部件服役可靠性與運行安全性，實際生產中，裂紋、針孔、偏析及夾渣等缺陷頻發，嚴重製約該類合金在航天領域的規模化應用。結合航天鋁鎂合金鑄件嚴苛服役標準，本文系統剖析典型鑄造缺陷形成機制，整合近年航天鑄造領域實踐經驗與技術研究成果，提出針對性缺陷控制工藝方案，通過優化熔鍊、澆注、凝固等關鍵環節工藝參數，實現鑄造缺陷精準管控，為航天用鋁鎂合金有色鑄造件高質量生產提供技術支撐。",
+  "tier": "core",
+  "collected": "2027-01-01"
+ },
+ {
+  "id": "p-6181017dcc3fd226",
+  "title": "Numerical Optimization of Investment‑Cast Wheel Components for Drone Applications using MAGMASOFT®",
+  "link": "https://doi.org/10.7494/jcme.2026.10.2.42",
+  "published": "2026-06-18T00:00:00+00:00",
+  "venue": "Journal of Casting & Materials Engineering",
+  "authors": [
+   "Joshua Samuel Isaac Jonthala",
+   "Janusz Lelito"
+  ],
+  "abstract": "Investment casting technology of thin‑walled components for drone applications requires precise filling and solidification control to minimise porosity and ensure structural integrity. Porosity is one of the most common defects found in castings, and its prediction and analysis are essential for improving the quality of complex superalloy components. In this work, porosity-related defects were examined using the MAGMASOFT® 6.1 numerical simulation software for casting, focusing on the filling and solidification behaviour of an investment casting wheel body component in drone applications. A series of simulations were performed, and two design and simulation versions were developed, analysed and compared. The wheel body component selected for this work is made of IN713 superalloy. The numerical modelling included the assessment of porosity distribution, hot spot formation, filling behaviour, cooling, and solidification patterns. Fifteen combinations of alloy and shell initial temperatures were evaluated to determine the most favourable thermal conditions for reducing porosity, considering the specific geometry and casting characteristics of the wheel. Based on the initial results, the casting design was modified by adjusting the runner geometry and assembly configuration. This study introduces a two-stage simulation approach to optimise porosity reduction. The second version of the simulations demonstrated a noticeable reduction in pores, particularly in critical regions of the wheel body. The findings can support drone component manufacturers in improving casting reliability. The results confirm that simulation-driven optimisation of the casting design and thermal parameters can significantly improve the quality of the components produced by investment casting technology.",
+  "doi": "10.7494/jcme.2026.10.2.42",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用",
+   "高溫合金",
+   "缺陷與品質檢測",
+   "模擬與數位製造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2027-01-01"
+ },
+ {
+  "id": "p-fd2d584477e40247",
+  "title": "The Use of Advanced Methods of Designing Ground-based Drones for Agricultural Work",
+  "link": "https://doi.org/10.33267/2072-9642-2026-5-28-31",
+  "published": "2026-05-01T00:00:00+00:00",
+  "venue": "Machinery and Equipment for Rural Area",
+  "authors": [
+   "D.O. Sergeev",
+   "Otari Nazirovich Didmanidze",
+   "O.V. Zakarchersky"
+  ],
+  "abstract": "Methods of designing unmanned ground systems for agricultural production, the potential for application, and the efficiency of these technologies are considered. The most promising materials for the production of unmanned equipment, manufacturing and finishing methods for parts are presented, and the advantages and disadvantages of aluminum casting alloys are identified.",
+  "doi": "10.33267/2072-9642-2026-5-28-31",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "related",
+  "collected": "2027-01-01"
+ },
+ {
+  "id": "p-78eb4df6c1919d0e",
+  "title": "Experimental Analysis of an AZ31 Magnesium Alloy Structural FPV Drone Frame: Comparison with Aluminum and Carbon Fiber",
+  "link": "https://doi.org/10.3390/pr14091361",
+  "published": "2026-04-24T00:00:00+00:00",
+  "venue": "Processes",
+  "authors": [
+   "Andrzej Milenin"
+  ],
+  "abstract": "This study investigates the thermal and vibration-attenuation performance of a novel 7-inch FPV drone frame manufactured from cast AZ31 magnesium alloy (MG), compared to 6061-T6 aluminum (AL) and carbon fiber (CF) composite structures under an extreme payload of 2 kg. Using quantitative spectral analysis of Blackbox flight logs, the research demonstrates that the MG frame provides superior system-level vibration damping, particularly under high-stress conditions. Under a 2 kg payload, the MG frame exhibited a 49% reduction in vibration power compared to the AL frame. Spectral data identified primary resonance peaks for the MG frame at 147 Hz (0 kg) and 204 Hz (2 kg), whereas the AL frame showed significantly higher frequency peaks at 179.5 Hz (0 kg) and 239.4 Hz (2 kg). Comparative modal hammer tests further validated these findings, with the magnesium design exhibiting lower impulse energy (0.22 mW/Hz) and faster decay than aluminum (0.24 mW/Hz). Thermal imaging analysis showed better motor cooling for the metallic frames; average motor temperatures on the magnesium frame (51.8 °C) and AL frame (50.3 °C) were significantly lower than on the CF structure (77.5 °C). The findings establish that AZ31 magnesium alloy offers an excellent synergy of lightweight stiffness and damping capacity, making it a viable alternative for heavy-duty FPV platforms requiring high signal integrity.",
+  "doi": "10.3390/pr14091361",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用",
+   "鈦與輕合金"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "related",
+  "collected": "2027-01-01"
+ },
+ {
+  "id": "p-945e14b586c89f10",
+  "title": "Advanced Manufacturing Routes for VTOL UAV Component: A Life Cycle Comparison of CNC Milling, Selective Laser Melting, and Metal Extrusion",
+  "link": "https://doi.org/10.3390/su18062707",
+  "published": "2026-03-10T00:00:00+00:00",
+  "venue": "Sustainability",
+  "authors": [
+   "Neslihan Top"
+  ],
+  "abstract": "Additive manufacturing (AM) has emerged as an enabling technology for producing lightweight and geometrically complex components in aerospace applications. This study investigates alternative manufacturing routes for a critical servo bracket used in a Vertical Take-Off and Landing (VTOL) Unmanned Aerial Vehicle (UAV) platform, aiming to comparatively evaluate their environmental, economic, and operational performance within a life cycle perspective. The servo bracket was manufactured using CNC milling, Selective Laser Melting (SLM), and Metal Extrusion Additive Manufacturing (MEX/M) and the three routes were assessed using Life Cycle Assessment (LCA), Life Cycle Cost (LCC), and process-based indicators, including production time and production process. The results indicate that CNC milling exhibits the highest carbon footprint per part (156.3 kg CO2-eq.), mainly due to aluminium chip waste, whereas electricity consumption is the dominant contributor in SLM. Production times were 8.9 h for CNC, 52.7 h for SLM, and 71.6 h for MEX/M. From an economic perspective, CNC provides the lowest unit cost, while SLM is associated with the highest cost due to machine depreciation. Overall, the findings highlight distinct trade-offs between conventional and metal additive manufacturing routes and provide a life cycle-based decision framework for selecting suitable manufacturing strategies for VTOL UAV structural components.",
+  "doi": "10.3390/su18062707",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用",
+   "熔煉與澆鑄",
+   "3D 列印與快速鑄造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "related",
+  "collected": "2027-01-01"
+ },
+ {
+  "id": "p-27b8604512f554d9",
+  "title": "Lightweight design for additively manufactured joint structures of UAV wing based on topology optimization",
+  "link": "https://doi.org/10.12073/j.hjxb.20241122004",
+  "published": "2026-02-01T00:00:00+00:00",
+  "venue": "Transactions of the China Welding Institution",
+  "authors": [
+   "Yuhang Duan",
+   "Jianfeng WANG",
+   "Lujing Hao",
+   "Shuaichao Yuan",
+   "Xiaohong Zhan"
+  ],
+  "abstract": "To achieve multi-objective synergistic optimization among lightweight characteristics, high strength, and additive manufacturing feasibility for the joint structures of the large-scale unmanned aerial vehicle (UAV) wing, a synergistic design method integrating topology optimization with static iterative analysis was innovatively proposed under self-supporting process constraints. Based on the characteristics of selective laser melting (SLM) technology, the topology optimization of the wall panel of the Al-Mg-Sc-Zr high-strength aluminum alloy joint was performed by using the variable density method, namely SIMP. A process constraint of an overhang angle θ ≥ 45° was firstly introduced, with stress not exceeding 180 MPa as the strength objective and a 60% mass reduction as the lightweight constraint, thereby achieving simultaneous optimization of structural performance and manufacturing feasibility. By finite element analysis verification, the optimized joint’s mass was reduced by 13.78%; the maximum equivalent stress decreased from 183.251 MPa to 175.451 MPa (a reduction of 4.4%) with a more rational stress distribution; the maximum deformation of 0.079 mm still meets the deformation limit of 0.1 mm. The results show that the simultaneous improvement of lightweighting and load-bearing property is realized, providing an innovative approach and practical basis for the “design and manufacturing integration” of UAV load-bearing components.",
+  "doi": "10.12073/j.hjxb.20241122004",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用",
+   "熔煉與澆鑄",
+   "鈦與輕合金",
+   "模擬與數位製造",
+   "3D 列印與快速鑄造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "related",
+  "collected": "2027-01-01"
+ },
+ {
+  "id": "p-3e6bd622740ac356",
+  "title": "Design and sizing of a fully modular micro-turbojet combustion chamber for field-serviceable operation.",
+  "link": "https://doi.org/10.2514/6.2026-114648",
+  "published": "2026-01-01T00:00:00+00:00",
+  "venue": "AIAA Regional Student Conferences",
+  "authors": [
+   "Braxton Aylor",
+   "Aiden Martin-Teakell"
+  ],
+  "abstract": "This paper presents the design and manufacturing approach of a modular annular combustor developed for a micro-turbojet engine, with emphasis on maintainability, interchangeability, and compatibility with additive manufacturing. The motivation for this work is to enable rapid evaluation of combustor geometries while minimizing disassembly time and fabrication complexity in small-scale turbojet systems. The growing focus on unmanned aerial systems has increased interest in small propulsion components that emphasize rapid fabrication and ease of maintenance. The combustor is designed as a self-contained module that interfaces directly with the compressor exit and turbine inlet, allowing removal and replacement without heavy modification to surrounding engine components. Rather than validating a specific combustor configuration, this study establishes a physics-based preliminary sizing methodology and demonstrates it by generating a representative combustor geometry suitable for future CFD and experimental evaluation. The resulting analysis led to a splash plate design featuring eight circumferentially distributed fuel injectors. A non-swirling inlet configuration is used to preserve axial momentum and support vaporization at the combustor scale along with plunged liner holes to improve airflow penetration. Material selection and manufacturing approach were driven by the requirement to produce the combustor as a single, fully additively manufactured component, including the integrated fuel delivery passages. Inconel 718 is ideal due to its high-temperature strength, oxidation resistance, and established compatibility with metal additive manufacturing processes. The proposed combustor design method supports researchers and developers of unmanned propulsion systems by enabling rapid iteration, reduced maintenance time, and modular testing of alternative combustor designs.",
+  "doi": "10.2514/6.2026-114648",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用",
+   "高溫合金",
+   "3D 列印與快速鑄造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "related",
+  "collected": "2027-01-01"
+ },
+ {
+  "id": "p-b678815728238cac",
+  "title": "EXPLORING THE SUITABILITY OF A201 ALUMINUM ALLOY FOR ADVANCED UAV APPLICATIONS: A CASTING-ORIENTED PERSPECTIVE",
+  "link": "https://avesis.iuc.edu.tr/publication/details/958c5eb0-55b4-44e6-bae4-d2b6e7188ffd/oai",
+  "published": "2025-11-30T00:00:00+00:00",
+  "venue": "Istanbul University-Cerrahpaşa - AVESIS",
+  "authors": [
+   "Eda Ergün Songül"
+  ],
+  "abstract": "",
+  "doi": "",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用",
+   "鈦與輕合金"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2027-01-01"
+ },
+ {
+  "id": "p-969d5c42bf9c337f",
+  "title": "Research on the Method of Generating Unmanned Aerial Vehicle Rotor Blades by Selective Laser Melting Technology–Taking FS273M as an Example",
+  "link": "https://doi.org/10.1109/aicsip65423.2025.11427301",
+  "published": "2025-07-25T00:00:00+00:00",
+  "venue": "IEEE International Conference on Artificial Intelligence, Computer Science and Information Processing (AICSIP)",
+  "authors": [
+   "Yiren Zhou",
+   "Yuting Luo",
+   "Chao Zhou"
+  ],
+  "abstract": "Aiming at the problems of low material utilization rate and difficult forming of complex structures in the manufacturing of traditional unmanned aerial vehicle rotor blades, this study proposes an integrated forming method for rotor blades based on Selective Laser Melting (SLM) technology. Taking the FS273M metal 3D printing equipment as the carrier, a system architecture of “virtual haptic modeling spatial heterogeneous mapping process parameter closed-loop control” was constructed. The melting path was optimized through haptic feedback, and the lightweight design of the blade topological structure was achieved by combining multi-physical field coupling analysis. The experimental results show that the SLM formed blades reduce weight by 23.7% and increase fatigue strength by 18.5% compared with the traditional milling process, verifying the feasibility of this method in the manufacturing of complex pneumatic structures.",
+  "doi": "10.1109/aicsip65423.2025.11427301",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用",
+   "熔煉與澆鑄",
+   "缺陷與品質檢測",
+   "模擬與數位製造",
+   "3D 列印與快速鑄造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "related",
+  "collected": "2027-01-01"
+ },
+ {
+  "id": "p-2169a4faac406344",
+  "title": "The Effects of Ni-SiC Electrocomposite Coating on the Mechanical Properties of Aviation Piston Engine Cylinders",
+  "link": "https://avesis.aybu.edu.tr/publication/details/8ff8347e-27ed-4947-ba54-468de4701845/oai",
+  "published": "2024-11-11T00:00:00+00:00",
+  "venue": "AYBU AVESIS",
+  "authors": [
+   "Mehmetcan Oksuz",
+   "Uğur Karahan",
+   "Güven Çankaya"
+  ],
+  "abstract": ". In this study, the electrolytic nickel coating process reinforced with ceramic particles was investigated in order toincrease the wear resistance of cast aluminum alloy single-piston cylinders used especially in unmanned aerial vehicles(UAVs) and drones. Coating experiments were carried out in a 2-liter glass beaker using a heating magnetic stirrer; theeffects of parameters such as temperature, time, current density, bath composition and pH on the thickness, hardness andceramic dispersion of the coating were investigated. After metallographic preparation, the samples were analyzed in detailwith scanning electron microscope and microhardness measurements were performed. The findings showed that a coatingwith a thickness of at least 70 microns was obtained with the coating process applied between 60 and 100 minutes at theoptimized current density, the silicon carbide (SiC) content of this coating varied between 7-13% and the coating hardnessranged between 450-550 Vickers. These results indicate that the Ni-SiC electrocomposite coating provides significant wearresistance on the surface of cast aluminum alloy and offers a potential solution for improving the mechanical properties ofsingle-piston aviation cylinders. Future studies promise more comprehensive investigations to evaluate the long termperformance of these coatings in operational conditions, both tribologically and corrosively.",
+  "doi": "",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用",
+   "鈦與輕合金"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "related",
+  "collected": "2027-01-01"
+ },
+ {
+  "id": "p-ee6341f6fc9bf555",
+  "title": "PEMBUATAN DIES UAV J-1B DENGAN MOLD PENGECORAN METODE SAND CASTING",
+  "link": "https://doi.org/10.56521/teknika.v10i2.1219",
+  "published": "2024-10-16T00:00:00+00:00",
+  "venue": "Teknika STTKD: Jurnal Teknik, Elektronik, Engine",
+  "authors": [
+   "Dhimas Wicaksono",
+   "Ferry Setiawan",
+   "Dimas Aditya Mahendra",
+   "Allan Satrya Buana",
+   "A Qayyum",
+   "Virgiawan Endy Aditya",
+   "Doni Romadhon"
+  ],
+  "abstract": "Rapid technological advances, especially in the field of Unmanned Aerial Vehicles (UAV), have presented new challenges in the development of precision components. UAV, which can operate remotely or autonomously, require highly accurate components to ensure optimal performance and reliability. One important aspect in making UAV components is the casting process, where dimensional errors can affect the final performance of the UAV. This research aims to design and produce J-1B UAV Dies components using the sand casting method using used aluminum material. The research methodology carried out included experiments and observations, starting with 3D design using the SolidWorks application and continuing with making aluminum molds. During the casting process, it is known that the component size experiences significant shrinkage due to cooling of the molten metal, with a shrinkage percentage reaching 5.40% in the body section and 2.11% in the tail section. This shrinkage occurs due to changes in temperature which affect the volume of the metal when it hardens, as well as other factors such as removal of mold patterns and finishing processes which affect the final dimensions of the product. Variability in metal melting temperatures and casting techniques also contributes to product dimensional inaccuracies. This research emphasizes the importance of careful planning and strict quality control to minimize size differences and ensure conformity to the initial design. This research is fully funded by the STTKD campus, which is expected to equip the facilities and infrastructure for STTKD cadets in learning materials and support the development of UAV technology in the future.",
+  "doi": "10.56521/teknika.v10i2.1219",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用",
+   "熔煉與澆鑄",
+   "缺陷與品質檢測"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2027-01-01"
+ },
+ {
+  "id": "p-2ffe5cc7b9325017",
+  "title": "Multi-objective Optimization Using Grey Relational Analysis in Selection of Nano Hybrid Sintered Composites for Drone Propeller Mount Application",
+  "link": "https://doi.org/10.55041/ijsrem35180",
+  "published": "2024-05-31T00:00:00+00:00",
+  "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "authors": [
+   "M.Ekambaram",
+   "R.Vinayagamoorthy"
+  ],
+  "abstract": "The objective of the study is to select a material for the propeller mount of a drone. Propeller mount is used to hold the propeller and motor firmly. Hence the material should possess good strength and wear properties. The existing material used in propeller mount is Aluminium made through the casting method. In this study, the Aluminium (Al) matrix with nano boron nitride (BN) and nano titanium di oxide (TiO2) reinforcements are used for fabrication of specimens through powder metallurgy route. The best specimen is chosen using multi-objective optimization grey relational analysis method. Based on the study, S2 (97.5 wt% Al + 1.25 wt% BN + 1.25 wt% TiO2) specimen is selected for fabrication of propeller mount in the drone. Key Words: Multi-Objective Optimization, Powder metallurgy, Mechanical Properties, Tribology, Drone, Propeller Mount",
+  "doi": "10.55041/ijsrem35180",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用",
+   "鈦與輕合金"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "related",
+  "collected": "2027-01-01"
+ },
+ {
+  "id": "p-130ae3eda087846f",
+  "title": "Вплив газоізостатичного пресування на якість виливків з магнієвих сплавів для елементів кострукцій безпілотних літальних апаратів",
+  "link": "https://eir.zp.edu.ua/handle/123456789/22695",
+  "published": "2024-01-01T00:00:00+00:00",
+  "venue": "Electronic Institutional Repository of Zaporizhzhya National Technical University (Zaporizhzhya National Technical University)",
+  "authors": [
+   "В. В. Шаломєєв",
+   "Сергій Олександрович Уланов",
+   "А. В. Шаломєєв"
+  ],
+  "abstract": "Shalomeev V. The influence of gas isostatic pressing on the quality of magnesium alloy castings for structural elements of unmanned aerial vehicles / V. Shalomeev, S. Ulanov, A. Shalomeev // Неметалеві вкраплення і гази у ливарних сплавах. Збірник тез ХVІІ Міжнародної науково-технічної конференції (Запоріжжя, 26-27 листопада 2024 року). – Запоріжжя: НУ «Запорізька політехніка», 2025. – С. 148-151.",
+  "doi": "",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用",
+   "鈦與輕合金"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2027-01-01"
+ },
+ {
+  "id": "p-ff2e6b75ca4251a5",
+  "title": "Multifunctional Polymer-Metal Lattice Composites via Hybrid Additive Manufacturing Technology",
+  "link": "https://doi.org/10.3390/mi14122191",
+  "published": "2023-11-30T00:00:00+00:00",
+  "venue": "Micromachines",
+  "authors": [
+   "He Liu",
+   "Peiren Wang",
+   "Lizhe Wang",
+   "Min Chen",
+   "Haiyun Liu",
+   "Ji Li"
+  ],
+  "abstract": "With increasing interest in the rapid development of lattice structures, hybrid additive manufacturing (HAM) technology has become a competent alternative to traditional solutions such as water jet cutting and investment casting. Herein, a HAM technology that combines vat photopolymerization (VPP) and electroless/electroplating processes is developed for the fabrication of multifunctional polymer-metal lattice composites. A VPP 3D printing process is used to deliver complex lattice frameworks, and afterward, electroless plating is employed to deposit a thin layer of nickel-phosphorus (Ni-P) conductive seed layer. With the subsequent electroplating process, the thickness of the copper layer can reach 40 μm within 1 h and the resistivity is around 1.9×10-8 Ω⋅m, which is quite close to pure copper (1.7 ×10-8 Ω⋅m). The thick metal shell can largely enhance the mechanical performance of lattice structures, including structural strength, ductility, and stiffness, and meanwhile provide current supply capability for electrical applications. With this technology, the frame arms of unmanned aerial vehicles (UAV) are developed to demonstrate the application potential of this HAM technology for fabricating multifunctional polymer-metal lattice composites.",
+  "doi": "10.3390/mi14122191",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用",
+   "3D 列印與快速鑄造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2027-01-01"
+ },
+ {
+  "id": "p-2b24a11d9e6e2d3c",
+  "title": "Realization of High Pressure Turbine Blades of a Small Turbo Fan Engine through Investment Casting Process",
+  "link": "https://doi.org/10.14429/dsj.73.18719",
+  "published": "2023-03-09T00:00:00+00:00",
+  "venue": "Defence Science Journal",
+  "authors": [
+   "D. Chatterjee",
+   "Alok Singh Chauhan",
+   "Venkat .",
+   "Daisy Priya Tigga",
+   "D.K Das"
+  ],
+  "abstract": "Turbo-fan gas turbine engines, or simply turbo-fan engines (STFEs), are used for powering both manned aircrafts and unmanned air vehicles (UAVs). The high pressure turbine section of such engines use Ni-base superalloy cast rotor blades because of their good mechanical properties at high operating temperatures. The present paper provides the technical/technological details of the various aspects associated with development and manufacturing of high pressure turbine blades (HPTBs) for utilization in an indigenously-developed small turbo-fan engine. Vacuum investment casting process has been adopted for realization of the above equiaxed components using a Ni-base superalloy",
+  "doi": "10.14429/dsj.73.18719",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用",
+   "熔煉與澆鑄",
+   "高溫合金"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "core",
+  "collected": "2027-01-01"
+ },
+ {
+  "id": "p-474d510709b7cb1f",
+  "title": "Stress and strain analysis of UAV hexacopter frame using finite element method",
+  "link": "https://doi.org/10.1063/5.0119804",
+  "published": "2023-01-01T00:00:00+00:00",
+  "venue": "AIP conference proceedings",
+  "authors": [
+   "Husaini Husaini",
+   "DIO Fahmi Putra",
+   "Syahriza",
+   "Akhyar Akhyar"
+  ],
+  "abstract": "An unmanned aerial vehicle (UAV) or drone is an aircraft driven without a pilot and its design process requires calculating the strength of the frame structure to accommodate the load to be carried in different weather conditions. Therefore, this study aimed to analyze the strength and durability of UAV Hexacopter frame during flight through a stress and strain analysis conducted using the Finite Element Method. The materials used include carbon fiber, magnesium alloy AZ91D-F, and aluminum casting A356.0-T6 with the loads varied separately at the end of each of their arms and centers. The maximum stress value from the simulation of the load on these parts was found to be 2.80 MPa and 6.38 MPa for the carbon fiber material, 2. 66 MPa and 6.11 MPa for magnesium alloy AZ91D-F, and 2.68 MPa and 6.15 MPa for aluminum casting A356.0-T6 respectively. Moreover, the yield strength for the carbon fiber material was 22300 MPa, Magnesium alloy AZ91D-F was 150 MPa, and Aluminum casting A356.0-T6 was 152 MPa and these values were considered safe. These results showed that the material with the highest strength value is Carbon fiber material but the Magnesium alloy AZ91D-F and Aluminum casting A356.0-T6 can also be used as alternative materials to produce UAV frames.",
+  "doi": "10.1063/5.0119804",
+  "source": "OpenAlex",
+  "topics": [
+   "無人機應用",
+   "鈦與輕合金",
+   "模擬與數位製造"
+  ],
+  "summary": "",
+  "importance": 0,
+  "title_zh": "",
+  "abstract_zh": "",
+  "tier": "related",
+  "collected": "2027-01-01"
+ },
+ {
   "id": "p-0b4e43b3851e3c95",
   "title": "Grain structure tailoring and substantial strengthening by nitrogen doping in as-cast Ti 2− x ZrHf 0.5 VNb 0.5 (TiN) x refractory high-entropy alloys",
   "link": "https://www.sciencedirect.com/science/article/pii/S1005030226011825?dgcid=rss_sd_all",

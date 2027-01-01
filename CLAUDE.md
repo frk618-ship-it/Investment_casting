@@ -31,6 +31,7 @@ set -o pipefail; python -m pytest -q
 
 - **來源角色**:`watchlist.yaml` 的 role 沿用靶材版代號,意思不同:producer=精鑄廠、distributor=母合金與材料商、equipment=設備與耗材、process=航太與能源客戶、packaging=其他應用客戶。
 - **「casting」是常見字**:`research.py` 的 `relevance()` 排除 tape / slip / solution casting 等;改規則後跑 `test_relevance_tiers`。
+- **無人機文獻**:`config/watchlist.yaml` 的 `drone_queries` 回溯 5 年(`drone_days`),其他文獻只看 30 天;收錄規則在 `research.py` 的 `_drone_relevance` / `about_drones`(單獨的 turbojet 不算無人機;UAV 也可能是超音波輔助振動)。OpenAlex 每個查詢最多 5 個布林運算子。
 - **鎳價**:行情頁是 `NICK.L`(ETC)代理值;首頁的精煉鎳是 SMM 人民幣/噸,兩者不能直接比較。
 - **期貨報價**:Yahoo 的 `ALI=F`、`HRC=F`、`HG=F` 最新價是主力合約、歷史卻是快到期合約,換月時會算出假漲跌(鋁曾顯示 -8.58%,實際 -3.02%)。`casting_news_agent/futures.py` 改讀成交量最大的單一合約(如 `ALIH27`),只用已收盤的日線;每日報告、行情預警與週報都靠它,`reports/market/settlements.json` 逐日記錄收盤價與同一張合約的前一日價,週報用它串接算整週漲跌(缺資料時退回每日報告)。不要改回直接用 `=F` 算漲跌。
 - **FinMind** 在雲端常回 402(限流);**MOPS** 金額單位是千元,`mops.py` 已換算。

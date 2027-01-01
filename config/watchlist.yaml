@@ -776,6 +776,18 @@ research:
     - 3D printed pattern investment casting
     - 熔模铸造
     - 精密鋳造
+  # 無人機零件的精密鑄造(專題):論文少,所以回溯 5 年;報告過的不會重複出現。
+  # 收錄無人機(含小型渦輪引擎)金屬零件的鑄造研究,以及和鑄造競爭的金屬 3D 列印;每個搜尋最多 5 個布林運算子(OpenAlex 限制)。
+  drone_days: 1825
+  drone_queries:
+    - '(drone OR UAV OR "unmanned aerial") AND (casting OR foundry)'
+    - '(unmanned OR multirotor OR quadcopter) AND (casting OR "investment casting")'
+    - '(drone OR UAV OR "unmanned aerial") AND ("magnesium alloy" OR "cast aluminum")'
+    - '(drone OR UAV OR "unmanned aerial") AND ("metal additive manufacturing" OR "selective laser melting")'
+    - '(drone OR UAV OR "unmanned aerial") AND ("turbine blade" OR superalloy) AND casting'
+    - '("micro turbojet" OR "small turbojet" OR "small turbofan") AND (casting OR "additive manufacturing")'
+    - '(eVTOL OR "low-altitude economy") AND (casting OR alloy)'
+    - 无人机 AND 铸造
   arxiv_queries:              # 合併成一次 arXiv 查詢(OR),避免連續請求被限流
     - investment casting
     - directional solidification superalloy
@@ -783,6 +795,7 @@ research:
 
   # 依製程 / 技術分類(關鍵字比對標題與摘要,可多選)
   topics:
+    無人機應用: [drone, UAV, unmanned aerial, 無人機]   # 實際比對規則在 research.py 的 about_drones
     蠟模與脫蠟: [wax, wax pattern, pattern wax, dewaxing, burnout, burn-out, 蠟, 蜡, 脫蠟, 脱蜡, 消失模]
     陶瓷殼模: [ceramic shell, shell mould, shell mold, investment shell, slurry, face coat, facecoat, stucco, colloidal silica, zircon, 殼模, 型壳, 型殼, 面層]
     陶瓷型芯: [ceramic core, ceramic cores, silica-based core, alumina-based core, core leaching, 型芯, 陶芯]

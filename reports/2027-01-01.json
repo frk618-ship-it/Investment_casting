@@ -302,5 +302,492 @@
       "source": "Yahoo Finance HRCG27",
       "change_pct": 0.13
     }
-  ]
+  ],
+  "papers": [
+    {
+      "id": "p-8ed12384582fe145",
+      "title": "Additive manufacturing in UAV development: a review of processes, materials, mechanical performance, and component applications",
+      "link": "https://doi.org/10.30811/jpl.v24i5.9064",
+      "published": "2026-10-30T00:00:00+00:00",
+      "venue": "Jurnal POLIMESIN",
+      "authors": [
+        "Muhammad Ikhlas",
+        "Mohammad Zaini Ma'ruf",
+        "Yasya Khalif Perdana Saleh",
+        "Nurul Jumiati",
+        "Taufik Kurniawan",
+        "Abubakar As’siddiq",
+        "Fakhril Husain"
+      ],
+      "abstract": "Unmanned Aerial Vehicles (UAVs) increasingly require lightweight structures, complex geometries, and high functional efficiency, while conventional manufacturing is constrained by geometric limitations, lengthy assembly, and high tooling costs. Additive Manufacturing (AM) offers an alternative through layer-by-layer fabrication, design flexibility, and reduced material waste. This review examines the role of AM in UAV fabrication by comparing five principal AM routes: Fused Deposition Modeling (FDM), Selective Laser Sintering (SLS), Stereolithography (SLA), Selective Laser Melting/Laser Powder Bed Fusion (SLM/LPBF), and Directed Energy Deposition (DED). The review evaluates the relationships among manufacturing process, material system, mechanical performance, and UAV component requirements, including lightweight design, geometric complexity, rapid prototyping, and low-volume production. The findings indicate that FDM with continuous carbon fiber reinforcement is well suited to lightweight structural frames and landing gear, while SLS using PA12 is advantageous for geometrically complex polymer components. SLA is suitable for precision mechanisms, whereas SLM/LPBF using titanium alloys is more appropriate for high-strength brackets and load-bearing components. DED is mainly applicable to repair and large-scale metallic fabrication. However, limitations including anisotropy, process sensitivity, dimensional variability, and limited operational validation remain important challenges. Overall, no single AM process satisfies all UAV requirements. Process selection should therefore consider component function, material behavior, mechanical loading, and service conditions. By mapping these interdependencies, this review provides a structured basis for evidence-based AM process selection and highlights future research directions for reliable UAV development.",
+      "doi": "10.30811/jpl.v24i5.9064",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用",
+        "熔煉與澆鑄",
+        "鈦與輕合金",
+        "模擬與數位製造",
+        "3D 列印與快速鑄造"
+      ],
+      "summary": "回顧五種積層製造在無人機的應用:鈦合金 SLM/LPBF 較適合高強度支架與承力件,DED 主要用於修補與大型金屬件;異向性、尺寸變異與實際運作驗證不足仍是瓶頸,是脫蠟鑄造在小型承力件上的競爭製程。",
+      "importance": 3,
+      "title_zh": "無人機開發中的積層製造:製程、材料、機械性能與零件應用回顧",
+      "abstract_zh": "無人機(UAV)愈來愈需要輕量結構、複雜幾何與高功能效率,傳統製造則受限於幾何、組裝耗時與高模具成本。積層製造(AM)以逐層成形、設計彈性與減少材料浪費提供另一種選擇。本回顧比較五種主要 AM 路線在無人機製造中的角色:熔融沉積(FDM)、選擇性雷射燒結(SLS)、光固化(SLA)、選擇性雷射熔融/雷射粉床熔融(SLM/LPBF)與定向能量沉積(DED),並評估製程、材料系統、機械性能與無人機零件需求(輕量設計、幾何複雜度、快速打樣與小量生產)之間的關係。結果顯示,連續碳纖維強化的 FDM 適合輕量結構骨架與起落架,使用 PA12 的 SLS 適合幾何複雜的高分子零件;SLA 適合精密機構,使用鈦合金的 SLM/LPBF 則較適合高強度支架與承力件;DED 主要用於修補與大型金屬件。不過,異向性、製程敏感度、尺寸變異與實際運作驗證有限,仍是重要挑戰。",
+      "tier": "related"
+    },
+    {
+      "id": "p-34786524b461a301",
+      "title": "Thermal monitoring of solidification in molded casting of drone landing leg",
+      "link": "https://doi.org/10.1007/s00170-026-19162-7",
+      "published": "2026-09-18T00:00:00+00:00",
+      "venue": "The International Journal of Advanced Manufacturing Technology",
+      "authors": [
+        "Sadettin Cem Altıparmak",
+        "Maher Zayed",
+        "Samuel Hawk",
+        "M. Baddi",
+        "Jesus Degollado",
+        "Ahmed Bendaouia",
+        "Jianzhi Li"
+      ],
+      "abstract": "This paper presents the design, fabrication, and thermal characterization of an acrylonitrile butadiene styrene (ABS) mold produced by fused deposition modeling (FDM) extrusion-based additive manufacturing used for the wax casting of a drone landing leg. A thermal monitoring framework, consisting of four K-type thermocouples logged at 1 s intervals, was deployed across six casting trials to capture the complete solidification cycle, yielding 84,717 time-stamped measurements. The study focuses on thermal data analysis and materials science interpretation through descriptive statistics, normality diagnostics, inter-trial Kruskal–Wallis tests, phase-duration analysis, rolling-variance monitoring, and inter-channel Pearson correlation. Key findings include a persistent spatial temperature hierarchy among the four sensor channels (CH2 > CH1 > CH4 > CH3) with temperature differences of 6–8 $$ ^{\\circ }\\text {C}$$ across all trials, a propagation delay of up to 3.2 min between the first-contact and thermally inertial sensor locations, non-Gaussian right-skewed temperature distributions in every channel (consistent with Newtonian cooling), and statistically significant inter-trial variability ( $$H_{\\textrm{CH3}} = 3{,}190$$ , $$p < 0.0001$$ ), driven primarily by pour temperature differences. The rolling 60 s standard deviation is identified as the most effective real-time indicator for monitoring the solidification process in this geometry. The results are discussed in the context of soy wax solidification physics, the thermal resistance of the ABS mold, and their implications for future aluminum casting applications.",
+      "doi": "10.1007/s00170-026-19162-7",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用",
+        "蠟模與脫蠟",
+        "模擬與數位製造",
+        "3D 列印與快速鑄造"
+      ],
+      "summary": "以 3D 列印的 ABS 模具澆鑄無人機起落架腳蠟件,用四支熱電偶記錄六次試驗的凝固過程;60 秒滾動標準差是最有效的即時監測指標,批次差異主要來自澆注溫度。可供小量蠟型開模與射蠟參數管控參考。",
+      "importance": 3,
+      "title_zh": "無人機起落架腳模內澆鑄凝固過程的熱監測",
+      "abstract_zh": "本文針對以熔融沉積(FDM)積層製造製作、用於無人機起落架腳蠟件澆鑄的丙烯腈-丁二烯-苯乙烯(ABS)模具,進行熱監測與熱特性分析。研究在六次澆鑄試驗中布置四支 K 型熱電偶、每 1 秒記錄一次,完整擷取凝固週期,共得 84,717 筆帶時間標記的量測值。分析方法包括敘述統計、常態性診斷、試驗間 Kruskal–Wallis 檢定、各階段時間分析、滾動變異監測與通道間 Pearson 相關。主要發現為:四個感測通道之間存在穩定的空間溫度高低順序(CH2 > CH1 > CH4 > CH3),所有試驗的溫差為 6–8 °C;最先接觸與熱慣性較大的感測位置之間,傳遞延遲最長達 3.2 分鐘;各通道的溫度分布皆非高斯且右偏(與牛頓冷卻一致);試驗間的變異具統計顯著性(H_CH3 = 3,190,p < 0.0001),主要由澆注溫度差異造成。60 秒滾動標準差是此幾何下監測凝固過程最有效的即時指標。",
+      "tier": "core"
+    },
+    {
+      "id": "p-49064d8676b21257",
+      "title": "Metal additive manufacturing for unmanned aerial vehicle propulsion: a narrative review of recent advances in gas turbine systems",
+      "link": "https://doi.org/10.3389/fmats.2026.1910551",
+      "published": "2026-08-27T00:00:00+00:00",
+      "venue": "Frontiers in Materials",
+      "authors": [
+        "Alberto A. Boretti"
+      ],
+      "abstract": "Metal additive manufacturing (MAM) is revolutionizing the design and production of high-performance components across the aerospace sector. This narrative review examines recent research on gas turbine propulsion systems for unmanned aerial vehicles (UAVs), with a particular focus on the transformative role of metal additive manufacturing (MAM) in enabling lighter, more efficient, and more complex engine architectures. The study analyzes the operating principles, performance characteristics, and applications of turbojet, turbofan, and turboprop engines while highlighting key technological advances in hybridization, cycle optimization, and advanced manufacturing. Particular attention is given to MAM of high-temperature alloys (e.g., Inconel, titanium aluminides) and the integration of topology-optimized lattice structures, internal cooling channels, and monolithic rotors. Recent studies on additive manufacturing (AM) for drone components—including metal-doped plastics, composite filaments, and high-performance polymers—provide complementary insights into material selection, structural integrity, and functional integration that are directly relevant to gas turbine development. The study also incorporates the emerging roles of Life Cycle Assessment (LCA) in evaluating environmental sustainability and the use of machine learning for advanced fault diagnostics. Drawing on thermodynamic analyses, experimental studies, and modelling efforts, this review identifies current challenges and future directions in MAM for UAV propulsion, and briefly discusses potential cross-fertilization with biomedical AM, where similar challenges in process control, microstructure optimization, and post-processing are being addressed.",
+      "doi": "10.3389/fmats.2026.1910551",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用",
+        "高溫合金",
+        "鈦與輕合金",
+        "模擬與數位製造",
+        "3D 列印與快速鑄造"
+      ],
+      "summary": "回顧無人機用渦輪噴射、渦輪扇與渦輪螺旋槳引擎採用金屬積層製造的進展,涵蓋 Inconel 與鈦鋁、內部冷卻流道和一體式轉子;小型引擎熱段零件是精鑄與金屬列印直接競爭的領域。",
+      "importance": 3,
+      "title_zh": "金屬積層製造用於無人機推進系統:燃氣渦輪系統近期進展的敘述性回顧",
+      "abstract_zh": "金屬積層製造(MAM)正改變航太領域高性能零件的設計與生產。本敘述性回顧檢視無人機(UAV)燃氣渦輪推進系統的近期研究,特別聚焦 MAM 在實現更輕、更有效率、更複雜的引擎架構上的角色。研究分析渦輪噴射、渦輪扇與渦輪螺旋槳引擎的運作原理、性能特性與應用,並說明混合動力化、循環最佳化與先進製造等關鍵技術進展。特別關注高溫合金(例如 Inconel、鈦鋁化合物)的 MAM,以及拓撲最佳化晶格結構、內部冷卻流道與一體式轉子的整合。近期無人機零件的積層製造研究(包括摻金屬塑膠、複合線材與高性能聚合物)也對材料選擇、結構完整性與功能整合提供補充見解,與燃氣渦輪開發直接相關。本研究並納入生命週期評估(LCA)在環境永續評估上的角色,以及機器學習在進階故障診斷的應用。本回顧依據熱力學分析、實驗研究與建模成果,指出目前的挑戰。",
+      "tier": "related"
+    },
+    {
+      "id": "p-2b91f5ad7e04d0a9",
+      "title": "铝镁合金有色铸造缺陷控制工艺分析",
+      "link": "https://doi.org/10.64216/3080-1508.26.07.113",
+      "published": "2026-06-20T00:00:00+00:00",
+      "venue": "工程技术论坛",
+      "authors": [
+        "Xiaolong Chen"
+      ],
+      "abstract": "铝镁合金凭借低密度、高比强度及优良的耐蚀性、电磁屏蔽性能，成为航天领域非承力、次承力结构件的核心选材，广泛应用于航天器舱体、发动机机匣、无人机舵面等关键部件制造。有色铸造作为铝镁合金成型的核心工艺，其过程稳定性直接关系航天部件服役可靠性与运行安全性，实际生产中，裂纹、针孔、偏析及夹渣等缺陷频发，严重制约该类合金在航天领域的规模化应用。结合航天铝镁合金铸件严苛服役标准，本文系统剖析典型铸造缺陷形成机制，整合近年航天铸造领域实践经验与技术研究成果，提出针对性缺陷控制工艺方案，通过优化熔炼、浇注、凝固等关键环节工艺参数，实现铸造缺陷精准管控，为航天用铝镁合金有色铸造件高质量生产提供技术支撑。",
+      "doi": "10.64216/3080-1508.26.07.113",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用",
+        "熔煉與澆鑄",
+        "缺陷與品質檢測"
+      ],
+      "summary": "整理航太鋁鎂合金鑄件裂紋、針孔、偏析與夾渣的成因,提出熔煉、澆注、凝固參數的管控方案,應用例包括無人機舵面與引擎機匣;屬製程經驗整理,摘要沒有提供量化改善數據。",
+      "importance": 2,
+      "title_zh": "鋁鎂合金有色鑄造缺陷控制工藝分析",
+      "abstract_zh": "鋁鎂合金憑藉低密度、高比強度及優良的耐蝕性、電磁屏蔽性能，成為航天領域非承力、次承力結構件的核心選材，廣泛應用於航天器艙體、發動機機匣、無人機舵面等關鍵部件製造。有色鑄造作為鋁鎂合金成型的核心工藝，其過程穩定性直接關係航天部件服役可靠性與運行安全性，實際生產中，裂紋、針孔、偏析及夾渣等缺陷頻發，嚴重製約該類合金在航天領域的規模化應用。結合航天鋁鎂合金鑄件嚴苛服役標準，本文系統剖析典型鑄造缺陷形成機制，整合近年航天鑄造領域實踐經驗與技術研究成果，提出針對性缺陷控制工藝方案，通過優化熔鍊、澆注、凝固等關鍵環節工藝參數，實現鑄造缺陷精準管控，為航天用鋁鎂合金有色鑄造件高質量生產提供技術支撐。",
+      "tier": "core"
+    },
+    {
+      "id": "p-6181017dcc3fd226",
+      "title": "Numerical Optimization of Investment‑Cast Wheel Components for Drone Applications using MAGMASOFT®",
+      "link": "https://doi.org/10.7494/jcme.2026.10.2.42",
+      "published": "2026-06-18T00:00:00+00:00",
+      "venue": "Journal of Casting & Materials Engineering",
+      "authors": [
+        "Joshua Samuel Isaac Jonthala",
+        "Janusz Lelito"
+      ],
+      "abstract": "Investment casting technology of thin‑walled components for drone applications requires precise filling and solidification control to minimise porosity and ensure structural integrity. Porosity is one of the most common defects found in castings, and its prediction and analysis are essential for improving the quality of complex superalloy components. In this work, porosity-related defects were examined using the MAGMASOFT® 6.1 numerical simulation software for casting, focusing on the filling and solidification behaviour of an investment casting wheel body component in drone applications. A series of simulations were performed, and two design and simulation versions were developed, analysed and compared. The wheel body component selected for this work is made of IN713 superalloy. The numerical modelling included the assessment of porosity distribution, hot spot formation, filling behaviour, cooling, and solidification patterns. Fifteen combinations of alloy and shell initial temperatures were evaluated to determine the most favourable thermal conditions for reducing porosity, considering the specific geometry and casting characteristics of the wheel. Based on the initial results, the casting design was modified by adjusting the runner geometry and assembly configuration. This study introduces a two-stage simulation approach to optimise porosity reduction. The second version of the simulations demonstrated a noticeable reduction in pores, particularly in critical regions of the wheel body. The findings can support drone component manufacturers in improving casting reliability. The results confirm that simulation-driven optimisation of the casting design and thermal parameters can significantly improve the quality of the components produced by investment casting technology.",
+      "doi": "10.7494/jcme.2026.10.2.42",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用",
+        "高溫合金",
+        "缺陷與品質檢測",
+        "模擬與數位製造"
+      ],
+      "summary": "以 MAGMASOFT 6.1 模擬無人機用 IN713 高溫合金薄壁輪體的脫蠟鑄造,評估 15 組合金與殼模初始溫度,再修改流道與組樹方式;第二版設計的孔隙明顯減少,做法可直接用在小型渦輪輪件的澆鑄方案設計。",
+      "importance": 4,
+      "title_zh": "以 MAGMASOFT® 對無人機用脫蠟鑄造輪體零件進行數值最佳化",
+      "abstract_zh": "無人機用薄壁零件的脫蠟鑄造需要精確控制充填與凝固,才能降低孔隙並確保結構完整性。孔隙是鑄件最常見的缺陷之一,其預測與分析對提升複雜高溫合金零件的品質至關重要。本研究使用 MAGMASOFT® 6.1 鑄造數值模擬軟體檢視與孔隙相關的缺陷,聚焦無人機用脫蠟鑄造輪體零件的充填與凝固行為。研究進行一系列模擬,並建立、分析與比較兩個設計與模擬版本。所選輪體零件以 IN713 高溫合金製成。數值模型評估了孔隙分布、熱點形成、充填行為、冷卻與凝固型態。考量輪體的特定幾何與鑄造特性,共評估 15 組合金與殼模初始溫度組合,以找出最有利於降低孔隙的熱條件。根據初步結果,透過調整流道幾何與組樹配置修改鑄造設計。本研究提出兩階段模擬方法來優化孔隙的降低;第二版模擬顯示孔隙明顯減少,特別是在關鍵區域。",
+      "tier": "core"
+    },
+    {
+      "id": "p-fd2d584477e40247",
+      "title": "The Use of Advanced Methods of Designing Ground-based Drones for Agricultural Work",
+      "link": "https://doi.org/10.33267/2072-9642-2026-5-28-31",
+      "published": "2026-05-01T00:00:00+00:00",
+      "venue": "Machinery and Equipment for Rural Area",
+      "authors": [
+        "D.O. Sergeev",
+        "Otari Nazirovich Didmanidze",
+        "O.V. Zakarchersky"
+      ],
+      "abstract": "Methods of designing unmanned ground systems for agricultural production, the potential for application, and the efficiency of these technologies are considered. The most promising materials for the production of unmanned equipment, manufacturing and finishing methods for parts are presented, and the advantages and disadvantages of aluminum casting alloys are identified.",
+      "doi": "10.33267/2072-9642-2026-5-28-31",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用"
+      ],
+      "summary": "討論農用地面無人載具的設計、材料與零件製造方法,並整理鑄造鋁合金的優缺點;對象是地面載具,不是飛行無人機,摘要也沒有具體數據。",
+      "importance": 2,
+      "title_zh": "農業用地面無人載具的先進設計方法",
+      "abstract_zh": "本文探討農業生產用無人地面系統的設計方法、應用潛力與這些技術的效率,介紹製造無人設備最具前景的材料、零件的製造與精加工方法,並指出鑄造鋁合金的優點與缺點。",
+      "tier": "related"
+    },
+    {
+      "id": "p-78eb4df6c1919d0e",
+      "title": "Experimental Analysis of an AZ31 Magnesium Alloy Structural FPV Drone Frame: Comparison with Aluminum and Carbon Fiber",
+      "link": "https://doi.org/10.3390/pr14091361",
+      "published": "2026-04-24T00:00:00+00:00",
+      "venue": "Processes",
+      "authors": [
+        "Andrzej Milenin"
+      ],
+      "abstract": "This study investigates the thermal and vibration-attenuation performance of a novel 7-inch FPV drone frame manufactured from cast AZ31 magnesium alloy (MG), compared to 6061-T6 aluminum (AL) and carbon fiber (CF) composite structures under an extreme payload of 2 kg. Using quantitative spectral analysis of Blackbox flight logs, the research demonstrates that the MG frame provides superior system-level vibration damping, particularly under high-stress conditions. Under a 2 kg payload, the MG frame exhibited a 49% reduction in vibration power compared to the AL frame. Spectral data identified primary resonance peaks for the MG frame at 147 Hz (0 kg) and 204 Hz (2 kg), whereas the AL frame showed significantly higher frequency peaks at 179.5 Hz (0 kg) and 239.4 Hz (2 kg). Comparative modal hammer tests further validated these findings, with the magnesium design exhibiting lower impulse energy (0.22 mW/Hz) and faster decay than aluminum (0.24 mW/Hz). Thermal imaging analysis showed better motor cooling for the metallic frames; average motor temperatures on the magnesium frame (51.8 °C) and AL frame (50.3 °C) were significantly lower than on the CF structure (77.5 °C). The findings establish that AZ31 magnesium alloy offers an excellent synergy of lightweight stiffness and damping capacity, making it a viable alternative for heavy-duty FPV platforms requiring high signal integrity.",
+      "doi": "10.3390/pr14091361",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用",
+        "鈦與輕合金"
+      ],
+      "summary": "用鑄造 AZ31 鎂合金製作 7 吋 FPV 無人機機架,2 公斤負載下振動功率比 6061-T6 鋁機架低 49%,馬達平均溫度 51.8 °C,明顯低於碳纖維機架的 77.5 °C;顯示鎂合金鑄件在重載無人機機架有發展空間。",
+      "importance": 3,
+      "title_zh": "AZ31 鎂合金 FPV 無人機結構機架的實驗分析:與鋁合金及碳纖維比較",
+      "abstract_zh": "本研究探討以鑄造 AZ31 鎂合金(MG)製造的新型 7 吋 FPV 無人機機架的熱與減振性能,並在 2 公斤的極端負載下與 6061-T6 鋁合金(AL)及碳纖維(CF)複合材料結構比較。透過 Blackbox 飛行紀錄的定量頻譜分析,研究顯示 MG 機架具有較佳的系統級減振能力,在高應力條件下尤其明顯。2 公斤負載下,MG 機架的振動功率比 AL 機架低 49%。頻譜資料顯示 MG 機架的主要共振峰為 147 Hz(0 公斤)與 204 Hz(2 公斤),AL 機架則明顯較高,為 179.5 Hz(0 公斤)與 239.4 Hz(2 公斤)。模態敲擊比較測試進一步驗證這些結果,鎂合金設計的衝擊能量較低(0.22 mW/Hz),衰減也比鋁合金(0.24 mW/Hz)快。熱影像分析顯示金屬機架的馬達散熱較佳;鎂機架(51.8 °C)與 AL 機架(50.3 °C)的平均馬達溫度明顯低於 CF 結構(77.5 °C)。結果證實 AZ31 鎂合金兼具輕量剛性與阻尼能力,是需要高訊號完整性的重載 FPV 平台可行的替代材料。",
+      "tier": "related"
+    },
+    {
+      "id": "p-945e14b586c89f10",
+      "title": "Advanced Manufacturing Routes for VTOL UAV Component: A Life Cycle Comparison of CNC Milling, Selective Laser Melting, and Metal Extrusion",
+      "link": "https://doi.org/10.3390/su18062707",
+      "published": "2026-03-10T00:00:00+00:00",
+      "venue": "Sustainability",
+      "authors": [
+        "Neslihan Top"
+      ],
+      "abstract": "Additive manufacturing (AM) has emerged as an enabling technology for producing lightweight and geometrically complex components in aerospace applications. This study investigates alternative manufacturing routes for a critical servo bracket used in a Vertical Take-Off and Landing (VTOL) Unmanned Aerial Vehicle (UAV) platform, aiming to comparatively evaluate their environmental, economic, and operational performance within a life cycle perspective. The servo bracket was manufactured using CNC milling, Selective Laser Melting (SLM), and Metal Extrusion Additive Manufacturing (MEX/M) and the three routes were assessed using Life Cycle Assessment (LCA), Life Cycle Cost (LCC), and process-based indicators, including production time and production process. The results indicate that CNC milling exhibits the highest carbon footprint per part (156.3 kg CO2-eq.), mainly due to aluminium chip waste, whereas electricity consumption is the dominant contributor in SLM. Production times were 8.9 h for CNC, 52.7 h for SLM, and 71.6 h for MEX/M. From an economic perspective, CNC provides the lowest unit cost, while SLM is associated with the highest cost due to machine depreciation. Overall, the findings highlight distinct trade-offs between conventional and metal additive manufacturing routes and provide a life cycle-based decision framework for selecting suitable manufacturing strategies for VTOL UAV structural components.",
+      "doi": "10.3390/su18062707",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用",
+        "熔煉與澆鑄",
+        "3D 列印與快速鑄造"
+      ],
+      "summary": "比較 VTOL 無人機伺服支架的三種製程:CNC 單件成本最低、工時 8.9 小時,但碳足跡最高(156.3 kg CO2-eq.);SLM 成本最高、工時 52.7 小時。研究沒有納入鑄造,但數據可作為評估精鑄支架成本與碳排的對照。",
+      "importance": 3,
+      "title_zh": "VTOL 無人機零件的先進製造路線:CNC 銑削、選擇性雷射熔融與金屬擠出的生命週期比較",
+      "abstract_zh": "積層製造(AM)已成為航太應用中生產輕量且幾何複雜零件的關鍵技術。本研究探討垂直起降(VTOL)無人機(UAV)平台關鍵伺服支架的替代製造路線,以生命週期觀點比較其環境、經濟與營運績效。該伺服支架分別以 CNC 銑削、選擇性雷射熔融(SLM)與金屬擠出積層製造(MEX/M)製作,並以生命週期評估(LCA)、生命週期成本(LCC)及生產時間、生產流程等製程指標評估三種路線。結果顯示,CNC 銑削的單件碳足跡最高(156.3 kg CO2-eq.),主因是鋁屑浪費;SLM 的主要來源則是用電。生產時間分別為 CNC 8.9 小時、SLM 52.7 小時、MEX/M 71.6 小時。就經濟面而言,CNC 單件成本最低,SLM 因設備折舊而成本最高。整體而言,結果突顯傳統製造與金屬積層製造路線之間的取捨,並為 VTOL 無人機結構件選擇合適的製造策略提供以生命週期為基礎的決策架構。",
+      "tier": "related"
+    },
+    {
+      "id": "p-27b8604512f554d9",
+      "title": "Lightweight design for additively manufactured joint structures of UAV wing based on topology optimization",
+      "link": "https://doi.org/10.12073/j.hjxb.20241122004",
+      "published": "2026-02-01T00:00:00+00:00",
+      "venue": "Transactions of the China Welding Institution",
+      "authors": [
+        "Yuhang Duan",
+        "Jianfeng WANG",
+        "Lujing Hao",
+        "Shuaichao Yuan",
+        "Xiaohong Zhan"
+      ],
+      "abstract": "To achieve multi-objective synergistic optimization among lightweight characteristics, high strength, and additive manufacturing feasibility for the joint structures of the large-scale unmanned aerial vehicle (UAV) wing, a synergistic design method integrating topology optimization with static iterative analysis was innovatively proposed under self-supporting process constraints. Based on the characteristics of selective laser melting (SLM) technology, the topology optimization of the wall panel of the Al-Mg-Sc-Zr high-strength aluminum alloy joint was performed by using the variable density method, namely SIMP. A process constraint of an overhang angle θ ≥ 45° was firstly introduced, with stress not exceeding 180 MPa as the strength objective and a 60% mass reduction as the lightweight constraint, thereby achieving simultaneous optimization of structural performance and manufacturing feasibility. By finite element analysis verification, the optimized joint’s mass was reduced by 13.78%; the maximum equivalent stress decreased from 183.251 MPa to 175.451 MPa (a reduction of 4.4%) with a more rational stress distribution; the maximum deformation of 0.079 mm still meets the deformation limit of 0.1 mm. The results show that the simultaneous improvement of lightweighting and load-bearing property is realized, providing an innovative approach and practical basis for the “design and manufacturing integration” of UAV load-bearing components.",
+      "doi": "10.12073/j.hjxb.20241122004",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用",
+        "熔煉與澆鑄",
+        "鈦與輕合金",
+        "模擬與數位製造",
+        "3D 列印與快速鑄造"
+      ],
+      "summary": "以拓撲最佳化設計大型無人機機翼的 Al-Mg-Sc-Zr 鋁合金接頭並以 SLM 製程為前提,模擬結果減重 13.78%,最大等效應力降至 175.451 MPa;目前只有有限元素驗證,屬金屬列印取代傳統承力件的案例。",
+      "importance": 2,
+      "title_zh": "以拓撲最佳化進行積層製造無人機機翼接頭結構的輕量化設計",
+      "abstract_zh": "為使大型無人機(UAV)機翼接頭結構在輕量化、高強度與積層製造可行性之間達成多目標協同最佳化,本研究在自支撐製程限制下,提出結合拓撲最佳化與靜力迭代分析的協同設計方法。依據選擇性雷射熔融(SLM)技術的特性,採用變密度法(SIMP)對 Al-Mg-Sc-Zr 高強度鋁合金接頭的壁板進行拓撲最佳化。首先引入懸垂角 θ ≥ 45° 的製程限制,以應力不超過 180 MPa 為強度目標、質量減少 60% 為輕量化限制,同時達成結構性能與製造可行性的最佳化。經有限元素分析驗證,最佳化後接頭質量減少 13.78%;最大等效應力由 183.251 MPa 降至 175.451 MPa(降低 4.4%),應力分布更合理;最大變形量 0.079 mm,仍符合 0.1 mm 的變形限制。結果顯示可同時改善輕量化與承載性能,為無人機承力件的「設計製造一體化」提供創新方法與實務依據。",
+      "tier": "related"
+    },
+    {
+      "id": "p-3e6bd622740ac356",
+      "title": "Design and sizing of a fully modular micro-turbojet combustion chamber for field-serviceable operation.",
+      "link": "https://doi.org/10.2514/6.2026-114648",
+      "published": "2026-01-01T00:00:00+00:00",
+      "venue": "AIAA Regional Student Conferences",
+      "authors": [
+        "Braxton Aylor",
+        "Aiden Martin-Teakell"
+      ],
+      "abstract": "This paper presents the design and manufacturing approach of a modular annular combustor developed for a micro-turbojet engine, with emphasis on maintainability, interchangeability, and compatibility with additive manufacturing. The motivation for this work is to enable rapid evaluation of combustor geometries while minimizing disassembly time and fabrication complexity in small-scale turbojet systems. The growing focus on unmanned aerial systems has increased interest in small propulsion components that emphasize rapid fabrication and ease of maintenance. The combustor is designed as a self-contained module that interfaces directly with the compressor exit and turbine inlet, allowing removal and replacement without heavy modification to surrounding engine components. Rather than validating a specific combustor configuration, this study establishes a physics-based preliminary sizing methodology and demonstrates it by generating a representative combustor geometry suitable for future CFD and experimental evaluation. The resulting analysis led to a splash plate design featuring eight circumferentially distributed fuel injectors. A non-swirling inlet configuration is used to preserve axial momentum and support vaporization at the combustor scale along with plunged liner holes to improve airflow penetration. Material selection and manufacturing approach were driven by the requirement to produce the combustor as a single, fully additively manufactured component, including the integrated fuel delivery passages. Inconel 718 is ideal due to its high-temperature strength, oxidation resistance, and established compatibility with metal additive manufacturing processes. The proposed combustor design method supports researchers and developers of unmanned propulsion systems by enabling rapid iteration, reduced maintenance time, and modular testing of alternative combustor designs.",
+      "doi": "10.2514/6.2026-114648",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用",
+        "高溫合金",
+        "3D 列印與快速鑄造"
+      ],
+      "summary": "提出微型渦輪噴射引擎的模組化環形燃燒室,整件以積層製造一體成形,方便快速更換與測試;目前只完成初步尺寸設計,尚未做 CFD 與實驗驗證。反映無人機小型推進零件偏好快速製造。",
+      "importance": 2,
+      "title_zh": "可現場維修的全模組化微型渦輪噴射引擎燃燒室設計與尺寸計算",
+      "abstract_zh": "本文提出微型渦輪噴射引擎用模組化環形燃燒室的設計與製造方法,重點在可維護性、可互換性以及與積層製造的相容性。研究動機是在小型渦輪噴射系統中快速評估燃燒室幾何,同時減少拆解時間與製造複雜度。無人飛行系統日益受到重視,使強調快速製造與易於維護的小型推進零件更受關注。燃燒室設計為獨立模組,直接與壓縮機出口及渦輪入口銜接,可拆換而不需大幅改動周邊引擎零件。本研究並非驗證特定燃燒室配置,而是建立以物理為基礎的初步尺寸設計方法,並產生一個適合後續 CFD 與實驗評估的代表性燃燒室幾何作為示範。分析結果為具有八個沿圓周分布燃油噴嘴的濺板設計。採用無旋流進氣配置以保留軸向動量,並支援燃燒室尺度下的汽化,搭配內凹式襯筒孔改善氣流穿透。材料選擇與製造方法以燃燒室須能以單一、完全積層製造的零件生產為前提。",
+      "tier": "related"
+    },
+    {
+      "id": "p-b678815728238cac",
+      "title": "EXPLORING THE SUITABILITY OF A201 ALUMINUM ALLOY FOR ADVANCED UAV APPLICATIONS: A CASTING-ORIENTED PERSPECTIVE",
+      "link": "https://avesis.iuc.edu.tr/publication/details/958c5eb0-55b4-44e6-bae4-d2b6e7188ffd/oai",
+      "published": "2025-11-30T00:00:00+00:00",
+      "venue": "Istanbul University-Cerrahpaşa - AVESIS",
+      "authors": [
+        "Eda Ergün Songül"
+      ],
+      "abstract": "",
+      "doi": "",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用",
+        "鈦與輕合金"
+      ],
+      "summary": "從鑄造角度探討 A201 鋁合金用於先進無人機的適用性;資料庫沒有提供摘要,具體結論需看原文。題目直接對應無人機鋁合金鑄件的選材。",
+      "importance": 3,
+      "title_zh": "探討 A201 鋁合金用於先進無人機的適用性:鑄造觀點",
+      "abstract_zh": "",
+      "tier": "core"
+    },
+    {
+      "id": "p-969d5c42bf9c337f",
+      "title": "Research on the Method of Generating Unmanned Aerial Vehicle Rotor Blades by Selective Laser Melting Technology–Taking FS273M as an Example",
+      "link": "https://doi.org/10.1109/aicsip65423.2025.11427301",
+      "published": "2025-07-25T00:00:00+00:00",
+      "venue": "IEEE International Conference on Artificial Intelligence, Computer Science and Information Processing (AICSIP)",
+      "authors": [
+        "Yiren Zhou",
+        "Yuting Luo",
+        "Chao Zhou"
+      ],
+      "abstract": "Aiming at the problems of low material utilization rate and difficult forming of complex structures in the manufacturing of traditional unmanned aerial vehicle rotor blades, this study proposes an integrated forming method for rotor blades based on Selective Laser Melting (SLM) technology. Taking the FS273M metal 3D printing equipment as the carrier, a system architecture of “virtual haptic modeling spatial heterogeneous mapping process parameter closed-loop control” was constructed. The melting path was optimized through haptic feedback, and the lightweight design of the blade topological structure was achieved by combining multi-physical field coupling analysis. The experimental results show that the SLM formed blades reduce weight by 23.7% and increase fatigue strength by 18.5% compared with the traditional milling process, verifying the feasibility of this method in the manufacturing of complex pneumatic structures.",
+      "doi": "10.1109/aicsip65423.2025.11427301",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用",
+        "熔煉與澆鑄",
+        "缺陷與品質檢測",
+        "模擬與數位製造",
+        "3D 列印與快速鑄造"
+      ],
+      "summary": "以 FS273M 設備用 SLM 一體成形無人機旋翼葉片,作者稱比傳統銑削減重 23.7%、疲勞強度提高 18.5%;屬金屬列印取代切削的案例,摘要未說明使用的材料。",
+      "importance": 2,
+      "title_zh": "以選擇性雷射熔融技術生成無人機旋翼葉片的方法研究:以 FS273M 為例",
+      "abstract_zh": "針對傳統無人機旋翼葉片製造中材料利用率低、複雜結構難以成形的問題,本研究提出以選擇性雷射熔融(SLM)技術為基礎的旋翼葉片一體成形方法。以 FS273M 金屬 3D 列印設備為載體,建構「虛擬觸覺建模、空間異質映射、製程參數閉迴路控制」的系統架構。透過觸覺回饋最佳化熔融路徑,並結合多物理場耦合分析,實現葉片拓撲結構的輕量化設計。實驗結果顯示,SLM 成形葉片與傳統銑削製程相比,重量減少 23.7%,疲勞強度提高 18.5%,驗證此方法用於製造複雜氣動結構的可行性。",
+      "tier": "related"
+    },
+    {
+      "id": "p-2169a4faac406344",
+      "title": "The Effects of Ni-SiC Electrocomposite Coating on the Mechanical Properties of Aviation Piston Engine Cylinders",
+      "link": "https://avesis.aybu.edu.tr/publication/details/8ff8347e-27ed-4947-ba54-468de4701845/oai",
+      "published": "2024-11-11T00:00:00+00:00",
+      "venue": "AYBU AVESIS",
+      "authors": [
+        "Mehmetcan Oksuz",
+        "Uğur Karahan",
+        "Güven Çankaya"
+      ],
+      "abstract": ". In this study, the electrolytic nickel coating process reinforced with ceramic particles was investigated in order toincrease the wear resistance of cast aluminum alloy single-piston cylinders used especially in unmanned aerial vehicles(UAVs) and drones. Coating experiments were carried out in a 2-liter glass beaker using a heating magnetic stirrer; theeffects of parameters such as temperature, time, current density, bath composition and pH on the thickness, hardness andceramic dispersion of the coating were investigated. After metallographic preparation, the samples were analyzed in detailwith scanning electron microscope and microhardness measurements were performed. The findings showed that a coatingwith a thickness of at least 70 microns was obtained with the coating process applied between 60 and 100 minutes at theoptimized current density, the silicon carbide (SiC) content of this coating varied between 7-13% and the coating hardnessranged between 450-550 Vickers. These results indicate that the Ni-SiC electrocomposite coating provides significant wearresistance on the surface of cast aluminum alloy and offers a potential solution for improving the mechanical properties ofsingle-piston aviation cylinders. Future studies promise more comprehensive investigations to evaluate the long termperformance of these coatings in operational conditions, both tribologically and corrosively.",
+      "doi": "",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用",
+        "鈦與輕合金"
+      ],
+      "summary": "在無人機用單缸活塞引擎的鑄造鋁合金汽缸上電鍍 Ni-SiC,60~100 分鐘可得至少 70 微米鍍層,硬度 450~550 Vickers,可提升耐磨性;長期磨耗與腐蝕表現仍待驗證。",
+      "importance": 3,
+      "title_zh": "Ni-SiC 電鍍複合鍍層對航空活塞引擎汽缸機械性能的影響",
+      "abstract_zh": "本研究探討以陶瓷顆粒強化的電解鍍鎳製程,以提高鑄造鋁合金單活塞汽缸的耐磨性,這類汽缸特別用於無人飛行載具(UAV)與無人機。鍍層實驗在 2 公升玻璃燒杯中以加熱磁力攪拌器進行,探討溫度、時間、電流密度、鍍液組成與 pH 等參數對鍍層厚度、硬度與陶瓷分散的影響。試片經金相製備後,以掃描式電子顯微鏡詳細分析,並進行微硬度量測。結果顯示,在最佳化電流密度下施鍍 60 至 100 分鐘,可得到至少 70 微米厚的鍍層,鍍層的碳化矽(SiC)含量在 7–13% 之間,硬度在 450–550 Vickers 之間。這些結果顯示 Ni-SiC 電鍍複合鍍層可在鑄造鋁合金表面提供顯著的耐磨性,是改善單活塞航空汽缸機械性能的可能方案。後續研究可望從磨潤與腐蝕兩方面,更全面評估這些鍍層在實際運作條件下的長期表現。",
+      "tier": "related"
+    },
+    {
+      "id": "p-ee6341f6fc9bf555",
+      "title": "PEMBUATAN DIES UAV J-1B DENGAN MOLD PENGECORAN METODE SAND CASTING",
+      "link": "https://doi.org/10.56521/teknika.v10i2.1219",
+      "published": "2024-10-16T00:00:00+00:00",
+      "venue": "Teknika STTKD: Jurnal Teknik, Elektronik, Engine",
+      "authors": [
+        "Dhimas Wicaksono",
+        "Ferry Setiawan",
+        "Dimas Aditya Mahendra",
+        "Allan Satrya Buana",
+        "A Qayyum",
+        "Virgiawan Endy Aditya",
+        "Doni Romadhon"
+      ],
+      "abstract": "Rapid technological advances, especially in the field of Unmanned Aerial Vehicles (UAV), have presented new challenges in the development of precision components. UAV, which can operate remotely or autonomously, require highly accurate components to ensure optimal performance and reliability. One important aspect in making UAV components is the casting process, where dimensional errors can affect the final performance of the UAV. This research aims to design and produce J-1B UAV Dies components using the sand casting method using used aluminum material. The research methodology carried out included experiments and observations, starting with 3D design using the SolidWorks application and continuing with making aluminum molds. During the casting process, it is known that the component size experiences significant shrinkage due to cooling of the molten metal, with a shrinkage percentage reaching 5.40% in the body section and 2.11% in the tail section. This shrinkage occurs due to changes in temperature which affect the volume of the metal when it hardens, as well as other factors such as removal of mold patterns and finishing processes which affect the final dimensions of the product. Variability in metal melting temperatures and casting techniques also contributes to product dimensional inaccuracies. This research emphasizes the importance of careful planning and strict quality control to minimize size differences and ensure conformity to the initial design. This research is fully funded by the STTKD campus, which is expected to equip the facilities and infrastructure for STTKD cadets in learning materials and support the development of UAV technology in the future.",
+      "doi": "10.56521/teknika.v10i2.1219",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用",
+        "熔煉與澆鑄",
+        "缺陷與品質檢測"
+      ],
+      "summary": "用回收鋁以砂模鑄造製作 J-1B 無人機的模具,量到機身段收縮 5.40%、機尾段 2.11%;說明小量鑄造無人機模具時,縮水補償與熔煉溫度控制是尺寸精度的關鍵。",
+      "importance": 3,
+      "title_zh": "以砂模鑄造製作 UAV J-1B 模具",
+      "abstract_zh": "科技快速進步,特別是無人飛行載具(UAV)領域,為精密零件的開發帶來新挑戰。UAV 可遠端或自主操作,需要高精度零件以確保最佳性能與可靠性。製造 UAV 零件的一個重要環節是鑄造製程,其中的尺寸誤差會影響 UAV 的最終性能。本研究旨在以砂模鑄造法、使用回收鋁材設計並製作 J-1B UAV 模具零件。研究方法包括實驗與觀察,先以 SolidWorks 進行 3D 設計,再製作鋁模。鑄造過程中發現,熔融金屬冷卻使零件尺寸明顯收縮,機身段收縮率達 5.40%,機尾段為 2.11%。收縮來自溫度變化影響金屬硬化時的體積,以及取模與精加工等影響產品最終尺寸的其他因素。金屬熔化溫度與鑄造技術的變異也造成產品尺寸不準確。本研究強調,需要審慎規劃與嚴格品質管制,以縮小尺寸差異並確保符合原始設計。",
+      "tier": "core"
+    },
+    {
+      "id": "p-2ffe5cc7b9325017",
+      "title": "Multi-objective Optimization Using Grey Relational Analysis in Selection of Nano Hybrid Sintered Composites for Drone Propeller Mount Application",
+      "link": "https://doi.org/10.55041/ijsrem35180",
+      "published": "2024-05-31T00:00:00+00:00",
+      "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+      "authors": [
+        "M.Ekambaram",
+        "R.Vinayagamoorthy"
+      ],
+      "abstract": "The objective of the study is to select a material for the propeller mount of a drone. Propeller mount is used to hold the propeller and motor firmly. Hence the material should possess good strength and wear properties. The existing material used in propeller mount is Aluminium made through the casting method. In this study, the Aluminium (Al) matrix with nano boron nitride (BN) and nano titanium di oxide (TiO2) reinforcements are used for fabrication of specimens through powder metallurgy route. The best specimen is chosen using multi-objective optimization grey relational analysis method. Based on the study, S2 (97.5 wt% Al + 1.25 wt% BN + 1.25 wt% TiO2) specimen is selected for fabrication of propeller mount in the drone. Key Words: Multi-Objective Optimization, Powder metallurgy, Mechanical Properties, Tribology, Drone, Propeller Mount",
+      "doi": "10.55041/ijsrem35180",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用",
+        "鈦與輕合金"
+      ],
+      "summary": "目前無人機螺旋槳座多用鑄造鋁;研究改以粉末冶金製作添加奈米 BN 與 TiO2 的鋁基複合材料,選出 97.5% Al + 1.25% BN + 1.25% TiO2 的配方,是鑄鋁小件的替代材料案例。",
+      "importance": 2,
+      "title_zh": "以灰關聯分析進行多目標最佳化,選擇無人機螺旋槳座用奈米混合燒結複合材料",
+      "abstract_zh": "本研究的目的是為無人機螺旋槳座選擇材料。螺旋槳座用來牢固固定螺旋槳與馬達,因此材料應具備良好的強度與磨耗性能。現有螺旋槳座使用以鑄造法製作的鋁。本研究以鋁(Al)為基材,加入奈米氮化硼(BN)與奈米二氧化鈦(TiO2)強化相,經粉末冶金製程製作試片,並以多目標最佳化的灰關聯分析法選出最佳試片。根據研究結果,選定 S2(97.5 wt% Al + 1.25 wt% BN + 1.25 wt% TiO2)試片製作無人機螺旋槳座。關鍵字:多目標最佳化、粉末冶金、機械性能、磨潤學、無人機、螺旋槳座。",
+      "tier": "related"
+    },
+    {
+      "id": "p-130ae3eda087846f",
+      "title": "Вплив газоізостатичного пресування на якість виливків з магнієвих сплавів для елементів кострукцій безпілотних літальних апаратів",
+      "link": "https://eir.zp.edu.ua/handle/123456789/22695",
+      "published": "2024-01-01T00:00:00+00:00",
+      "venue": "Electronic Institutional Repository of Zaporizhzhya National Technical University (Zaporizhzhya National Technical University)",
+      "authors": [
+        "В. В. Шаломєєв",
+        "Сергій Олександрович Уланов",
+        "А. В. Шаломєєв"
+      ],
+      "abstract": "Shalomeev V. The influence of gas isostatic pressing on the quality of magnesium alloy castings for structural elements of unmanned aerial vehicles / V. Shalomeev, S. Ulanov, A. Shalomeev // Неметалеві вкраплення і гази у ливарних сплавах. Збірник тез ХVІІ Міжнародної науково-технічної конференції (Запоріжжя, 26-27 листопада 2024 року). – Запоріжжя: НУ «Запорізька політехніка», 2025. – С. 148-151.",
+      "doi": "",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用",
+        "鈦與輕合金"
+      ],
+      "summary": "烏克蘭扎波羅熱理工的研討會論文,探討熱均壓(HIP)對無人機結構用鎂合金鑄件品質的影響;資料庫只有書目資訊、沒有結果摘要,結論需看原文。",
+      "importance": 3,
+      "title_zh": "熱均壓對無人機結構件用鎂合金鑄件品質的影響",
+      "abstract_zh": "書目資訊:Shalomeev V.、Ulanov S.、Shalomeev A.,〈熱均壓對無人飛行載具結構件用鎂合金鑄件品質的影響〉,收錄於《鑄造合金中的非金屬夾雜物與氣體》第 17 屆國際科技研討會論文集(扎波羅熱,2024 年 11 月 26–27 日),扎波羅熱理工國立大學,2025 年,第 148–151 頁。",
+      "tier": "core"
+    },
+    {
+      "id": "p-ff2e6b75ca4251a5",
+      "title": "Multifunctional Polymer-Metal Lattice Composites via Hybrid Additive Manufacturing Technology",
+      "link": "https://doi.org/10.3390/mi14122191",
+      "published": "2023-11-30T00:00:00+00:00",
+      "venue": "Micromachines",
+      "authors": [
+        "He Liu",
+        "Peiren Wang",
+        "Lizhe Wang",
+        "Min Chen",
+        "Haiyun Liu",
+        "Ji Li"
+      ],
+      "abstract": "With increasing interest in the rapid development of lattice structures, hybrid additive manufacturing (HAM) technology has become a competent alternative to traditional solutions such as water jet cutting and investment casting. Herein, a HAM technology that combines vat photopolymerization (VPP) and electroless/electroplating processes is developed for the fabrication of multifunctional polymer-metal lattice composites. A VPP 3D printing process is used to deliver complex lattice frameworks, and afterward, electroless plating is employed to deposit a thin layer of nickel-phosphorus (Ni-P) conductive seed layer. With the subsequent electroplating process, the thickness of the copper layer can reach 40 μm within 1 h and the resistivity is around 1.9×10-8 Ω⋅m, which is quite close to pure copper (1.7 ×10-8 Ω⋅m). The thick metal shell can largely enhance the mechanical performance of lattice structures, including structural strength, ductility, and stiffness, and meanwhile provide current supply capability for electrical applications. With this technology, the frame arms of unmanned aerial vehicles (UAV) are developed to demonstrate the application potential of this HAM technology for fabricating multifunctional polymer-metal lattice composites.",
+      "doi": "10.3390/mi14122191",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用",
+        "3D 列印與快速鑄造"
+      ],
+      "summary": "以光固化列印晶格骨架再鍍鎳磷與銅,製作無人機機臂示範件,銅層 1 小時內可達 40 微米;作者把此法定位為脫蠟鑄造製作晶格結構的替代方案。",
+      "importance": 2,
+      "title_zh": "以混合積層製造技術製作多功能聚合物-金屬晶格複合材料",
+      "abstract_zh": "隨著晶格結構快速開發愈受關注,混合積層製造(HAM)技術已成為水刀切割與脫蠟鑄造等傳統方法之外有競爭力的選擇。本文開發結合光固化(VPP)與化學鍍/電鍍製程的 HAM 技術,用於製作多功能聚合物-金屬晶格複合材料。先以 VPP 3D 列印製作複雜晶格骨架,再以化學鍍沉積一層薄的鎳磷(Ni-P)導電晶種層。經後續電鍍製程,銅層厚度可在 1 小時內達 40 μm,電阻率約為 1.9×10-8 Ω⋅m,相當接近純銅(1.7×10-8 Ω⋅m)。厚金屬殼可大幅提升晶格結構的機械性能,包括結構強度、延展性與剛性,同時為電氣應用提供供電能力。研究以此技術開發無人飛行載具(UAV)的機臂,展示此 HAM 技術製作多功能聚合物-金屬晶格複合材料的應用潛力。",
+      "tier": "core"
+    },
+    {
+      "id": "p-2b24a11d9e6e2d3c",
+      "title": "Realization of High Pressure Turbine Blades of a Small Turbo Fan Engine through Investment Casting Process",
+      "link": "https://doi.org/10.14429/dsj.73.18719",
+      "published": "2023-03-09T00:00:00+00:00",
+      "venue": "Defence Science Journal",
+      "authors": [
+        "D. Chatterjee",
+        "Alok Singh Chauhan",
+        "Venkat .",
+        "Daisy Priya Tigga",
+        "D.K Das"
+      ],
+      "abstract": "Turbo-fan gas turbine engines, or simply turbo-fan engines (STFEs), are used for powering both manned aircrafts and unmanned air vehicles (UAVs). The high pressure turbine section of such engines use Ni-base superalloy cast rotor blades because of their good mechanical properties at high operating temperatures. The present paper provides the technical/technological details of the various aspects associated with development and manufacturing of high pressure turbine blades (HPTBs) for utilization in an indigenously-developed small turbo-fan engine. Vacuum investment casting process has been adopted for realization of the above equiaxed components using a Ni-base superalloy",
+      "doi": "10.14429/dsj.73.18719",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用",
+        "熔煉與澆鑄",
+        "高溫合金"
+      ],
+      "summary": "說明自主研發小型渦輪扇引擎(可用於有人機與無人機)高壓渦輪葉片的開發與製造,採用真空脫蠟鑄造生產鎳基高溫合金等軸晶葉片;是無人機引擎熱段精鑄件的直接案例。",
+      "importance": 4,
+      "title_zh": "以脫蠟鑄造製程實現小型渦輪扇引擎的高壓渦輪葉片",
+      "abstract_zh": "渦輪扇燃氣渦輪引擎(STFE)同時用於有人飛機與無人飛行載具(UAV)的動力。這類引擎的高壓渦輪段使用鎳基高溫合金鑄造動葉片,因其在高運轉溫度下具有良好的機械性能。本文說明自主開發的小型渦輪扇引擎所用高壓渦輪葉片(HPTB)在開發與製造各方面的技術細節。上述等軸晶零件採用真空脫蠟鑄造製程,以鎳基高溫合金製成。",
+      "tier": "core"
+    },
+    {
+      "id": "p-474d510709b7cb1f",
+      "title": "Stress and strain analysis of UAV hexacopter frame using finite element method",
+      "link": "https://doi.org/10.1063/5.0119804",
+      "published": "2023-01-01T00:00:00+00:00",
+      "venue": "AIP conference proceedings",
+      "authors": [
+        "Husaini Husaini",
+        "DIO Fahmi Putra",
+        "Syahriza",
+        "Akhyar Akhyar"
+      ],
+      "abstract": "An unmanned aerial vehicle (UAV) or drone is an aircraft driven without a pilot and its design process requires calculating the strength of the frame structure to accommodate the load to be carried in different weather conditions. Therefore, this study aimed to analyze the strength and durability of UAV Hexacopter frame during flight through a stress and strain analysis conducted using the Finite Element Method. The materials used include carbon fiber, magnesium alloy AZ91D-F, and aluminum casting A356.0-T6 with the loads varied separately at the end of each of their arms and centers. The maximum stress value from the simulation of the load on these parts was found to be 2.80 MPa and 6.38 MPa for the carbon fiber material, 2. 66 MPa and 6.11 MPa for magnesium alloy AZ91D-F, and 2.68 MPa and 6.15 MPa for aluminum casting A356.0-T6 respectively. Moreover, the yield strength for the carbon fiber material was 22300 MPa, Magnesium alloy AZ91D-F was 150 MPa, and Aluminum casting A356.0-T6 was 152 MPa and these values were considered safe. These results showed that the material with the highest strength value is Carbon fiber material but the Magnesium alloy AZ91D-F and Aluminum casting A356.0-T6 can also be used as alternative materials to produce UAV frames.",
+      "doi": "10.1063/5.0119804",
+      "source": "OpenAlex",
+      "topics": [
+        "無人機應用",
+        "鈦與輕合金",
+        "模擬與數位製造"
+      ],
+      "summary": "以有限元素法比較六軸無人機機架的碳纖維、AZ91D-F 鎂合金與 A356.0-T6 鑄鋁:鑄鋁最大應力 6.15 MPa,遠低於其 152 MPa 降伏強度;作者認為鎂合金與鑄鋁都可作為機架替代材料,但只有模擬、沒有實測。",
+      "importance": 2,
+      "title_zh": "以有限元素法分析六軸無人機機架的應力與應變",
+      "abstract_zh": "無人飛行載具(UAV)或無人機是不需駕駛員的航空器,其設計過程需計算機架結構強度,以承受不同天氣條件下的負載。因此,本研究以有限元素法進行應力與應變分析,探討六軸 UAV 機架飛行時的強度與耐久性。使用的材料包括碳纖維、鎂合金 AZ91D-F 與鑄造鋁合金 A356.0-T6,負載分別施加於各機臂末端與中心。模擬得到的最大應力,碳纖維為 2.80 MPa 與 6.38 MPa,鎂合金 AZ91D-F 為 2.66 MPa 與 6.11 MPa,鑄造鋁合金 A356.0-T6 為 2.68 MPa 與 6.15 MPa。此外,碳纖維的降伏強度為 22300 MPa,鎂合金 AZ91D-F 為 150 MPa,鑄造鋁合金 A356.0-T6 為 152 MPa,因此判定為安全。結果顯示強度最高的材料是碳纖維,但鎂合金 AZ91D-F 與鑄造鋁合金 A356.0-T6 也可作為製造 UAV 機架的替代材料。",
+      "tier": "related"
+    }
+  ],
+  "research_days": 30
 }

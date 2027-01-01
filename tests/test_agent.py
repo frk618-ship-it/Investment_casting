@@ -1,6 +1,6 @@
 import json
 import re
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from types import SimpleNamespace
 
 import pytest
@@ -523,6 +523,38 @@ def test_relevance_tiers():
     assert relevance(mk("Creep of Inconel 718 made by laser powder bed fusion", "Printed bars were tested.")) == ""
     assert relevance(mk("Optical properties of ZnO films", "ZnO films were deposited on glass.")) == ""
     assert relevance(mk("Drop casting of perovskite films", "Titanium alloy substrate; foundry process.")) == ""
+
+
+def test_drone_casting_papers():
+    from casting_news_agent.research import DRONE_TOPIC, Paper, classify_topics, process_papers, relevance
+
+    def mk(t, a="", year=2023):
+        return Paper(title=t, link="https://x/" + t, published=datetime(year, 3, 1, tzinfo=timezone.utc), abstract=a, source="t")
+
+    wheel = mk("Numerical optimization of investment-cast wheel components for drone applications")
+    leg = mk("Solidification in molded casting of a drone landing leg", "Aluminum alloy casting is monitored.")
+    frame = mk("Magnesium alloy FPV drone frame", "The frame was manufactured from cast AZ31 magnesium alloy.")
+    printed = mk("Printed bracket for a UAV", "Ti-6Al-4V made by selective laser melting.")
+    assert [relevance(p) for p in (wheel, leg, frame, printed)] == ["core", "core", "related", "related"]
+    # drones as a tool, munitions, and words that only look alike
+    assert relevance(mk("Drone inspection of steel bridges", "Cast steel nodes were photographed.")) == ""
+    assert relevance(mk("UAV odometry without timestamp casting error", "Spatial drift of the drone.")) == ""
+    assert relevance(mk("Carbon fibre drone arm", "Printed in polymer.")) == ""
+    assert relevance(mk("Spatial grid hashing for drones", "A ray casting method.")) == ""
+
+    topics = load_config("config/watchlist.yaml").research.topics
+    assert classify_topics(wheel, topics)[0] == DRONE_TOPIC
+    assert DRONE_TOPIC not in classify_topics(mk("Ultrasonic assisted vibration (UAV) of cast melts"), topics)
+
+    assert DRONE_TOPIC not in classify_topics(mk("Lost-wax casting of hollow turbojet blades"), topics)  # an airliner engine
+    assert DRONE_TOPIC in classify_topics(mk("Investment casting of blades for a small turbo fan engine"), topics)
+
+    # only the drone topic reaches back past the normal period
+    rs = load_config("config/watchlist.yaml").research
+    old = mk("Wax pattern shrinkage in investment casting")
+    kept = process_papers([wheel, old], rs, date(2026, 12, 1), date(2022, 1, 1))
+    assert [p.title for p in kept] == [wheel.title]
+    assert all(len(re.findall(r"\b(?:AND|OR|NOT)\b", q)) <= 5 for q in rs.drone_queries)  # OpenAlex refuses more
 
 
 def test_journal_feeds_are_unique():

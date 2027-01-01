@@ -56,11 +56,13 @@ ICONS = {
     "alloy": '<circle cx="9" cy="9" r="5"/><circle cx="15" cy="9" r="5"/><circle cx="12" cy="15" r="5"/>',
     "cylinder": '<ellipse cx="12" cy="5.5" rx="6" ry="2.5"/><path d="M6 5.5v13c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5v-13"/>',
     "gauge": '<path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><path d="M4 17h2M18 17h2M12 9V7"/>',
+    "drone": '<rect x="9" y="9.5" width="6" height="5" rx="1.5"/><path d="M9 10L6 7M15 10l3-3M9 14l-3 3M15 14l3 3"/><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/>',
     "recycle": '<path d="M4 12a8 8 0 0 1 13.7-5.7L20 8.5"/><path d="M20 4v4.5h-4.5"/><path d="M20 12a8 8 0 0 1-13.7 5.7L4 15.5"/><path d="M4 20v-4.5h4.5"/>',
 }
 
 # Paper topic (from config research.topics) -> icon
 TOPIC_ICONS = {
+    "無人機應用": "drone",
     "蠟模與脫蠟": "droplet",
     "陶瓷殼模": "layers",
     "陶瓷型芯": "cube",

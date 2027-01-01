@@ -10,3 +10,10 @@ updates:
     text: 每日新聞、原料與擴產動向、財務比較、金屬行情與商機雷達都在上方選單,也有一座精鑄小遊戲島。
     link: quiz.html
     action: 先去小島逛逛
+
+  - id: drone-papers
+    date: 2027-01-01
+    title: 文獻庫新增「無人機應用」主題
+    text: 專門蒐集無人機金屬零件的精密鑄造、鋁鎂鑄件與小型渦輪引擎葉片論文,回溯近 5 年,也收錄與鑄造競爭的金屬 3D 列印。
+    link: papers.html
+    action: 看無人機文獻

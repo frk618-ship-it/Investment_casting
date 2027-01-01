@@ -44,7 +44,7 @@ def render_markdown(
     s = config.settings
     scope = f"範圍:最近 {s.days} 天 · 新聞 {len(items)} 則"
     if papers is not None and config.research:
-        scope += f" · 技術文獻 {len(papers)} 篇(最近 {config.research.days} 天)"
+        scope += f" · 技術文獻 {len(papers)} 篇(最近 {config.research.days} 天;無人機專題回溯 {config.research.drone_days // 365} 年)"
     lines = [
         f"# 精密鑄造產業新聞動態 — {generated.strftime('%Y-%m-%d')}",
         "",

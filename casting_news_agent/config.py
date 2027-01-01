@@ -82,6 +82,8 @@ class ResearchSettings:
     mailto: str = ""
     queries: list[str] = field(default_factory=list)
     arxiv_queries: list[str] = field(default_factory=list)
+    drone_queries: list[str] = field(default_factory=list)  # castings for drones, searched over drone_days
+    drone_days: int = 1825
     feeds: list[dict[str, str]] = field(default_factory=list)
     topics: dict[str, list[str]] = field(default_factory=dict)
 
@@ -164,6 +166,8 @@ def load_config(path: str | Path) -> Config:
             arxiv=bool(sources.get("arxiv", True)),
             mailto=str(r.get("mailto", "") or ""),
             queries=[str(q) for q in r.get("queries", [])],
+            drone_queries=[str(q) for q in r.get("drone_queries", []) or []],
+            drone_days=int(r.get("drone_days", 1825)),
             arxiv_queries=[str(q) for q in r.get("arxiv_queries", []) or []],
             feeds=list(sources.get("feeds", []) or []),
             topics={k: [str(t) for t in v] for k, v in (r.get("topics", {}) or {}).items()},

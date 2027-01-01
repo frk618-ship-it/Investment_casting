@@ -29,6 +29,7 @@ from .sources import Fetcher, _entry_datetime, http_fetch, strip_html
 log = logging.getLogger(__name__)
 
 GENERAL_TOPIC = "其他精鑄研究"
+DRONE_TOPIC = "無人機應用"  # matched by about_drones(), not by the keywords in the config
 
 # Title phrases that name the process, the mould, the core or the solidification route as the subject.
 STRONG_TERMS = [
@@ -38,8 +39,8 @@ STRONG_TERMS = [
     "熔模", "失蠟", "失蜡", "脫蠟", "脱蜡", "精密鑄造", "精密铸造", "精密鋳造", "ロストワックス", "정밀주조",
 ]
 # The alloys an investment caster pours.
-ALLOY = (r"(?:superalloys?|cmsx-?\d*|ren[eé] ?[n\d]\w*|inconel|in-?(?:718|713\w*|738\w*|792|939|100)|mar-?m\w*|(?:nickel|ni|cobalt|co)[- ]based(?: \w+){0,2} alloys?|"
-         r"titanium alloys?|ti-?6al-?4v|ti64|tial\w*|titanium aluminides?|γ-tial|cobalt[- ]chrom\w*|co-?cr(?:-?mo)?|高溫合金|高温合金|超合金|鈦合金|钛合金)")
+ALLOY = (r"(?<![a-z])(?:superalloys?|cmsx-?\d*|ren[eé] ?[n\d]\w*|inconel|in-?(?:718|713\w*|738\w*|792|939|100)|mar-?m\w*|(?:nickel|ni|cobalt|co)[- ]based(?: \w+){0,2} alloys?|"
+         r"titanium alloys?|ti-?6al-?4v|ti64|tial\w*|ti ?2 ?alnb|titanium aluminides?|γ-tial|cobalt[- ]chrom\w*|co-?cr(?:-?mo)?|高溫合金|高温合金|超合金|鈦合金|钛合金)")
 # Casting and solidification words that place such an alloy in the foundry.
 CASTING = (r"(?:(?<!tape )(?<!slip )(?<!spin )\bcast(?:ing|ings|ability)?\b|as-cast|foundry|mould filling|mold filling|pouring|directional(?:ly)?[- ]solidif\w+|bridgman|"
            r"vacuum induction melt\w*|鑄造|铸造|定向凝固|鋳造)")
@@ -54,6 +55,16 @@ CASTING_RE = re.compile(CASTING)
 SOLIDIFICATION_RE = re.compile(r"\b(?:stray grains?|freckles?|grain selector|single[- ]crystal (?:nickel|superalloy|turbine|blade|casting)\w*|directional(?:ly)?[- ]solidif\w+)|定向凝固|單晶高溫|单晶高温")
 # Other fields that share the words: dentistry's laboratory casts are kept only when the title says so,
 # and wrought / welded / printed alloy studies that merely compare with an as-cast sample are "related" at most.
+# Castings for drones (the site's drone topic). Small turbojets / turbofans count because they power
+# larger drones; plain "turbojet" does not (French papers use it for any airliner engine).
+DRONE_RE = re.compile(r"\b(?:drones?|uavs?|uass?|quad(?:copter|rotor)s?|multi[- ]?(?:rotor|copter)s?|evtols?|unmanned (?:aer\w+|air\w*))\b|[无無]人[机機]|ドローン")
+SMALL_ENGINE_RE = re.compile(r"\b(?:micro|small|miniature)[- ]?(?:\w+ )?turbo[- ]?(?:jet|fan|shaft|prop)s?\b")
+METAL = r"(?:alumini?um|magnesium|titanium|superalloys?|inconel|nickel|steel|metal(?:lic|s)?|alloys?|a[23]\d\d|a[zl]\d\d\w*|turbine|合金|[铝鋁镁鎂钛鈦])"
+CAST = r"(?:(?<!tape )(?<!slip )(?<!pre-)\b(?:cast|castings?|foundry)\b|[铸鑄]造|鋳造|熔模|виливк)"
+METAL_CASTING_RE = re.compile(rf"{METAL}.{{0,60}}?{CAST}|{CAST}.{{0,60}}?{METAL}", re.S)
+METAL_AM_RE = re.compile(r"\b(?:metal additive|laser powder bed|selective laser melting|electron beam melting|lpbf|binder jet\w*)\b")
+# Drones used as a tool (inspecting lines, working in a foundry) and munitions are not drone parts.
+NOT_DRONE_PART = re.compile(r"transmission lines?|power lines?|inspection|remote sensing|warhead|munition|shell cases?|lethal|explosive|kamikaze|robots?\b")
 OTHER_CONTEXT = [
     "tape casting", "slip casting", "spin casting", "solution casting", "casting solution", "drop casting", "nowcasting", "forecasting", "podcast",
     "broadcast", "concrete", "plaster cast", "quantum", "photovoltaic", "perovskite",
@@ -142,13 +153,34 @@ def _match(low: str, term: str) -> bool:
     return _contains(low, t)
 
 
+def about_drones(text: str) -> bool:
+    """True when the text is about drones or the small jet engines that power them."""
+    low = text.lower()
+    if "ultrasonic" in low and not re.search(r"drone|unmanned|无人|無人", low):
+        return False  # "UAV" also abbreviates ultrasonic-assisted vibration, a melt treatment
+    return bool(DRONE_RE.search(low) or SMALL_ENGINE_RE.search(low))
+
+
+def _drone_relevance(p: Paper) -> str:
+    """Papers on making metal parts for drones: "core" when casting is in the title, "related" when the
+    title names a drone or engine whose part is cast, or the part is printed in metal (the route that competes with casting)."""
+    title, text = p.title.lower(), p.text.lower()
+    if not about_drones(text) or NOT_DRONE_PART.search(title):
+        return ""
+    if METAL_CASTING_RE.search(text):
+        if re.search(CAST, title):
+            return "core"
+        return "related" if about_drones(title) or re.search(r"\bengines?\b", title) else ""
+    return "related" if about_drones(title) and METAL_AM_RE.search(text) else ""
+
+
 def relevance(p: Paper) -> str:
     """How closely the paper concerns investment casting: "core", "related" or "" (not relevant).
 
     core: the process itself, its wax, shell, core or solidification control, or the casting of
     superalloys / titanium alloys named in the title.
     related: a study of the alloys an investment caster pours, whose abstract involves casting them.
-    Alloy studies with no casting step are neither.
+    Alloy studies with no casting step are neither. Metal parts for drones have their own, wider rule.
     """
     if NOT_A_PAPER.match(p.title.strip()) or OFF_TOPIC.search(p.title):
         return ""
@@ -166,7 +198,7 @@ def relevance(p: Paper) -> str:
         return "core" if SOLIDIFICATION_RE.search(title) else "related"
     if ALLOY_RE.search(title) and CASTING_RE.search(text):
         return "related"
-    return ""
+    return _drone_relevance(p)
 
 
 def is_relevant(p: Paper) -> bool:
@@ -175,7 +207,8 @@ def is_relevant(p: Paper) -> bool:
 
 def classify_topics(p: Paper, topics: dict[str, list[str]]) -> list[str]:
     low = p.text.lower()
-    found = [name for name, kws in topics.items() if any(_match(low, k) for k in kws)]
+    found = [name for name, kws in topics.items()
+             if (about_drones(low) if name == DRONE_TOPIC else any(_match(low, k) for k in kws))]
     return found or [GENERAL_TOPIC]
 
 
@@ -272,6 +305,7 @@ def parse_feed_papers(data: bytes, source: str) -> list[Paper]:
 
 # ---------- collect ----------
 
+DRONE_SOURCE = "OpenAlex 無人機"
 ARXIV_DELAY = 5.0  # arXiv asks clients to wait a few seconds between API calls
 
 
@@ -291,11 +325,14 @@ def collect_papers(
     {source, url, fetched, relevant, error} record per source is appended to it."""
     now = now or datetime.now(timezone.utc)
     since = (now - timedelta(days=rs.days)).date()
+    drone_since = (now - timedelta(days=max(rs.drone_days, rs.days))).date()
     jobs: list[tuple[str, str]] = []
     if rs.openalex:
         mailto = rs.mailto or os.environ.get("OPENALEX_MAILTO", "")
         api_key = os.environ.get("OPENALEX_API_KEY", "")
         jobs += [(openalex_url(q, since, rs.per_query, mailto, api_key), "OpenAlex") for q in rs.queries]
+        # Few papers exist on drone castings, so this topic looks back years; papers already reported are skipped later.
+        jobs += [(openalex_url(q, drone_since, 100, mailto, api_key), DRONE_SOURCE) for q in rs.drone_queries]
     if rs.arxiv:
         jobs.append((arxiv_url(rs.arxiv_queries or rs.queries[:3], rs.per_query), "arXiv"))
     jobs += [(f["url"], f.get("name", "journal")) for f in rs.feeds]
@@ -311,7 +348,7 @@ def collect_papers(
         for attempt in range(attempts):
             try:
                 data = fetch(url)
-                got = parse_openalex(data) if source == "OpenAlex" else parse_feed_papers(data, source)
+                got = parse_openalex(data) if source in ("OpenAlex", DRONE_SOURCE) else parse_feed_papers(data, source)
                 break
             except Exception as exc:  # one failing source must not stop the run
                 if attempt + 1 < attempts:
@@ -323,20 +360,24 @@ def collect_papers(
                         stats.append({"source": source, "url": url, "fetched": None, "relevant": 0, "error": str(exc)[:120]})
         if got is None:
             continue
-        relevant = sum(1 for p in got if not (p.published and p.published.date() < since) and is_relevant(p))
+        if source == DRONE_SOURCE:  # the longer period applies to papers on drones only
+            got = [p for p in got if about_drones(p.text)]
+        start = drone_since if source == DRONE_SOURCE else since
+        relevant = sum(1 for p in got if not (p.published and p.published.date() < start) and is_relevant(p))
         log.info("%-10s %3d papers, %2d relevant  %s", source, len(got), relevant, url[:90])
         if stats is not None:
             stats.append({"source": source, "url": url, "fetched": len(got), "relevant": relevant, "error": ""})
         raw.extend(got)
-    return process_papers(raw, rs, since)
+    return process_papers(raw, rs, since, drone_since)
 
 
-def process_papers(papers: list[Paper], rs: ResearchSettings, since: date) -> list[Paper]:
+def process_papers(papers: list[Paper], rs: ResearchSettings, since: date, drone_since: date | None = None) -> list[Paper]:
     kept: list[Paper] = []
     by_doi: dict[str, Paper] = {}
     by_title: dict[str, Paper] = {}
     for p in papers:
-        if p.published and p.published.date() < since:
+        start = drone_since if drone_since and about_drones(p.text) else since
+        if p.published and p.published.date() < start:
             continue
         if not is_relevant(p):
             continue

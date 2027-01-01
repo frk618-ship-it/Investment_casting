@@ -470,7 +470,7 @@ def _h2(id_: str, icon_name: str, title: str, count: str = "") -> str:
 
 PAPER_SOURCES_NOTE = (
     "來源:OpenAlex、arXiv 與期刊 RSS(Journal of Materials Processing Technology、Ceramics International、Acta Materialia 等);"
-    "只收錄標題或摘要明確談到精密鑄造、殼模與型芯、定向凝固,或高溫合金 / 鈦合金鑄造的研究。"
+    "只收錄標題或摘要明確談到精密鑄造、殼模與型芯、定向凝固,或高溫合金 / 鈦合金鑄造的研究;無人機專題另收無人機金屬零件的鑄造與金屬 3D 列印,回溯近 5 年。"
 )
 
 
