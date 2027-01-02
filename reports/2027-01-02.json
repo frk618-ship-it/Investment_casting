@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T01:43:32.291956+08:00",
+  "generated": "2027-01-02T10:11:43.208550+08:00",
   "days": 7,
   "digest": {
     "overview": "今天新增無人機專題,焦點是小型噴射引擎供應鏈:《衛報》引述專家指出,俄羅斯新一代噴射式無人機的引擎多半來自中國;中國收緊引擎出口後,烏克蘭推出新補助擴大渦輪噴射引擎生產,非中國供應鏈可能擴大,帶動渦輪、葉輪等小型熱段鑄件的需求。原料方面,剛果(金)重啟鈷出口禁令,市場預期鈷價易漲難跌。金屬行情沿用 12/31 收盤:銅期貨單日漲 10.04%,鋁期貨跌 0.90%,鎳 ETC 漲 0.96%。今天沒有 4 分以上的新聞。",
@@ -16,6 +16,92 @@
     "source": "claude"
   },
   "items": [
+    {
+      "id": "61b819318a80d85f",
+      "title": "Allegheny Technologies Inc. (ATD.SG) Q2 FY2026 earnings call transcript",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV3diTGRkWmdDdm9QVFY4SDRzVmJhazU3VUZnM0Rwd1VMdjBkY0tXa1lsOHFMX3RYTDY3Tm82Qzl4TW5fV0QxT2hSWnFpMkJrMlNsUEMtX2Q5NmpTSkZPYWY5S3RCdHBwMkZtMlpQU0xUWFl3TjRSMFh0SXdWdUJxemxvSGpKWjdZMkZTZHRyQ1BhTjg?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2027-01-01T19:30:00+00:00",
+      "snippet": "",
+      "edition": "en",
+      "entities": [
+        "ATI (Allegheny Technologies)"
+      ],
+      "categories": [
+        "營收與財報"
+      ],
+      "score": 3.96,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
+    {
+      "id": "33861fd72537c4e9",
+      "title": "SpaceX 攻燃氣渦輪規劃自行生產零組件 榮剛、長榮航太等可望沾光",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1UXg1dC05R1lRbmdHQ0ZDcU1yUnotYTNMdDFORkVIbnVmU0w4d0NiWWVmaDg0QzlSbEppbU9qTUN5SzBJUTgtd2liaWE?oc=5",
+      "source": "聚財網",
+      "published": "2027-01-01T06:01:40+00:00",
+      "snippet": "",
+      "edition": "zh-TW",
+      "entities": [
+        "榮剛材料 (Gloria Material)",
+        "長榮航太 (EGAT)"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 3.88,
+      "summary": "",
+      "importance": 1,
+      "reason": "",
+      "rerun_of": "2026-09-01 經濟日報",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
+    {
+      "id": "ae47eac1462385a8",
+      "title": "Howmet Aerospace Inc. stock underperforms Thursday when compared to competitors",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcS0takh1WTY0WnJVRHE1d1hqeVVIUDBLUlltNWpHakFQNUdPR05HdDdzNDlPM1NISURJUnJHU25fVFdzUDVFSndUU2Y1YnNmWlFGZzJZSnFJR09uRm5UVFdYR1ZWSkZBNFpFZko3WWxiZHdRM1VmVzVWTU5zSnA1RFJpR2p3NDR2RGVLWW1SazkyQXJ2OEk3Y0NyN3BsOXZSTmJUT3dGZ19saE82LTByaVBrYjVSQVg5blZ4YUxQakdsZGllcnM0bXJfb3o4X2Qtcm5qYUhwMnoycXQ4YXJ5N1E2Z1Jxa2t5N09WTA?oc=5",
+      "source": "MarketWatch",
+      "published": "2026-12-31T21:39:00+00:00",
+      "snippet": "Shares of Howmet Aerospace Inc. HWM slid 2.55% to $239.44 Thursday, on what proved to be an all-around dismal trading session for the stock market, with the S&P 500 Index SPX falling 0.90% to 7,265.61 ...",
+      "edition": "en",
+      "entities": [
+        "Howmet Aerospace"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.83,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
+    {
+      "id": "b3ae1b512d12e846",
+      "title": "PTC Industries Ltd Technical Momentum Shifts Signal Bullish Outlook Amid Market Volatility",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVmFMNFhGQ2Z3WUJFWmJFN241MUQ2MGdQNFhmZVg4V1d6OFFZRjlUV2ZUc0pWQ3RiSXg4dmRjUGQ2WDg3SkVTQldOLUlDU1d0UUczUVJ5S29zUGZDTldMMFZzcHI1bEprU3RZYjZ2ZDgyZ1NIZVd6aC1vU1BZZ3VRXzZMaXNUMERYTXpnZDA2QmgxTmtrVDV0UUl1ZkdUaVdjWURGalVkUmtwX0pfSUtJcGlQVzNFOEN6UGF3MVlmUmQtN05sQzRWS1FQbkxZSnMyVWRtNTdSNnBJal85YUhRWDF3?oc=5",
+      "source": "MarketsMojo",
+      "published": "2026-12-31T02:34:10+00:00",
+      "snippet": "",
+      "edition": "en",
+      "entities": [
+        "PTC Industries"
+      ],
+      "categories": [
+        "產業動態"
+      ],
+      "score": 2.72,
+      "summary": "",
+      "importance": 0,
+      "reason": "",
+      "title_zh": "",
+      "snippet_zh": ""
+    },
     {
       "id": "a810a539c6e64287",
       "title": "振盪四月天，關注四家AI供應鏈三月營收，台燿、研華、富世達強勢達標，奇鋐持平｜豐雲學堂2026 年 12 月",
@@ -238,7 +324,5 @@
       "source": "Yahoo Finance HRCG27",
       "change_pct": 0.2
     }
-  ],
-  "papers": [],
-  "research_days": 30
+  ]
 }
